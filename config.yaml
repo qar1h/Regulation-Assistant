@@ -1,0 +1,94 @@
+# Central config. Every script reads paths and model names from here,
+# so nothing hardcodes a path or a model string.
+
+project:
+  name: rbi-temporal-rag
+  # Pilot scope first (CLAUDE.md §4). Do not widen before phases 0-7 pass.
+  topic: digital_lending
+
+paths:
+  raw_circulars: data/raw/circulars
+  raw_master_directions: data/raw/master_directions
+  lists: data/lists
+  ids: data/ids
+  documents: data/parsed/documents.jsonl
+  chunks: data/parsed/chunks.jsonl
+  graph: data/graph/supersession.json
+  validation_report: data/graph/validation_report.md
+  questions: data/eval/questions.jsonl
+  eval_runs: data/eval/runs
+  log: data/notes/log.md
+  ablation_table: results/ablation_table.md
+
+scrape:
+  base_url: https://www.rbi.org.in
+  circular_url: https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id={id}&Mode=0
+  withdrawn_list_url: https://www.rbi.org.in/Scripts/NotificationUserWithdrawnCircular.aspx
+  circular_index_url: https://www.rbi.org.in/Scripts/BS_CircularIndexDisplay.aspx
+  delay_seconds: 1.5          # scraping etiquette, CLAUDE.md §5
+  timeout_seconds: 30
+  user_agent: "rbi-temporal-rag/0.1 (portfolio research project)"
+  cache: true                 # never re-download while iterating on the parser
+
+chunk:
+  # Clause-level, NOT fixed character count (CLAUDE.md §7).
+  # These are guardrails against pathological clauses, not the split rule.
+  strategy: clause
+  min_chars: 200
+  max_chars: 2000
+  overlap_chars: 0
+
+dates:
+  # The three dates (CLAUDE.md §9). Key on effective_date.
+  key_on: effective_date
+  effective_patterns:
+    - "with effect from"
+    - "shall come into force"
+    - "shall be effective from"
+    - "comes into force on"
+  default_as_of: today
+
+supersession:
+  # Rule-based pass first, LLM pass only on what regex missed (CLAUDE.md §10).
+  patterns:
+    - "in supersession of"
+    - "in partial modification of"
+    - "hereby rescinds"
+    - "hereby repealed"
+    - "stands repealed"
+    - "shall stand withdrawn"
+    - "shall be substituted"
+  llm_fallback: true
+  llm_must_return_null_when_unsure: true
+
+models:
+  embedding: BAAI/bge-m3
+  reranker: BAAI/bge-reranker-v2-m3
+  llm: qwen2.5:14b-instruct
+  llm_backend: ollama
+  llm_base_url: http://localhost:11434
+
+index:
+  backend: qdrant
+  url: http://localhost:6333
+  collection: rbi_chunks
+  vector_size: 1024
+  distance: Cosine
+  hybrid: true                # dense + BM25; notice numbers need exact match
+
+retrieve:
+  # filter -> hybrid -> rerank. The ordering is not optional (CLAUDE.md §7).
+  filter_before_rank: true
+  top_k_retrieve: 30
+  top_k_rerank: 5
+  prune_superseded: true
+  remember_pruned: true       # pruned chunks feed the "what changed" note
+
+eval:
+  n_questions: 250
+  configs:
+    - vanilla                 # no date awareness, deliberately bad baseline
+    - date_filter
+    - graph_pruning
+    - reranker
+    - temporal_query_parsing

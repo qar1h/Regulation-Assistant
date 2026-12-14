@@ -1,0 +1,41 @@
+doc_id,role,issue_date,withdrawal_list_date,era,tier,mutable,n_updates,is_pdf_shell,has_watermark,n_p_head,char_count,title
+12848,digital_lending_chain,2025-05-08,2025-05-08,2020-2026,A,False,0,False,True,41,39012,"Reserve Bank of India (Digital Lending) Directions, 2025"
+12382,digital_lending_chain,2022-09-02,2022-09-02,2020-2026,A,False,0,False,True,18,17593,Guidelines on Digital Lending
+12514,digital_lending_chain,2023-06-08,2023-06-08,2020-2026,A,False,0,False,True,6,9661,Guidelines on Default Loss Guarantee (DLG) in Digital Lending
+2961,pdf_shell_must_reject,,2006-07-01,,B,True,0,True,False,0,98,Master Circular - Bank Finance to Non-Banking Financial Companies (NBFCs)
+2963,pdf_shell_must_reject,,2006-07-01,,B,True,0,True,False,0,125,"Master Circular – ""Non-Banking Financial Companies Auditor’s Report (Reserve Bank) Directi"
+6892,no_watermark_discrepancy,2011-12-26,2011-12-26,2008-2011,B,False,0,False,False,0,3319,Notification on Non-Banking Financial (Deposit Accepting or Holding) Companies Prudential 
+8706,no_watermark_discrepancy,2014-01-23,2014-01-23,2012-2015,B,False,0,False,False,0,1786,Non-Banking Financial (Non-Deposit Accepting or Holding) Companies Prudential Norms (Reser
+12030,mutable_master_direction,2021-02-17,2025-05-05,2020-2026,A,True,20,False,True,1,1874,Master Direction – Non-Banking Financial Company – Housing Finance Company (Reserve Bank) 
+11137,mutable_master_direction,2017-10-04,2017-11-09,2016-2019,A,True,10,False,True,71,82390,RBI/DNBR/2017-18/57 Master Direction DNBR (PD) 090/03.10.124/2017-18
+12550,mutable_master_direction,2023-10-19,2025-05-05,2020-2026,A,True,6,False,True,1,1557,Master Direction – Reserve Bank of India (Non-Banking Financial Company– Scale Based Regul
+1080,era_1998-2003,2003-03-03,2003-03-03,1998-2003,B,False,0,False,True,0,3680,Amendments to NBFC Regulations - Ceiling on Rate of Interest
+1281,era_1998-2003,,2003-07-31,,B,False,0,False,True,0,5918,"RBI (NBFC) Returns Specifications, 1997"
+228,era_1998-2003,,1999-01-21,,B,False,0,False,True,0,5295,Acceptance of public deposits for NBFCs - Submission of statutory return on liquid assets 
+225,era_1998-2003,2000-01-13,2000-01-13,1998-2003,B,False,0,False,True,0,23792,Amendments to NBFC Regulations
+706,era_1998-2003,2002-06-06,2002-06-06,1998-2003,B,False,0,False,True,0,6182,"NBFC Prudential Norms (Reserve Bank) Directions, 1998"
+419,era_1998-2003,2001-06-27,2001-06-27,1998-2003,B,False,0,False,True,0,2084,"NBFC Acceptance of Public Deposits (Reserve Bank) Directions, 1998"
+3543,era_2004-2007,,2007-05-21,,B,False,0,False,True,0,4220,Requirement of Minimum Net Owned Fund (NOF) of Rs. 200 Lakh All Public Deposit Taking NBFC
+2374,era_2004-2007,2005-07-14,2005-07-14,2004-2007,B,True,0,False,True,0,8805,Master Circular - Bank Finance to Non-Banking Financial Companies (NBFCs)
+3457,era_2004-2007,2007-04-27,2007-04-27,2004-2007,B,False,0,False,True,0,1417,Supervisory Framework for Systemically Important non-deposit taking/holding NBFCs (NBFC-ND
+2501,era_2004-2007,2005-09-06,2005-09-06,2004-2007,B,False,0,False,True,0,2283,Quarterly Return on important financial parameters of Non-Banking Financial Companies (NBF
+3662,era_2004-2007,2007-07-02,2007-07-02,2004-2007,B,True,0,False,True,0,10903,Master Circular - Bank Finance to Non-Banking Financial Companies (NBFCs)
+3099,era_2004-2007,2006-09-21,2006-09-21,2004-2007,B,False,0,False,True,0,3350,"Non-Banking Financial Companies Prudential Norms (Reserve Bank) Directions, 1998"
+4271,era_2008-2011,2008-07-01,2008-07-01,2008-2011,A,True,1,False,True,6,47232,Master Circular – “Non-Banking Financial (Deposit Accepting or Holding) Companies Prudenti
+4838,era_2008-2011,2009-02-13,2009-02-13,2008-2011,B,False,0,False,True,0,4041,Notification on Reserve Bank of India (Non-Banking Financial Companies) Specifications 200
+5092,era_2008-2011,2009-07-01,2009-07-01,2008-2011,B,True,0,False,True,0,47326,Master Circular - 'Non-Banking Financial (Deposit Accepting or Holding) Companies Prudenti
+4860,era_2008-2011,,2009-03-02,,B,False,0,False,True,0,1225,Monitoring Framework for Non-deposit taking NBFCs
+6830,era_2008-2011,2011-11-21,2011-11-21,2008-2011,B,False,0,False,True,0,9555,Notification on Infrastructure Debt Fund-Non-Banking Financial Companies (Reserve Bank) Di
+5804,era_2008-2011,2010-07-01,2010-07-01,2008-2011,B,True,1,False,True,0,58523,"Notification as amended up to June 30, 2010 - 'Non-Banking Financial Companies Acceptance "
+8153,era_2012-2015,2013-07-01,2013-07-01,2012-2015,A,True,0,False,True,11,9602,Master Circular - Returns to be submitted by NBFCs
+8074,era_2012-2015,2013-06-27,2013-06-27,2012-2015,A,False,0,False,True,10,6207,RBI/2012-13/560 DNBD(PD) CC No. 330/03.10.001/2012-13
+9830,era_2012-2015,2015-07-01,2016-04-11,2012-2015,A,True,1,False,True,116,173677,"Master Circular – ""Non-Systemically Important Non-Banking Financial (Non-Deposit Accepting"
+7206,era_2012-2015,2012-05-11,2012-05-11,2012-2015,B,False,0,False,True,0,3652,"Notification on Core Investment Companies (Reserve Bank) Directions, 2011"
+7086,era_2012-2015,2012-03-21,2012-03-21,2012-2015,B,False,0,False,True,0,4856,Non-Banking Financial (Non-Deposit Accepting or Holding) Companies Prudential Norms (Reser
+9371,era_2012-2015,2014-12-01,2014-12-01,2012-2015,B,False,0,False,True,0,1315,Know Your Customer’ (KYC) Guidelines / Anti-Money Laundering Standards (AML) / Obligation 
+12218,era_2016-2025,2022-01-05,2022-01-05,2020-2026,A,True,0,False,True,23,15754,Master Circular - Bank Finance to Non-Banking Financial Companies (NBFCs)
+12079,era_2016-2025,2021-04-27,2021-04-27,2020-2026,A,False,0,False,True,26,32500,Guidelines for Appointment of Statutory Central Auditors (SCAs)/Statutory Auditors (SAs) o
+11567,era_2016-2025,2019-05-29,2019-05-29,2016-2019,A,False,0,False,True,3,500,RBI/2018-19/191 DNBR (PD) CC. No. 100/03.10.001/2018-19
+12786,era_2016-2025,2025-02-25,2025-02-25,2020-2026,A,False,0,False,True,1,2582,Review of Risk Weights on Microfinance Loans
+12823,era_2016-2025,2025-04-01,2025-04-01,2020-2026,A,True,0,False,True,24,15428,Master Circular - Bank Finance to Non-Banking Financial Companies (NBFCs)
+12290,era_2016-2025,2022-04-11,2022-04-11,2020-2026,A,False,0,False,True,19,14480,Compliance Function and Role of Chief Compliance Officer (CCO) - NBFCs

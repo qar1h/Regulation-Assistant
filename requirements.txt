@@ -1,0 +1,20 @@
+# Phase 0-1: collection + parsing
+requests
+beautifulsoup4
+lxml
+pandas
+python-dateutil
+tqdm
+pyyaml                        # config.yaml is read from phase 0 onward
+
+# Phase 3: the naive baseline (src/baseline/) needs dense embeddings
+sentence-transformers         # BAAI/bge-m3
+numpy
+
+# Added in later phases (see CLAUDE.md §12):
+# qdrant-client
+# rank-bm25
+# networkx
+# ollama
+# langfuse
+# streamlit
