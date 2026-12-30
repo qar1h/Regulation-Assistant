@@ -1,0 +1,142 @@
+{
+ "record_id": "s8b-r6-approval-b-offline-check-1",
+ "made": "2026-12-28T01:24:33+0530",
+ "under": "the offline guard",
+ "checks": {
+  "draft is the declared one, in the approved order": true,
+  "chain: each run follows the one before": true,
+  "readiness record is the declared one": true,
+  "both freezes and every file they list": true,
+  "all protected manifests": true,
+  "16 original files": true,
+  "16 copied files, no others": true,
+  "4B-R6-N01": true,
+  "4B-R6-N02": true,
+  "4B-R6-N03": true,
+  "4B-R6-N04": true,
+  "4B-R6-N05": true,
+  "4B-R6-N06": true,
+  "4B-R6-N07": true,
+  "4B-R6-N08": true,
+  "4B-R6-B01": true,
+  "limits": true,
+  "options": true,
+  "model files rehashed on disk": true
+ },
+ "manifests": {
+  "protected-8b.json": {
+   "files": 565,
+   "changed": []
+  },
+  "protected-acceptance-readiness.json": {
+   "files": 616,
+   "changed": []
+  },
+  "protected-acceptance.json": {
+   "files": 525,
+   "changed": []
+  },
+  "protected-b01-hold.json": {
+   "files": 468,
+   "changed": []
+  },
+  "protected-current.json": {
+   "files": 452,
+   "changed": []
+  },
+  "protected-r5-runs.json": {
+   "files": 489,
+   "changed": []
+  },
+  "protected-r5.json": {
+   "files": 477,
+   "changed": []
+  },
+  "protected-r6-infra.json": {
+   "files": 589,
+   "changed": []
+  },
+  "protected-r6-pilot.json": {
+   "files": 655,
+   "changed": []
+  },
+  "protected-r6.json": {
+   "files": 576,
+   "changed": []
+  },
+  "protected-stage-a.json": {
+   "files": 463,
+   "changed": []
+  },
+  "protected_manifest.json": {
+   "files": 25,
+   "changed": []
+  },
+  "protected-424-original.sha256": {
+   "files": 424,
+   "changed": []
+  }
+ },
+ "model_files_on_disk": {
+  "weights_blob": true,
+  "template_blob": true,
+  "parameters_blob": true,
+  "config_blob": true
+ },
+ "requests": {
+  "4B-R6-N01": {
+   "num_ctx": 4096,
+   "body_sha256": "e427a42ba4aaeb9f3bf167d7df99ace48da6f111a535bf8c162193191cf75ae1",
+   "bytes_sha256": "06effc1c0cad3fd9518273478bf80b2a98a7ed9a0951a4a95d55bc3d74ecdd91",
+   "bytes": 5679
+  },
+  "4B-R6-N02": {
+   "num_ctx": 4096,
+   "body_sha256": "04bafe0673c0cf990bba4bb64fc0502bcb1185d4aa6cac9691f4a41c7b0d26dd",
+   "bytes_sha256": "5289525c3cfdc69127d673462f248443ffe379bca4ada2e447f8bb335ea571f6",
+   "bytes": 4884
+  },
+  "4B-R6-N03": {
+   "num_ctx": 4096,
+   "body_sha256": "7905c1997eb5f7a3b94b201e5702255b2e5cb51354ee0702706c9182d5bcee7d",
+   "bytes_sha256": "dabf793c49031255086a9a14a4a621b19dd4d5025e427d39770a64cc37c30bd6",
+   "bytes": 5202
+  },
+  "4B-R6-N04": {
+   "num_ctx": 4096,
+   "body_sha256": "62d19a04d263b1bb5666f8b96ba3fc0da73ee2b0425cb018f09eb3015468fee5",
+   "bytes_sha256": "017cfb3c1dd3a3ec60271785480cae70e7b12e61b4003302ca7d66731ede122d",
+   "bytes": 6032
+  },
+  "4B-R6-N05": {
+   "num_ctx": 4096,
+   "body_sha256": "1690700263b57befa3d0ebf7f5f3c0de993c08c58faaf53dede385909913c6cb",
+   "bytes_sha256": "06e7af1abe19292aa3c3ab2ad200049b955e69d4c2aae9cda0c39fbeeecb5819",
+   "bytes": 5392
+  },
+  "4B-R6-N06": {
+   "num_ctx": 4096,
+   "body_sha256": "38c8878bfc25e61d40b32d3db959007761c10073275f0dddfeaca4a4adc6a203",
+   "bytes_sha256": "f4c0af1bc9211b0e86a241445b409d9e3bf2cb9bbbd8abc0d9f6282ff556a9b7",
+   "bytes": 5854
+  },
+  "4B-R6-N07": {
+   "num_ctx": 4096,
+   "body_sha256": "2d9ea03d17602b2b5feb353425d9b7969e7d8e748e3869a8954acd060fe9634e",
+   "bytes_sha256": "4ec5919029e801e742cbaea6785c8652dd5fed492b195c360dac7527663c198a",
+   "bytes": 5322
+  },
+  "4B-R6-N08": {
+   "num_ctx": 4096,
+   "body_sha256": "48543d726ae1d62d5fb3a151b6c9f0ac26217c4f2def8bba18b91e1d71bbac16",
+   "bytes_sha256": "1abaa7967f5d8e102af8533eee18a1026878e53e1bec655c3430fd087e5a1203",
+   "bytes": 5163
+  },
+  "4B-R6-B01": {
+   "num_ctx": 16384,
+   "body_sha256": "e12b42a4a548dc02eb90c65ab1828b35388053a4d67ae491d9a385c207a9211e",
+   "bytes_sha256": "1471cd56cef2057c8944b30b3fab7a524f4fdbb8a590871554d1bb812f2d86ff",
+   "bytes": 34452
+  }
+ }
+}

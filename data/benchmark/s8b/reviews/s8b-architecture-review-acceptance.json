@@ -1,0 +1,24 @@
+{
+ "review_id": "s8b-architecture-review-acceptance",
+ "recorded_on": "2026-12-27",
+ "source": "the architecture review's brief 'Controlled Qwen3-8B acceptance comparison'",
+ "reviewed": {
+  "assessment": "s8b-review-acceptance-r5.json",
+  "sha256": "6a41f720dca489694bf40f8fd23674accbc8666e68ad25c8f4d363fc1368f515"
+ },
+ "decisions": {
+  "4B": "four primary passes and no full pass: insufficient for production approval. It remains a benchmark candidate; its preferred status is suspended until the comparison",
+  "A10": "a recurring substantive institution-scope failure",
+  "A03": "a substantive temporal interpretation failure",
+  "A08": "disclosing a source defect does not guarantee that the claim respects it",
+  "assessment": "mechanical output errors and substantive regulatory errors stay separately assessed",
+  "8B": "comparison approved with the unchanged r5 contract",
+  "deferred": [
+   "scope audit",
+   "output-contract revision",
+   "performance work"
+  ],
+  "production_blockers": "the 59-document scope audit, the sample check after it, and human review"
+ },
+ "unchanged": "all earlier results and verdicts"
+}

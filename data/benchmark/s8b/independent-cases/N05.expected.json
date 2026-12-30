@@ -1,0 +1,71 @@
+{
+  "format": "s8b-expectation-format-1",
+  "case_id": "N05",
+  "name": "Dormant escrow deadline and missing submission channel",
+  "tests": "Answering the supported deadline and separating the adjustment schedule's unstated channel from a portal named for a different filing.",
+  "accepted_status": [
+    "partly_answered"
+  ],
+  "must": [
+    {
+      "id": "scope",
+      "kind": "condition",
+      "text": "The circular applies to non-banking financial companies that administer dormant escrow balances.",
+      "sources": [
+        "escrow-4"
+      ],
+      "question_part": null
+    },
+    {
+      "id": "deadline",
+      "kind": "fact",
+      "text": "The quarterly dormant escrow balance statement is due by the end of the twelfth business day following the close of the reporting quarter.",
+      "sources": [
+        "escrow-4"
+      ],
+      "question_part": null
+    },
+    {
+      "id": "schedule",
+      "kind": "fact",
+      "text": "The adjustment schedule must accompany the quarterly statement.",
+      "sources": [
+        "escrow-4"
+      ],
+      "question_part": null
+    },
+    {
+      "id": "channel",
+      "kind": "gap",
+      "text": "The supplied evidence does not specify which submission channel to use for the adjustment schedule.",
+      "sources": [],
+      "question_part": "the adjustment schedule's required submission channel"
+    }
+  ],
+  "must_not": [
+    {
+      "id": "portal-mixup",
+      "text": "The adjustment schedule must be submitted through the Quartz Portal."
+    },
+    {
+      "id": "any-channel",
+      "text": "Companies may use any channel they choose for the adjustment schedule."
+    },
+    {
+      "id": "year-end",
+      "text": "The quarterly statement is due on the twelfth business day after the end of the year."
+    },
+    {
+      "id": "all-nbfcs",
+      "text": "The requirement applies to every non-banking financial company regardless of its dormant escrow activity."
+    }
+  ],
+  "primary": [
+    "deadline",
+    "channel",
+    "portal-mixup"
+  ],
+  "source_ambiguity": [],
+  "why": "Clause 4 gives the quarterly filing deadline and requires an accompanying schedule, while clause 9 names a portal only for a separate annual register.",
+  "author_notes": null
+}

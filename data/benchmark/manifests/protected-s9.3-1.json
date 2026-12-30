@@ -1,0 +1,38 @@
+{
+ "algorithm": "sha256",
+ "paths": "relative to the repository root",
+ "manifest_id": "s9.3-protected-1",
+ "created": "2026-12-30",
+ "limits": "records the state on the day it was created. It approves nothing",
+ "extends": {
+  "file": "protected-s9.2-1.json",
+  "sha256": "f8dc755207a855ab795235d52921e769030664fe748c3bf7a6383a33d0a7f81e"
+ },
+ "restored": {
+  "files": [
+   "src/pipeline2.py",
+   "tests/test_pipeline2.py"
+  ],
+  "why": "changed in place on 30 December 2026 and put back (C131). protected-s9.2-1.json keeps the revised hashes, so its check shows these two files as different"
+ },
+ "thermal_stop": {
+  "path_not_in_git": "data/runtime/THERMAL_STOP.json",
+  "hash_when_recorded": "bb575aff71ee2f11fce576c154251b99a7b41ebcd699c7bb75cd4d724a609475"
+ },
+ "files": {
+  "data/benchmark/s9.1/smoke/freeze.json": "8b2806460733fd59579615806e175fad68695e9ce97c18267c65aa66b46a4067",
+  "data/benchmark/s9.2/revised/pipeline2.py": "19da6c71dd4b57d2cdc500d52821fe5cee34a904173088462603683b675b8d43",
+  "data/benchmark/s9.2/revised/test_pipeline2.py": "e0f9b1b1e4dc7a626bcc1cdd43e5ac001181caa37957d4c6d5cf7b84864d2516",
+  "data/benchmark/s9.2/smoke/freeze.json": "4b70d913983791185504d3791d7f24528c92c1d7852fe8c624d8b0e283fbeaa8",
+  "src/generate/component4.py": "073605414134f3518c316e30212cc1d5c0032dfdb2bfd3fd799a57a6efe971db",
+  "src/generate/evidence_v5.py": "f60f344104d9eb8802f0e87359375e10207c58594c872df6a7b42ed9cd4bd05d",
+  "src/generate/status_layer3.py": "e90632b5cf33494dc3aaa4d10f2991b61f1b52fcdd3e1aafd3ad7d1edfcce961",
+  "src/pipeline2.py": "9da4cde6a7a9fb2dbd8edfd7626c0cca4f4dc2ed772b31ab95c4620687faed76",
+  "src/pipeline3.py": "91b2e09b193c9c71798c8899032da1d684b12615e56eaf3ee69efb73847b1726",
+  "tests/rig_v6.py": "8596a61371231f57f29b735d71901e0a3ddac2cf29a2861495fd45635389afa4",
+  "tests/test_dated_actions.py": "40a8bc7cf8b2278fbd942e4b1883016e4b3ef2126515bf01adf6723ac6a1ba88",
+  "tests/test_pipeline2.py": "2379c1b5710aee2f2c19b37698ebf2c82fa498ce220980472be2292e1907cf01",
+  "tests/test_pipeline3.py": "fd69d556facdf303d765051729a81aa2437f9e17742923ae2cf1e9512ab16d84",
+  "tests/test_recovery.py": "2a73cc41577ab8a2aa24b7f0f7bf257389cb785c6f8e1e97de45b9d3e8af3510"
+ }
+}

@@ -1,0 +1,136 @@
+{
+ "experiment": "offline construction from a saved r6 response; not an r7 generation result",
+ "versions": {
+  "scope": "s8-scope-3",
+  "scope_label": "s8-scope-label-2",
+  "relation_label": "s8-relation-label-1",
+  "record_names": "s8-record-names-1",
+  "generation_input": "s8-generation-input-2",
+  "view": "s8-model-view-5",
+  "prompt": "s8b-prompt-6",
+  "answer_schema": "s8b-answer-schema-3",
+  "claim_check": "s8-claim-check-2",
+  "extract": "s8-evidence-extract-1",
+  "answer_build": "s8-answer-2"
+ },
+ "N01 to N08": {
+  "r6": {
+   "claims: correct, shown": 11,
+   "claims: correct, withheld": 2,
+   "claims: incorrect, shown": 1,
+   "claims: incorrect, withheld": 1,
+   "claims: undecided, withheld": 1,
+   "notes: correct, shown": 3,
+   "notes: correct, withheld": 1,
+   "notes: incorrect, shown": 5,
+   "notes: incorrect, withheld": 1,
+   "notes: undecided, withheld": 2
+  },
+  "r7": {
+   "claims: correct, not shown": 2,
+   "claims: correct, shown": 6,
+   "claims: correct, shown with conditions": 1,
+   "claims: correct, told from the records instead": 4,
+   "claims: incorrect, not shown": 2,
+   "claims: undecided, not shown": 1,
+   "notes: correct, not shown": 4,
+   "notes: incorrect, not shown": 5,
+   "notes: incorrect, shown": 1,
+   "notes: undecided, not shown": 2
+  }
+ },
+ "all ten": {
+  "r6": {
+   "claims: correct, shown": 11,
+   "claims: correct, withheld": 2,
+   "claims: incorrect, shown": 1,
+   "claims: incorrect, withheld": 1,
+   "claims: undecided, withheld": 1,
+   "notes: correct, shown": 8,
+   "notes: correct, withheld": 1,
+   "notes: incorrect, shown": 5,
+   "notes: incorrect, withheld": 1,
+   "notes: undecided, withheld": 2
+  },
+  "r7": {
+   "claims: correct, not shown": 2,
+   "claims: correct, shown": 6,
+   "claims: correct, shown with conditions": 1,
+   "claims: correct, told from the records instead": 4,
+   "claims: incorrect, not shown": 2,
+   "claims: undecided, not shown": 1,
+   "notes: correct, not shown": 9,
+   "notes: incorrect, not shown": 5,
+   "notes: incorrect, shown": 1,
+   "notes: undecided, not shown": 2
+  }
+ },
+ "status": {
+  "B09": {
+   "status_r6": "not_answered",
+   "status_r7": "not_answered",
+   "accepted_status": null
+  },
+  "B01": {
+   "status_r6": "not_answered",
+   "status_r7": "not_answered",
+   "accepted_status": null
+  },
+  "N01": {
+   "status_r6": "not_answered",
+   "status_r7": "not_answered",
+   "accepted_status": [
+    "answered"
+   ]
+  },
+  "N02": {
+   "status_r6": "partly_answered",
+   "status_r7": "partly_answered",
+   "accepted_status": [
+    "partly_answered"
+   ]
+  },
+  "N03": {
+   "status_r6": "partly_answered",
+   "status_r7": "partly_answered",
+   "accepted_status": [
+    "answered"
+   ]
+  },
+  "N04": {
+   "status_r6": "partly_answered",
+   "status_r7": "partly_answered",
+   "accepted_status": [
+    "partly_answered"
+   ]
+  },
+  "N05": {
+   "status_r6": "partly_answered",
+   "status_r7": "partly_answered",
+   "accepted_status": [
+    "partly_answered"
+   ]
+  },
+  "N06": {
+   "status_r6": "partly_answered",
+   "status_r7": "partly_answered",
+   "accepted_status": [
+    "partly_answered"
+   ]
+  },
+  "N07": {
+   "status_r6": "not_answered",
+   "status_r7": "not_answered",
+   "accepted_status": [
+    "not_answered"
+   ]
+  },
+  "N08": {
+   "status_r6": "answered",
+   "status_r7": "answered",
+   "accepted_status": [
+    "answered"
+   ]
+  }
+ }
+}

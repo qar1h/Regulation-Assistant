@@ -1,0 +1,2448 @@
+{
+ "validation_id": "s8b-validation-r6",
+ "layers": {
+  "A": "extraction against scope audits 1 and 2 (read by an agent, not validated by a person)",
+  "B": "bundle against the parsed files, the graph and the withdrawal records",
+  "C": "text against the generation input and its labels, by the separate reader",
+  "D": "messages and format against their hashes, and only scope differs from r5"
+ },
+ "documents_cited": {
+  "distinct": 108,
+  "by_verdict": {
+   "agrees_with_source_excerpt": 64,
+   "no_wording": 44
+  }
+ },
+ "problems": {
+  "B": [],
+  "C": [],
+  "D": [],
+  "acceptance": {}
+ },
+ "extraction_errors": {},
+ "not_read": {},
+ "changed": {
+  "benchmark": {
+   "scope": [
+    "B02",
+    "B05"
+   ]
+  },
+  "development": {
+   "scope": [
+    "DEV-04",
+    "DEV-10",
+    "DEV-20",
+    "DEV-32",
+    "DEV-35",
+    "DEV-44"
+   ]
+  }
+ },
+ "benchmark": [
+  {
+   "id": "B01",
+   "documents": [
+    12939,
+    12952,
+    13028,
+    13124,
+    13156
+   ],
+   "A": {
+    "12939": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12952": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "B02",
+   "documents": [
+    630,
+    1289,
+    3206,
+    5073,
+    5771,
+    5825,
+    6267
+   ],
+   "A": {
+    "630": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "1289": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "note": "quotes a sub-paragraph being inserted into another Direction, about loans, not institutions"
+    },
+    "3206": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "letter to commercial banks except RRBs about banks' links with NBFCs; the statements on whom norms apply to describe the position before it"
+    },
+    "5073": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "5771": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "5825": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "6267": {
+     "verdict": "no_wording",
+     "to_read": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "scope_changes": {
+    "5825": [
+     [
+      "explicit_applicable",
+      "nbfc overlap_not_established"
+     ],
+     [
+      "not_established",
+      "nbfc scope_not_established"
+     ]
+    ],
+    "5073": [
+     [
+      "explicit_applicable",
+      "nbfc overlap_not_established"
+     ],
+     [
+      "not_established",
+      "nbfc scope_not_established"
+     ]
+    ]
+   },
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "B03",
+   "documents": [
+    7086,
+    8679,
+    9727,
+    9773,
+    9774
+   ],
+   "A": {
+    "7086": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "8679": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "letter to all NBFCs excluding PDs, with amending notifications"
+    },
+    "9727": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9773": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "9774": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "B04",
+   "documents": [
+    7086,
+    8679,
+    9727,
+    9773,
+    9774,
+    12079
+   ],
+   "A": {
+    "7086": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "8679": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "letter to all NBFCs excluding PDs, with amending notifications"
+    },
+    "9727": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9773": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "9774": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12079": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "B05",
+   "documents": [
+    1173,
+    4395,
+    4588,
+    6291,
+    12208,
+    12543,
+    12704
+   ],
+   "A": {
+    "1173": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "4395": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "note": "retells or announces guidelines of another circular"
+    },
+    "4588": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "letter to non-deposit companies of Rs. 100 crore and above; the operative sentence says that NBFCs-ND-SI may issue the instruments"
+    },
+    "6291": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12208": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12543": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "12704": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "scope_changes": {
+    "12543": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "B06",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "B07",
+   "documents": [
+    12952,
+    12957,
+    12977,
+    13124,
+    13151,
+    13156
+   ],
+   "A": {
+    "12952": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12957": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12977": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13151": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "B08",
+   "documents": [
+    9180,
+    9658,
+    9773,
+    9774
+   ],
+   "A": {
+    "9180": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "operative sentences name their own groups: 'NBFCs lending against collateral of shares' (para 2), 'All NBFCs with asset size of Rs. 100 crore and above' (para 3 and the inserted paragraph 17F)"
+    },
+    "9658": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9773": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "9774": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "B09",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "B10",
+   "documents": [
+    229,
+    6914,
+    7394,
+    8173,
+    9773,
+    10301,
+    10569,
+    11479
+   ],
+   "A": {
+    "229": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "note": "one norm for RNBCs, not the document"
+    },
+    "6914": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "7394": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "as 5072"
+    },
+    "8173": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "as 5072; one item is 'To all NBFCs except Primary Dealers'"
+    },
+    "9773": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "10301": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "10569": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "11479": {
+     "verdict": "no_wording",
+     "to_read": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "B11",
+   "documents": [
+    12939,
+    12952,
+    13028,
+    13124,
+    13156
+   ],
+   "A": {
+    "12939": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12952": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  }
+ ],
+ "development": [
+  {
+   "id": "DEV-01",
+   "documents": [
+    12939,
+    12952,
+    13028,
+    13124,
+    13156
+   ],
+   "A": {
+    "12939": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12952": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-02",
+   "documents": [
+    13002,
+    13028,
+    13078,
+    13124,
+    13151,
+    13156
+   ],
+   "A": {
+    "13002": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13078": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13151": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-03",
+   "documents": [
+    12939,
+    12952,
+    13028,
+    13124,
+    13156
+   ],
+   "A": {
+    "12939": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12952": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-04",
+   "documents": [
+    199,
+    1289,
+    3206,
+    5073,
+    5771,
+    5825,
+    6267
+   ],
+   "A": {
+    "199": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "letter to all NBFCs including RNBCs; amends five sets of Directions item by item. 'The provisions of prudential norms were extended to the residuary non-banking companies' retells earlier law"
+    },
+    "1289": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "note": "quotes a sub-paragraph being inserted into another Direction, about loans, not institutions"
+    },
+    "3206": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "letter to commercial banks except RRBs about banks' links with NBFCs; the statements on whom norms apply to describe the position before it"
+    },
+    "5073": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "5771": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "5825": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "6267": {
+     "verdict": "no_wording",
+     "to_read": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "scope_changes": {
+    "5825": [
+     [
+      "explicit_applicable",
+      "nbfc overlap_not_established"
+     ],
+     [
+      "not_established",
+      "nbfc scope_not_established"
+     ]
+    ],
+    "5073": [
+     [
+      "explicit_applicable",
+      "nbfc overlap_not_established"
+     ],
+     [
+      "not_established",
+      "nbfc scope_not_established"
+     ]
+    ]
+   },
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-05",
+   "documents": [
+    7086,
+    7222
+   ],
+   "A": {
+    "7086": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "7222": {
+     "verdict": "no_wording",
+     "to_read": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-06",
+   "documents": [
+    1289,
+    5092,
+    5809,
+    8173,
+    9623,
+    9775,
+    10286,
+    10301,
+    10569,
+    10621
+   ],
+   "A": {
+    "1289": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "note": "quotes a sub-paragraph being inserted into another Direction, about loans, not institutions"
+    },
+    "5092": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "5809": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "8173": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "as 5072; one item is 'To all NBFCs except Primary Dealers'"
+    },
+    "9623": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9775": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "10286": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "'instructions are being issued to NBFC - Factors for meticulous compliance'; paragraph 8.1 applying norms to an NBFC-Factor is text being substituted into the 2012 Directions"
+    },
+    "10301": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "10569": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "10621": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-07",
+   "documents": [
+    5504,
+    6914,
+    9773,
+    9774,
+    10301,
+    10569,
+    11479,
+    11624,
+    11775
+   ],
+   "A": {
+    "5504": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "6914": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9773": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "9774": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "10301": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "10569": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "11479": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "11624": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "11775": {
+     "verdict": "no_wording",
+     "to_read": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-08",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-09",
+   "documents": [
+    4674,
+    5063,
+    8074,
+    8173,
+    9773,
+    9774,
+    10144,
+    11764,
+    11775
+   ],
+   "A": {
+    "4674": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "5063": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "8074": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "letter to all NBFCs including PDs; the Annex defines NBFC by Sections 45I(f) and 45I(c) of the RBI Act"
+    },
+    "8173": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "as 5072; one item is 'To all NBFCs except Primary Dealers'"
+    },
+    "9773": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "9774": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "10144": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "11764": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "11775": {
+     "verdict": "no_wording",
+     "to_read": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-10",
+   "documents": [
+    632,
+    2501,
+    5089,
+    5092,
+    12079,
+    12179,
+    12247,
+    12382,
+    12476,
+    12514,
+    12543,
+    12567,
+    12704,
+    12787,
+    12823,
+    12848
+   ],
+   "A": {
+    "632": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "2501": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "5089": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "5092": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "12079": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12179": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "no sentence covers the framework as a whole. Each part names its layer: 'Regulatory changes under SBR applicable to NBFC-ML and NBFC-UL', 'NBFCs in the Base Layer ... shall be subject to'"
+    },
+    "12247": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12382": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12476": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "12514": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12543": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "12567": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "parts A(a), A(b), A(c) and B each name whose exposure they regulate; loans to HFCs are excluded in part B"
+    },
+    "12704": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12787": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "letter to commercial banks including small finance banks; concerns banks' exposures to NBFCs, excluding loans to HFCs"
+    },
+    "12823": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "12848": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "scope_changes": {
+    "12543": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-11",
+   "documents": [
+    7086,
+    7222,
+    8679,
+    9773,
+    9774
+   ],
+   "A": {
+    "7086": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "7222": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "8679": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "letter to all NBFCs excluding PDs, with amending notifications"
+    },
+    "9773": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "9774": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-12",
+   "documents": [
+    1289,
+    2501,
+    2816,
+    5082,
+    5089,
+    5092,
+    5364,
+    5809,
+    9623,
+    11396,
+    11422,
+    11442,
+    12939,
+    12952,
+    12977,
+    13124,
+    13151,
+    13156
+   ],
+   "A": {
+    "1289": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "note": "quotes a sub-paragraph being inserted into another Direction, about loans, not institutions"
+    },
+    "2501": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "2816": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "5082": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "5089": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "5092": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "5364": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "5809": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "9623": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "11396": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "11422": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "11442": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12939": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12952": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12977": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13151": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-13",
+   "documents": [
+    199,
+    3206,
+    3543,
+    5063,
+    5072,
+    6267,
+    9091,
+    9623,
+    10301,
+    12939,
+    12952,
+    12957,
+    13294
+   ],
+   "A": {
+    "199": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "letter to all NBFCs including RNBCs; amends five sets of Directions item by item. 'The provisions of prudential norms were extended to the residuary non-banking companies' retells earlier law"
+    },
+    "3206": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "letter to commercial banks except RRBs about banks' links with NBFCs; the statements on whom norms apply to describe the position before it"
+    },
+    "3543": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "5063": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "5072": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "a compilation; 'The abovementioned guidelines would be applicable to all the NBFCs ...' closes one item only"
+    },
+    "6267": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9091": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9623": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "10301": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12939": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12952": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12957": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13294": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "an amendment: it inserts paragraphs into the November 2025 Directions, whose own applicability clause decides"
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-14",
+   "documents": [
+    6727,
+    9651,
+    10144,
+    11422,
+    12027,
+    12079
+   ],
+   "A": {
+    "6727": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9651": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "10144": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "11422": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12027": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12079": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-15",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-16",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-17",
+   "documents": [
+    12280,
+    12382,
+    12396,
+    12476,
+    12670
+   ],
+   "A": {
+    "12280": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "12382": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12396": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "letter to commercial banks including small finance banks, excluding local area, regional rural and payments banks"
+    },
+    "12476": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "12670": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-18",
+   "documents": [
+    12981,
+    13002,
+    13028,
+    13053,
+    13078,
+    13124,
+    13156,
+    13294
+   ],
+   "A": {
+    "12981": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13002": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13053": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13078": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13294": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "an amendment: it inserts paragraphs into the November 2025 Directions, whose own applicability clause decides"
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-19",
+   "documents": [
+    5087,
+    6727,
+    7393,
+    8153,
+    8368,
+    9773,
+    9774
+   ],
+   "A": {
+    "5087": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "6727": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "7393": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "8153": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "8368": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9773": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "9774": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-20",
+   "documents": [
+    224,
+    6125,
+    7394,
+    8173,
+    9623,
+    12179,
+    12514,
+    12543,
+    12567,
+    12670
+   ],
+   "A": {
+    "224": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "note": "quotes a clause being inserted into another Direction"
+    },
+    "6125": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "7394": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "as 5072"
+    },
+    "8173": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "as 5072; one item is 'To all NBFCs except Primary Dealers'"
+    },
+    "9623": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12179": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "no sentence covers the framework as a whole. Each part names its layer: 'Regulatory changes under SBR applicable to NBFC-ML and NBFC-UL', 'NBFCs in the Base Layer ... shall be subject to'"
+    },
+    "12514": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12543": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "12567": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "parts A(a), A(b), A(c) and B each name whose exposure they regulate; loans to HFCs are excluded in part B"
+    },
+    "12670": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "scope_changes": {
+    "12543": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-21",
+   "documents": [
+    13002,
+    13028,
+    13053,
+    13078,
+    13124,
+    13151,
+    13156,
+    13294
+   ],
+   "A": {
+    "13002": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13053": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13078": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13151": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13294": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "an amendment: it inserts paragraphs into the November 2025 Directions, whose own applicability clause decides"
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-22",
+   "documents": [
+    455,
+    6781,
+    9966,
+    12179
+   ],
+   "A": {
+    "455": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "6781": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9966": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "letter to all NBFCs excluding Primary Dealers"
+    },
+    "12179": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "no sentence covers the framework as a whole. Each part names its layer: 'Regulatory changes under SBR applicable to NBFC-ML and NBFC-UL', 'NBFCs in the Base Layer ... shall be subject to'"
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-23",
+   "documents": [
+    12939,
+    12957,
+    13002,
+    13028,
+    13053,
+    13078,
+    13124,
+    13156
+   ],
+   "A": {
+    "12939": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12957": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13002": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13053": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13078": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-24",
+   "documents": [
+    12939,
+    12952,
+    13028,
+    13124,
+    13156
+   ],
+   "A": {
+    "12939": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12952": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-25",
+   "documents": [
+    12939,
+    12952,
+    13124,
+    13156
+   ],
+   "A": {
+    "12939": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12952": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-26",
+   "documents": [
+    224,
+    7086,
+    7222,
+    8679,
+    9658,
+    9774,
+    11442
+   ],
+   "A": {
+    "224": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "note": "quotes a clause being inserted into another Direction"
+    },
+    "7086": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "7222": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "8679": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "letter to all NBFCs excluding PDs, with amending notifications"
+    },
+    "9658": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9774": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "11442": {
+     "verdict": "no_wording",
+     "to_read": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-27",
+   "documents": [
+    7086,
+    7222,
+    8679,
+    9773,
+    9774
+   ],
+   "A": {
+    "7086": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "7222": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "8679": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "letter to all NBFCs excluding PDs, with amending notifications"
+    },
+    "9773": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "9774": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-28",
+   "documents": [
+    13028,
+    13053,
+    13078,
+    13124,
+    13156
+   ],
+   "A": {
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13053": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13078": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-29",
+   "documents": [
+    5364,
+    5843,
+    9773,
+    12027,
+    12079
+   ],
+   "A": {
+    "5364": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "5843": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9773": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12027": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12079": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-30",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-31",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-32",
+   "documents": [
+    1173,
+    4395,
+    4588,
+    6291,
+    12208,
+    12543,
+    12704
+   ],
+   "A": {
+    "1173": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "4395": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "note": "retells or announces guidelines of another circular"
+    },
+    "4588": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "letter to non-deposit companies of Rs. 100 crore and above; the operative sentence says that NBFCs-ND-SI may issue the instruments"
+    },
+    "6291": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12208": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12543": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "12704": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "scope_changes": {
+    "12543": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-33",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-34",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-35",
+   "documents": [
+    3801,
+    5845,
+    6586,
+    11775,
+    12079,
+    12476,
+    12514,
+    12543,
+    12567
+   ],
+   "A": {
+    "3801": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "as 2541"
+    },
+    "5845": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "as 5072"
+    },
+    "6586": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "'a reporting system for frauds is prescribed ..., which may be adopted by NBFCs' names no particular group"
+    },
+    "11775": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12079": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12476": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "12514": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12543": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "12567": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "parts A(a), A(b), A(c) and B each name whose exposure they regulate; loans to HFCs are excluded in part B"
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "scope_changes": {
+    "12543": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-36",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-37",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-38",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-39",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-40",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-41",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-42",
+   "documents": [
+    12957,
+    12981,
+    13028,
+    13053,
+    13124,
+    13156
+   ],
+   "A": {
+    "12957": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12981": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13053": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-43",
+   "documents": [
+    229,
+    630,
+    3206,
+    5063,
+    5825,
+    8160,
+    9005,
+    9623,
+    12079,
+    12218
+   ],
+   "A": {
+    "229": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "note": "one norm for RNBCs, not the document"
+    },
+    "630": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "3206": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "letter to commercial banks except RRBs about banks' links with NBFCs; the statements on whom norms apply to describe the position before it"
+    },
+    "5063": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "5825": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "8160": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "9005": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "9623": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12079": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12218": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "scope_changes": {},
+   "C": [],
+   "D": []
+  },
+  {
+   "id": "DEV-44",
+   "documents": [
+    9,
+    199,
+    2501,
+    2541,
+    3801,
+    4503,
+    5825,
+    6586,
+    6727,
+    7323,
+    7486,
+    8162,
+    9931
+   ],
+   "A": {
+    "9": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "199": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "letter to all NBFCs including RNBCs; amends five sets of Directions item by item. 'The provisions of prudential norms were extended to the residuary non-banking companies' retells earlier law"
+    },
+    "2501": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "2541": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "letter to deposit-taking NBFCs including RNBCs; 'It has been decided to issue guidelines to NBFCs (including RNBCs)' tells to whom it is issued"
+    },
+    "3801": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "as 2541"
+    },
+    "4503": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "5825": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "differences": []
+    },
+    "6586": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "'a reporting system for frauds is prescribed ..., which may be adopted by NBFCs' names no particular group"
+    },
+    "6727": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "7323": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "para 1.1: 'which may be adopted by NBFCs, both NBFCs-D and NBFCs-ND-SI(NBFCs with asset size of Rs. 100 crore and above)'"
+    },
+    "7486": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "8162": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-2",
+     "note": "as 7323"
+    },
+    "9931": {
+     "verdict": "no_wording",
+     "to_read": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "scope_changes": {
+    "5825": [
+     [
+      "explicit_applicable"
+     ],
+     [
+      "not_established"
+     ]
+    ]
+   },
+   "C": [],
+   "D": []
+  }
+ ]
+}

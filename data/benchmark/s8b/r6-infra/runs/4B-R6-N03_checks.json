@@ -1,0 +1,80 @@
+{
+ "run_id": "4B-R6-N03",
+ "stage": "checks",
+ "stages_version": "s8b-run-stages-1",
+ "response_sha256": "2d5fd54d55e3dc3062ff89f16a39f2b1620be09261e556df30b507767624a5dd",
+ "note": "Simple checks compared each text with the cited evidence. 'retained' means that no check found anything against the claim, not that it is right. 'conditionally_retained' means that something about it is open and it is shown with that condition; the claim may still be wrong.",
+ "claim_check": "s8-claim-check-1",
+ "counts": {
+  "claims": {
+   "rejected": 1,
+   "retained": 1
+  },
+  "not_answered": {
+   "retained": 1
+  }
+ },
+ "items": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "On 21 March 2069, housing finance companies had to maintain a minimum home-repair funding buffer of at least 7.25% of aggregate undrawn contractual commitments on open home-repair credit lines, measured at the close of the precedingcalendar",
+   "cites": [
+    "E1.1"
+   ],
+   "outcome": "violation",
+   "fate": "rejected",
+   "findings": [
+    {
+     "check": "cut",
+     "outcome": "violation",
+     "why": "the text ends at its bound without an end mark: it was cut"
+    }
+   ],
+   "shown": false,
+   "why_not_shown": "a check found a violation",
+   "repeats": null,
+   "periods": [
+    "as_of[0]"
+   ],
+   "groups": [
+    "hfc"
+   ],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "In the calculation of the funding buffer, only the undrawn share of a co-lender is deducted to the extent that the co-lender is contractually obliged to fund that share directly.",
+   "cites": [
+    "E1.1"
+   ],
+   "outcome": "consistent",
+   "fate": "retained",
+   "findings": [],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [
+    "as_of[0]"
+   ],
+   "groups": [],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "which balances and co-lender shares counted in its calculation",
+   "cites": [],
+   "outcome": "consistent",
+   "fate": "retained",
+   "findings": [],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [],
+   "groups": [],
+   "semantic_support": "not_assessed"
+  }
+ ]
+}

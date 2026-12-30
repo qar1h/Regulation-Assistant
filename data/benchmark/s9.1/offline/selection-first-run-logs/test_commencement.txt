@@ -1,0 +1,49 @@
+=== synthetic clauses ===
+  ok   an incidental date does not commence the instrument
+  ok   ...but is kept as evidence
+  ok   instrument-level date is used
+  ok   a reprinted commencement is recorded, not adopted
+  ok   two different instrument dates are not collapsed into one
+
+=== cached pages ===
+  ok   12848 come into force immediately except for para 6
+  ok   12848 keeps its two provision-level dates
+  ok   12787 above instructions shall come into effect from April 01, 202
+  ok   12396 above instructions shall be effective from March 31, 2023
+  ok   12208 PCA Framework ... comes into effect from October 1, 2022
+  ok   12179 These guidelines shall be effective from October 01, 2022
+  ok   12256 These directions shall be effective from April 01, 2022
+  ok   632 stand amended with effect from March 31, 2002
+  ok   8368 shall stand amended, with immediate effect
+  ok   419 stand amended, with immediate effect
+  ok   706 'with effect from March 31, 2003, NPA means'
+  ok   1280 March 3, 2003 is from ANOTHER circular enclosed for referenc
+  ok   12719 The revised regulations shall be applicable with effect from
+  ok   12721 except item I(f)(ii) ... effect immediately
+  ok   12720 applicable from the date of issue of this circular
+  ok   12786 applicable from the date of issue of this circular
+  ok   12514 The guidelines shall come into effect from the date of this 
+  ok   12382 applicable to the existing customers ... and new customers .
+  ok   3206 comply with all elements of the revised framework with effec
+  ok   4642 it has now been decided ... with immediate effect
+  ok   630 March 31, 2002 for one change, 2003 for another
+  ok   1699 one change immediate, one from April 1, 2005
+  ok   225 effective retrospectively from the first day of the quarter
+  ok   5804 They shall come into force with effect from January 31, 1998
+  ok   9913 2007-09-01 is bond reporting, not commencement
+  ok   7392 These Directions shall come into force ... December 2, 2011
+  ok   12669 on the day they are placed on the website
+  ok   231 with immediate effect, but the page has no date
+
+=== scoped exceptions are flagged, and only those ===
+  ok   12179 para 3.1(d) has its own date, April 01, 2022
+  ok   12721 except item I(f)(ii)
+  ok   12567 other than paragraph 2C(a)
+  ok   3956 'paragraph 3' is what is amended, not a scope
+  ok   12787 one date for everything
+
+=== relationships carry both dates and how the second is known ===
+  ok   632
+  ok   9913 is marked as not established
+
+PASS

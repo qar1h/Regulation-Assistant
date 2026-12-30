@@ -1,0 +1,56 @@
+{
+ "text": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"Housing finance companies that accept mortgage applications through brokers must provide applicants with a copy of the valuation summary within four business days after receiving the final valuation report, and may omit a separate copy if the same valuation summary is provided in the written credit decision within that period.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": []\n}",
+ "thinking_text": "",
+ "done_reason": "stop",
+ "interrupted": null,
+ "streamed_pieces": 96,
+ "request_sent_at": 1798502292.6095622,
+ "stopped_at_time_limit": false,
+ "reached_output_limit": false,
+ "wall_total_s": 13.69496930000605,
+ "ttft_s": 6.555118599993875,
+ "load_s": 0.0047852,
+ "prompt_eval_count": 1021,
+ "prompt_eval_s": 6.52361,
+ "prompt_tps": 156.5084362799125,
+ "eval_count": 97,
+ "eval_s": 7.142573,
+ "gen_tps": 13.580540233890504,
+ "total_s": 13.6899461,
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024,
+  "num_ctx": 4096
+ },
+ "request_fields": {
+  "model": "qwen3:4b-instruct",
+  "stream": true,
+  "keep_alive": "30m",
+  "options": {
+   "temperature": 0,
+   "seed": 20261223,
+   "num_predict": 1024,
+   "num_ctx": 4096
+  },
+  "format_sha256": "570807ede4548daa50d0e285b28c2d0291cd9b7fdfffb4c560689b99744e8eb4",
+  "body_sha256": "6c902d2d1c2d48e90c5c2032ece989d6658db554518a42f834345394b7750fbb"
+ },
+ "final_chunk": {
+  "model": "qwen3:4b-instruct",
+  "created_at": "2026-12-28T23:58:26.3050039Z",
+  "message": {
+   "role": "assistant",
+   "content": ""
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 13689946100,
+  "load_duration": 4785200,
+  "prompt_eval_count": 1021,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 6523610000,
+  "eval_count": 97,
+  "eval_duration": 7142573000
+ }
+}

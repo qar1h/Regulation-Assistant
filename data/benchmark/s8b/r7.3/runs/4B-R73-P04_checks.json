@@ -1,0 +1,62 @@
+{
+ "run_id": "4B-R73-P04",
+ "stage": "checks",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "6ce6519f4fabc89c40851587253c777c298f6039acde61117442e52e3f73e784",
+ "note": "'retained' means that no check found anything against the text, not that it is right",
+ "claim_check": "s8-claim-check-4",
+ "counts": {
+  "claims": {
+   "withheld": 1
+  }
+ },
+ "withheld_by_decision": {
+  "contradicted": 1
+ },
+ "items": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "The Escrow Reconciliation Circular (MEREVALE-ESCROW-037) was replaced by the Escrow Safeguarding Directions (MEREVALE-ESCROW-064), as stated in the relationship between circular 941677 and the reference to MEREVALE-ESCROW-037A, issued on 2065-04-08 and effective from 2065-05-01.",
+   "cites": [
+    "R1"
+   ],
+   "outcome": "violation",
+   "decision": "contradicted",
+   "fate": "withheld",
+   "findings": [
+    {
+     "check": "replacement",
+     "outcome": "violation",
+     "why": "no cited record states a direct replacement; R1 is a replacement_of_whole_document"
+    },
+    {
+     "check": "record",
+     "outcome": "violation",
+     "why": "R1 is not about circular 941676"
+    },
+    {
+     "check": "number",
+     "outcome": "violation",
+     "why": "37 is not in the cited evidence"
+    },
+    {
+     "check": "number",
+     "outcome": "violation",
+     "why": "64 is not in the cited evidence"
+    },
+    {
+     "check": "identity",
+     "outcome": "violation",
+     "why": "R1 does not identify one of the two circulars with certainty; the claim gives the link as a fact"
+    }
+   ],
+   "shown": false,
+   "why_not_shown": "a check found it contradicted",
+   "repeats": null,
+   "periods": [],
+   "groups": [],
+   "semantic_support": "not_assessed"
+  }
+ ]
+}

@@ -1,0 +1,12 @@
+{
+ "run_id": "4B-R6-N01",
+ "stage": "parsed",
+ "stages_version": "s8b-run-stages-1",
+ "response_sha256": "a6631ce3b19752b09ccced46e292ffe8e99acbf1fac29d57d2332007886efdd5",
+ "done_reason": "stop",
+ "truncated": false,
+ "malformed": false,
+ "fits_contract": true,
+ "problems": [],
+ "contract": "s8b-answer-schema-2"
+}

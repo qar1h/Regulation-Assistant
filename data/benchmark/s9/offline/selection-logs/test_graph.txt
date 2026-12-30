@@ -1,0 +1,50 @@
+=== construction ===
+  ok   edge points from the replaced to the replacing document
+  ok   not the other way
+  ok   type, evidence and date provenance on the edge
+  ok   every document is a node, linked or not
+  ok   missing document is a marked node
+  ok   reference-only target is a node
+  ok   same pair, two types, two edges
+  ok   the chain follows replacements only
+  ok   an amended document is not replaced
+  ok   a partial replacement does not extend the chain
+  ok   a cycle does not hang the walk
+  ok   survives saving
+
+=== validation: errors ===
+  ok   clean set
+  ok   duplicate
+  ok   self-loop
+  ok   replacing document not in the corpus
+  ok   unknown type
+  ok   no evidence
+  ok   no target at all
+  ok   assumed date used as a closing date
+  ok   amendment closing a document
+  ok   invalid relationships stay out of the graph
+
+=== validation: cycles and gaps are explained, not just counted ===
+  ok   a replacement cycle is a data problem
+  ok   a cycle through a consolidation can be legitimate
+  ok   no cycles in a chain
+  ok   missing ids listed
+  ok   unresolved references listed
+  ok   one instrument, two spellings, one line
+  ok   two direct replacements of one document flagged
+  ok   links to live documents counted
+
+=== report ===
+  ok   mentions '| `replaces` | 2 |'
+  ok   mentions '| `consolidates` | 1 |'
+  ok   mentions '| `stated` | 3 |'
+  ok   mentions 'data_problem'
+  ok   mentions '77'
+
+=== the saved graph is the graph of the saved relationships ===
+  ok   saved graph current
+  ok   no validation errors
+  ok   no edge lost
+  ok   report current
+
+PASS

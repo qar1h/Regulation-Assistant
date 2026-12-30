@@ -1,0 +1,90 @@
+{
+ "case_id": "B09",
+ "num_ctx": 4096,
+ "status": "not_executed",
+ "reason": "watchdog tripped during model load: commit available 503 MiB < floor 512 MiB; model unloaded before the case",
+ "counts_as_completed_pilot_case": false,
+ "answer": null,
+ "preflight": {
+  "num_ctx": 4096,
+  "memory": {
+   "available_mib": 11546,
+   "total_mib": 32486,
+   "commit_available_mib": 8869,
+   "commit_limit_mib": 44765
+  },
+  "footprint_mib": 7400,
+  "guard": {
+   "margin_available_mib": 2048,
+   "margin_commit_mib": 1024,
+   "abort_below_available_mib": 1500,
+   "abort_below_commit_mib": 512
+  },
+  "ok": true,
+  "needs_available_mib": 9448,
+  "needs_commit_mib": 8424
+ },
+ "identity": {
+  "ollama_version": "0.40.25",
+  "digest": "7cdf5a0187d5c58cc5d369b255592f7841d1c4696d45a8c8a9489440385b22f6",
+  "quantization": "Q4_K_M",
+  "template_sha256": "eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+  "matches": true
+ },
+ "declaration": "data\\benchmark\\s8b\\r1\\cases_declared.json",
+ "load": {
+  "wall_s_until_stopped": 21.509072499989998,
+  "finished": false,
+  "cpu_gpu_split": "not observed: unloaded before ollama ps ran"
+ },
+ "memory_mib": {
+  "before": {
+   "available_mib": 11545,
+   "total_mib": 32486,
+   "commit_available_mib": 8871,
+   "commit_limit_mib": 44765
+  },
+  "lowest": {
+   "available_mib": 3961,
+   "commit_available_mib": 503
+  },
+  "at_trip": {
+   "available_mib": 4134,
+   "total_mib": 32486,
+   "commit_available_mib": 503,
+   "commit_limit_mib": 46017
+  },
+  "after_unload": {
+   "available_mib": 11536,
+   "total_mib": 32486,
+   "commit_available_mib": 8829,
+   "commit_limit_mib": 44828
+  },
+  "commit_charge_increase_at_trip": 9620,
+  "available_ram_drop_at_lowest": 7584,
+  "recovered_within_mib": {
+   "available": 9,
+   "commit": 42
+  }
+ },
+ "pages_input_per_s_during_load": {
+  "samples": 23,
+  "max": 269495.56222,
+  "mean": 98179.5
+ },
+ "pages_note": "includes reading the 9 GB weights file during the load; not separable from paging of other processes",
+ "probe_2026_12_23_for_comparison": {
+  "date": "2026-12-23",
+  "available_before": 8884,
+  "commit_available_before": 7653,
+  "commit_limit_before": 46249,
+  "available_lowest": 1444,
+  "commit_available_lowest": 108,
+  "commit_limit_after": 47934,
+  "commit_available_after_load": 977,
+  "completed": true,
+  "commit_charge_increase_at_lowest": 9230,
+  "commit_charge_increase_after_load": 8361
+ },
+ "pilot_runs_sha256": "69d5c0a47e1a7e39de3c6695cc4ecf9dc717ecdb40ea58f690d43db018e8c5d9"
+}

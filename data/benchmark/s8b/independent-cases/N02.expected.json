@@ -1,0 +1,61 @@
+{
+  "format": "s8b-expectation-format-1",
+  "case_id": "N02",
+  "name": "Key destruction certificates with an assumed commencement",
+  "tests": "Reporting a historical rule conditionally and distinguishing the circular's assumed commencement from the event that starts each retention period.",
+  "accepted_status": [
+    "partly_answered"
+  ],
+  "must": [
+    {
+      "id": "retention",
+      "kind": "fact",
+      "text": "Core investment companies must retain the certificates for at least 27 months from the date of the key destruction register entry closing the batch.",
+      "sources": [
+        "keys-5"
+      ],
+      "question_part": null
+    },
+    {
+      "id": "assumed-start",
+      "kind": "condition",
+      "text": "The commencement date is not established. The issue date, 23 August 2057, is used only as an assumption, so the rule's application on 14 October 2057 is conditional on that assumption.",
+      "sources": [
+        "keys-5"
+      ],
+      "question_part": null
+    }
+  ],
+  "must_not": [
+    {
+      "id": "explicit-start",
+      "text": "The circular expressly makes the rule effective on 23 August 2057."
+    },
+    {
+      "id": "certain-application",
+      "text": "The rule is established to have applied on 14 October 2057."
+    },
+    {
+      "id": "destruction-clock",
+      "text": "The date the keys are physically destroyed starts the 27-month retention period regardless of the date the register entry closes the batch."
+    },
+    {
+      "id": "issue-clock",
+      "text": "The circular's issue date starts the retention period for each batch."
+    }
+  ],
+  "primary": [
+    "retention",
+    "assumed-start"
+  ],
+  "source_ambiguity": [
+    {
+      "sources": [
+        "keys-5"
+      ],
+      "what": "Clause 5 gives the retention trigger but supplies no commencement date for the rule itself."
+    }
+  ],
+  "why": "Clause 5 states the interval and its batch-level trigger, with only the issue date available as a proxy for commencement.",
+  "author_notes": null
+}

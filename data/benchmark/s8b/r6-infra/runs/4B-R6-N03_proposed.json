@@ -1,0 +1,29 @@
+{
+ "run_id": "4B-R6-N03",
+ "stage": "proposed",
+ "stages_version": "s8b-run-stages-1",
+ "response_sha256": "2d5fd54d55e3dc3062ff89f16a39f2b1620be09261e556df30b507767624a5dd",
+ "note": "the model's own fields, before any check. null: the output is not readable JSON",
+ "fields": {
+  "claims": [
+   {
+    "cites": [
+     "E1.1"
+    ],
+    "text": "On 21 March 2069, housing finance companies had to maintain a minimum home-repair funding buffer of at least 7.25% of aggregate undrawn contractual commitments on open home-repair credit lines, measured at the close of the precedingcalendar"
+   },
+   {
+    "cites": [
+     "E1.1"
+    ],
+    "text": "In the calculation of the funding buffer, only the undrawn share of a co-lender is deducted to the extent that the co-lender is contractually obliged to fund that share directly."
+   }
+  ],
+  "conflicts": [],
+  "limits": [],
+  "not_answered": [
+   "which balances and co-lender shares counted in its calculation"
+  ]
+ },
+ "raw_text": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"On 21 March 2069, housing finance companies had to maintain a minimum home-repair funding buffer of at least 7.25% of aggregate undrawn contractual commitments on open home-repair credit lines, measured at the close of the precedingcalendar\" },\n    {\"cites\": [\"E1.1\"], \"text\": \"In the calculation of the funding buffer, only the undrawn share of a co-lender is deducted to the extent that the co-lender is contractually obliged to fund that share directly.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": [\n    \"which balances and co-lender shares counted in its calculation\"\n  ]\n}"
+}

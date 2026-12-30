@@ -1,0 +1,277 @@
+{
+ "what": "review of the 76 candidate documents for temporary validity; by an agent, not checked by a person, nothing applied",
+ "documents": 76,
+ "wordings": 179,
+ "places_on_the_pages": 174,
+ "passages": 132,
+ "category_rule": "a document has the first category of this list that one of its wordings has: temporary_provision > extension > unresolved > transitional > historical > compliance_deadline > reporting_period > permanent",
+ "kinds": {
+  "temporary_provision": "a rule or permission that the source gives for a limited time",
+  "extension": "a later document prolongs a temporary provision",
+  "historical": "tells of a measure or period that was over or is only reported",
+  "compliance_deadline": "a day by which something must be done; the duty lasts after it",
+  "reporting_period": "a period or date of an account or return, or the first period for which a lasting duty applies",
+  "transitional": "steps or a grace period on the way to a lasting rule that the same passage gives, or treatment of an old stock",
+  "permanent": "no limit of a rule: a word or date that only sounds like one (also: the date up to which a compilation is current)",
+  "unresolved": "called temporary or limited, but the end is not in any source held"
+ },
+ "documents_by_category": {
+  "temporary_provision": {
+   "count": 6,
+   "documents": [
+    12977,
+    12952,
+    417,
+    9012,
+    8195,
+    5073
+   ]
+  },
+  "extension": {
+   "count": 0,
+   "documents": []
+  },
+  "unresolved": {
+   "count": 5,
+   "documents": [
+    12981,
+    13156,
+    13002,
+    13124,
+    13028
+   ]
+  },
+  "transitional": {
+   "count": 7,
+   "documents": [
+    9829,
+    9820,
+    9080,
+    12382,
+    9828,
+    9079,
+    9774
+   ]
+  },
+  "historical": {
+   "count": 3,
+   "documents": [
+    199,
+    1330,
+    4395
+   ]
+  },
+  "compliance_deadline": {
+   "count": 0,
+   "documents": []
+  },
+  "reporting_period": {
+   "count": 14,
+   "documents": [
+    9830,
+    8160,
+    7394,
+    9835,
+    9005,
+    1113,
+    9824,
+    231,
+    3618,
+    10622,
+    9068,
+    8162,
+    5845,
+    5072
+   ]
+  },
+  "permanent": {
+   "count": 41,
+   "documents": [
+    9819,
+    9775,
+    11137,
+    1699,
+    12823,
+    12670,
+    12476,
+    12280,
+    12218,
+    9843,
+    6586,
+    5809,
+    10422,
+    5063,
+    5092,
+    5089,
+    6574,
+    5804,
+    6565,
+    5811,
+    6576,
+    5805,
+    6585,
+    5806,
+    8994,
+    5082,
+    8115,
+    7395,
+    9838,
+    10336,
+    8985,
+    9082,
+    8168,
+    7322,
+    7323,
+    7403,
+    7409,
+    7410,
+    709,
+    9833,
+    12179
+   ]
+  }
+ },
+ "wordings_by_kind": {
+  "temporary_provision": 8,
+  "extension": 0,
+  "unresolved": 8,
+  "transitional": 60,
+  "historical": 5,
+  "compliance_deadline": 1,
+  "reporting_period": 26,
+  "permanent": 71
+ },
+ "reconciled": {
+  "documents": "6 + 0 + 5 + 7 + 3 + 0 + 14 + 41 = 76",
+  "wordings": "8 + 0 + 8 + 60 + 5 + 1 + 26 + 71 = 179",
+  "same_ids_as_inventory": true
+ },
+ "documents_without_any_search_entry": [
+  9819,
+  9012,
+  9829,
+  9830,
+  11137,
+  9820,
+  9080,
+  8195,
+  9835,
+  1113,
+  1699,
+  1330,
+  9824,
+  10422,
+  231,
+  9828,
+  9079,
+  3618,
+  6574,
+  5804,
+  6565,
+  5811,
+  6576,
+  5805,
+  6585,
+  5806,
+  10336,
+  8985,
+  9082,
+  7322,
+  7403,
+  7409,
+  7410,
+  709,
+  9833
+ ],
+ "temporary_provisions": 6,
+ "extensions": 0,
+ "unresolved_cases": 3,
+ "proposed_rows": {
+  "all": 17,
+  "documents": [
+   417,
+   5073,
+   8195,
+   9012,
+   12952,
+   12977,
+   12981,
+   13002,
+   13028,
+   13124,
+   13156
+  ],
+  "pending_embedding": 5,
+  "chunk_end": 2,
+  "not_applied": 10
+ },
+ "estimate_for_a_next_index": {
+  "basis": "worked out from the entries of index revision 3 without running a model; the builder may differ",
+  "entries_now": 4997,
+  "entries_expected": 4998,
+  "new_provision_units": 5,
+  "new_embeddings": 3,
+  "entries_that_only_end_earlier": [
+   "5073::clau-25",
+   "5073::clau-26"
+  ],
+  "texts": [
+   {
+    "chunk_id": "417::clau-28",
+    "source_segments": [
+     [
+      0,
+      633
+     ]
+    ],
+    "characters": 633,
+    "expected_text_sha256": "28cab6daa8c47c88bb0004b200f43a70a1cdfc0b61fb2a998dc0abb154ebc7d1",
+    "eligible_from": "2002-04-01",
+    "whole_text_after_the_change": "eligible until 2002-03-31"
+   },
+   {
+    "chunk_id": "12952::clau-2.15",
+    "source_segments": [
+     [
+      51,
+      354
+     ],
+     [
+      688,
+      838
+     ],
+     [
+      1077,
+      2962
+     ]
+    ],
+    "characters": 2338,
+    "expected_text_sha256": "eb3b1cd387dd54d6e6e8fc23033ed93e19648122c21792bcf7a12cb720744d1e",
+    "eligible_from": "2026-09-12 (first day for which the page's text is held)",
+    "whole_text_after_the_change": "never eligible: its last day lies before the first day for which the page's text is held"
+   },
+   {
+    "chunk_id": "12977::clau-2.14",
+    "source_segments": [
+     [
+      130,
+      1874
+     ],
+     [
+      2208,
+      2358
+     ],
+     [
+      2597,
+      3763
+     ]
+    ],
+    "characters": 3060,
+    "expected_text_sha256": "aa5372b86123cbfeb618f5b9d5dcc917911cdc671a3f2b523d7ec0aecb8b481a",
+    "eligible_from": "2026-09-12 (first day for which the page's text is held)",
+    "whole_text_after_the_change": "never eligible: its last day lies before the first day for which the page's text is held"
+   }
+  ],
+  "eligible_on_the_snapshot_2026_09_12": "1,001 before and after in number; two of them with a shortened text (12952, 12977)"
+ }
+}

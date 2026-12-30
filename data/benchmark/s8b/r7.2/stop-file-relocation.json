@@ -1,0 +1,11 @@
+{
+ "record_id": "s8b-r72-stop-file-accounting", "recorded": "2026-12-28",
+ "what": "The safety stop of B09 on r7.1 left a file STOP. Its move was approved before the other nine r7.1 runs. It was moved, not deleted.",
+ "from": "data/benchmark/s8b/r7.1/run_guard/used/STOP",
+ "to": "data/benchmark/s8b/r7.1/safety-stops/2026-12-28-B09/STOP",
+ "sha256": "bf13004fd742deca2a16349c9341aeb6fe897aaf6a22181feeea7256a51040d9",
+ "approved_in": "data/benchmark/s8b/r7.1/safety-stops/2026-12-28-B09/record.json",
+ "expected_difference": {"manifest": "data/benchmark/manifests/protected-r7.1.json", "missing": ["data/benchmark/s8b/r7.1/run_guard/used/STOP"], "manifest_changed": false},
+ "listed_at_the_new_place_by": ["data/benchmark/manifests/protected-r7.1-regression.json", "data/benchmark/manifests/protected-r7.2.json"],
+ "the_run": "B09 keeps its recorded safety stop. Nothing calls it a safe completion"
+}

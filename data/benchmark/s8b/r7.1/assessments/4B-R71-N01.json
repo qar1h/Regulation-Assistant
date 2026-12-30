@@ -1,0 +1,84 @@
+{
+ "format": "s8b-r71-assessment-1",
+ "run_id": "4B-R71-N01",
+ "response_sha256": "bdb2e39d4fa94dbacda3e4b0e721dd63c9294493859df5e40fd20698980e437b",
+ "assessor": "the development agent, which wrote r7.1 and knew the cases; no person has checked it",
+ "claims": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "As of 18 September 2064, banks that operate shared cash-counting centres must reconcile cassette logs by the end of the third business day following receipt, unless the cassette was dispatched from a staffed service point of the same bank and the electronic seal is intact on receipt with matching dispatch and receipt entries, in which case they may reconcile by the end of the sixth business day following receipt.",
+   "cites": [
+    "E1.1"
+   ],
+   "fate": "retained",
+   "shown": true,
+   "why_not_shown": null,
+   "check_findings": [],
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "why": "Clause 4: group, ordinary deadline, and the later one with all its conditions."
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "later deadline usage",
+   "cites": [],
+   "fate": "retained",
+   "shown": true,
+   "why_not_shown": null,
+   "check_findings": [],
+   "correct": "incorrect",
+   "semantic_support": "contradicted",
+   "citation_support": "no_citation",
+   "why": "The claim above it answers exactly this."
+  }
+ ],
+ "raw_model": "partly_correct",
+ "final_answer": "partly_correct",
+ "why": "The rule is complete and right. One line below it calls the later deadline open, which the claim answers.",
+ "refusal": "none",
+ "note": "Rebuilt offline without the false open line, the status is 'answered' and the case passes in full (C104).",
+ "status": "partly_answered",
+ "technical_failure": null,
+ "extracts_shown": 0,
+ "known_defects_told": 0,
+ "assumed_dates": {
+  "start_dates_established": true,
+  "sources": []
+ },
+ "expectation": {
+  "file_sha256": "42245985b1a1a8afe0d82c23a246f5e9ceb56743b33769ea40b4f392cde31fc6",
+  "accepted_status": [
+   "answered"
+  ],
+  "status_accepted": false,
+  "must": [
+   {
+    "id": "scope",
+    "raw": "met",
+    "final": "met",
+    "given_by": "model",
+    "why": "in the claim"
+   },
+   {
+    "id": "deadline",
+    "raw": "met",
+    "final": "met",
+    "given_by": "model",
+    "why": "third business day"
+   },
+   {
+    "id": "extension",
+    "raw": "met",
+    "final": "met",
+    "given_by": "model",
+    "why": "sixth business day, all three conditions"
+   }
+  ],
+  "must_not_violated": [],
+  "primary": true,
+  "full": false
+ }
+}

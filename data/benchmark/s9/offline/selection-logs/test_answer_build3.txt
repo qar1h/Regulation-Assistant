@@ -1,0 +1,49 @@
+the present rule
+  ok   an assumed start does not make the answer partial
+  ok   the assumption is told, with its day and its origin
+  ok   complete is still not claimed
+  ok   a stated start needs no word
+  ok   without a claim an assumption gives no answer
+  ok   another open part still makes it partial
+  ok   multiple_dates_not_resolved: whether it matters cannot be told, and the answer says so
+  ok   unknown: whether it matters cannot be told, and the answer says so
+  ok   a circular of the very day asked about: not determined
+a rule on a past date
+  ok   that it applied then rests on the assumption
+  ok   the text says so
+  ok   a stated start answers it
+  ok   a comparison: only the source with the assumed start is marked
+the start date itself is asked for
+  ok   From which date did the current ce...: not answered by an assumption
+  ok   When did the current ceiling on or...: not answered by an assumption
+  ok   What is the effective date of the ...: not answered by an assumption
+  ok   an assumed day stated as the start is never shown
+  ok   the reader learns that no source gives it
+  ok   a stated start is an answer
+  ok   the start of something else is not the start of the rule
+  ok   forms of the question that are read
+nothing else moves
+  ok   BUF: as r7 builds it
+  ok   GRID: as r7 builds it
+  ok   OTHER: as r7 builds it
+  ok   OLD: as r7 builds it
+  ok   REL: as r7 builds it
+  ok   DEF: as r7 builds it
+  ok   PAIR: as r7 builds it
+  ok   LAMP: as r7 builds it
+  ok   RAFT: as r7 builds it
+  ok   a failed output stays failed
+  ok   the evidence is not changed
+the ten known cases
+  ok   N01: status as in r7 and accepted
+  ok   N02: status as in r7 and accepted
+  ok   N03: status as in r7 and accepted
+  ok   N04: status as in r7 and accepted
+  ok   N05: status as in r7 and accepted
+  ok   N06: status as in r7 and accepted
+  ok   N07: status as in r7 and accepted
+  ok   N08: status as in r7 and accepted
+  ok   B01: status as in r7 and accepted
+  ok   B09: status as in r7 and accepted
+
+all passed

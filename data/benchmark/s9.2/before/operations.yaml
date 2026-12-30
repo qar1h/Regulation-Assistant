@@ -1,0 +1,43 @@
+# How the application is operated (Phase 5, after S9): stopping on heat, and what a trace may keep. Read by src/operations.py with a
+# strict schema: a missing or unknown key is refused. What is asked and how stands in pipeline.yaml, not here.
+thermal:
+  policy_id: thermal-policy-1
+  status: proposed            # "approved" needs an approval below that names the hash of exactly these numbers
+  approval: null              # {by: ..., date: ..., policy_sha256: ...}
+  # The computer on which the sensor was identified. On any other one, and after a firmware change, nothing starts.
+  computer:
+    model: 20TK001JUS
+    bios: "N2VET29W (1.14 )"
+    dsdt_sha256: fede3130d198b4fe2747a4596eb54eee37982c8902f36bd448a81721e72b0f89
+    zones: ['\_TZ.THM0']
+    card: NVIDIA GeForce GTX 1650 Ti with Max-Q Design
+  # Basis of each number: data/notes/s9.1/thermal-report.md, section 4
+  sensors:
+    zone:                     # degrees Celsius and seconds
+      stop_at: 95             # Intel: 100 at most in the processor, and up to 5 of error in its sensors
+      sustained: [[90, 180], [85, 600]]   # longer than anything seen on this computer, see the report
+      start_at_most: 70
+      valid: [5, 150]
+      placeholder: 48         # what the firmware gives when the sensor does not answer. Reached degree by degree it is a temperature
+      silence_s: 5
+      frozen_s: 300
+    card:
+      stop_at: 92             # NVIDIA's own tool: this card slows down at 97. The 5 are chosen here
+      sustained: [[85, 30]]
+      start_at_most: 65
+      valid: [5, 150]
+      placeholder: null
+      silence_s: 5
+      frozen_s: 900           # the card is held at one temperature by its own control
+  release_s: 10               # cooler readings shorter than this do not start a sustained time again
+  start_watch_s: 60
+  start_wait_s: 600
+  first_reading_s: 10
+  cancel_s: {generator: 90, in_process: 30}
+tracing:
+  default_purpose: interactive
+  purposes:
+    development: {question: text_and_hash, folder: data/traces/development, needs_switch: false}
+    evaluation: {question: text_and_hash, folder: data/traces/evaluation, needs_switch: false}
+    interactive: {question: hash_only, folder: data/traces/interactive, needs_switch: false}
+    debugging: {question: text_and_hash, folder: data/traces/debugging, needs_switch: true}

@@ -1,0 +1,5 @@
+2026-12-29 08:06:04 | REFUSED load of BAAI/bge-reranker-v2-m3
+2026-12-29 08:06:04 | REFUSED CrossEncoder
+2026-12-29 08:06:04 | REFUSED encoding of a text that is not approved, or a second time: ['01b263f971f1814176b070aed4ea91be1feeda63fe5b41c9c7407809fba8a70e']
+2026-12-29 08:06:04 | REFUSED connection to ('127.0.0.1', 11434)
+2026-12-29 08:06:04 | REFUSED connection to ('1.1.1.1', 443)

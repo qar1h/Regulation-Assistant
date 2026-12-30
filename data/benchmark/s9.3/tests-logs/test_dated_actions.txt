@@ -1,0 +1,44 @@
+circular 4845 around each of its days
+ok   2009-03-01: role, support, and how many actions were still open
+ok   2009-03-31: role, support, and how many actions were still open
+ok   2009-04-01: role, support, and how many actions were still open
+ok        told once, with its condition, as a part while something is open; three days, each with who states it; no last day
+ok        the sentence does not deny what the days say
+ok   2009-09-30: role, support, and how many actions were still open
+ok        told once, with its condition, as a part while something is open; three days, each with who states it; no last day
+ok        the sentence does not deny what the days say
+ok   2009-10-01: role, support, and how many actions were still open
+ok        told once, with its condition, as a part while something is open; three days, each with who states it; no last day
+ok        the sentence does not deny what the days say
+ok   2009-12-31: role, support, and how many actions were still open
+ok        told once, with its condition, as a part while something is open; three days, each with who states it; no last day
+ok        the sentence does not deny what the days say
+ok   2010-01-01: role, support, and how many actions were still open
+ok        told once, with its condition, as a part while something is open; three days, each with who states it; no last day
+ok        the sentence does not deny what the days say
+ok   2010-03-31: role, support, and how many actions were still open
+ok        told once, with its condition, as a part while something is open; three days, each with who states it; no last day
+ok        the sentence does not deny what the days say
+ok   2010-04-01: role, support, and how many actions were still open
+ok        told once, with its condition, as a part while something is open; three days, each with who states it; no last day
+ok        the sentence does not deny what the days say
+ok   2012-06-01: role, support, and how many actions were still open
+ok        told once, with its condition, as a part while something is open; three days, each with who states it; no last day
+ok        the sentence does not deny what the days say
+ok   before: withdrawn from 1 April 2009, although all three actions were open
+ok   a period that begins inside and ends after the last day is not settled
+ok   ... one within the days is
+the restatement in 5073 follows the same scheme
+ok   5073, 2009-07-02
+ok   5073, 2009-10-01
+ok   5073, 2010-03-31
+ok   5073, 2010-04-01
+nothing else moves
+ok   the other 19 qualified rows, on five days each
+ok   rows whose rule this is
+ok   the register and its days are untouched
+ok   the older versions still answer as before
+the parts of revision 4 of the component
+ok   evidence, status layer and versions are the new ones, the rest is that of revision 3
+ok   no search library and no model library was loaded
+PASS

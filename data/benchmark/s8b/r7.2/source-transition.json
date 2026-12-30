@@ -1,0 +1,64 @@
+{
+ "record_id": "s8b-r72-source-transition",
+ "created": "2026-12-28",
+ "from": {
+  "freeze_id": "s8b-freeze-r7.1",
+  "sha256": "1c72c9470a67dccd4e430bf4c4426b3b81a67264054215162ab98151fe6f02fa"
+ },
+ "to": "s8b-freeze-r7.2",
+ "frozen_files_changed": [],
+ "contract_change": {
+  "claim_check": [
+   "s8-claim-check-2",
+   "s8-claim-check-3"
+  ],
+  "answer_build": [
+   "s8-answer-3",
+   "s8-answer-4"
+  ]
+ },
+ "replaced_names": {
+  "claim_check": [
+   "_DATES (its last pattern)"
+  ],
+  "claim_check2": [
+   "check_item",
+   "CLAIM_CHECK_VERSION"
+  ],
+  "answer_build, evidence_extract, answer_build2, answer_build3": [
+   "only the modules they ask: CC, C2, AB, EX, AB2"
+  ],
+  "benchmark_runner_r71": [
+   "names, folders and approvals of the revision",
+   "case_of",
+   "draft",
+   "C2 and AB3 (the two corrected modules)"
+  ]
+ },
+ "how": "second instances of the frozen modules, made by claim_check3.revised; the frozen instances serve r7.1 in the same process",
+ "requests": "messages, format, evidence and options are those that r7.1 makes of the same case",
+ "new": {
+  "src/generate/answer_build4.py": "d392a22e3b6a495884311982695b6899cc4b00ed43f77e3ca04152c0b7125e94",
+  "src/generate/benchmark_pins_r72.py": "3a2fda7ab7ff251a3a969e13892757456d3d58572143bbcc3562178c3ded67c8",
+  "src/generate/benchmark_runner_r72.py": "7a02ee6cd3f5dce339879c5ea3707892fa6df4e29cf80139d40b6be519738a8d",
+  "src/generate/claim_check3.py": "de64e1cfead3860a17e6e24eeb3d9915a81f7322b0d60b7f81115ff3a3ea4366",
+  "src/generate/open_parts.py": "448df46e179166f8b2425bcb37c13eecd5127715a4f31dbba0604b28ca1356dc",
+  "tests/open_parts_probe.py": "3e4eb326d48dd06a64ce1cd37705590d70056135a113e1d9193484f311e967f3",
+  "tests/test_answer_build4.py": "9ed4f33b01e89edd5376a0177ebd64da23df882d9b82b240a31211bb39d62fbd",
+  "tests/test_benchmark_runner_r72.py": "2bea82c138705753df574898f4208eb99c4731028a7f2e28af858e9698293f36",
+  "tests/test_claim_check3.py": "c744fe79c54f6891cab323d9a20b8933b61833d59021d78d505892a4760d08e8",
+  "tests/test_r72_freeze.py": "1ff1c3a8ba6a0d87562ce9fabf7d0690c502d42a2a4a62a0342d5eac7ad857ba"
+ },
+ "not_changed": [
+  "prompt and output format",
+  "input text",
+  "scope extraction",
+  "temporal eligibility",
+  "graph and relation labels",
+  "provision overlays",
+  "retrieval, embeddings and index",
+  "config.yaml",
+  "the model, its approval and its settings",
+  "r6, r7 and r7.1"
+ ]
+}

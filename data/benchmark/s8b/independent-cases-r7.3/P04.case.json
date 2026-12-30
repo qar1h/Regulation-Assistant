@@ -1,0 +1,48 @@
+{
+  "format": "s8b-case-format-1",
+  "case_id": "P04",
+  "question": {
+    "text": "Which circular, if any, replaced the Escrow Reconciliation Circular (MEREVALE-ESCROW-037)?",
+    "type": "relationship",
+    "date": null,
+    "first_period": null,
+    "second_period": null,
+    "groups": [],
+    "names_circulars": ["escrow-original"]
+  },
+  "circulars": [
+    {
+      "id": "escrow-original",
+      "number": 941676,
+      "title": "Escrow Reconciliation Circular",
+      "reference": "MEREVALE-ESCROW-037",
+      "issued": "2064-02-14",
+      "applicability": null,
+      "passages": []
+    },
+    {
+      "id": "escrow-safeguards",
+      "number": 941677,
+      "title": "Escrow Safeguarding Directions",
+      "reference": "MEREVALE-ESCROW-064",
+      "issued": "2065-04-08",
+      "applicability": null,
+      "passages": []
+    }
+  ],
+  "records": {
+    "relationships": [
+      {
+        "id": "escrow-link",
+        "type": "replacement",
+        "acting": "escrow-safeguards",
+        "affected": {"reference_only": "MEREVALE-ESCROW-037A"},
+        "date": {"day": "2065-05-01", "known": "established"}
+      }
+    ],
+    "withdrawals": [
+      {"id": "escrow-withdrawal", "circular": "escrow-original", "day": "2065-05-01"}
+    ],
+    "texts_not_supplied": []
+  }
+}

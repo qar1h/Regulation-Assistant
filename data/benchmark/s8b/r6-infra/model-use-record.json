@@ -1,0 +1,132 @@
+{
+ "record_id": "s8b-model-use-1",
+ "created": "2026-12-27",
+ "deviation": {
+  "task": "S8-B - Generation contract redesign and scope audit, 27 December 2026",
+  "instruction": "No model execution is authorised during this task / Do not load or execute any model",
+  "classification": "instruction deviation",
+  "what_ran": [
+   {
+    "model": "BAAI/bge-m3, query encoder, CPU",
+    "where": "benchmark_r6 validate, for the 44 development inputs",
+    "reported_then": true
+   },
+   {
+    "model": "BAAI/bge-m3, query encoder, CPU",
+    "where": "the existing suites that search the real index, in both full test runs",
+    "reported_then": true
+   },
+   {
+    "model": "BAAI/bge-reranker-v2-m3, CPU",
+    "where": "tests.test_rerank and tests.test_benchmark_rerank, in both full test runs of that day (their outputs were written at 20:54 and 21:30 for test_rerank). Each loads the real weights and scores a few fixed pairs",
+    "reported_then": false
+   }
+  ],
+  "wrong_statements_in_older_records": [
+   "r6/source-transition.json: 'no generator and no reranker was loaded or run'",
+   "r6/development_inputs.json: 'no generator and no reranker did' is right for that command, not for the task"
+  ],
+  "found": "while preparing this task's test run, by reading which suites load a model",
+  "effect_on_results": "none found: the encoder made search results with its approved settings, the reranker scored only fixed test pairs, and no generator ran. This does not make it permitted",
+  "older_records": "kept as they are; they are protected. This record corrects them"
+ },
+ "this_task": {
+  "rule": "existing encoder-dependent regression tests are permitted; no generator or reranker; no download; no index rebuild",
+  "how_it_was_kept": "all suites ran under a guard that refuses to load a sequence classification, cross-encoder or causal model, refuses every connection to Ollama and to any other machine, and logs each encoder load",
+  "left_out_for_it": {
+   "tests.test_rerank": "run with --synthetic; its part 'real' loads the reranker",
+   "tests.test_benchmark_rerank": "run without its section 'scorer' (12 checks), which loads the reranker; the file is unchanged"
+  },
+  "input_preparation": "no encoder use: the runner takes the frozen r6 inputs, and a loaded case needs none",
+  "encoder_uses": {
+   "model": "BAAI/bge-m3, query encoder, CPU, from the local cache",
+   "runs": [
+    {
+     "run": "first full run; two suites failed on a module name, since corrected",
+     "loads": [
+      {
+       "at": "2026-12-27 22:00:07",
+       "suite": "tests.test_annotate",
+       "purpose": "real search results for the annotation checks"
+      },
+      {
+       "at": "2026-12-27 22:01:31",
+       "suite": "tests.test_baseline_naivety",
+       "purpose": "the frozen baseline index is queried (its own encoder load, twice)"
+      },
+      {
+       "at": "2026-12-27 22:01:34",
+       "suite": "tests.test_baseline_naivety",
+       "purpose": "the frozen baseline index is queried (its own encoder load, twice)"
+      },
+      {
+       "at": "2026-12-27 22:03:49",
+       "suite": "tests.test_compact",
+       "purpose": "the 44 development inputs, for the lossless check"
+      },
+      {
+       "at": "2026-12-27 22:06:28",
+       "suite": "tests.test_evidence",
+       "purpose": "real search results for the evidence checks"
+      },
+      {
+       "at": "2026-12-27 22:10:11",
+       "suite": "tests.test_model_view",
+       "purpose": "development inputs for the view checks"
+      },
+      {
+       "at": "2026-12-27 22:12:25",
+       "suite": "tests.test_search",
+       "purpose": "real search against the exact reference"
+      }
+     ]
+    },
+    {
+     "run": "stopped by hand after a few seconds",
+     "loads": []
+    },
+    {
+     "run": "full run on the final code",
+     "loads": [
+      {
+       "at": "2026-12-27 22:15:59",
+       "suite": "tests.test_annotate",
+       "purpose": "real search results for the annotation checks"
+      },
+      {
+       "at": "2026-12-27 22:17:14",
+       "suite": "tests.test_baseline_naivety",
+       "purpose": "the frozen baseline index is queried (its own encoder load, twice)"
+      },
+      {
+       "at": "2026-12-27 22:17:17",
+       "suite": "tests.test_baseline_naivety",
+       "purpose": "the frozen baseline index is queried (its own encoder load, twice)"
+      },
+      {
+       "at": "2026-12-27 22:19:30",
+       "suite": "tests.test_compact",
+       "purpose": "the 44 development inputs, for the lossless check"
+      },
+      {
+       "at": "2026-12-27 22:21:48",
+       "suite": "tests.test_evidence",
+       "purpose": "real search results for the evidence checks"
+      },
+      {
+       "at": "2026-12-27 22:25:28",
+       "suite": "tests.test_model_view",
+       "purpose": "development inputs for the view checks"
+      },
+      {
+       "at": "2026-12-27 22:27:43",
+       "suite": "tests.test_search",
+       "purpose": "real search against the exact reference"
+      }
+     ]
+    }
+   ],
+   "blocked_attempts": "none: no suite tried to load a reranker or generator, or to reach Ollama or another machine"
+  }
+ }
+}

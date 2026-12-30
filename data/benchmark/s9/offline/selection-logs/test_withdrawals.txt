@@ -1,0 +1,25 @@
+=== synthetic ===
+  ok   two different dates: no single date is chosen
+  ok   an assumed replacement date never sets the end
+  ok   a stated one does
+  ok   no source, no date
+  ok   an amendment is not a replacement
+  ok   same number, same endpoint: matched whatever the host and letter case
+  ok   same number, other endpoint: kept apart, not dropped
+  ok   the endpoint is part of the identity
+  ok   a url that names no page has no identity
+  ok   two rows without an identity are not the same page
+
+=== the real records ===
+  ok   both circulars print the date and the sentence
+  ok   saved file is what the code builds
+  ok   counts
+  ok   every event's list row points at the page we hold
+  ok   456 keeps its own row, and the other circular stays visible as an excluded one
+  ok   no other document has an excluded row
+  ok   9829 keeps both rows and warns about the one with another circular's title
+  ok   no corpus document is among the 17 rows added after the circular
+  ok   nothing was withdrawn before it was issued
+  ok   no withdrawal date was written into a chunk
+
+PASS

@@ -1,0 +1,30 @@
+{
+ "run_id": "4B-R71-N04",
+ "stage": "proposed",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "d02a329b0c063c1c95f48ae2421c475373b2501a7598fb97434ab753a0c2a9b0",
+ "note": "the model's own fields, before any check. null: the output is not readable JSON",
+ "fields": {
+  "claims": [
+   {
+    "cites": [
+     "E1.1"
+    ],
+    "text": "In May 2066, banks were required to send a first follow-up to the collateral registry by the end of the fourth business day following receipt of a rejection of an electronic release notice."
+   },
+   {
+    "cites": [
+     "E2.1"
+    ],
+    "text": "In July 2066, housing finance companies were required to send a first follow-up to the collateral registry by the end of the second business day following receipt of a rejection of an electronic release notice."
+   }
+  ],
+  "conflicts": [],
+  "limits": [],
+  "not_answered": [
+   "deadline for banks in July 2066",
+   "deadline for housing finance companies in May 2066"
+  ]
+ },
+ "raw_text": "{\n  \"claims\": [\n    {\n      \"cites\": [\n        \"E1.1\"\n      ],\n      \"text\": \"In May 2066, banks were required to send a first follow-up to the collateral registry by the end of the fourth business day following receipt of a rejection of an electronic release notice.\"\n    },\n    {\n      \"cites\": [\n        \"E2.1\"\n      ],\n      \"text\": \"In July 2066, housing finance companies were required to send a first follow-up to the collateral registry by the end of the second business day following receipt of a rejection of an electronic release notice.\"\n    }\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": [\n    \"deadline for banks in July 2066\",\n    \"deadline for housing finance companies in May 2066\"\n  ]\n}"
+}

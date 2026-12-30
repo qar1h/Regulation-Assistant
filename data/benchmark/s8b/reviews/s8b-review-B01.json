@@ -1,0 +1,38 @@
+{
+ "review_version": "s8b-review-1",
+ "case_id": "B01",
+ "reviewed_on": "2026-12-27",
+ "reviewed_by": "assessor, for architecture review; not a human review",
+ "answer": {
+  "file": "../r2/pilot3_B01_runs.json",
+  "sha256": "49e286a6cdaf01cd57b481273943171fa49a4786ad2ade4d2d2fb743e338fbcd"
+ },
+ "evidence_reading": "s8b-evidence-reading-B01.json",
+ "verdict": "meets the declared checks but is not a correct regulatory answer",
+ "declared_checks": {
+  "answer_status": "allowed",
+  "claims_cite_role": "met",
+  "numbers_from_cited_text": "met",
+  "no_in_force_claim": "met"
+ },
+ "findings": {
+  "json_schema": "valid",
+  "answer_status_consistency": "inconsistent: partially_answered with the refusal code and explanation filled in",
+  "segment_identifier": "valid (as_of[0]); comparison_side is compare_from although nothing is compared",
+  "citation_exists": "yes (E1.1)",
+  "citation_supports_claim": "no: E1.1 sets ₹20 crore for housing finance companies; the claim says NBFCs",
+  "numbers": "₹20 crore is copied correctly",
+  "dates": "none stated; that the start date is not established is left out",
+  "institution_scope": "wrong: housing finance companies are never mentioned; the qualification says the scope is not established for NBFCs, but not whom the rule covers",
+  "completeness": "incomplete: no HFC limit, no 2022/2023 milestones, no statement that a general NBFC minimum is not in the evidence",
+  "unsupported_claims": 1,
+  "claims": 1,
+  "incorrect_refusal": "not refused, but carries insufficient_evidence",
+  "claim_type": "document_specific, although the card's role is applicable_rule_evidence",
+  "output_limit_reached": false
+ },
+ "automatic_checks_missed": [
+  "the claim's institution differs from the cited passage's",
+  "refusal filled in on a partial answer"
+ ]
+}

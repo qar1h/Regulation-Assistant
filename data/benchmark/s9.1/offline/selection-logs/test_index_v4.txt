@@ -1,0 +1,44 @@
+what needs a vector
+ok   exactly the three texts of the reconciliation, word for word
+ok   each hash is the hash of its text
+against revision 3
+ok   4,997 entries become 4,998
+ok   one whole text leaves the index for each live passage, because its window opens after the end
+ok   three cut texts come in
+ok   no other entry has another text
+ok   dates change for the earlier text of 417 and for the scheme that lost its hard end, and for nothing else
+ok   nothing that was not searchable came in by another way
+both sides of each new end
+ok   417::clau-28 on 2002-03-31: one text, with the permission
+ok   417::clau-28 on 2002-04-01: one text, without the permission
+ok   417::clau-28 on 2002-04-02: one text, without the permission
+ok   417::clau-28: the permission has its own unit, end and reason
+ok   417::clau-28: from 2002-04-01 the lookup gives the ended period as the reason
+ok   12952::clau-2.15 on 2026-03-31: our copy of the text starts later, so nothing is shown
+ok   12952::clau-2.15 on 2026-04-01: our copy of the text starts later, so nothing is shown
+ok   12952::clau-2.15 on 2026-04-02: our copy of the text starts later, so nothing is shown
+ok   12952::clau-2.15: in our copy the permission was never eligible, and before its end the lookup says only that the text is newer
+ok   12952::clau-2.15: from 2026-04-01 the lookup gives the ended period as the reason
+ok   12977::clau-2.14 on 2026-03-31: our copy of the text starts later, so nothing is shown
+ok   12977::clau-2.14 on 2026-04-01: our copy of the text starts later, so nothing is shown
+ok   12977::clau-2.14 on 2026-04-02: our copy of the text starts later, so nothing is shown
+ok   12977::clau-2.14: in our copy the permission was never eligible, and before its end the lookup says only that the text is newer
+ok   12977::clau-2.14: from 2026-04-01 the lookup gives the ended period as the reason
+ok   at the snapshot, no shown text has any of the three permissions
+ok   the plan of item (iii), items (ii) and (iv) and the valuation rule are still shown
+ok   the ordinary limit of 417 stays until the circular was withdrawn
+ok   4845 is shown on both sides of its old end and until its withdrawal
+ok   1,001 entries at the snapshot, before and after
+open validity is marked on the unit, and ends nothing
+ok   every open passage, and the two chunks of 11925 as before
+ok   a passage that ended by its own words has no such mark, and its text stays
+ok   no other window moved
+ok   three units are new
+what was there before
+ok   revision 3 still builds as it is on disk
+vectors and files
+ok   every entry has a vector, three of them from the approved run
+ok   the files are current
+ok   the supporting pages are in no unit and no entry
+ok   the record of the change says 4,998
+PASS

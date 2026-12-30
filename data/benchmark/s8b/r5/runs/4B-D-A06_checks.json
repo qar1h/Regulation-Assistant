@@ -1,0 +1,25 @@
+{
+ "run_id": "4B-D-A06",
+ "run_sha256": "d201ac7fa2eb10301f9ad621ca598b6a715eee7138ec514e7d3d91e56bd739da",
+ "nature": "deterministic checks, not a verifier",
+ "structured_output_validity": "pass",
+ "done_reason": "stop",
+ "regulatory_correctness": "read_by_the_assessor",
+ "citation_support": "read_by_the_assessor",
+ "institution_scope": "read_by_the_assessor",
+ "temporal_correctness": "read_by_the_assessor",
+ "relationship_correctness": "read_by_the_assessor",
+ "completeness": "read_by_the_assessor",
+ "json_valid": true,
+ "schema_errors": [],
+ "flags": [
+  "c1:invented_ids:E1.1:clau-4,E2.1:clau-4",
+  "c1:quoted_value_not_in_cited:A dormant guarantee shall be reported wi",
+  "c1:quoted_value_not_in_cited:A dormant guarantee shall be reported wi",
+  "c1:numbers_not_in_cited:18,25,8,9",
+  "refusal_filled_although_not_refused"
+ ],
+ "claims": 1,
+ "status": "partially_answered",
+ "warned_sources_present": []
+}

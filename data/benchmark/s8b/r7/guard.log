@@ -1,0 +1,10 @@
+2026-12-28 02:09:43 | verify-guard | BLOCKED connection ('::1', 11434, 0, 0)
+2026-12-28 02:09:43 | verify-guard | BLOCKED connection ('127.0.0.1', 11434)
+2026-12-28 02:09:43 | verify-guard | BLOCKED connection ('127.0.0.1', 11434)
+2026-12-28 02:09:43 | verify-guard | BLOCKED connection ('127.0.0.1', 11434)
+2026-12-28 02:09:43 | verify-guard | BLOCKED connection ('1.1.1.1', 443)
+2026-12-28 02:09:53 | verify-guard | BLOCKED SentenceTransformer 
+2026-12-28 02:09:53 | verify-guard | BLOCKED CrossEncoder 
+2026-12-28 02:09:53 | verify-guard | BLOCKED AutoModelForSequenceClassification.from_pretrained ('BAAI/bge-reranker-v2-m3',)
+2026-12-28 02:09:53 | verify-guard | BLOCKED AutoModelForCausalLM.from_pretrained ('x',)
+2026-12-28 02:42:55 | test_compact | BLOCKED SentenceTransformer models--BAAI--bge-m3

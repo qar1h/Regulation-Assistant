@@ -1,0 +1,46 @@
+{
+ "run_id": "4B-R71-N04",
+ "stage": "status",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "d02a329b0c063c1c95f48ae2421c475373b2501a7598fb97434ab753a0c2a9b0",
+ "status": "partly_answered",
+ "status_reasons": [
+  "part_not_answered"
+ ],
+ "completeness": "known_gaps",
+ "semantic_support": "not_assessed",
+ "cells": [
+  {
+   "period": "May 2066",
+   "role": "compare_from",
+   "group": "banks",
+   "state": "stated",
+   "category": "bank"
+  },
+  {
+   "period": "May 2066",
+   "role": "compare_from",
+   "group": "housing finance companies (HFCs)",
+   "state": "not_for_group",
+   "category": "hfc"
+  },
+  {
+   "period": "July 2066",
+   "role": "compare_to",
+   "group": "banks",
+   "state": "not_for_group",
+   "category": "bank"
+  },
+  {
+   "period": "July 2066",
+   "role": "compare_to",
+   "group": "housing finance companies (HFCs)",
+   "state": "stated",
+   "category": "hfc"
+  }
+ ],
+ "temporal_certainty": {
+  "start_dates_established": true,
+  "sources": []
+ }
+}

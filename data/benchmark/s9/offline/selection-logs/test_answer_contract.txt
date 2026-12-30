@@ -1,0 +1,29 @@
+  ok   four fields, all required, nothing else
+  ok   fields are in alphabetical order, as the runtime writes them (C84)
+  ok   only offered ids can be cited
+  ok   the bounds are the checker's
+  ok   without any source no claim can be written
+  ok   a conflict needs two different sources to be possible
+  ok   two messages
+  ok   the request carries the view as it is
+  ok   the prompt names its version
+  ok   the prompt explains not_shown
+  ok   the prompt explains background_only
+  ok   the prompt explains assumed
+  ok   the prompt explains replacing_circular
+  ok   the prompt explains can_cite
+  ok   the prompt explains source_warning
+  ok   the prompt explains not_answered
+  ok   the prompt explains limits
+  ok   the prompt explains conflicts
+  ok   the prompt explains first_period
+  ok   the prompt has no word of the old contract or of the program
+  ok   the prompt holds nothing of a test case
+  ok   a chat-control token is refused
+   tokens: eight claims of 200 characters with two notes 585 | every bound reached 1009
+  ok   eight long claims with two notes fit the output allowance
+  ok   every bound at once fits, with ordinary sentences
+   tokens: eight claims of 240 characters that are mostly figures 1283
+  ok   KNOWN LIMIT: eight full claims of mostly figures do not fit; such an answer fails as a whole
+
+all passed

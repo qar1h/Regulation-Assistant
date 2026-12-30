@@ -1,0 +1,93 @@
+2026-12-28 03:16:11 | verify-guard | BLOCKED connection ('::1', 11434, 0, 0)
+2026-12-28 03:16:11 | verify-guard | BLOCKED connection ('127.0.0.1', 11434)
+2026-12-28 03:16:11 | verify-guard | BLOCKED connection ('127.0.0.1', 11434)
+2026-12-28 03:16:11 | verify-guard | BLOCKED connection ('127.0.0.1', 11434)
+2026-12-28 03:16:11 | verify-guard | BLOCKED connection ('1.1.1.1', 443)
+2026-12-28 03:16:21 | verify-guard | BLOCKED SentenceTransformer 
+2026-12-28 03:16:21 | verify-guard | BLOCKED CrossEncoder 
+2026-12-28 03:16:21 | verify-guard | BLOCKED AutoModelForSequenceClassification.from_pretrained ('BAAI/bge-reranker-v2-m3',)
+2026-12-28 03:16:21 | verify-guard | BLOCKED AutoModelForCausalLM.from_pretrained ('x',)
+2026-12-28 03:58:40 | gate-unpinned | BLOCKED program ver
+2026-12-28 03:58:40 | gate-unpinned | BLOCKED program command /c ver
+2026-12-28 03:58:40 | gate-unpinned | BLOCKED program cmd /c ver
+2026-12-28 03:59:46 | gate-B09 | BLOCKED program ver
+2026-12-28 03:59:46 | gate-B09 | BLOCKED program command /c ver
+2026-12-28 03:59:46 | gate-B09 | BLOCKED program cmd /c ver
+2026-12-28 04:00:08 | gate-B09 | allowed POST /api/show (show)
+2026-12-28 04:00:21 | run-4B-R71-B09 | BLOCKED program ver
+2026-12-28 04:00:21 | run-4B-R71-B09 | BLOCKED program command /c ver
+2026-12-28 04:00:21 | run-4B-R71-B09 | BLOCKED program cmd /c ver
+2026-12-28 04:00:43 | run-4B-R71-B09 | allowed POST /api/show (show)
+2026-12-28 04:00:54 | run-4B-R71-B09 | allowed POST /api/generate (load 4B-R71-B09)
+2026-12-28 04:01:16 | run-4B-R71-B09 | allowed POST /api/chat (chat 4B-R71-B09)
+2026-12-28 04:03:58 | run-4B-R71-B09 | allowed POST /api/generate (unload)
+2026-12-28 04:32:38 | gate-N01 | BLOCKED program ver
+2026-12-28 04:32:38 | gate-N01 | BLOCKED program command /c ver
+2026-12-28 04:32:38 | gate-N01 | BLOCKED program cmd /c ver
+2026-12-28 04:32:50 | gate-N01 | allowed POST /api/show (show)
+2026-12-28 04:32:56 | gate-B09 | BLOCKED program ver
+2026-12-28 04:32:56 | gate-B09 | BLOCKED program command /c ver
+2026-12-28 04:32:56 | gate-B09 | BLOCKED program cmd /c ver
+2026-12-28 04:33:26 | run-4B-R71-N01 | BLOCKED program ver
+2026-12-28 04:33:26 | run-4B-R71-N01 | BLOCKED program command /c ver
+2026-12-28 04:33:26 | run-4B-R71-N01 | BLOCKED program cmd /c ver
+2026-12-28 04:33:39 | run-4B-R71-N01 | allowed POST /api/show (show)
+2026-12-28 04:33:49 | run-4B-R71-N01 | allowed POST /api/generate (load 4B-R71-N01)
+2026-12-28 04:33:56 | run-4B-R71-N01 | allowed POST /api/chat (chat 4B-R71-N01)
+2026-12-28 04:34:17 | run-4B-R71-N01 | allowed POST /api/generate (unload)
+2026-12-28 04:35:03 | run-4B-R71-N02 | BLOCKED program ver
+2026-12-28 04:35:03 | run-4B-R71-N02 | BLOCKED program command /c ver
+2026-12-28 04:35:03 | run-4B-R71-N02 | BLOCKED program cmd /c ver
+2026-12-28 04:35:16 | run-4B-R71-N02 | allowed POST /api/show (show)
+2026-12-28 04:35:26 | run-4B-R71-N02 | allowed POST /api/generate (load 4B-R71-N02)
+2026-12-28 04:35:34 | run-4B-R71-N02 | allowed POST /api/chat (chat 4B-R71-N02)
+2026-12-28 04:35:50 | run-4B-R71-N02 | allowed POST /api/generate (unload)
+2026-12-28 04:36:31 | run-4B-R71-N03 | BLOCKED program ver
+2026-12-28 04:36:31 | run-4B-R71-N03 | BLOCKED program command /c ver
+2026-12-28 04:36:31 | run-4B-R71-N03 | BLOCKED program cmd /c ver
+2026-12-28 04:36:44 | run-4B-R71-N03 | allowed POST /api/show (show)
+2026-12-28 04:36:54 | run-4B-R71-N03 | allowed POST /api/generate (load 4B-R71-N03)
+2026-12-28 04:37:01 | run-4B-R71-N03 | allowed POST /api/chat (chat 4B-R71-N03)
+2026-12-28 04:37:22 | run-4B-R71-N03 | allowed POST /api/generate (unload)
+2026-12-28 04:38:02 | run-4B-R71-N04 | BLOCKED program ver
+2026-12-28 04:38:02 | run-4B-R71-N04 | BLOCKED program command /c ver
+2026-12-28 04:38:02 | run-4B-R71-N04 | BLOCKED program cmd /c ver
+2026-12-28 04:38:14 | run-4B-R71-N04 | allowed POST /api/show (show)
+2026-12-28 04:38:23 | run-4B-R71-N04 | allowed POST /api/generate (load 4B-R71-N04)
+2026-12-28 04:38:30 | run-4B-R71-N04 | allowed POST /api/chat (chat 4B-R71-N04)
+2026-12-28 04:38:56 | run-4B-R71-N04 | allowed POST /api/generate (unload)
+2026-12-28 04:39:36 | run-4B-R71-N05 | BLOCKED program ver
+2026-12-28 04:39:36 | run-4B-R71-N05 | BLOCKED program command /c ver
+2026-12-28 04:39:36 | run-4B-R71-N05 | BLOCKED program cmd /c ver
+2026-12-28 04:39:49 | run-4B-R71-N05 | allowed POST /api/show (show)
+2026-12-28 04:39:59 | run-4B-R71-N05 | allowed POST /api/generate (load 4B-R71-N05)
+2026-12-28 04:40:06 | run-4B-R71-N05 | allowed POST /api/chat (chat 4B-R71-N05)
+2026-12-28 04:40:29 | run-4B-R71-N05 | allowed POST /api/generate (unload)
+2026-12-28 04:41:09 | run-4B-R71-N06 | BLOCKED program ver
+2026-12-28 04:41:09 | run-4B-R71-N06 | BLOCKED program command /c ver
+2026-12-28 04:41:09 | run-4B-R71-N06 | BLOCKED program cmd /c ver
+2026-12-28 04:41:22 | run-4B-R71-N06 | allowed POST /api/show (show)
+2026-12-28 04:41:32 | run-4B-R71-N06 | allowed POST /api/generate (load 4B-R71-N06)
+2026-12-28 04:41:39 | run-4B-R71-N06 | allowed POST /api/chat (chat 4B-R71-N06)
+2026-12-28 04:42:14 | run-4B-R71-N06 | allowed POST /api/generate (unload)
+2026-12-28 04:42:55 | run-4B-R71-N07 | BLOCKED program ver
+2026-12-28 04:42:55 | run-4B-R71-N07 | BLOCKED program command /c ver
+2026-12-28 04:42:55 | run-4B-R71-N07 | BLOCKED program cmd /c ver
+2026-12-28 04:43:09 | run-4B-R71-N07 | allowed POST /api/show (show)
+2026-12-28 04:43:19 | run-4B-R71-N07 | allowed POST /api/generate (load 4B-R71-N07)
+2026-12-28 04:43:27 | run-4B-R71-N07 | allowed POST /api/chat (chat 4B-R71-N07)
+2026-12-28 04:43:47 | run-4B-R71-N07 | allowed POST /api/generate (unload)
+2026-12-28 04:44:30 | run-4B-R71-N08 | BLOCKED program ver
+2026-12-28 04:44:30 | run-4B-R71-N08 | BLOCKED program command /c ver
+2026-12-28 04:44:30 | run-4B-R71-N08 | BLOCKED program cmd /c ver
+2026-12-28 04:44:45 | run-4B-R71-N08 | allowed POST /api/show (show)
+2026-12-28 04:44:55 | run-4B-R71-N08 | allowed POST /api/generate (load 4B-R71-N08)
+2026-12-28 04:45:04 | run-4B-R71-N08 | allowed POST /api/chat (chat 4B-R71-N08)
+2026-12-28 04:45:20 | run-4B-R71-N08 | allowed POST /api/generate (unload)
+2026-12-28 04:46:17 | run-4B-R71-B01 | BLOCKED program ver
+2026-12-28 04:46:17 | run-4B-R71-B01 | BLOCKED program command /c ver
+2026-12-28 04:46:17 | run-4B-R71-B01 | BLOCKED program cmd /c ver
+2026-12-28 04:46:31 | run-4B-R71-B01 | allowed POST /api/show (show)
+2026-12-28 04:46:42 | run-4B-R71-B01 | allowed POST /api/generate (load 4B-R71-B01)
+2026-12-28 04:46:49 | run-4B-R71-B01 | allowed POST /api/chat (chat 4B-R71-B01)
+2026-12-28 04:48:32 | run-4B-R71-B01 | allowed POST /api/generate (unload)

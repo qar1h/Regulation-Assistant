@@ -1,0 +1,59 @@
+{
+ "record_id": "s8b-r6-pilot-preflight-1",
+ "made": "2026-12-28T01:16:05+0530",
+ "result": "passed; the runner checks all of it again before the load",
+ "identity": {
+  "ollama_version": "0.40.26",
+  "manifest_sha256": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "template_sha256": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+  "template_source": "gguf_chat_template",
+  "quantization": "Q4_K_M"
+ },
+ "limits": {
+  "ram_mib": 5348,
+  "commit_mib": 7500
+ },
+ "memory": {
+  "available_mib": 16989,
+  "total_mib": 32486,
+  "commit_available_mib": 21056,
+  "commit_limit_mib": 40166
+ },
+ "harness_guard": {
+  "margin_available_mib": 2048,
+  "margin_commit_mib": 1024,
+  "abort_below_available_mib": 1500,
+  "abort_below_commit_mib": 512
+ },
+ "power": {
+  "source": "mains",
+  "battery_pct": 100
+ },
+ "other_models": [],
+ "authorisation": {
+  "id": "s8b-r6-pilot",
+  "sha256": "f0e71d3e68e4dfc735589dd3d764dc24880e0473b8160e2b6265090966c83aae"
+ },
+ "not_authorised": [
+  "4B-R6-B01",
+  "4B-R6-N01",
+  "4B-R6-N02",
+  "4B-R6-N03",
+  "4B-R6-N04",
+  "4B-R6-N05",
+  "4B-R6-N06",
+  "4B-R6-N07",
+  "4B-R6-N08"
+ ],
+ "execution_guard": {
+  "file": "run_guard/sitecustomize.py",
+  "sha256": "d7c1d2ad9c4d5237759d1b75be067bb9417cafb73c39e0552a8e586f1ca9150c",
+  "active": true,
+  "why_a_second_guard": "the offline guard blocks Ollama altogether, so no run can pass it. It is unchanged; the run guard loads it first and opens only the listed requests",
+  "tested": "22 forbidden requests, programs and models refused before anything was sent; the full runner rehearsed against a fake server on another port, in a temporary folder; a second chat refused"
+ },
+ "guard_deviations": [
+  "readiness work, 27 December: three steps ran with the offline guard off (shell mistake; tokenizer only) and were repeated with it on",
+  "this task, 28 December: three small scripts ran with the offline guard off, because shell variables do not carry over between commands: a comparison of two JSON files, the writing of the authorisation and the pin, and a reading of the approval list. None of them opened a connection or loaded a model. The approval list was read again with the guard on, with the same result. A wrapper now refuses to start without the guard"
+ ]
+}

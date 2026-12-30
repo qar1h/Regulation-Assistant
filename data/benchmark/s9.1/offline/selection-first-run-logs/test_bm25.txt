@@ -1,0 +1,55 @@
+tokenizer: references
+  ok   spaced and unspaced department references share their ref: token
+  ok   the compound and its parts are both tokens
+  ok   RBI reference: compound, parts and key
+  ok   department reference of 12848
+  ok   notification number with brackets
+  ok   a broken year range is closed up (BP.BC.51/21.04.137/2000- 01)
+  ok   'DNBS. 193' is read as dnbs.193 (CLAUDE.md §10)
+tokenizer: labels, dates, quantities
+  ok   paragraph label 3.1(d): label, base and parts
+  ok   written dates, a space before the comma, RBI's typo, day-first
+  ok   dotted dates are day first; an invalid one adds no date token
+  ok   per cent, percent and % are one token, number kept
+  ok   decimal percentages
+  ok   rupee forms and grouped digits
+  ok   a date-like '30,2013' and a list '3,4' are not merged
+  ok   quantities: 90 days, 6 months, 25 lakh
+  ok   hyphenated terms keep compound and parts
+  ok   tokenizing is deterministic
+query tokens
+  ok   function words dropped
+  ok   numbers, compounds, references and dates kept
+  ok   repeats removed, first-seen order
+BM25 over the eligible set only
+  ok   adding 60 ineligible, highly similar entries changes no eligible score
+  ok   ...and the BM25 statistics are the eligible set's
+  ok   on a date when the noise is eligible and the base is not, only noise is scored
+  ok   entries with no query token never enter the list (3 and 4 share none)
+  ok   every listed entry holds a query token
+  ok   no-match: a question with no token in the eligible set gives an empty list
+  ok   no usable token at all gives an empty list
+  ok   an empty eligible set gives an empty list
+  ok   input order does not change any score
+  ok   repeated runs give identical scores
+  ok   the approved parameters are rank_bm25's own defaults, recorded
+identical texts are separate BM25 documents and one group
+  ok   both sources of the same text score identically
+  ok   ...and are grouped, both members kept
+membership is overlap, not the score's sign
+  ok   a collection where every entry holds the term: all three returned
+  ok   ...with BM25's own negative scores, unchanged
+  ok   ...and ranked by them: the longer entry's higher (less negative) score first
+  ok   a one-entry eligible set: its only match scores below zero and is still returned
+  ok   zero-score matches (IDF floor 0) are returned with score 0.0
+  ok   the non-matching entry scores 0.0 in BM25 too, and is not returned
+  ok   zero-score ties are ordered by stable identity
+  ok   matches score below zero while the non-matching entry scores 0.0
+  ok   ...so the non-matching entry, which would outscore them, is not in the list
+  ok   ...and the grouped list holds only the matches
+  ok   a rarer matching term outranks a negative-scoring common one; both are kept
+  ok   no-match on a homogeneous collection is still an empty list
+  ok   adding 40 excluded entries leaves the negative scores and their order unchanged
+  ok   repeated scoring is identical
+
+all passed

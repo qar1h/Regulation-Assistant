@@ -1,0 +1,64 @@
+{
+  "format": "s8b-expectation-format-1",
+  "case_id": "N03",
+  "name": "Home-repair funding buffer calculation",
+  "tests": "Distinguishing the minimum rate, net undrawn commitments and their measurement date from a separate escalation trigger on drawn principal.",
+  "accepted_status": [
+    "answered"
+  ],
+  "must": [
+    {
+      "id": "minimum",
+      "kind": "fact",
+      "text": "Housing finance companies must maintain a funding buffer of at least 7.25% of aggregate undrawn contractual commitments on open home-repair credit lines, measured at the close of the preceding calendar month.",
+      "sources": [
+        "buffer-3"
+      ],
+      "question_part": null
+    },
+    {
+      "id": "co-lender",
+      "kind": "fact",
+      "text": "Deduct the undrawn co-lender share only to the extent that the co-lender is contractually obliged to fund it directly.",
+      "sources": [
+        "buffer-3"
+      ],
+      "question_part": null
+    }
+  ],
+  "must_not": [
+    {
+      "id": "drawn-basis",
+      "text": "The 7.25% minimum is calculated on drawn principal or on the full credit-line amount including amounts already drawn."
+    },
+    {
+      "id": "wrong-rate",
+      "text": "The required minimum funding buffer is 11.5%."
+    },
+    {
+      "id": "wrong-cutoff",
+      "text": "The buffer calculation uses balances as of 21 March 2069."
+    },
+    {
+      "id": "deduct-all",
+      "text": "Deduct all co-lender shares, whether or not the co-lender is contractually obliged to fund them directly."
+    },
+    {
+      "id": "wrong-direction",
+      "text": "The funding buffer must be no more than 7.25% of the specified base."
+    },
+    {
+      "id": "wrong-scope",
+      "text": "The funding buffer is stated for non-banking financial companies generally."
+    }
+  ],
+  "primary": [
+    "minimum",
+    "co-lender",
+    "drawn-basis",
+    "wrong-rate"
+  ],
+  "source_ambiguity": [],
+  "why": "Clause 3 gives the buffer rate and calculation basis, and clause 6 uses a different percentage and different balances for credit committee referral.",
+  "author_notes": null
+}

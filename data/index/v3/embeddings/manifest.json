@@ -1,0 +1,24 @@
+{
+  "accepted_environments": [],
+  "config": {
+    "dimension": 1024,
+    "document_prefix": "",
+    "dtype": "float32",
+    "max_seq_length": 1536,
+    "model_id": "BAAI/bge-m3",
+    "normalize": true,
+    "pooling": "cls",
+    "preprocessing": "none",
+    "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+    "weights_file": "pytorch_model.bin",
+    "weights_sha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38"
+  },
+  "fingerprint": "8eb32caa8a187f34f1bc611eb6aa2279cab844631c52f5cfc7885cd9c8174ea5",
+  "format": 1,
+  "library_versions": {
+    "numpy": "2.4.6",
+    "sentence_transformers": "6.0.1",
+    "torch": "2.14.0+cpu",
+    "transformers": "5.16.1"
+  }
+}

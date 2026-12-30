@@ -1,0 +1,79 @@
+every passage of the register that is limited in time without an enforced end
+ok   11624::docu-0#frontloading: one provision only, so the rest stays rule text, with the note
+ok   12952::clau-2.15#83-proviso-iii: one provision only, so the rest stays rule text, with the note
+ok   12977::clau-2.14#82-proviso-iii: one provision only, so the rest stays rule text, with the note
+ok   12981::clau-50: found, and no rule text
+ok   13002::clau-55: found, and no rule text
+ok   13028::clau-66: found, and no rule text
+ok   13124::clau-145: found, and no rule text
+ok   13124::clau-159#fertilizer: one provision only, so the rest stays rule text, with the note
+ok   13156::clau-155: found, and no rule text
+ok   13156::clau-169#fertilizer: one provision only, so the rest stays rule text, with the note
+ok   4716::docu-0#permission: one provision only, so the rest stays rule text, with the note
+ok   4845::docu-0: found, and no rule text
+ok   5073::clau-23#permission: one provision only, so the rest stays rule text, with the note
+ok   5073::clau-25: found, and no rule text
+ok   5073::clau-26: found, and no rule text
+ok   9623::clau-4#renewal: one provision only, so the rest stays rule text, with the note
+ok   whole passages, single provisions, and provisions of texts that are never eligible
+circular 4845 on both sides of its settled time
+ok   1 March 2009
+ok   31 March 2009
+ok   1 April 2009
+ok        a statement from it is never a plain point, and the answer is not whole
+ok        a statement from it is never a plain point, and the answer is not whole
+ok        without a statement: quoted for reference, never as rule text
+ok        the same passages are quoted as before
+ok        the three days stay apart, each with who states it
+ok   1 October 2009
+ok        a statement from it is never a plain point, and the answer is not whole
+ok        a statement from it is never a plain point, and the answer is not whole
+ok        without a statement: quoted for reference, never as rule text
+ok        the same passages are quoted as before
+ok        the three days stay apart, each with who states it
+ok   1 January 2010
+ok        a statement from it is never a plain point, and the answer is not whole
+ok        a statement from it is never a plain point, and the answer is not whole
+ok        without a statement: quoted for reference, never as rule text
+ok        the same passages are quoted as before
+ok        the three days stay apart, each with who states it
+ok   1 April 2010
+ok        a statement from it is never a plain point, and the answer is not whole
+ok        a statement from it is never a plain point, and the answer is not whole
+ok        without a statement: quoted for reference, never as rule text
+ok        the same passages are quoted as before
+ok        the three days stay apart, each with who states it
+ok   1 June 2012
+ok        a statement from it is never a plain point, and the answer is not whole
+ok        a statement from it is never a plain point, and the answer is not whole
+ok        without a statement: quoted for reference, never as rule text
+ok        the same passages are quoted as before
+ok        the three days stay apart, each with who states it
+ok   no last day is given for the circular
+the comparison of the smoke test
+ok   rule text on the first day, not on the second
+ok   the model is told the same
+ok   the words of the instructions and the format are those of before
+ok   the first side can be a plain point or one with conditions of its own, none of them on time
+ok   a passage quoted for both days: for reference, and its open time belongs to the second day only
+ok   ... also under the temporary provisions
+ok   the second side is told as not settled, and not as if nothing were held
+only unsettled text for a day
+ok   no answer; the reason is the open time, not a missing text
+ok   ... and the passage is quoted
+general rules, on invented changes of real evidence
+ok   without an open passage the evidence is that of before
+ok   a whole passage that its own words had ended is background, not open evidence
+ok   the same words also in a settled source: that source still supports the rule
+ok   open evidence does not count as support when the evidence is judged
+ok   the checker finds an open passage that is presented as rule text
+ok   ... and one that is called open and still counted as support
+ok   ... and a settled passage that is called open
+ok   the checker of the model's text finds it too
+questions that touch no such passage: the same request and the same answer, to the letter
+ok   What relaxation of the minimum holding period applied to NBFC securiti
+ok   What must an NBFC do before it outsources a financial service today?
+ok   What must a lending service provider agreement define today?
+ok   What liquidity support could NBFCs get on 1 March 2009?
+ok   the accepted modules are as they were
+PASS

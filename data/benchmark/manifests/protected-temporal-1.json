@@ -1,0 +1,38 @@
+{
+ "algorithm": "sha256",
+ "paths": "relative to the repository root",
+ "manifest_id": "s8b-protected-temporal-1",
+ "created": "2026-12-29",
+ "limits": "records the state on the day it was created, before the review. It approves nothing and does not verify any earlier state",
+ "extends": {
+  "file": "protected-r7.3-acceptance.json",
+  "sha256": "3b7bde167346f99ef71da87d294eeee94f4318b08cf78f2f53e19ce494beb4d3"
+ },
+ "not_listed": "the notes that keep growing, the packet, and data/index/v2/qdrant/, which is not in Git",
+ "files": {
+  "data/benchmark/s8b/closure/closure-record.json": "7de566fc723b13c949433a4bc865bcd80f0c767a3986bc22484e4c64a838012a",
+  "data/benchmark/s8b/closure/closure.md": "ab6f777cbb2811f7e06c1197197d6436dd44368988958299d151177798da135b",
+  "data/graph/regulatory_status.jsonl": "5a0c37dd785bb2696120204c9f6930b128a06c6edb24477591dfe13dec862aa8",
+  "data/index/v2/search_entries.jsonl": "c24497e8830e0a39ffdebd38697d235c55c33d761978af5df14a9f1cec48fd49",
+  "data/index/v2/transition.json": "bc424e26ce13d75da9a26b1ecb15b0436c3449d98a5fa26a260e54871f9de8c8",
+  "data/index/v2/units.jsonl": "e5bdd84dd1e9797d4445115f402bde9c11668a77d7caf8906ab929325294530c",
+  "data/notes/temporal_status_review.json": "28c0df775532ac7733a56fc1d9f01834522778deb9ab76e20e66bcba950e05cd",
+  "data/parsed/scope_notes.jsonl": "e417a24fa84d6c0fa3032229e168bdefced773b32830d304b34ab79f12ab4eea",
+  "data/parsed/temporary_validity.jsonl": "dbda78bdedebd93c2aa470c8b636aa20f032c64134b3eba8cb6ec06ed09e9a15",
+  "src/generate/evidence_v2.py": "51d7a2fd9abf5afb87451ce4ad18615a7edc8c9dead8ba81af5d6081b9a6e202",
+  "src/graph/build_regulatory_status.py": "af34d60191aa081964e554625d03c8114091255104fdb10363533c62cbb2ec84",
+  "src/index/build_index_v2.py": "38f070c02f1f61ad5384447e1d4f04bcba7919699c97253f4b4477d34f40c67f",
+  "src/parse/build_scope_notes.py": "306960b864acadd12c8a4bce00ec9a31ede9e62f75054dbb9ecf8804ceac39c0",
+  "src/parse/build_temporary_validity.py": "7bb0be9efa324b62337ca4a8ec0156d0a74cfea3792c4f5b7119a2caa433a729",
+  "src/parse/measure_temporal_status.py": "dd76a80d9ac312def48f6f4e63f0116e54b8e656ea26c92d876ef7bcfaed913a",
+  "src/retrieve/query_guard.py": "05a967ed187333d4f963593eab5a9c3182b0de80dcf3795448fa38883a67c413",
+  "src/retrieve/search_v2.py": "a853ce345b47afad09a64891edd56eeec3b572c499dd973350859b1ac1f5bd3d",
+  "src/retrieve/validity.py": "bf71b85d4db7cb45794dad9f67bcf4f7309015a0d5478e2c0df232dbc14434ab",
+  "tests/test_query_guard.py": "11d9632be11cadd70f214c3443be27b61237e01586fd4f725dd586e12878fef7",
+  "tests/test_regulatory_status.py": "ee1ff1fb61012682df7f16cf7c5adffdf53160b10dadd01e9a641b17b7556225",
+  "tests/test_scope_notes.py": "2957f458533a7929c5c61d592f52530e3275b8908d9e1333cb584bb16da58b09",
+  "tests/test_temporary_validity.py": "d5881c2e97119c2876a1328bbdd6123fdbfd5a7497f0029e21c46d57f3dab8b0",
+  "tests/test_validity.py": "a69f680d392a4d33e1df50c04c8c04efc1152d299bce3f9073d0103c60006ec1",
+  "tests/test_validity_pipeline.py": "82e6afb95f14083af31cf3e65863fb4b4385a9d9544c432c53fb6f518b6e2498"
+ }
+}

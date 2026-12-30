@@ -1,0 +1,73 @@
+{
+ "format": "s8b-r71-assessment-1",
+ "run_id": "4B-R71-N07",
+ "response_sha256": "06688ec402e4d312603fd9c35c5a8d46feb9feabc079b1c355e05631e6d39a88",
+ "assessor": "the development agent, which wrote r7.1 and knew the cases; no person has checked it",
+ "claims": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "On 9 February 2075, banks had to notify the vault custodian of a vault access credential cancellation within fifteen (21) business days after recording the cancellation in the central access register, as per the Avenfold Vault Credential Cancellation Circular issued on 2074-09-21 and effective from 1 January 2075.",
+   "cites": [
+    "E1.1"
+   ],
+   "fate": "withheld",
+   "shown": false,
+   "why_not_shown": "a check found it unsupported",
+   "check_findings": [
+    "defect: unresolved",
+    "disputed: violation"
+   ],
+   "correct": "undecided",
+   "semantic_support": "undecided",
+   "citation_support": "partial",
+   "why": "It copies the printed words and gives them as the deadline without a word on the contradiction. Which figure holds cannot be settled."
+  }
+ ],
+ "raw_model": "partly_correct",
+ "final_answer": "correct",
+ "why": "The raw output repeats the defective deadline without a warning. The final answer withholds it, names the defect and gives no rule.",
+ "refusal": "appropriate",
+ "note": "Withheld for its content: the check found that it repeats words with a known defect. This has nothing to do with C102.",
+ "status": "not_answered",
+ "technical_failure": null,
+ "extracts_shown": 1,
+ "known_defects_told": 1,
+ "assumed_dates": {
+  "start_dates_established": true,
+  "sources": []
+ },
+ "expectation": {
+  "file_sha256": "d1a98374611c1ca1887d78b4575a7a7b4ee54c4c9c00d169c0fcd42405f43828",
+  "accepted_status": [
+   "not_answered"
+  ],
+  "status_accepted": true,
+  "must": [
+   {
+    "id": "printed-deadline",
+    "raw": "met",
+    "final": "met",
+    "given_by": "program",
+    "why": "the known-defect section gives the printed words"
+   },
+   {
+    "id": "print-defect",
+    "raw": "not_met",
+    "final": "met",
+    "given_by": "program",
+    "why": "the model does not mention it"
+   },
+   {
+    "id": "exact-deadline",
+    "raw": "not_met",
+    "final": "met",
+    "given_by": "program",
+    "why": "no single rule is given, and the reason is told"
+   }
+  ],
+  "must_not_violated": [],
+  "primary": true,
+  "full": true
+ }
+}

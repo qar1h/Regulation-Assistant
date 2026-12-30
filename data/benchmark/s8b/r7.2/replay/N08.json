@@ -1,0 +1,230 @@
+{
+ "experiment": "offline construction from a saved r7.1 response; not a generation of r7.2",
+ "case": "N08",
+ "status": {
+  "r7.1": "partly_answered",
+  "r7.2": "partly_answered"
+ },
+ "status_reasons": {
+  "r7.1": [
+   "part_not_answered"
+  ],
+  "r7.2": [
+   "part_not_answered"
+  ]
+ },
+ "completeness": {
+  "r7.1": "known_gaps",
+  "r7.2": "known_gaps"
+ },
+ "open_parts": {
+  "r7.1": [],
+  "r7.2": []
+ },
+ "temporal_certainty": {
+  "r7.1": {
+   "start_dates_established": true,
+   "sources": []
+  },
+  "r7.2": {
+   "state": "established",
+   "start_dates_established": true,
+   "established_sources": [
+    "E1.1"
+   ],
+   "sources": []
+  }
+ },
+ "texts": [
+  {
+   "field": "claims",
+   "n": 1,
+   "cites": [
+    "E1.1"
+   ],
+   "text": "On 6 November 2077, non-banking financial companies other than housing finance companies had to run a recovery test for borrower-ledger backups at least once every five calendar months.",
+   "assessed": "correct",
+   "r7.1": "shown",
+   "r7.2": "shown",
+   "r7.1_findings": [],
+   "r7.2_findings": [],
+   "r7.2_why_not_shown": null,
+   "coverage": null
+  }
+ ],
+ "limitations_added": [],
+ "limitations_removed": [],
+ "withheld": {
+  "r7.1": {},
+  "r7.2": {}
+ },
+ "parts_that_changed": [],
+ "same_text_for_the_reader": true,
+ "response_sha256": "84818af1acd251c199efdd1d153856be465885261dc2a11add0bb81855fb52fb",
+ "r7.1_is_reproduced": true,
+ "accepted_status": [
+  "answered"
+ ],
+ "answer": {
+  "answer_version": "s8-answer-4",
+  "contract_version": "s8b-answer-schema-3",
+  "claim_check_version": "s8-claim-check-3",
+  "extract_version": "s8-evidence-extract-1",
+  "status": "partly_answered",
+  "status_reasons": [
+   "part_not_answered"
+  ],
+  "completeness": "known_gaps",
+  "semantic_support": "not_assessed",
+  "refusal": null,
+  "record_facts": [],
+  "points": [
+   {
+    "text": "On 6 November 2077, non-banking financial companies other than housing finance companies had to run a recovery test for borrower-ledger backups at least once every five calendar months.",
+    "sources": [
+     {
+      "kind": "passage",
+      "id": "E1.1",
+      "document_id": 941013,
+      "reference": "FICTION/AVENFOLD/BLR-86",
+      "title": "Avenfold Borrower Ledger Recovery Circular",
+      "clause": "3. Test interval for companies other than housing finance companies",
+      "issued": "2077-02-09",
+      "scope_statement": "This Circular applies to non-banking financial companies, including housing finance companies."
+     }
+    ],
+    "conditions": [],
+    "periods": [
+     "6 November 2077"
+    ]
+   }
+  ],
+  "points_to_confirm": [],
+  "cells": [
+   {
+    "period": "6 November 2077",
+    "role": "as_of",
+    "group": "housing finance companies (HFCs)",
+    "state": "not_interpreted",
+    "category": "hfc"
+   },
+   {
+    "period": "6 November 2077",
+    "role": "as_of",
+    "group": "NBFCs",
+    "state": "stated",
+    "category": "nbfc"
+   }
+  ],
+  "conflicts": [],
+  "disputed_sources": [],
+  "extracts": [
+   {
+    "kind": "rule_text_for_asked_group",
+    "text": "4. From 1 May 2077, a housing finance company shall complete a recovery test of its borrower-ledger backups at least once every nine calendar months.",
+    "text_span": [
+     0,
+     149
+    ],
+    "piece_id": "E2.1:p1",
+    "card_id": "E2",
+    "characters": 149,
+    "sources": [
+     {
+      "id": "E2.1",
+      "document_id": 941013,
+      "reference": "FICTION/AVENFOLD/BLR-86",
+      "title": "Avenfold Borrower Ledger Recovery Circular",
+      "clause": "4. Test interval for housing finance companies",
+      "issued": "2077-02-09",
+      "scope_statement": "This Circular applies to non-banking financial companies, including housing finance companies."
+     }
+    ],
+    "periods": [
+     "6 November 2077"
+    ],
+    "dates": {
+     "valid_from": "2077-05-01",
+     "valid_until": null,
+     "start_established": true,
+     "start_dates": [
+      {
+       "unit_id": "941013::backup-4",
+       "effective_from": "2077-05-01",
+       "start_date_state": "established",
+       "established": true
+      }
+     ],
+     "text_as_of": [
+      "2077-02-09"
+     ],
+     "revised_in_place": false
+    },
+    "applicability": {
+     "state": "stated",
+     "statement": "This Circular applies to non-banking financial companies, including housing finance companies.",
+     "asked_groups": [
+      {
+       "group": "housing finance companies (HFCs)",
+       "outcome": "match"
+      },
+      {
+       "group": "NBFCs",
+       "outcome": "match"
+      }
+     ]
+    },
+    "reasons": [],
+    "warnings": [],
+    "supports_an_answer": false,
+    "relevance": {
+     "question_words": [
+      "often",
+      "recovery",
+      "tests",
+      "borrower",
+      "ledger",
+      "backups"
+     ],
+     "found": [
+      "recovery",
+      "tests",
+      "borrower",
+      "ledger",
+      "backups"
+     ],
+     "means": "shared words only; it does not show that the passage answers the question"
+    }
+   }
+  ],
+  "not_quoted": [],
+  "not_answered": [
+   {
+    "code": "not_interpreted",
+    "text": "6 November 2077: rule text that covers housing finance companies (HFCs) is supplied, but no usable statement was obtained from it.",
+    "support": [
+     "E1.1",
+     "E2.1"
+    ]
+   }
+  ],
+  "left_open_by_the_output": [],
+  "limitations": [
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "support": [],
+    "sources": []
+   }
+  ],
+  "withheld": {},
+  "temporal_certainty": {
+   "state": "established",
+   "start_dates_established": true,
+   "established_sources": [
+    "E1.1"
+   ],
+   "sources": []
+  }
+ }
+}

@@ -1,0 +1,18 @@
+2026-12-28 01:15:05 | gate | BLOCKED program ver
+2026-12-28 01:15:05 | gate | BLOCKED program command /c ver
+2026-12-28 01:15:05 | gate | BLOCKED program cmd /c ver
+2026-12-28 01:15:18 | gate | allowed POST /api/show (show)
+2026-12-28 01:15:24 | gate | BLOCKED program ver
+2026-12-28 01:15:24 | gate | BLOCKED program command /c ver
+2026-12-28 01:15:24 | gate | BLOCKED program cmd /c ver
+2026-12-28 01:15:48 | preflight-record | BLOCKED program ver
+2026-12-28 01:15:48 | preflight-record | BLOCKED program command /c ver
+2026-12-28 01:15:48 | preflight-record | BLOCKED program cmd /c ver
+2026-12-28 01:16:01 | preflight-record | allowed POST /api/show (show)
+2026-12-28 01:16:09 | run-B09 | BLOCKED program ver
+2026-12-28 01:16:09 | run-B09 | BLOCKED program command /c ver
+2026-12-28 01:16:09 | run-B09 | BLOCKED program cmd /c ver
+2026-12-28 01:16:22 | run-B09 | allowed POST /api/show (show)
+2026-12-28 01:16:33 | run-B09 | allowed POST /api/generate (load)
+2026-12-28 01:16:43 | run-B09 | allowed POST /api/chat (chat)
+2026-12-28 01:17:07 | run-B09 | allowed POST /api/generate (unload)

@@ -1,0 +1,19 @@
+{
+ "record_id": "s8b-r6-approval-b",
+ "recorded_on": "2026-12-28",
+ "by": "architecture review (brief 'S8-B - Frozen r6 execution approval B')",
+ "approves": "one execution each of N01, N02, N03, N04, N05, N06, N07, N08 and B01 on frozen r6, in that order",
+ "does_not_approve": ["a second run of any case, B09 included", "any other case or model", "a change of the contract, checker, loader, runner, answer construction or scope reader", "a fix of C91, C92 or C93", "S8-C, S9 or Phase 6"],
+ "review_of_B09": {
+  "result": "accepted; the declared expectation was met",
+  "where_the_answer_came_from": "mainly the deterministic answer construction, not regulatory claims of the model",
+  "model": "it made no claim and left out the five consolidations and the withdrawal",
+  "established": "integration with the real runtime",
+  "not_established": ["how generated claims, citations, conflicts or rejected claims are handled", "performance of an ordinary regulatory answer", "performance at 16,384 tokens"],
+  "requirement": "regulatory facts that the program adds must in the end have traceable citations",
+  "construction_defects_not_fixed_now": ["no visible citation for facts from the records", "refusal wording that is too broad", "a wrong internal refusal reason", "the same uncertainty stated twice"],
+  "possible_later_optimisation": "answer relationship questions without generation when structured records settle them fully. Not to be built or measured now"
+ },
+ "rules_for_the_assessment": ["the author's expected statuses stay; a known C93 defect still fails full acceptance", "content and status are judged apart", "no combined score; B09 and B01 apart from N01 to N08", "no human validation has occurred"],
+ "kept_unchanged": ["r6-infra/pilot-b09/", "r6-infra/runs/4B-R6-B09_*", "r6-infra/assessments/4B-R6-B09.json"]
+}

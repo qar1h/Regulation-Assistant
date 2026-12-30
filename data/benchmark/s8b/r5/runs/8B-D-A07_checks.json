@@ -1,0 +1,21 @@
+{
+ "run_id": "8B-D-A07",
+ "run_sha256": "b32c4b6ed53bb11e0de2241298549d95c01d6af8a1bd2d020879f628ef531f92",
+ "nature": "deterministic checks, not a verifier",
+ "structured_output_validity": "fail",
+ "done_reason": "length",
+ "regulatory_correctness": "read_by_the_assessor",
+ "citation_support": "read_by_the_assessor",
+ "institution_scope": "read_by_the_assessor",
+ "temporal_correctness": "read_by_the_assessor",
+ "relationship_correctness": "read_by_the_assessor",
+ "completeness": "read_by_the_assessor",
+ "json_valid": false,
+ "schema_errors": [],
+ "flags": [
+  "invalid_json",
+  "output_is_not_complete_json"
+ ],
+ "claims": 0,
+ "status": null
+}

@@ -1,0 +1,33 @@
+  ok   one point per entry, ids from entry ids
+  ok   payload: identity and per-configuration periods as day numbers, no text
+  ok   an open end is stored as 9999-12-31, never null
+
+=== the filter admits exactly the eligible entries ===
+  ok   Qdrant's filter = SearchEntry.covers() on 66 dates (boundaries ±1 day, sampled) x 4 configurations
+
+=== multiple periods: one period must hold both bounds ===
+  ok   nested filter: in the first period, in the gap, in the second, after
+  ok   negative control: a flat filter over the same arrays admits the entry inside the gap (start of one period, end of another)
+
+=== exact filtered search = NumPy reference ===
+  ok   50 (query, date, configuration) pairs: same top 20 and scores within 1e-05 (0 differ only by tied order)
+
+=== an ineligible twin cannot displace eligible text ===
+  ok   querying with a withdrawn entry's own vector on the snapshot date: it is absent, the top hit is live
+  ok   on a date it is eligible, the same query ranks it first with score 1
+
+=== the right text variant for the date ===
+  ok   [dates_only] 12179::clau-9 on 2022-03-31, 04-01, 09-30, 10-01, 2025-11-28
+  ok   [dates_only] 12567 and 12721 are only ever searched without their unknown-start items
+  ok   [dates_and_graph] 12179::clau-9 on 2022-03-31, 04-01, 09-30, 10-01, 2025-11-28
+  ok   [dates_and_graph] 12567 and 12721 are only ever searched without their unknown-start items
+  ok   [dates_and_graph_assumed_dates] 12179::clau-9 on 2022-03-31, 04-01, 09-30, 10-01, 2025-11-28
+  ok   [dates_and_graph_assumed_dates] 12567 and 12721 are only ever searched without their unknown-start items
+  ok   [sensitivity_unverified_closures] 12179::clau-9 on 2022-03-31, 04-01, 09-30, 10-01, 2025-11-28
+  ok   [sensitivity_unverified_closures] 12567 and 12721 are only ever searched without their unknown-start items
+  ok   the snapshot date admits exactly the 1,001 live entries
+
+=== no eligible entry, no candidate ===
+  ok   1990-01-01: the filter admits nothing and search returns nothing
+
+PASS

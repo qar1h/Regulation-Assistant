@@ -1,0 +1,220 @@
+{
+ "files_checked": 1703,
+ "differences": 0,
+ "lists": {
+  "data/benchmark/manifests/protected-424-original.sha256": {
+   "entries": 424,
+   "same": 411,
+   "not_opened": 13,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-8b.json": {
+   "entries": 565,
+   "same": 552,
+   "not_opened": 13,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-acceptance-readiness.json": {
+   "entries": 616,
+   "same": 603,
+   "not_opened": 13,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-acceptance.json": {
+   "entries": 525,
+   "same": 512,
+   "not_opened": 13,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-b01-hold.json": {
+   "entries": 468,
+   "same": 455,
+   "not_opened": 13,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-current.json": {
+   "entries": 452,
+   "same": 439,
+   "not_opened": 13,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-r5-runs.json": {
+   "entries": 489,
+   "same": 476,
+   "not_opened": 13,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-r5.json": {
+   "entries": 477,
+   "same": 464,
+   "not_opened": 13,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-r6-acceptance.json": {
+   "entries": 792,
+   "same": 779,
+   "not_opened": 13,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-r6-infra.json": {
+   "entries": 589,
+   "same": 576,
+   "not_opened": 13,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-r6-pilot.json": {
+   "entries": 655,
+   "same": 642,
+   "not_opened": 13,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-r6.json": {
+   "entries": 576,
+   "same": 563,
+   "not_opened": 13,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-r7.1-regression.json": {
+   "entries": 1130,
+   "same": 1117,
+   "not_opened": 13,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-r7.1.json": {
+   "entries": 957,
+   "same": 943,
+   "not_opened": 13,
+   "changed": [],
+   "missing": [],
+   "moved": [
+    "data/benchmark/s8b/r7.1/run_guard/used/STOP",
+    "data/benchmark/s8b/r7.2/stop-file-relocation.json"
+   ]
+  },
+  "data/benchmark/manifests/protected-r7.2.json": {
+   "entries": 1177,
+   "same": 1164,
+   "not_opened": 13,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-r7.3-acceptance.json": {
+   "entries": 127,
+   "same": 127,
+   "not_opened": 0,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-r7.3.json": {
+   "entries": 1221,
+   "same": 1208,
+   "not_opened": 13,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-r7.json": {
+   "entries": 911,
+   "same": 898,
+   "not_opened": 13,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-s8c-1.json": {
+   "entries": 33,
+   "same": 33,
+   "not_opened": 0,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-s9-1.json": {
+   "entries": 142,
+   "same": 142,
+   "not_opened": 0,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-s9.1-1.json": {
+   "entries": 163,
+   "same": 163,
+   "not_opened": 0,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-stage-a.json": {
+   "entries": 463,
+   "same": 450,
+   "not_opened": 13,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/manifests/protected-temporal-1.json": {
+   "entries": 24,
+   "same": 24,
+   "not_opened": 0,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/s8b/protected_manifest.json": {
+   "entries": 25,
+   "same": 25,
+   "not_opened": 0,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/s8b/r6/freeze.json": {
+   "entries": 10,
+   "same": 10,
+   "not_opened": 0,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/s8b/r6-infra/infrastructure-freeze.json": {
+   "entries": 83,
+   "same": 83,
+   "not_opened": 0,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/s8b/r7/freeze.json": {
+   "entries": 116,
+   "same": 116,
+   "not_opened": 0,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/s8b/r7.1/freeze.json": {
+   "entries": 77,
+   "same": 77,
+   "not_opened": 0,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/s8b/r7.2/freeze.json": {
+   "entries": 110,
+   "same": 110,
+   "not_opened": 0,
+   "changed": [],
+   "missing": []
+  },
+  "data/benchmark/s8b/r7.3/freeze.json": {
+   "entries": 112,
+   "same": 112,
+   "not_opened": 0,
+   "changed": [],
+   "missing": []
+  }
+ }
+}

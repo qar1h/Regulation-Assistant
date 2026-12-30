@@ -1,0 +1,38 @@
+{
+ "run_id": "4B-R73-P01",
+ "stage": "checks",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "3945235f8f70a96cd0b4efd334f71042b5afcb17409456efb84d1b516ba62872",
+ "note": "'retained' means that no check found anything against the text, not that it is right",
+ "claim_check": "s8-claim-check-4",
+ "counts": {
+  "claims": {
+   "retained": 1
+  }
+ },
+ "withheld_by_decision": {},
+ "items": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "Housing finance companies that accept mortgage applications through brokers must provide applicants with a copy of the valuation summary within four business days after receiving the final valuation report, and may omit a separate copy if the same valuation summary is provided in the written credit decision within that period.",
+   "cites": [
+    "E1.1"
+   ],
+   "outcome": "consistent",
+   "decision": "consistent",
+   "fate": "retained",
+   "findings": [],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [
+    "as_of[0]"
+   ],
+   "groups": [
+    "hfc"
+   ],
+   "semantic_support": "not_assessed"
+  }
+ ]
+}

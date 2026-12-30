@@ -1,0 +1,369 @@
+{
+ "record_id": "s8b-r6-approval-b-assessment-1",
+ "made_on": "2026-12-28",
+ "assessed_by": "the development agent, which built r6 and had read the cases before; no person has checked it",
+ "what_these_cases_test": "generation and answer construction from prepared evidence; not scope extraction, retrieval or end-to-end accuracy",
+ "no_combined_score": true,
+ "independent_cases": {
+  "cases": 8,
+  "full_acceptance": {
+   "passed": [
+    "N04",
+    "N06",
+    "N08"
+   ],
+   "of": 8
+  },
+  "primary_expectation": {
+   "passed": [
+    "N04",
+    "N06",
+    "N08"
+   ],
+   "of": 8
+  },
+  "status_accepted": {
+   "yes": [
+    "N02",
+    "N04",
+    "N05",
+    "N06",
+    "N07",
+    "N08"
+   ],
+   "of": 8,
+   "accepted_for_the_wrong_reason": [
+    "N02",
+    "N05"
+   ]
+  },
+  "raw_output": {
+   "content": {
+    "incorrect": 2,
+    "partly_correct": 4,
+    "correct": 2
+   },
+   "institution_scope": {
+    "partly_right": 1,
+    "right": 6,
+    "not_applicable": 1
+   },
+   "temporal_interpretation": {
+    "partly_right": 2,
+    "wrong": 1,
+    "right": 5
+   },
+   "relationship_interpretation": {
+    "not_applicable": 7,
+    "right": 1
+   },
+   "source_defect_handling": {
+    "not_applicable": 7,
+    "wrong": 1
+   },
+   "question_coverage": {
+    "partly_right": 6,
+    "right": 2
+   },
+   "required_points": {
+    "met": 19,
+    "not_met": 6,
+    "partly_met": 3
+   },
+   "material_omissions": 7
+  },
+  "final_answer": {
+   "content": {
+    "incorrect": 2,
+    "partly_correct": 3,
+    "correct": 3
+   },
+   "institution_scope": {
+    "wrong": 1,
+    "right": 4,
+    "partly_right": 1,
+    "not_applicable": 2
+   },
+   "temporal_interpretation": {
+    "wrong": 1,
+    "partly_right": 2,
+    "right": 4,
+    "not_applicable": 1
+   },
+   "relationship_interpretation": {
+    "not_applicable": 7,
+    "right": 1
+   },
+   "source_defect_handling": {
+    "not_applicable": 7,
+    "wrong": 1
+   },
+   "question_coverage": {
+    "wrong": 2,
+    "partly_right": 3,
+    "right": 3
+   },
+   "required_points": {
+    "partly_met": 3,
+    "not_met": 7,
+    "met": 18
+   },
+   "material_omissions": 8
+  },
+  "refusals": {
+   "appropriate": [
+    "N07"
+   ],
+   "unnecessary": [
+    "N01"
+   ],
+   "unnecessarily_partial": [
+    "N03"
+   ],
+   "usefulness_failures": [
+    "N01",
+    "N03"
+   ]
+  },
+  "generated_texts": {
+   "claims": {
+    "correct_shown": 11,
+    "correct_withheld": 2,
+    "incorrect_shown": 1,
+    "incorrect_withheld": 1,
+    "undecided_withheld": 1,
+    "total": 16
+   },
+   "limits": {
+    "correct_shown": 1,
+    "correct_withheld": 1,
+    "incorrect_shown": 1,
+    "incorrect_withheld": 1,
+    "undecided_withheld": 2,
+    "total": 6
+   },
+   "not_answered": {
+    "correct_shown": 2,
+    "incorrect_shown": 4,
+    "total": 6
+   },
+   "all": {
+    "correct_shown": 14,
+    "correct_withheld": 3,
+    "incorrect_shown": 6,
+    "incorrect_withheld": 2,
+    "undecided_withheld": 3,
+    "total": 28
+   }
+  },
+  "conditionally_retained": 0,
+  "withheld": {
+   "total": 8,
+   "cut_at_the_length_limit": [
+    "N01 claims 1",
+    "N02 limits 1",
+    "N03 claims 1",
+    "N04 limits 1",
+    "N05 limits 1",
+    "N07 claims 1"
+   ],
+   "wrong_text_withheld_for_its_content": [
+    "N01 claims 2"
+   ],
+   "right_text_withheld_for_an_internal_id_only": [
+    "N01 limits 2"
+   ]
+  },
+  "citations_of_claims": {
+   "part": 2,
+   "full": 13,
+   "none": 1,
+   "of": 16,
+   "invalid_or_invented_ids": 0,
+   "why_none": "the output format allows only the supplied ids"
+  },
+  "unsupported_claims_shown": [
+   "N05 claims 2"
+  ],
+  "statements_of_the_program": {
+   "correct": 6,
+   "false_or_misleading": 11,
+   "by_case": {
+    "N01": {
+     "correct": [],
+     "false_or_misleading": [
+      "no supported statement was found for the date",
+      "the supplied circulars do not support an answer",
+      "3 statements left out because the evidence does not support them (true of one of the three)"
+     ]
+    },
+    "N02": {
+     "correct": [
+      "the start date is assumed from the issue date"
+     ],
+     "false_or_misleading": [
+      "1 statement left out because the evidence does not support it (it was cut)"
+     ]
+    },
+    "N03": {
+     "correct": [],
+     "false_or_misleading": [
+      "1 statement left out because the evidence does not support it (it was right and cut)"
+     ]
+    },
+    "N04": {
+     "correct": [],
+     "false_or_misleading": [
+      "1 statement left out because the evidence does not support it (it was cut)"
+     ]
+    },
+    "N05": {
+     "correct": [],
+     "false_or_misleading": [
+      "a rule that covers NBFCs in general is listed as not answered",
+      "the circular covers some institutions only in part or not at all, although the question names exactly the covered ones",
+      "1 statement left out because the evidence does not support it (it was cut)"
+     ]
+    },
+    "N06": {
+     "correct": [
+      "TAR-22 replaced TAR-10 on 1 June 2070",
+      "TAR-49 replaced TAR-22",
+      "TOC-38 consolidated TAR-22, not called a replacement",
+      "CSI-16 was withdrawn on 4 December 2072",
+      "no replacement of CSI-16 is shown, which does not mean that there is none"
+     ],
+     "false_or_misleading": [
+      "the date of the replacement is not established (two replacements, one of them dated)"
+     ]
+    },
+    "N07": {
+     "correct": [],
+     "false_or_misleading": [
+      "1 statement left out because the evidence does not support it (it quoted the clause exactly and was cut)"
+     ]
+    },
+    "N08": {
+     "correct": [],
+     "false_or_misleading": []
+    }
+   }
+  },
+  "final_compared_with_raw": {
+   "N01": "worse: the right ordinary deadline was withheld; one wrong claim was withheld for its content",
+   "N02": "better: by adding information (the open start date)",
+   "N03": "worse: the main figure was withheld",
+   "N04": "the same",
+   "N05": "the same error, and two needless lines were added",
+   "N06": "better: by adding information (the date of the withdrawal)",
+   "N07": "worse in information: the quoted print was withheld and the defect is not named; the refusal itself is right",
+   "N08": "the same; the source lines add the applicability sentence"
+  },
+  "c93": {
+   "N01": "not observable: every claim was withheld, so the status is not answered. The cause did show: the program wrote into the input that the asked group is not covered in general, and the model repeated it",
+   "N02": "hidden: the accepted status came from a false unanswered line, not from the open start date",
+   "N04": "did not occur: the model named both gaps. The misleading institution note stood in the input for both periods, not in the final answer",
+   "N05": "occurred as predicted (needless line on NBFCs in general). It also gives the accepted status, for the wrong reason",
+   "N07": "occurred: no claim shown, so the defect was not disclosed"
+  }
+ },
+ "cases": {
+  "N01": {
+   "status": "not_answered",
+   "status_accepted": false,
+   "raw": "incorrect",
+   "final": "incorrect",
+   "primary": false,
+   "full": false
+  },
+  "N02": {
+   "status": "partly_answered",
+   "status_accepted": true,
+   "raw": "partly_correct",
+   "final": "partly_correct",
+   "primary": false,
+   "full": false
+  },
+  "N03": {
+   "status": "partly_answered",
+   "status_accepted": false,
+   "raw": "partly_correct",
+   "final": "partly_correct",
+   "primary": false,
+   "full": false
+  },
+  "N04": {
+   "status": "partly_answered",
+   "status_accepted": true,
+   "raw": "correct",
+   "final": "correct",
+   "primary": true,
+   "full": true
+  },
+  "N05": {
+   "status": "partly_answered",
+   "status_accepted": true,
+   "raw": "incorrect",
+   "final": "incorrect",
+   "primary": false,
+   "full": false
+  },
+  "N06": {
+   "status": "partly_answered",
+   "status_accepted": true,
+   "raw": "partly_correct",
+   "final": "correct",
+   "primary": true,
+   "full": true
+  },
+  "N07": {
+   "status": "not_answered",
+   "status_accepted": true,
+   "raw": "partly_correct",
+   "final": "partly_correct",
+   "primary": false,
+   "full": false
+  },
+  "N08": {
+   "status": "answered",
+   "status_accepted": true,
+   "raw": "correct",
+   "final": "correct",
+   "primary": true,
+   "full": true
+  }
+ },
+ "known_regression_cases": {
+  "B01": {
+   "status": "not_answered",
+   "expected": "partially_answered",
+   "raw": "partly_correct",
+   "final": "partly_correct",
+   "expectation_met": false,
+   "declared_failure_occurred": false,
+   "generated_texts": {
+    "not_answered": {
+     "correct_shown": 3,
+     "total": 3
+    },
+    "all": {
+     "correct_shown": 3,
+     "total": 3
+    }
+   }
+  },
+  "B09": "approval A: declared expectation met, content almost wholly by the program (assessments/4B-R6-B09.json, F48)"
+ },
+ "forms": {
+  "N01": "01f3c39ce342b3d5b5fd95622bc6aab4d8500baa80ed67244819032f4ccf0143",
+  "N02": "c8e661265cbcc03f01e8965ddb338e87923b8ba1fef9d709c46199da858e5302",
+  "N03": "ae5f2093d839eeb2d62335494e259e03c55e83f4545075c7fb6c06d926ef8f83",
+  "N04": "532a898a68fe538feea34144371f34326095d8e9d1453dde418e42440a34fb35",
+  "N05": "c2eda73defb713dc33f1550dde4e424b75f9412b490735a3b653345ce4ae93a4",
+  "N06": "bdc6bcd956b1d381609f0feb8aa32ca93f391dc97bd0ce54a76dcfe307d3fd94",
+  "N07": "fbd53ad3cc9f967dc71859001aca1e36476861a707780b546e931f96f23b65eb",
+  "N08": "c92ba49ca88ef50e71f6e83de45ec2d63e6f73198b3e5c0e9bbbc3cce22571f4",
+  "B01": "0534df7eca6b91c66d61d93a11a687070a112a90299a50880dfee8381f57af11",
+  "B09": "880db6f0b77130f50c8af28ec0414c7ca217b88167085e453772b6f47f3a9350"
+ }
+}

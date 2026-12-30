@@ -1,0 +1,79 @@
+{
+ "earlier_freeze": {
+  "file": "data/benchmark/s9.1/smoke/freeze.json",
+  "sha256": "8b2806460733fd59579615806e175fad68695e9ce97c18267c65aa66b46a4067",
+  "frozen_on": "2026-12-29"
+ },
+ "questions_unchanged": true,
+ "models_unchanged": true,
+ "computer_unchanged": true,
+ "tracing_unchanged": true,
+ "thermal_policy": {
+  "earlier": "fe15b1bd786d66cb5bbfc36804c23c07033cef3144407ec9f0c9007e754b9569",
+  "now": "97f191577b4f90f54bfa7cd6b11c05d8bca5d1ac97dc6474c27ec8845b25d11f",
+  "why": "the limits of the review of 30 December 2026"
+ },
+ "identities": {},
+ "files": {
+  "environment.ps1": {
+   "what": "changed",
+   "earlier": "463040b4b5399fceafdb6e832c3beba23f52f884d2e7fe5d09bc50180bbb9bd9",
+   "now": "f75bb59e9b11c51d8b3d71584c1d1b1cf95d5dc6a3c363acdf34f3d1114bcf8c",
+   "why": "the graphics card may have 65 degrees at the start, before 75"
+  },
+  "src/__init__.py": {
+   "what": "changed",
+   "earlier": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+   "now": "944db764ee24ab3b3c8554ff5eac3735223ac5a63723a74fa210bd024a488472",
+   "why": "installs the lock on real models"
+  },
+  "src/generate/answer_build8.py": {
+   "what": "new",
+   "earlier": null,
+   "now": "cbde179218355597e20cc3686b9aafea3c54a3ce93a0edfb9d1ccc0d90db6b56",
+   "why": "the same role in the quoted passages and the answer"
+  },
+  "src/generate/benchmark_smoke2.py": {
+   "what": "new",
+   "earlier": null,
+   "now": "dd95eceabd8df273f3d477d349c7c2b14bfb14c2a5265d199ccf4d1c1a0276ab",
+   "why": "this runner: the owner's presence, the record of a question, the check after it"
+  },
+  "src/generate/component3.py": {
+   "what": "new",
+   "earlier": null,
+   "now": "db0279a90b06133528e7e40b9af746a6c0606e732bb7f3cd49888b2363e588b8",
+   "why": "puts the three together"
+  },
+  "src/generate/evidence_v4.py": {
+   "what": "new",
+   "earlier": null,
+   "now": "01a1ccf54322e23cc66d8c4ca7dab801b851470993c55fa8a25b6cf9b2ccb522",
+   "why": "evidence roles: a passage whose time is not settled is no support for an applicable rule"
+  },
+  "src/generate/model_view8.py": {
+   "what": "new",
+   "earlier": null,
+   "now": "0ee591aee50a7c75f4d69029f5a124ddc97be678018a2c5e74dfa053e380b836",
+   "why": "the same role in the text for the model"
+  },
+  "src/model_gate.py": {
+   "what": "new",
+   "earlier": null,
+   "now": "800fe83feb6f51c585ec9d353ba6916926801b8ec520b8ea7a8b34c435cecb4f",
+   "why": "real models only under the running guard; closes the older ways to them"
+  },
+  "src/pipeline2.py": {
+   "what": "changed",
+   "earlier": "9da4cde6a7a9fb2dbd8edfd7626c0cca4f4dc2ed772b31ab95c4620687faed76",
+   "now": "19da6c71dd4b57d2cdc500d52821fe5cee34a904173088462603683b675b8d43",
+   "why": "takes the lock, the guard and the evidence roles into the one way to real models; a cool minute before the question"
+  },
+  "src/thermal2.py": {
+   "what": "new",
+   "earlier": null,
+   "now": "f763e1565d88fd8859556483546c92ef4f15869d3fd47ee2ad668ad7a231f11b",
+   "why": "temperatures by stage; a graphics card in use must answer"
+  }
+ }
+}

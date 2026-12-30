@@ -1,0 +1,84 @@
+without an approval nothing runs
+   pinned at present: ['s8b-r6-pilot', 's8b-r6-acceptance']
+  ok   every r6 run is refused before anything touches the runtime
+  ok   no other form of id is an r6 run
+  ok   a run writes only to the r6 folder
+refused: 4B-R6-B09 is not authorised
+  ok   the command says refused
+refused: an r6 answer is assessed by reading its sources, on the assessment form; there is no automatic assessment
+  ok   the old deterministic assessment is not for r6
+the request is the frozen one
+  ok   messages, format, count and context of all 21 stored inputs
+  ok   model, contract and options
+  ok   the 14B original keeps its own fixed format
+  ok   the body sent: this format, the approved options, the context
+  ok   an independent case that is not there is refused
+  ok   a loaded case gives the same kind of request
+  ok   its evidence stays with it for the checks after the run
+  ok   a file that holds another case is refused
+  ok   an invalid case is refused with the loader's reasons
+what a pinned authorisation must hold
+  ok   a complete one reaches the power check
+  ok   a draft is not an authorisation
+  ok   another run is not covered
+  ok   refused without mains power as a condition
+  ok   refused for other messages
+  ok   refused for another output format
+  ok   refused for another context
+  ok   refused for another case file
+  ok   refused for other evidence
+  ok   refused with a model's thinking on
+  ok   refused for another contract
+  ok   refused for another infrastructure
+  ok   refused of another kind
+  ok   refused when a frozen source file changed
+  ok   refused when the case file changed after approval
+  ok   refused when the expected answer changed after approval
+  ok   refused when the authorisation was edited
+  ok   refused when the case is blocked by the scope review
+  ok   refused when there is no record of blocked cases
+  ok   a draft says that it allows nothing
+  ok   the expected answer is named only by its hash
+the stages after an answer
+  ok   five separate records
+  ok   the output was complete and fits the contract
+  ok   the model's own texts are kept word for word
+   {('claims', 1): ('retained', []), ('claims', 2): ('rejected', ['number']), ('claims', 3): ('conditionally_retained', ['wording']), ('claims', 4): ('retained', []), ('limits', 1): ('rejected', ['citation'])}
+  ok   each claim has one of the four results
+  ok   a repeat is marked and not shown twice
+  ok   a rejected claim names its reason
+  ok   the final answer has the reader's text too
+  ok   what the code added is apart from the model's notes
+  ok   no record calls a claim verified or correct
+  ok   and it says what the checks do not show
+  ok   a cut output: no claim is used
+  ok     its text and any readable fields stay for the assessor
+  ok   a malformed output
+  ok   readable but outside the contract: the fields are kept, nothing is checked
+run: pinned here only, with a faked model
+refused: records of 4B-R6-N01 exist and are never overwritten: ['parsed', 'proposed', 'checks', 'answer', 'added']
+  ok   eight kinds of record and the monitor file
+  ok   the 4B is loaded, asked once and unloaded
+  ok   the saved request is exactly what was sent
+  ok   the raw response is kept whole
+  ok   status, contract, authorisation and freeze are named
+  ok   performance and safety are in the run record
+  ok   each stage names the run it belongs to
+  ok   a second run is refused; stages can be made again from the saved response, never over a file
+  ok   a cut answer is completed, not comparable, and gives no answer
+  ok   a prompt count that differs is not comparable
+  ok   a safety stop at the load asks nothing and makes no stages
+  ok   refused on battery, nothing loaded or written
+  ok   refused with too little commit, nothing loaded or written
+  ok   refused with too little RAM, nothing loaded or written
+  ok   an error in the stages is not hidden, and the model was unloaded
+the real request function, against a small local server that is no model
+  ok   what arrives is the saved request, byte for byte in content
+  ok   the whole response and Ollama's last message are kept
+what must not change
+  ok   the frozen contract
+   r6 runs made so far: 10
+  ok   the 4B, its runtime and its memory needs are the approved ones
+  ok   time limit, output and safety allowance
+
+all passed

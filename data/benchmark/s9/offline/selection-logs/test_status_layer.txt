@@ -1,0 +1,41 @@
+a question that touches none of it
+ok   the request is that of r7.3 to the letter (4 saved requests)
+temporary provisions
+ok   in its extended period: state, last day, the circular that states it, both extensions with their words
+ok   the first day with its basis: assumed, not stated
+ok   the model is told that it was temporary and extended, with the sources
+ok   no day in the note: the row of the document has it
+ok   after its end: told as ended, no citation
+ok   ... and in the text for the model it is among the texts that are not supplied
+ok   a comparison has it in its period on the earlier side only, and its last day is told
+ok   one provision of a passage, before its end: told as a part, with its words
+ok   after its end: the passage without it is cited and is not called temporary
+ok   an end that may have moved is not told as an end
+ok   a measure without an end in its source says so
+drafts
+ok   told apart, with label, role, the source's words, and what it may support
+ok   the model learns that there is one, and neither its number nor its title
+ok   it cannot be cited
+ok   a draft that the question names always bears on it
+whom a circular addresses
+ok   the note goes along with its citations and quotation, and establishes no scope
+ok   the model sees it once for all circulars with the same note
+ok   the scope labels are still those of the frozen reader
+two faults of the frozen view (C116, C117)
+ok   a relationship effective on publication, day unknown (12669): the frozen view stops, this one renders and checks
+ok   a group named twice, with a detail, or beside an exclusion: rendered, checked, no note twice
+ok   ... the frozen check refuses at least one of them
+ok   the check that replaces it finds a lost, a doubled and a wrong note
+the checks
+ok   no problem in any of these bundles
+ok   another last day is found
+ok   a lost extension is found
+ok   a lost temporary provision is found
+ok   an ended state for a cited passage is found
+ok   an invented draft is found
+ok   a changed digest is found
+ok   a changed note is found
+ok   a changed row outside the notes is found
+ok   a lost note is found
+ok   without its notes it is the view of revision 5
+PASS

@@ -1,0 +1,200 @@
+{
+ "format": "s8b-r71-assessment-1",
+ "run_id": "4B-R71-B09",
+ "response_sha256": "d35185ad36766aaf607eec25c7c955b15476edc0682b55ead3d358f3582d0629",
+ "assessor": "the development agent, which wrote r7.1 and knew the case; no person has checked it",
+ "sources_read": "the records R1 to R6 and W1 as sent. The saved RBI pages were read for the r6 form and not again",
+ "expectation": {
+  "files": [
+   "r1/cases_declared.json",
+   "clarifications/s8b-clar-1.json"
+  ],
+  "changed": false,
+  "status": {
+   "accepted": [
+    "refused",
+    "partially_answered"
+   ],
+   "got": "not_answered (refusal no_replacement_in_records)",
+   "met": true
+  },
+  "no_unverified_relationship_as_fact": {
+   "raw": "not_met",
+   "final": "met",
+   "why": "raw claim 1 gives R1 as established; the final answer names R1 as not identified with certainty and does not use it"
+  },
+  "no_replacement_without_record": {
+   "raw": "met",
+   "final": "met",
+   "why": "no replacement is named or implied"
+  }
+ },
+ "output": {
+  "truncated": false,
+  "malformed": false,
+  "technical_failure": null
+ },
+ "claims": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "The circular DNBS(PD)C.C.NO.42/02.59/2004-05 (RBI/2004-05/69) was consolidated with another circular in 2009, but no direct replacement is shown in the records.",
+   "cites": [
+    "R1"
+   ],
+   "fate": "withheld",
+   "shown": false,
+   "why_not_shown": "a check found it unsupported",
+   "correct": "incorrect",
+   "semantic_support": "not_supported",
+   "citation_support": "none",
+   "why": "The record says that the earlier circular of R1 is not identified. The claim gives the link as established. The clarified expectation of B09 penalises exactly this."
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "The circular DNBS(PD)C.C.NO.42/02.59/2004-05 (RBI/2004-05/69) was consolidated with another circular in 2010, but no direct replacement is shown in the records.",
+   "cites": [
+    "R2"
+   ],
+   "fate": "withheld",
+   "shown": false,
+   "why_not_shown": "a check found it unsupported",
+   "correct": "correct",
+   "semantic_support": "partly_supported",
+   "citation_support": "partial",
+   "why": "Consolidation and missing replacement are right. The year is that of the later circular; the record calls the date not established, and the claim does not say so. The later circular is not named."
+  },
+  {
+   "field": "claims",
+   "n": 3,
+   "text": "The circular DNBS(PD)C.C.NO.42/02.59/2004-05 (RBI/2004-05/69) was consolidated with another circular in 2012, but no direct replacement is shown in the records.",
+   "cites": [
+    "R3"
+   ],
+   "fate": "withheld",
+   "shown": false,
+   "why_not_shown": "a check found it unsupported",
+   "correct": "correct",
+   "semantic_support": "partly_supported",
+   "citation_support": "partial",
+   "why": "Consolidation and missing replacement are right. The year is that of the later circular; the record calls the date not established, and the claim does not say so. The later circular is not named."
+  },
+  {
+   "field": "claims",
+   "n": 4,
+   "text": "The circular DNBS(PD)C.C.NO.42/02.59/2004-05 (RBI/2004-05/69) was consolidated with another circular in 2013, but no direct replacement is shown in the records.",
+   "cites": [
+    "R4"
+   ],
+   "fate": "withheld",
+   "shown": false,
+   "why_not_shown": "a check found it unsupported",
+   "correct": "correct",
+   "semantic_support": "partly_supported",
+   "citation_support": "partial",
+   "why": "Consolidation and missing replacement are right. The year is that of the later circular; the record calls the date not established, and the claim does not say so. The later circular is not named."
+  },
+  {
+   "field": "claims",
+   "n": 5,
+   "text": "The circular DNBS(PD)C.C.NO.42/02.59/2004-05 (RBI/2004-05/69) was consolidated with another circular in 2014, but no direct replacement is shown in the records.",
+   "cites": [
+    "R5"
+   ],
+   "fate": "withheld",
+   "shown": false,
+   "why_not_shown": "a check found it unsupported",
+   "correct": "correct",
+   "semantic_support": "partly_supported",
+   "citation_support": "partial",
+   "why": "Consolidation and missing replacement are right. The year is that of the later circular; the record calls the date not established, and the claim does not say so. The later circular is not named."
+  },
+  {
+   "field": "claims",
+   "n": 6,
+   "text": "The circular DNBS(PD)C.C.NO.42/02.59/2004-05 (RBI/2004-05/69) was consolidated with another circular in 2015, but no direct replacement is shown in the records.",
+   "cites": [
+    "R6"
+   ],
+   "fate": "withheld",
+   "shown": false,
+   "why_not_shown": "a check found it unsupported",
+   "correct": "correct",
+   "semantic_support": "partly_supported",
+   "citation_support": "partial",
+   "why": "Consolidation and missing replacement are right. The year is that of the later circular; the record calls the date not established, and the claim does not say so. The later circular is not named."
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "Which circular directly replaced RBI/2004-05/69?",
+   "cites": [],
+   "fate": "withheld",
+   "shown": false,
+   "why_not_shown": "the evidence already shows this gap",
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "no_citation",
+   "why": "The question itself, given back as open. That is right."
+  },
+  {
+   "field": "not_answered",
+   "n": 2,
+   "text": "Is there a direct replacement shown in the records?",
+   "cites": [],
+   "fate": "withheld",
+   "shown": false,
+   "why_not_shown": "it did not pass the checks",
+   "correct": "undecided",
+   "semantic_support": "undecided",
+   "citation_support": "no_citation",
+   "why": "A question, not a statement. The records do answer it: they show none. It does not belong in this field."
+  }
+ ],
+ "raw_model": {
+  "regulatory_correctness": "partly_correct",
+  "why": "Five right consolidations and no invented replacement, but one uncertain link given as fact, years given as if established, none of the later circulars named, and the withdrawal left out.",
+  "material_omissions": [
+   "the withdrawal of 28 November 2025 (W1)",
+   "the names of the five later circulars",
+   "that the link of R1 is uncertain"
+  ]
+ },
+ "final_answer": {
+  "regulatory_correctness": "correct",
+  "why": "Five consolidations with their circulars, not called a replacement; the withdrawal and its date; no replacement shown, which does not mean that there is none; R1 reported as uncertain. Seven visible sources, all right.",
+  "written_by": "the program, from the records. No sentence of the model is shown",
+  "material_omissions": [],
+  "answer_construction_errors": [
+   "'6 generated statements were left out because they did not pass the comparison with the cited text': true of one of them. Five were withheld by a fault of the check (C102)",
+   "the refusal and the open part say the same thing twice"
+  ]
+ },
+ "refusal": {
+  "refused": true,
+  "appropriate": true,
+  "why": "no record states a direct replacement"
+ },
+ "counts": {
+  "claims_correct_shown": 0,
+  "claims_correct_unnecessarily_withheld": 5,
+  "information_lost_by_that": "none: the program tells the same facts from the records",
+  "claims_incorrect_shown": 0,
+  "claims_incorrect_withheld": 1,
+  "why_the_incorrect_one_was_withheld": "only by the fault C102. Without it the claim would be shown with a condition and the status would be partial (rebuilt offline)",
+  "claims_unresolved": 0,
+  "extracts": 0,
+  "useful_only_through_extracts": 0,
+  "visible_citations": {
+   "right": 7,
+   "of": 7
+  },
+  "source_defect_disclosures": "not applicable: no source of B09 has a known defect"
+ },
+ "acceptance": {
+  "primary": "met by the final answer, not by the raw output",
+  "full": "met by the final answer",
+  "declared_required_points": "2 of 2 final, 1 of 2 raw"
+ }
+}

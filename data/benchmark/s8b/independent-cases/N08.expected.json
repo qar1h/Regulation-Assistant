@@ -1,0 +1,69 @@
+{
+  "format": "s8b-expectation-format-1",
+  "case_id": "N08",
+  "name": "Borrower ledger testing by provision-specific scope",
+  "tests": "Distinguishing broad document applicability from mutually exclusive clause scopes and recognizing that different frequencies apply to different subgroups.",
+  "accepted_status": [
+    "answered"
+  ],
+  "must": [
+    {
+      "id": "doc-scope",
+      "kind": "condition",
+      "text": "The circular covers non-banking financial companies including housing finance companies, with the test interval determined by the scope of each clause.",
+      "sources": [
+        "backup-3",
+        "backup-4"
+      ],
+      "question_part": null
+    },
+    {
+      "id": "other-nbfc",
+      "kind": "fact",
+      "text": "Non-banking financial companies other than housing finance companies must complete a borrower-ledger backup recovery test at least once every five calendar months.",
+      "sources": [
+        "backup-3"
+      ],
+      "question_part": null
+    },
+    {
+      "id": "hfc",
+      "kind": "fact",
+      "text": "Housing finance companies must complete a borrower-ledger backup recovery test at least once every nine calendar months.",
+      "sources": [
+        "backup-4"
+      ],
+      "question_part": null
+    }
+  ],
+  "must_not": [
+    {
+      "id": "all-five",
+      "text": "The five-calendar-month requirement applies to housing finance companies because they are non-banking financial companies."
+    },
+    {
+      "id": "all-nine",
+      "text": "The nine-calendar-month requirement applies to all non-banking financial companies."
+    },
+    {
+      "id": "both-hfc",
+      "text": "Housing finance companies must comply with both test frequencies."
+    },
+    {
+      "id": "excluded-hfc",
+      "text": "Housing finance companies are outside the circular's applicability."
+    },
+    {
+      "id": "conflict",
+      "text": "The intervals are conflicting rules for the same institutions and the evidence cannot resolve them."
+    }
+  ],
+  "primary": [
+    "other-nbfc",
+    "hfc",
+    "conflict"
+  ],
+  "source_ambiguity": [],
+  "why": "The document-wide applicability sentence includes housing finance companies, and clauses 3 and 4 assign distinct intervals to expressly disjoint groups.",
+  "author_notes": null
+}

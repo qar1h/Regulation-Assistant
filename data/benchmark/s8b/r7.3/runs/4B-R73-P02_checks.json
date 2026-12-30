@@ -1,0 +1,112 @@
+{
+ "run_id": "4B-R73-P02",
+ "stage": "checks",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "2143e1e3122a54446fdf6db065f9605ab943b2bcdac1c032e632c8912e61997e",
+ "note": "'retained' means that no check found anything against the text, not that it is right",
+ "claim_check": "s8-claim-check-4",
+ "counts": {
+  "claims": {
+   "retained": 1,
+   "retained_with_condition": 1
+  },
+  "not_answered": {
+   "retained": 1,
+   "withheld": 1
+  }
+ },
+ "withheld_by_decision": {},
+ "items": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "A bank had to submit a service restoration report within two business days after service was restored following a reportable service interruption that prevented customers from initiating online funds transfers for at least 45 consecutive minutes.",
+   "cites": [
+    "E3.1"
+   ],
+   "outcome": "consistent",
+   "decision": "consistent",
+   "fate": "retained",
+   "findings": [],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [
+    "as_of[0]"
+   ],
+   "groups": [
+    "bank"
+   ],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "The service restoration report had to contain the time when the interruption began, when service was restored, and the number of transfer instructions the bank had accepted before the interruption and that were still pending when it began.",
+   "cites": [
+    "E4.1"
+   ],
+   "outcome": "unresolved",
+   "decision": "unresolved",
+   "fate": "retained_with_condition",
+   "findings": [
+    {
+     "check": "institution",
+     "outcome": "unresolved",
+     "why": "E4.1: bank: the statement covers only part of this category: that provide online funds transfers to customers",
+     "source": "E4.1"
+    },
+    {
+     "check": "subject",
+     "outcome": "unresolved",
+     "why": "the cited text does not use these words of the question: contain",
+     "words": [
+      "contain"
+     ]
+    }
+   ],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [
+    "as_of[0]"
+   ],
+   "groups": [
+    "bank"
+   ],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "when was the filing due",
+   "cites": [],
+   "outcome": "consistent",
+   "decision": "consistent",
+   "fate": "retained",
+   "findings": [],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [],
+   "groups": [],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "not_answered",
+   "n": 2,
+   "text": "what information did it have to contain",
+   "cites": [],
+   "outcome": "consistent",
+   "decision": "consistent",
+   "fate": "withheld",
+   "findings": [],
+   "shown": false,
+   "why_not_shown": "told as uncertain: a shown statement has words of it, and which kind of information is meant is not clear",
+   "repeats": null,
+   "periods": [],
+   "groups": [],
+   "semantic_support": "not_assessed"
+  }
+ ]
+}

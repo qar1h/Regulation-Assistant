@@ -1,0 +1,27 @@
+{
+ "run_id": "4B-R6-N08",
+ "stage": "proposed",
+ "stages_version": "s8b-run-stages-1",
+ "response_sha256": "bb2541d913bb02a5455e7871331a2f690d9bcf11c293f5796325045394059fa3",
+ "note": "the model's own fields, before any check. null: the output is not readable JSON",
+ "fields": {
+  "claims": [
+   {
+    "cites": [
+     "E1.1"
+    ],
+    "text": "On 6 November 2077, non-banking financial companies other than housing finance companies had to run recovery tests for borrower-ledger backups at least once every five calendar months."
+   },
+   {
+    "cites": [
+     "E2.1"
+    ],
+    "text": "On 6 November 2077, housing finance companies had to run recovery tests for borrower-ledger backups at least once every nine calendar months."
+   }
+  ],
+  "conflicts": [],
+  "limits": [],
+  "not_answered": []
+ },
+ "raw_text": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"On 6 November 2077, non-banking financial companies other than housing finance companies had to run recovery tests for borrower-ledger backups at least once every five calendar months.\"},\n    {\"cites\": [\"E2.1\"], \"text\": \"On 6 November 2077, housing finance companies had to run recovery tests for borrower-ledger backups at least once every nine calendar months.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": []\n}"
+}

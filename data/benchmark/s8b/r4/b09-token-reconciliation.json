@@ -1,0 +1,60 @@
+{
+ "question": "why B09's prompt grew from 1,871 tokens (14B, r2) to 2,130 (4B, r4)",
+ "made_on": "2026-12-27",
+ "basis": "measured with the local tokenizer; Ollama processed exactly 1,871 and 2,130 tokens in the two runs, so nothing is left unexplained",
+ "totals": {
+  "r2 (A)": {
+   "system": 652,
+   "user": 1206,
+   "template": 13,
+   "total": 1871
+  },
+  "r3 (C)": {
+   "system": 782,
+   "user": 550,
+   "template": 13,
+   "total": 1345
+  },
+  "r4 (C)": {
+   "system": 842,
+   "user": 1275,
+   "template": 13,
+   "total": 2130
+  }
+ },
+ "changes": [
+  {
+   "what": "compact rows instead of JSON (user message)",
+   "tokens": -656
+  },
+  {
+   "what": "instructions, r3: the layout paragraph",
+   "tokens": 130
+  },
+  {
+   "what": "instructions, r4: three added sentences",
+   "tokens": 60
+  },
+  {
+   "what": "record names, r4: seven record_document rows",
+   "tokens": 725
+  },
+  {
+   "what": "chat template",
+   "tokens": 0
+  },
+  {
+   "what": "answer schema",
+   "tokens": 0
+  }
+ ],
+ "net": 259,
+ "record_names_split": {
+  "titles": 246,
+  "references": 332,
+  "issue dates": 91,
+  "row words and numbers (the rest)": 56,
+  "note": "each found by removing that field; the split is approximate at field borders, the 725 is not"
+ },
+ "checked": "without its record_document rows, r4's user message is r3's, character for character"
+}

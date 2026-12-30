@@ -1,0 +1,297 @@
+{
+ "case": "N07",
+ "experiment": "offline construction from a saved r6 response; not an r7 generation result",
+ "response_sha256": "254996c24cd94f33fdfdc623d522c73d674e9144785064d330a95af1483be5dc",
+ "contract_read_under": "s8b-answer-schema-2",
+ "fits_the_r7_contract": true,
+ "status_r6": "not_answered",
+ "status_r7": "not_answered",
+ "accepted_status": [
+  "not_answered"
+ ],
+ "status_reasons": [
+  "part_not_answered",
+  "statement_left_out",
+  "source_defect"
+ ],
+ "refusal": {
+  "code": "source_defect",
+  "text": "The printed text on this point has a known defect, so no single rule is given."
+ },
+ "cells": [
+  {
+   "period": "9 February 2075",
+   "role": "as_of",
+   "group": "banks",
+   "state": "not_interpreted",
+   "category": "bank"
+  }
+ ],
+ "texts": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "On 9 February 2075, banks had to notify the vault custodian of a vault access credential cancellation within fifteen (21) business days after recording the cancellation in the central access register, as per the Avenfold Vault Credential Cả",
+   "assessed": "undecided",
+   "shown_by_r6": false,
+   "shown_by_r7": false,
+   "with_conditions": false,
+   "decision": "mechanical",
+   "why_not_shown": "too long or cut: a technical reason",
+   "checks": [
+    "defect",
+    "cut",
+    "disputed"
+   ]
+  }
+ ],
+ "added_by_the_program": {
+  "record_facts": [],
+  "not_answered": [
+   "9 February 2075: rule text that covers banks is supplied, but no usable statement was obtained from it."
+  ],
+  "limitations": [
+   "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported."
+  ],
+  "disputed_sources": [
+   "The number written in words differs from the parenthetical numeral in the printed deadline."
+  ],
+  "conflicts_from_evidence": [],
+  "extracts": [
+   {
+    "kind": "defective_text",
+    "source": "FICTION/AVENFOLD/VCC-74",
+    "clause": "12. Notice of credential cancellation",
+    "characters": 205
+   }
+  ]
+ },
+ "withheld": {
+  "mechanical": 1
+ },
+ "answer": {
+  "answer_version": "s8-answer-2",
+  "contract_version": "s8b-answer-schema-2",
+  "claim_check_version": "s8-claim-check-2",
+  "extract_version": "s8-evidence-extract-1",
+  "status": "not_answered",
+  "status_reasons": [
+   "part_not_answered",
+   "statement_left_out",
+   "source_defect"
+  ],
+  "completeness": "known_gaps",
+  "semantic_support": "not_assessed",
+  "refusal": {
+   "code": "source_defect",
+   "text": "The printed text on this point has a known defect, so no single rule is given."
+  },
+  "record_facts": [],
+  "points": [],
+  "points_to_confirm": [],
+  "cells": [
+   {
+    "period": "9 February 2075",
+    "role": "as_of",
+    "group": "banks",
+    "state": "not_interpreted",
+    "category": "bank"
+   }
+  ],
+  "conflicts": [],
+  "disputed_sources": [
+   {
+    "registry_id": "SQ-SYN-1",
+    "status": "unresolved",
+    "text": "The number written in words differs from the parenthetical numeral in the printed deadline.",
+    "sources": [
+     {
+      "kind": "passage",
+      "id": "E1.1",
+      "document_id": 941012,
+      "reference": "FICTION/AVENFOLD/VCC-74",
+      "title": "Avenfold Vault Credential Cancellation Circular",
+      "clause": "12. Notice of credential cancellation",
+      "issued": "2074-09-21",
+      "scope_statement": "This Circular applies to banks."
+     }
+    ],
+    "affected": [
+     "E1.1"
+    ],
+    "bears_on_the_question": true,
+    "printed": [
+     {
+      "document_id": 941012,
+      "role": "printed_text",
+      "quote": "fifteen (21) business days",
+      "disputed": true
+     }
+    ]
+   }
+  ],
+  "extracts": [
+   {
+    "kind": "defective_text",
+    "text": "12. From 1 January 2075, a bank shall notify the vault custodian of a vault access credential cancellation within fifteen (21) business days after recording the cancellation in the central access register.",
+    "text_span": [
+     0,
+     205
+    ],
+    "piece_id": "E1.1:p1",
+    "card_id": "E1",
+    "characters": 205,
+    "sources": [
+     {
+      "id": "E1.1",
+      "document_id": 941012,
+      "reference": "FICTION/AVENFOLD/VCC-74",
+      "title": "Avenfold Vault Credential Cancellation Circular",
+      "clause": "12. Notice of credential cancellation",
+      "issued": "2074-09-21",
+      "scope_statement": "This Circular applies to banks."
+     }
+    ],
+    "periods": [
+     "9 February 2075"
+    ],
+    "dates": {
+     "valid_from": "2075-01-01",
+     "valid_until": null,
+     "start_established": true,
+     "start_dates": [
+      {
+       "unit_id": "941012::vault-12",
+       "effective_from": "2075-01-01",
+       "start_date_state": "established",
+       "established": true
+      }
+     ],
+     "text_as_of": [
+      "2074-09-21"
+     ],
+     "revised_in_place": false
+    },
+    "applicability": {
+     "state": "stated",
+     "statement": "This Circular applies to banks.",
+     "asked_groups": [
+      {
+       "group": "banks",
+       "outcome": "match"
+      }
+     ]
+    },
+    "reasons": [
+     {
+      "code": "known_defect",
+      "text": "The printed text has a known defect. Do not read its disputed words as the rule.",
+      "sources": [
+       "E1.1"
+      ]
+     }
+    ],
+    "warnings": [
+     "SQ-SYN-1"
+    ],
+    "supports_an_answer": false,
+    "relevance": {
+     "question_words": [
+      "exact",
+      "notify",
+      "vault",
+      "custodian",
+      "recording",
+      "access",
+      "credential",
+      "cancellation",
+      "central",
+      "register"
+     ],
+     "found": [
+      "notify",
+      "vault",
+      "custodian",
+      "recording",
+      "access",
+      "credential",
+      "cancellation",
+      "central",
+      "register"
+     ],
+     "means": "shared words only; it does not show that the passage answers the question"
+    }
+   }
+  ],
+  "not_quoted": [],
+  "not_answered": [
+   {
+    "code": "not_interpreted",
+    "text": "9 February 2075: rule text that covers banks is supplied, but no usable statement was obtained from it.",
+    "support": [
+     "E1.1"
+    ]
+   }
+  ],
+  "left_open_by_the_output": [],
+  "limitations": [
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "support": [],
+    "sources": []
+   }
+  ],
+  "withheld": {
+   "mechanical": 1
+  },
+  "trace": {
+   "output": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"On 9 February 2075, banks had to notify the vault custodian of a vault access credential cancellation within fifteen (21) business days after recording the cancellation in the central access register, as per the Avenfold Vault Credential Cả\" }\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": []\n}",
+   "done_reason": "stop",
+   "output_failure": null,
+   "items": [
+    {
+     "field": "claims",
+     "text": "On 9 February 2075, banks had to notify the vault custodian of a vault access credential cancellation within fifteen (21) business days after recording the cancellation in the central access register, as per the Avenfold Vault Credential Cả",
+     "cites": [
+      "E1.1"
+     ],
+     "outcome": "violation",
+     "findings": [
+      {
+       "check": "defect",
+       "outcome": "unresolved",
+       "why": "E1.1: the printed provision has a known defect",
+       "source": "E1.1"
+      },
+      {
+       "check": "cut",
+       "outcome": "violation",
+       "why": "the output format of s8b-answer-schema-2 closes a text at 240 characters; this one may have lost its end"
+      },
+      {
+       "check": "disputed",
+       "outcome": "violation",
+       "why": "E1.1: it repeats printed words that have a known defect",
+       "source": "E1.1"
+      }
+     ],
+     "periods": [
+      "as_of[0]"
+     ],
+     "groups": [
+      "bank"
+     ],
+     "semantic_support": "not_assessed",
+     "decision": "mechanical",
+     "n": 1,
+     "repeats": null,
+     "why_not_shown": "too long or cut: a technical reason",
+     "shown": false
+    }
+   ],
+   "facts_not_shown": [],
+   "passages_left_out": []
+  }
+ }
+}

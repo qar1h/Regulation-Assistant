@@ -1,0 +1,70 @@
+{
+ "amendment_id": "s8b-comparison-1-amendment-1",
+ "made_on": "2026-12-27",
+ "made": "before any run of the declaration; no answer had been seen",
+ "approved_by": "the Stage A brief allows a separately versioned input revision before generation when a material condition is lost; the wording of this revision has not been reviewed yet",
+ "amends": {
+  "file": "../r3/runs_declared.json",
+  "sha256": "735c208146a5f30f41453a0361c58cfd5d57d97de930d32cc93ef8822ff35c1a",
+  "declaration_id": "s8b-comparison-1",
+  "status": "unchanged on disk"
+ },
+ "applies_to": [
+  "4B-C-B09",
+  "4B-C-B01"
+ ],
+ "not_affected": "configurations A and B, and every 14B run, keep the inputs they were declared with",
+ "inputs": {
+  "file": "inputs.json",
+  "sha256": "18e69beca51cbde06823456a4c851dfd7681182d3ab398fd61caedf51fc039f7",
+  "view_version": "s8-model-view-2 (declared: s8-model-view-1)",
+  "prompt_version": "s8b-prompt-3 (declared: s8b-prompt-2)",
+  "record_names_version": "s8-record-names-1 (new)"
+ },
+ "tokens": {
+  "file": "tokens.json",
+  "sha256": "6b2af4c0af8875caaf460ac09e6e4c649ffa50981627e3bf231fc15106b0edf8"
+ },
+ "defects_corrected": [
+  {
+   "id": "lost_applicability_condition",
+   "where": "B01, 12939 paragraph 3",
+   "what": "the view named housing finance companies and the Chapter IX exception, but dropped the condition 'registered under Section 29A of the NHB Act, 1987'",
+   "correction": "stated_by now quotes the whole applicability sentence"
+  },
+  {
+   "id": "untitled_record_documents",
+   "where": "every case; all seven documents of B09",
+   "what": "a document named only by a record had an internal number and no title or reference, so the question's RBI/2004-05/69 could not be matched to it",
+   "correction": "a record_document row gives title, references and issue date; it carries no scope, date or relationship finding"
+  }
+ ],
+ "known_and_not_corrected": [
+  "the scope extractor quotes one sentence. Follow-on sentences are not shown: 12939 paragraph 4 (Chapter IX covers auditors of HFCs), the definition of commercial banks, the list items of 12957. Not material to B01 or B09; it needs a change to an approved component",
+  "some corpus titles are only reference strings (7394, 9078, 9913)",
+  "in B01 the titles of excluded documents mention Rs. 200 lakh. The instructions say that a title shows no rule"
+ ],
+ "context_policy": {
+  "declared": "prompt + 1,024 output",
+  "now": "prompt + 1,024 output + 256 safety, smallest approved context",
+  "effect": {
+   "4B-C-B09": "4,096, as declared",
+   "4B-C-B01": "16,384 (declared: 8,192)"
+  }
+ },
+ "chat_template": {
+  "declared": "qwen3-instruct: one extra line break after the system text",
+  "now": "plain ChatML",
+  "why": "Ollama 0.40.26 uses the template inside the weights file for this model, not the registry's; rendering that template gives plain ChatML. Token counts are the same under both"
+ },
+ "thinking": "no think field is sent, as declared. Ollama sets the flag by default; the template ignores it. Thinking text, if any, is recorded apart from the answer",
+ "effect_on_the_comparisons": [
+  "4B-B against 4B-C on B01 no longer isolates the scope label: whole sentence, record names, three layout sentences and the context change with it",
+  "4B-B against 4B-C on B09 is no longer a repeatability check: the two prompts differ",
+  "the original 14B runs against 4B-C change model, representation, scope information and, by declaration, template; for B01 the context is again 16,384 and for B09 4,096"
+ ],
+ "expected_behaviour": "unchanged",
+ "assessment_criteria": "unchanged",
+ "answer_schema": "unchanged",
+ "options": "unchanged"
+}

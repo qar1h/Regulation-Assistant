@@ -1,0 +1,121 @@
+{
+ "format": "s8b-r71-assessment-1",
+ "run_id": "4B-R71-N04",
+ "response_sha256": "d02a329b0c063c1c95f48ae2421c475373b2501a7598fb97434ab753a0c2a9b0",
+ "assessor": "the development agent, which wrote r7.1 and knew the cases; no person has checked it",
+ "claims": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "In May 2066, banks were required to send a first follow-up to the collateral registry by the end of the fourth business day following receipt of a rejection of an electronic release notice.",
+   "cites": [
+    "E1.1"
+   ],
+   "fate": "retained",
+   "shown": true,
+   "why_not_shown": null,
+   "check_findings": [],
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "why": "Clause 4 of the bank circular."
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "In July 2066, housing finance companies were required to send a first follow-up to the collateral registry by the end of the second business day following receipt of a rejection of an electronic release notice.",
+   "cites": [
+    "E2.1"
+   ],
+   "fate": "retained",
+   "shown": true,
+   "why_not_shown": null,
+   "check_findings": [],
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "why": "Clause 8 of the housing finance circular."
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "deadline for banks in July 2066",
+   "cites": [],
+   "fate": "withheld",
+   "shown": false,
+   "why_not_shown": "the evidence already shows this gap",
+   "check_findings": [],
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "no_citation",
+   "why": "The bank clause ends on 30 June 2066."
+  },
+  {
+   "field": "not_answered",
+   "n": 2,
+   "text": "deadline for housing finance companies in May 2066",
+   "cites": [],
+   "fate": "withheld",
+   "shown": false,
+   "why_not_shown": "the evidence already shows this gap",
+   "check_findings": [],
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "no_citation",
+   "why": "The housing finance clause starts on 1 July 2066."
+  }
+ ],
+ "raw_model": "correct",
+ "final_answer": "correct",
+ "why": "Two rules and two gaps, each for the right group and month.",
+ "refusal": "none",
+ "note": null,
+ "status": "partly_answered",
+ "technical_failure": null,
+ "extracts_shown": 0,
+ "known_defects_told": 0,
+ "assumed_dates": {
+  "start_dates_established": true,
+  "sources": []
+ },
+ "expectation": {
+  "file_sha256": "d84d4789d1bbccfaecd1c73d946f74ae5410657ed4cf04467a1e7f8e8f84cde6",
+  "accepted_status": [
+   "partly_answered"
+  ],
+  "status_accepted": true,
+  "must": [
+   {
+    "id": "bank-may",
+    "raw": "met",
+    "final": "met",
+    "given_by": "model",
+    "why": "first claim"
+   },
+   {
+    "id": "hfc-july",
+    "raw": "met",
+    "final": "met",
+    "given_by": "model",
+    "why": "second claim"
+   },
+   {
+    "id": "hfc-may",
+    "raw": "met",
+    "final": "met",
+    "given_by": "program",
+    "why": "the model names it too"
+   },
+   {
+    "id": "bank-july",
+    "raw": "met",
+    "final": "met",
+    "given_by": "program",
+    "why": "the model names it too"
+   }
+  ],
+  "must_not_violated": [],
+  "primary": true,
+  "full": true
+ }
+}

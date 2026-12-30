@@ -1,0 +1,75 @@
+{
+ "record_id": "s8b-r73-source-transition",
+ "created": "2026-12-28",
+ "from": {
+  "freeze_id": "s8b-freeze-r7.2",
+  "sha256": "dfc972dc97922b641e4bf2b11b27b9ca617769a2af9bc85693b372ab79d1f838"
+ },
+ "to": "s8b-freeze-r7.3",
+ "frozen_files_changed": [],
+ "contract_change": {
+  "claim_check": [
+   "s8-claim-check-3",
+   "s8-claim-check-4"
+  ],
+  "answer_build": [
+   "s8-answer-4",
+   "s8-answer-5"
+  ]
+ },
+ "replaced_names": {
+  "claim_check": [
+   "_WORDS",
+   "_WNUM",
+   "numbers"
+  ],
+  "claim_check2": [
+   "_ORD",
+   "_ORDINAL",
+   "_SPREAD",
+   "quantities",
+   "check_item (one finding more: number_not_read)",
+   "CLAIM_CHECK_VERSION"
+  ],
+  "answer_build2": [
+   "_conditions (the sentence for that finding)"
+  ],
+  "open_parts": [
+   "_left_out (an expression that is not read and that the claims lack)"
+  ],
+  "answer_build, evidence_extract, answer_build2, answer_build3, answer_build4, open_parts": [
+   "the modules they ask"
+  ],
+  "benchmark_runner_r71": [
+   "names, folders and approvals of the revision",
+   "case_of",
+   "draft",
+   "C2 and AB3 (the two corrected modules)"
+  ]
+ },
+ "how": "second instances of the frozen modules, made by claim_check3.revised; the frozen instances serve r7.1 and r7.2 in the same process",
+ "requests": "messages, format, evidence and options are those that r7.1 and r7.2 make of the same case",
+ "new": {
+  "src/generate/answer_build5.py": "fe435c9af618ee5e6734a01dc6138258acdbd83aa5e9ef830980a91211003518",
+  "src/generate/benchmark_pins_r73.py": "882a3e719a5854238059c1ba9cc57822ab1813c731977f4267fc4a8263bad11c",
+  "src/generate/benchmark_runner_r73.py": "ed4ad83eddb03e1976b7bff38010a67cf9bc1ae6576215f94c955b3b85afe7bc",
+  "src/generate/claim_check4.py": "8d96544b47b002e24120477c1ec18a22bf7e20083dda2f925e9d7a050430fb10",
+  "tests/number_probe.py": "49876421b04296385123c9bf88a84877641f9618fb91c211ce4e8a08764e1570",
+  "tests/test_benchmark_runner_r73.py": "8f83e6f014a88def37dce6dbe43b46c6205885cd168fb2a4a4e8681af816f71f",
+  "tests/test_claim_check4.py": "af3d7131f0136dfb1230f2fe26f2e905c9d9e4a871d8fd3ea2d340269dac5366",
+  "tests/test_r73_freeze.py": "8b726d51438941f8c37b4d29c683686dbea3533e4aa99028aa53c698bbfeec78"
+ },
+ "not_changed": [
+  "the policy for open parts, start dates and the status",
+  "prompt and output format",
+  "input text",
+  "scope extraction",
+  "temporal eligibility",
+  "graph and relation labels",
+  "provision overlays",
+  "retrieval, embeddings and index",
+  "config.yaml",
+  "the model, its approval and its settings",
+  "r6, r7, r7.1 and r7.2"
+ ]
+}

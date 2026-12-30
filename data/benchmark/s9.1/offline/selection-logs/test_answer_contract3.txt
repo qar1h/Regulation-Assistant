@@ -1,0 +1,23 @@
+  ok   the contract is the checker's
+  ok   the same four lists as before, in the same order
+  ok   the format holds no length for a text, so the runtime cannot cut one
+  ok   only offered ids can be cited
+  ok   the numbers of texts and ids are bounded
+  ok   without a source no claim can be written
+  ok   two messages, the view as it is
+  ok   the prompt speaks of s8b-prompt-6
+  ok   the prompt speaks of at least
+  ok   the prompt speaks of exception
+  ok   the prompt speaks of complete sentence
+  ok   the prompt speaks of source_warning
+  ok   the prompt speaks of not_answered
+  ok   the prompt speaks of background_only
+  ok   the prompt speaks of can_cite
+  ok   the prompt speaks of may
+  ok   the prompt speaks of must
+  ok   the prompt holds nothing of a test case
+  ok   a chat-control token is refused
+   instructions: 514 tokens in r6, 585 in r7
+  ok   the instructions grow by less than a quarter
+
+all passed

@@ -1,0 +1,12 @@
+{
+ "question": "S1",
+ "confirmed_by": "project owner",
+ "given_at": "2026-12-30T20:50:06+05:30",
+ "words": "I confirm that I am physically present at the laptop, mains power is connected, the vents are unobstructed and unnecessary applications are closed. 1. I authorise S1 only, once, under the frozen execution identity 4d020027.",
+ "physically_present": true,
+ "mains_power": true,
+ "ventilation_unobstructed": true,
+ "unnecessary_applications_closed": true,
+ "permission_for_s1_only": true,
+ "written_down_by": "the agent, from the project owner's message in the session; the time is that of the message"
+}

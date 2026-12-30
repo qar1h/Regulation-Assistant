@@ -1,0 +1,100 @@
+{
+ "run_id": "4B-R71-B09",
+ "stage": "provenance",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "d35185ad36766aaf607eec25c7c955b15476edc0682b55ead3d358f3582d0629",
+ "sentences": [
+  {
+   "part": "record_fact",
+   "text": "RBI/2010-11/29 (circular 5845), RBI/2012-13/33 (circular 7394), RBI/2013-14/46 (circular 8173), RBI/2014-15/52 (circular 9078) and RBI/2015-16/107 (circular 9913) each consolidated RBI/2004-05/69 (circular 1798). The records call none of these a replacement.",
+   "written_by": "program",
+   "sources": [
+    {
+     "kind": "relationship_record",
+     "id": "R2",
+     "reference": "Relationship record rel:6bd020486d4aa99e: RBI/2010-11/29 (circular 5845) consolidated RBI/2004-05/69 (circular 1798). Date: 1 July 2010, not established",
+     "clause": null
+    },
+    {
+     "kind": "relationship_record",
+     "id": "R3",
+     "reference": "Relationship record rel:918a0bd32c08d4cb: RBI/2012-13/33 (circular 7394) consolidated RBI/2004-05/69 (circular 1798). Date: 2 July 2012, not established",
+     "clause": null
+    },
+    {
+     "kind": "relationship_record",
+     "id": "R4",
+     "reference": "Relationship record rel:808bec0e4462dd80: RBI/2013-14/46 (circular 8173) consolidated RBI/2004-05/69 (circular 1798). Date: 1 July 2013, not established",
+     "clause": null
+    },
+    {
+     "kind": "relationship_record",
+     "id": "R5",
+     "reference": "Relationship record rel:4ebe331945349d98: RBI/2014-15/52 (circular 9078) consolidated RBI/2004-05/69 (circular 1798). Date: 1 July 2014, not established",
+     "clause": null
+    },
+    {
+     "kind": "relationship_record",
+     "id": "R6",
+     "reference": "Relationship record rel:09e569dd8c17fff0: RBI/2015-16/107 (circular 9913) consolidated RBI/2004-05/69 (circular 1798). Date: 1 July 2015, not established",
+     "clause": null
+    }
+   ]
+  },
+  {
+   "part": "record_fact",
+   "text": "RBI/2004-05/69 (circular 1798) was withdrawn on 28 November 2025. The withdrawal record names no replacement.",
+   "written_by": "program",
+   "sources": [
+    {
+     "kind": "withdrawal_record",
+     "id": "W1",
+     "reference": "Withdrawal record: RBI/2004-05/69 (circular 1798), withdrawn on 28 November 2025",
+     "clause": null
+    }
+   ]
+  },
+  {
+   "part": "limitation",
+   "text": "A record links RBI/2009-10/19 (circular 5072) to an older circular that is not identified with certainty. It is not used here.",
+   "written_by": "program",
+   "sources": [
+    {
+     "kind": "relationship_record",
+     "id": "R1",
+     "reference": "Relationship record rel:6cbd964e961d5629: RBI/2009-10/19 (circular 5072) consolidated an older circular that is not identified with certainty. Date: 1 July 2009, not established",
+     "clause": null
+    }
+   ],
+   "support": [
+    "R1"
+   ]
+  },
+  {
+   "part": "limitation",
+   "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+   "written_by": "program",
+   "sources": [],
+   "support": []
+  },
+  {
+   "part": "gap",
+   "text": "Which circular replaced RBI/2004-05/69 (circular 1798): the supplied records do not show one. This does not mean that there is none.",
+   "written_by": "program",
+   "sources": [],
+   "support": [
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R1",
+    "W1"
+   ]
+  }
+ ],
+ "without_a_source": [
+  "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported."
+ ],
+ "note": "the fixed sentence on the collection rests on no source; an open part named by the output is the model's own"
+}

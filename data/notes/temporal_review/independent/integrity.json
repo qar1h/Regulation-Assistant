@@ -1,0 +1,60 @@
+{
+    "protected_index_baseline_and_cache_files_checked":  70,
+    "protected_mismatches":  2,
+    "git_status_difference_count":  0,
+    "staged_path_count":  0,
+    "manifest_sha256":  "9dd9619c749a8364e570a928cf8ebb3ad85c306cf8a33840b8f34312dd13306a",
+    "inventory_sha256":  "00f9d2245cbb54c635c3e588c9635f830865c954c57a44f226c37b3b0829e888",
+    "guard_sha256":  "de3c263f00780b06898da315c02dbf54b2c04e592951b20aeccc4dd258f4e87e",
+    "manifest_checks":  [
+                            {
+                                "group":  "made_here",
+                                "checked":  19,
+                                "mismatch_count":  0
+                            },
+                            {
+                                "group":  "inputs_unchanged",
+                                "checked":  15,
+                                "mismatch_count":  0
+                            },
+                            {
+                                "group":  "saved_pages_of_the_76",
+                                "checked":  76,
+                                "mismatch_count":  0
+                            },
+                            {
+                                "group":  "other_pages_quoted_or_compared",
+                                "checked":  3,
+                                "mismatch_count":  0
+                            }
+                        ],
+    "source_first_files":  [
+                               {
+                                   "path":  "source-first-details.md",
+                                   "sha256":  "7761712176bf2f191b885aafaa765540f8d2d43b6204ca1f93526312c63b5009"
+                               },
+                               {
+                                   "path":  "source-first-findings.tsv",
+                                   "sha256":  "308b048c5e64b4b3ccc20aca19b8564ba83e449f10bf121af4fad53ab6155483"
+                               },
+                               {
+                                   "path":  "source-first-records.jsonl",
+                                   "sha256":  "405d8d62ddeb8e97c99261b2db17df07ad88cdeb38ce1466709589fb117d4d35"
+                               }
+                           ],
+    "backup_path_filter_diagnostics":  [
+                                           "data\\backups\\2026-12-22-s2-provision-overlay\\copies\\data\\index\\units.jsonl",
+                                           "data\\backups\\2026-12-22-s2-review\\copies\\data\\index\\units.jsonl"
+                                       ],
+    "protected_timestamp_changes_during_review":  [
+
+                                                  ],
+    "protected_mismatch_interpretation":  "The raw comparison counted two nested backup index-copy paths in the before filter and neither in the active-only after set. The raw delta count equals the two path-scope differences. No active-file differences indicated.",
+    "independent_source_check":  {
+                                     "checked":  117,
+                                     "mismatches":  [
+
+                                                    ]
+                                 },
+    "deviation":  "The broad before hash pass included backup files containing evaluation data and derived records. Those bytes were read only by the hash command. Contents were not inspected or used, and backup hashes were excluded from the final active-file check."
+}

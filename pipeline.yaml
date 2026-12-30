@@ -1,0 +1,111 @@
+# The named configurations of the pipeline. A file of its own: config.yaml is frozen with the records of S8-B (r6-infra).
+# Its line `models.llm` still names an earlier language model. No code reads that line; the model in use is named here.
+# S9 (src/pipeline.py). Read by src/pipeline_config.py with a strict schema: every key is required, an unknown key or
+# value is refused, and there is no default configuration. The rows are those of the approved plan; one thing changes
+# from row 2 to row 6 each time. What is measured with them is decided in Phase 6, not here.
+index: search-index-4
+rerank_strategy: sequential   # one model in memory at a time
+generation:
+  model: qwen3:4b-instruct
+  status: development_only    # 0 of 4 fresh acceptance cases passed on r7.3
+  max_requests: 1             # until there is a rule for stopping on heat
+  thermal_policy: none
+configurations:
+  vanilla:
+    row: "1"
+    available: false
+    why: "row 1 is the naive baseline. It runs in src/baseline on its own index, and shares nothing with this pipeline"
+  without_time:
+    row: "1b"
+    available: false
+    why: "it needs an index of all units. This index has already left out texts that were never valid, so with the filter off it would still not be blind to time"
+  date_filter:
+    row: "2"
+    available: true
+    run_kind: headline
+    eligibility: dates_only
+    date_reading: snapshot    # every question is searched at the snapshot; its own date is not read
+    reranker: false
+    registry: true
+    stops_after: evidence
+    what: "validity dates applied before ranking"
+  graph_closure:
+    row: "3"
+    available: true
+    run_kind: headline
+    eligibility: dates_and_graph
+    date_reading: snapshot
+    reranker: false
+    registry: true
+    stops_after: evidence
+    what: "and stated replacements"
+  reranked:
+    row: "4"
+    available: true
+    run_kind: headline
+    eligibility: dates_and_graph
+    date_reading: snapshot
+    reranker: true
+    registry: true
+    stops_after: evidence
+    what: "and the cross-encoder"
+  question_dates:
+    row: "5"
+    available: true
+    run_kind: headline
+    eligibility: dates_and_graph
+    date_reading: question
+    reranker: true
+    registry: true
+    stops_after: evidence
+    what: "and the dates of the question"
+  final:
+    row: "6"
+    available: true
+    run_kind: headline
+    eligibility: dates_and_graph
+    date_reading: question
+    reranker: true
+    registry: true
+    stops_after: answer
+    what: "and the checked answer"
+  given_date:
+    row: "5"
+    available: true
+    run_kind: diagnostic
+    eligibility: dates_and_graph
+    date_reading: given       # the caller gives the day: what the filter could reach if every date were read right
+    reranker: true
+    registry: true
+    stops_after: evidence
+    what: "row 5 with the date given by the caller"
+  without_registry:
+    row: "6"
+    available: true
+    run_kind: diagnostic
+    eligibility: dates_and_graph
+    date_reading: question
+    reranker: true
+    registry: false
+    stops_after: answer
+    what: "row 6 without the register of defective sources"
+  assumed_dates:
+    row: "6"
+    available: true
+    run_kind: labelled_assumption
+    eligibility: dates_and_graph_assumed_dates
+    date_reading: question
+    reranker: true
+    registry: true
+    stops_after: answer
+    what: "row 6, and replacements whose date is only assumed"
+  unverified_closures:
+    row: "6"
+    available: true
+    run_kind: sensitivity
+    eligibility: sensitivity_unverified_closures
+    date_reading: question
+    reranker: true
+    registry: true
+    stops_after: answer
+    what: "row 6, and replacements whose date is not known"

@@ -1,0 +1,38 @@
+{
+ "run_id": "4B-R71-N08",
+ "stage": "checks",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "6a8bd5489d73843809b3f5d17f35e40e63005e3b8364d9138e8f5b486b827393",
+ "note": "'retained' means that no check found anything against the text, not that it is right",
+ "claim_check": "s8-claim-check-2",
+ "counts": {
+  "claims": {
+   "retained": 1
+  }
+ },
+ "withheld_by_decision": {},
+ "items": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "On 6 November 2077, non-banking financial companies other than housing finance companies had to run a recovery test for borrower-ledger backups at least once every five calendar months.",
+   "cites": [
+    "E1.1"
+   ],
+   "outcome": "consistent",
+   "decision": "consistent",
+   "fate": "retained",
+   "findings": [],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [
+    "as_of[0]"
+   ],
+   "groups": [
+    "nbfc"
+   ],
+   "semantic_support": "not_assessed"
+  }
+ ]
+}

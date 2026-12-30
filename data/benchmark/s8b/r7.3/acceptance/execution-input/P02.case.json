@@ -1,0 +1,82 @@
+{
+  "format": "s8b-case-format-1",
+  "case_id": "P02",
+  "question": {
+    "text": "Under the requirements on 18 June 2062, what did a bank have to file after restoring online funds transfers following a reportable service interruption, when was the filing due, and what information did it have to contain?",
+    "type": "rule_on_a_date",
+    "date": {"first": "2062-06-18", "last": "2062-06-18"},
+    "first_period": null,
+    "second_period": null,
+    "groups": [
+      {"group": "bank", "words": "a bank", "use": "asked"}
+    ],
+    "names_circulars": []
+  },
+  "circulars": [
+    {
+      "id": "service-reporting",
+      "number": 941672,
+      "title": "Online Transfer Service Interruption Reporting Directions",
+      "reference": "MEREVALE-PAYMENTS-044",
+      "issued": "2062-01-19",
+      "applicability": {
+        "text": "These Directions apply to banks that provide online funds transfers to customers.",
+        "covers": [
+          {"group": "bank", "words": "banks", "condition": "that provide online funds transfers to customers"}
+        ],
+        "does_not_cover": [],
+        "covers_in_part": [],
+        "limited_to": null,
+        "unclear": false
+      },
+      "passages": [
+        {
+          "id": "service-start",
+          "clause": "1. Commencement",
+          "text": "1. These Directions take effect on 6 February 2062.",
+          "start": {"day": "2062-02-06", "known": "established"},
+          "end_of_use": null,
+          "use": [{"period": "asked_date", "role": "background"}],
+          "defect": null
+        },
+        {
+          "id": "initial-notice",
+          "clause": "3. Initial interruption notice",
+          "text": "3. A bank shall submit an initial interruption notice to the Merevale Financial Authority within three hours after an interruption meets the reporting threshold in paragraph 5. The notice shall identify the affected channels and give the bank's best estimate of when service will be restored.",
+          "start": {"day": "2062-02-06", "known": "established"},
+          "end_of_use": null,
+          "use": [{"period": "asked_date", "role": "rule_text"}],
+          "defect": null
+        },
+        {
+          "id": "restoration-duty",
+          "clause": "5. Service restoration report",
+          "text": "5. An unplanned interruption that prevents customers from initiating online funds transfers for at least 45 consecutive minutes is reportable. For every reportable interruption, the bank shall submit a service restoration report to the Merevale Financial Authority within two business days after service is restored.",
+          "start": {"day": "2062-02-06", "known": "established"},
+          "end_of_use": null,
+          "use": [{"period": "asked_date", "role": "rule_text"}],
+          "defect": null
+        },
+        {
+          "id": "report-contents",
+          "clause": "6. Contents of service restoration report",
+          "text": "6. The service restoration report shall state when the interruption began, when service was restored and the number of transfer instructions that the bank had accepted before the interruption and that were still pending when it began.",
+          "start": {"day": "2062-02-06", "known": "established"},
+          "end_of_use": null,
+          "use": [{"period": "asked_date", "role": "rule_text"}],
+          "defect": null
+        },
+        {
+          "id": "monthly-return",
+          "clause": "7. Monthly service availability return",
+          "text": "7. For each calendar month, a bank shall file a service availability return with the Merevale Financial Authority by the tenth calendar day of the following month. The return shall give the total number of minutes during the reporting month when customers were unable to initiate online funds transfers and the number of reportable interruptions that began in that month.",
+          "start": {"day": "2062-02-06", "known": "established"},
+          "end_of_use": null,
+          "use": [{"period": "asked_date", "role": "rule_text"}],
+          "defect": null
+        }
+      ]
+    }
+  ],
+  "records": {"relationships": [], "withdrawals": [], "texts_not_supplied": []}
+}

@@ -1,0 +1,66 @@
+{
+ "run_id": "4B-R73-P04",
+ "stage": "provenance",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "6ce6519f4fabc89c40851587253c777c298f6039acde61117442e52e3f73e784",
+ "sentences": [
+  {
+   "part": "record_fact",
+   "text": "MEREVALE-ESCROW-037 (circular 941676) was withdrawn on 1 May 2065. The withdrawal record names no replacement.",
+   "written_by": "program",
+   "sources": [
+    {
+     "kind": "withdrawal_record",
+     "id": "W1",
+     "reference": "Withdrawal record: MEREVALE-ESCROW-037 (circular 941676), withdrawn on 1 May 2065",
+     "clause": null
+    }
+   ]
+  },
+  {
+   "part": "limitation",
+   "text": "A record links MEREVALE-ESCROW-064 (circular 941677) to an older circular that is not identified with certainty. It is not used here.",
+   "written_by": "program",
+   "sources": [
+    {
+     "kind": "relationship_record",
+     "id": "R1",
+     "reference": "Relationship record rel:25977b24f9ebf97d: MEREVALE-ESCROW-064 (circular 941677) replaced an older circular that is not identified with certainty. Date: 1 May 2065, established",
+     "clause": null
+    }
+   ],
+   "support": [
+    "R1"
+   ]
+  },
+  {
+   "part": "limitation",
+   "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+   "written_by": "program",
+   "sources": [],
+   "support": []
+  },
+  {
+   "part": "gap",
+   "text": "Which circular replaced MEREVALE-ESCROW-037A: the supplied records do not show one. This does not mean that there is none.",
+   "written_by": "program",
+   "sources": [],
+   "support": [
+    "R1"
+   ]
+  },
+  {
+   "part": "gap",
+   "text": "Which circular replaced MEREVALE-ESCROW-037 (circular 941676): the supplied records do not show one. This does not mean that there is none.",
+   "written_by": "program",
+   "sources": [],
+   "support": [
+    "W1"
+   ]
+  }
+ ],
+ "without_a_source": [
+  "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported."
+ ],
+ "note": "the fixed sentence on the collection rests on no source; an open part named by the output is the model's own"
+}

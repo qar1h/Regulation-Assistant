@@ -1,0 +1,42 @@
+{
+ "run_id": "4B-R73-P03",
+ "stage": "proposed",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "202c40ff9a3f298ef327892d16315d88732c7451e3489a90ca6c70b91413f913",
+ "note": "the model's own fields, before any check. null: the output is not readable JSON",
+ "fields": {
+  "claims": [
+   {
+    "cites": [
+     "E1.1"
+    ],
+    "text": "For non-banking financial companies that use agents to collect cash instalments from borrowers, the minimum cash collection guarantee was 6 per cent of the total cash collected from borrowers by its agents in the immediately preceding calendar month during July 2063 to September 2063."
+   },
+   {
+    "cites": [
+     "E4.1"
+    ],
+    "text": "For non-banking financial companies that use agents to collect cash instalments from borrowers, the minimum cash collection guarantee was 9 per cent of the largest of the monthly totals of cash collected from borrowers by its agents in the three immediately preceding calendar months during April 2064 to June 2064."
+   },
+   {
+    "cites": [
+     "E2.1"
+    ],
+    "text": "For non-banking financial companies that use agents to collect cash instalments from borrowers, the lead time for lodging a renewal guarantee with the Merevale Financial Authority was at least eight business days before the existing guarantee expired during July 2063 to September 2063."
+   },
+   {
+    "cites": [
+     "E5.1"
+    ],
+    "text": "For non-banking financial companies that use agents to collect cash instalments from borrowers, the lead time for lodging a renewal guarantee with the Merevale Financial Authority was within the time prescribed in the Collections Guarantee Filing Schedule during April 2064 to June 2064."
+   }
+  ],
+  "conflicts": [],
+  "limits": [],
+  "not_answered": [
+   "how the minimum cash collection guarantee and the lead time for lodging a renewal guarantee compared between July 2063 and April 2064",
+   "whether the rule applied to non-banking financial companies that use agents to collect cash instalments from borrowers"
+  ]
+ },
+ "raw_text": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"For non-banking financial companies that use agents to collect cash instalments from borrowers, the minimum cash collection guarantee was 6 per cent of the total cash collected from borrowers by its agents in the immediately preceding calendar month during July 2063 to September 2063.\"},\n    {\"cites\": [\"E4.1\"], \"text\": \"For non-banking financial companies that use agents to collect cash instalments from borrowers, the minimum cash collection guarantee was 9 per cent of the largest of the monthly totals of cash collected from borrowers by its agents in the three immediately preceding calendar months during April 2064 to June 2064.\"},\n    {\"cites\": [\"E2.1\"], \"text\": \"For non-banking financial companies that use agents to collect cash instalments from borrowers, the lead time for lodging a renewal guarantee with the Merevale Financial Authority was at least eight business days before the existing guarantee expired during July 2063 to September 2063.\"},\n    {\"cites\": [\"E5.1\"], \"text\": \"For non-banking financial companies that use agents to collect cash instalments from borrowers, the lead time for lodging a renewal guarantee with the Merevale Financial Authority was within the time prescribed in the Collections Guarantee Filing Schedule during April 2064 to June 2064.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": [\n    \"how the minimum cash collection guarantee and the lead time for lodging a renewal guarantee compared between July 2063 and April 2064\",\n    \"whether the rule applied to non-banking financial companies that use agents to collect cash instalments from borrowers\"\n  ]\n}"
+}

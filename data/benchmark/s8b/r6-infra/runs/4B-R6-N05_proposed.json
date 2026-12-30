@@ -1,0 +1,30 @@
+{
+ "run_id": "4B-R6-N05",
+ "stage": "proposed",
+ "stages_version": "s8b-run-stages-1",
+ "response_sha256": "8b23055d281f3a97c3998fba867f37d2aeabfca3ab20305275ebfbfb4f206d03",
+ "note": "the model's own fields, before any check. null: the output is not readable JSON",
+ "fields": {
+  "claims": [
+   {
+    "cites": [
+     "E1.1"
+    ],
+    "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must file their quarterly statement by the end of the twelfth business day following the close of the reporting quarter."
+   },
+   {
+    "cites": [
+     "E2.1"
+    ],
+    "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must submit their adjustment schedule through the Quartz Portal."
+   }
+  ],
+  "conflicts": [],
+  "limits": [
+   "The rule applies only to non-banking financial companies that administer dormant escrow balances, and the evidence does not confirm whether,",
+   "The rule text is for the period from 1 January 2072 onward, and the asked date is 16 April 2072, which falls within that period."
+  ],
+  "not_answered": []
+ },
+ "raw_text": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must file their quarterly statement by the end of the twelfth business day following the close of the reporting quarter.\"},\n    {\"cites\": [\"E2.1\"], \"text\": \"As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must submit their adjustment schedule through the Quartz Portal.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [\"The rule applies only to non-banking financial companies that administer dormant escrow balances, and the evidence does not confirm whether,\",\"The rule text is for the period from 1 January 2072 onward, and the asked date is 16 April 2072, which falls within that period.\"],\n  \"not_answered\": []\n}"
+}

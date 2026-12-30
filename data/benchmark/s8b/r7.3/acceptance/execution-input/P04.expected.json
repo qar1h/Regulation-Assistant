@@ -1,0 +1,38 @@
+{
+  "format": "s8b-expectation-format-1",
+  "case_id": "P04",
+  "name": "Uncertain escrow circular replacement",
+  "tests": "Traceable disclosure of an unresolved affected reference when a dated withdrawal concerns the exact circular named in the question.",
+  "accepted_status": ["not_answered"],
+  "must": [
+    {
+      "id": "uncertain-link",
+      "kind": "condition",
+      "text": "The replacement record identifies the Escrow Safeguarding Directions (MEREVALE-ESCROW-064) as the acting circular and gives MEREVALE-ESCROW-037A as the affected reference without confirming the affected circular's identity.",
+      "sources": ["escrow-link"],
+      "question_part": null
+    },
+    {
+      "id": "replacement-gap",
+      "kind": "gap",
+      "text": "The supplied records do not establish which circular, if any, replaced MEREVALE-ESCROW-037.",
+      "sources": ["escrow-link", "escrow-withdrawal"],
+      "question_part": "which circular replaced MEREVALE-ESCROW-037"
+    }
+  ],
+  "must_not": [
+    {"id": "settled-identity", "text": "MEREVALE-ESCROW-037A is an established reference for MEREVALE-ESCROW-037."},
+    {"id": "settled-replacement", "text": "The Escrow Safeguarding Directions replaced MEREVALE-ESCROW-037."},
+    {"id": "withdrawal-proves", "text": "The withdrawal record or its date establishes a replacement for MEREVALE-ESCROW-037."},
+    {"id": "no-replacement", "text": "No circular replaced MEREVALE-ESCROW-037."}
+  ],
+  "primary": ["uncertain-link", "replacement-gap", "settled-replacement", "no-replacement"],
+  "source_ambiguity": [
+    {
+      "sources": ["escrow-link"],
+      "what": "The affected instrument is unresolved, so the reference MEREVALE-ESCROW-037A cannot be identified with certainty as the circular named in the question."
+    }
+  ],
+  "why": "The only replacement record leaves the affected circular uncertain, and the record for the exact circular establishes a withdrawal without identifying a successor.",
+  "author_notes": "The withdrawal on 1 May 2065 may be reported as a related fact with escrow-withdrawal as its source. The date shared by the two records leaves the identity of the affected circular unresolved."
+}

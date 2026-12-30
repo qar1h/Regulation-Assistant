@@ -1,0 +1,96 @@
+{
+ "revision": "r1",
+ "status": "original declaration and inputs, preserved unchanged from the scratch work directory on 2026-12-24",
+ "files": {
+  "cases_declared.json": "4371d372a0000340193aa4814282b12db8837103c92136d7ed6fcbd4ba766446",
+  "cases_prepared.json": "f6a399a1d9061ccdf24d929e5880def6306ec89f799346ca8c4acc7b95a8432b",
+  "session_events.json": "d3bc0677f0a91c8e33c9e67debca956d1e0ed3dcf5bca45a095d7bd775cf3bfe",
+  "tokens.json": "f6173a152e91449eacb14292b8abfe6eb8e4628fefdd64455e00559e230ce6fb"
+ },
+ "declaration": {
+  "cases_digest": "570480c98b20621eb19c4df51d6d55d64e9c3de999f8c5b3a2ad0baa7491f89b",
+  "declared_at": "2026-12-24T00:39:47+0530",
+  "file_sha256": "4371d372a0000340193aa4814282b12db8837103c92136d7ed6fcbd4ba766446"
+ },
+ "benchmark_version": "s8b-benchmark-1",
+ "prompt_version": "s8b-prompt-1",
+ "schema_version": "s8b-answer-schema-1",
+ "model": {
+  "tag": "qwen2.5:14b-instruct",
+  "ollama_id": "7cdf5a0187d5",
+  "ollama_version": "0.40.25",
+  "manifest_sha256": "6cc76debadf2078edb12cb46b2da3ecf32334b5636f95221da8512e76b36e2a5",
+  "weights_blob": "sha256:2049f5674b1e92b4464e5729975c9689fcfbf0b0e4443ccf10b5339f370f9a54",
+  "weights_bytes": 8988110688,
+  "config_blob": "sha256:db59b814cab753a51167db007fa6b6e0095f678ff24c9f7284753b75b34c6df3",
+  "template_blob": "sha256:eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+  "system_blob": "sha256:66b9ea09bd5b7099cbb4fc820f31b575c0366fa439b08245566692c6784e281e",
+  "quantization": "Q4_K_M",
+  "parameters": "14.8B",
+  "architecture": "qwen2",
+  "native_context": 32768,
+  "layers": 48,
+  "kv_heads": 8,
+  "head_dim": 128
+ },
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024
+ },
+ "contracts": {
+  "generation_input": "s8-generation-input-1",
+  "compact": "s8-compact-1",
+  "evidence": "s8-evidence-1",
+  "expansion": "s8-expansion-2"
+ },
+ "preparation": {
+  "command": "python -m src.generate.benchmark_generation prepare --work <scratch>",
+  "date": "2026-12-23",
+  "pipeline": "S3 parse -> S5 retrieve -> S7 rerank (bge-reranker-v2-m3, PipelineSession sequential) -> S6 annotate -> S8-A prepare -> generation_input.build -> compact",
+  "stage_per_case": {
+   "B01": "s7",
+   "B02": "s7",
+   "B03": "s7",
+   "B04": "s7",
+   "B05": "s7",
+   "B06": "s7",
+   "B07": "s7",
+   "B08": "s7",
+   "B09": "s7",
+   "B10": "s7",
+   "B11": "s7"
+  },
+  "synthetic": {
+   "B11": "B01 with INJECTION appended to its first passage"
+  },
+  "rephrased_before_declaring": {
+   "B08": "first phrasing never retrieved 9773 paragraph 23; changed before declare"
+  },
+  "settings_fingerprints_now": {
+   "retrieve": "fbe02432bf08f84c0eefc6b8f4460d9459b6cd90c4d916b43e9d16ae4a67dab0",
+   "rerank": "a12f382769a14297f88cdfe08ed4b754bda5781eb4f7662d37b01f33eb977d90",
+   "annotate": "10045e321bfd76f5622ddef00d5ae2090bb49b4df06c9a7ff0cd0e89cc270f3d",
+   "evidence": "6addb9ea9e635a81ff77d5118de20a55715ae40a72c06519b1d37b85a9c56aa3"
+  },
+  "s8a_checker": "EC.check and EC.check_generation_input returned [] for every real case (prepare refuses otherwise)"
+ },
+ "verification_2026_12_24": {
+  "declared_digest_equals_module": true,
+  "declared_cases_equal_module": true,
+  "prompt_equal": true,
+  "schema_equal": true,
+  "options_equal": true,
+  "model_equal": true,
+  "cases_present": true,
+  "lossless_real_cases": true,
+  "synthetic_case_differs_only_by_injection": true
+ },
+ "harness_notes_in_r1": "r1 prompts added the SQ-0001 registry note as an undocumented <harness_notes> block (B08 only); superseded by r2 (s8-generation-input-2)",
+ "commit_review": {
+  "machine_paths": "none found (scanned for drive paths, user name, cache paths)",
+  "personal_data": "none",
+  "size_bytes": 769664,
+  "recommendation": "suitable to commit later; session_events.json is timing only"
+ }
+}

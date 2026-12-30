@@ -1,0 +1,6 @@
+  ok   synthetic Table of Contents -> 0 edges (expect 0)
+  ok   synthetic repeal annex -> 1 edges (expect 1)
+  ok   12848 Annex III -> [11920, 12382, 12514] (expect [11920, 12382, 12514])
+  ok   9913 -> 60 edges (genuine annex only, was 64 with ToC leak)
+
+PASS

@@ -1,0 +1,30 @@
+{
+ "run_id": "4B-R71-N05",
+ "stage": "proposed",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "152e327f85a3608725cf45501712ae3fed4c7cdf96a7a7f6ebfbb8a29d814f49",
+ "note": "the model's own fields, before any check. null: the output is not readable JSON",
+ "fields": {
+  "claims": [
+   {
+    "cites": [
+     "E1.1"
+    ],
+    "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must file their quarterly statement by the end of the twelfth business day following the close of the reporting quarter, and must submit its adjustment schedule with the statement."
+   },
+   {
+    "cites": [
+     "E2.1"
+    ],
+    "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must submit their annual Escrow Counterparty Register through the Quartz Portal."
+   }
+  ],
+  "conflicts": [],
+  "limits": [],
+  "not_answered": [
+   "channel for adjustment schedule",
+   "deadline for quarterly statement in days"
+  ]
+ },
+ "raw_text": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must file their quarterly statement by the end of the twelfth business day following the close of the reporting quarter, and must submit its adjustment schedule with the statement.\"},\n    {\"cites\": [\"E2.1\"], \"text\": \"As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must submit their annual Escrow Counterparty Register through the Quartz Portal.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": [\n    \"channel for adjustment schedule\",\n    \"deadline for quarterly statement in days\"\n  ]\n}"
+}

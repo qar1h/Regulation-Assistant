@@ -1,0 +1,31 @@
+{
+ "record_id": "s8b-r71-source-transition",
+ "created": "2026-12-28",
+ "from": "s8b-freeze-r7",
+ "to": "s8b-freeze-r7.1",
+ "frozen_files_changed": [],
+ "contract_change": {
+  "answer_build": [
+   "s8-answer-2",
+   "s8-answer-3"
+  ]
+ },
+ "requests": "messages, format, evidence, token counts and contexts are those of r7, unchanged",
+ "new": {
+  "src/generate/answer_build3.py": "51f37655ea6e42584cf5c3e50478cccd54186e719e560d827258afaaf5e36ff5",
+  "src/generate/benchmark_pins_r71.py": "ea8e7c03b4214f2cb067b51d57bdf1110393a82e78a4feabb9cf9e97d6ffbb09",
+  "src/generate/benchmark_runner_r71.py": "09a92b485cd0bc32426ee1610b3a4ae4064c2e549d75047a3be4b13372271ffc",
+  "tests/test_answer_build3.py": "ecaaf946942cfe92d3bcbbc5af11f37a7b93bdf69a6db312254a58b70ec3f6f9",
+  "tests/test_benchmark_runner_r71.py": "328c295aaced76fab6707a1e52e55c3b5ad26e15af0986ca29b6db577515e29b"
+ },
+ "not_changed": [
+  "scope extraction",
+  "eligibility",
+  "graph",
+  "retrieval",
+  "embeddings and index",
+  "config.yaml",
+  "the model, its approval and its settings",
+  "r6 and r7"
+ ]
+}

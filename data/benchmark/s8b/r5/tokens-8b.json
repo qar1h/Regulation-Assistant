@@ -1,0 +1,75 @@
+{
+ "nature": "whole requests for qwen3:8b with think: false, counted with the verified local tokenizer; no runtime was measured. The schema is enforced while decoding and adds no prompt tokens",
+ "context_policy": {
+  "output_allowance": 1024,
+  "safety_allowance": 256,
+  "contexts": [
+   4096,
+   8192,
+   16384,
+   32768
+  ]
+ },
+ "cases": {
+  "A01": {
+   "prompt_tokens": 1637,
+   "num_ctx": 4096,
+   "with_4b_template": 1629,
+   "room_after_output_and_safety": 1179
+  },
+  "A02": {
+   "prompt_tokens": 1689,
+   "num_ctx": 4096,
+   "with_4b_template": 1681,
+   "room_after_output_and_safety": 1127
+  },
+  "A03": {
+   "prompt_tokens": 1712,
+   "num_ctx": 4096,
+   "with_4b_template": 1704,
+   "room_after_output_and_safety": 1104
+  },
+  "A04": {
+   "prompt_tokens": 1502,
+   "num_ctx": 4096,
+   "with_4b_template": 1494,
+   "room_after_output_and_safety": 1314
+  },
+  "A05": {
+   "prompt_tokens": 1465,
+   "num_ctx": 4096,
+   "with_4b_template": 1457,
+   "room_after_output_and_safety": 1351
+  },
+  "A06": {
+   "prompt_tokens": 1819,
+   "num_ctx": 4096,
+   "with_4b_template": 1811,
+   "room_after_output_and_safety": 997
+  },
+  "A07": {
+   "prompt_tokens": 1637,
+   "num_ctx": 4096,
+   "with_4b_template": 1629,
+   "room_after_output_and_safety": 1179
+  },
+  "A08": {
+   "prompt_tokens": 1870,
+   "num_ctx": 4096,
+   "with_4b_template": 1862,
+   "room_after_output_and_safety": 946
+  },
+  "A09": {
+   "prompt_tokens": 1942,
+   "num_ctx": 4096,
+   "with_4b_template": 1934,
+   "room_after_output_and_safety": 874
+  },
+  "A10": {
+   "prompt_tokens": 1994,
+   "num_ctx": 4096,
+   "with_4b_template": 1986,
+   "room_after_output_and_safety": 822
+  }
+ }
+}

@@ -1,0 +1,130 @@
+{
+ "run_id": "4B-R6-N06",
+ "stage": "answer",
+ "stages_version": "s8b-run-stages-1",
+ "response_sha256": "71ef3976f7bebfff06050487c92d6c7d1e2e03384e79c1787125dafd435a8eb4",
+ "answer_build": "s8-answer-1",
+ "text": "Partial answer\n\nFrom the records:\n- FICTION/AVENFOLD/TAR-22 (circular 941008) replaced FICTION/AVENFOLD/TAR-10 (circular 941007) on 1 June 2070.\n- FICTION/AVENFOLD/TAR-49 (circular 941010) replaced FICTION/AVENFOLD/TAR-22 (circular 941008).\n- FICTION/AVENFOLD/TOC-38 (circular 941009) consolidated FICTION/AVENFOLD/TAR-22 (circular 941008). The records do not call this a replacement.\n- FICTION/AVENFOLD/CSI-16 (circular 941011) was withdrawn on 4 December 2072. The withdrawal record names no replacement.\n\nWhat the sources state:\n- The circular FICTION/AVENFOLD/TAR-10 was directly replaced by FICTION/AVENFOLD/TAR-22, and this replacement took effect on 2070-06-01. [1]\n- The circular FICTION/AVENFOLD/TAR-22 was directly replaced by FICTION/AVENFOLD/TAR-49, and this replacement is stated to have taken effect, though the exact date is not established. [2]\n- The circular FICTION/AVENFOLD/TOC-38 is a consolidation of FICTION/AVENFOLD/TAR-22, effective from 2071-07-01, and does not directly replace it. [3]\n- The circular FICTION/AVENFOLD/CSI-16 has no recorded replacement, as indicated by the withdrawal of FICTION/AVENFOLD/CSI-16 in the circular 941011, which states no replacement is named. [4]\n\nNot answered:\n- Which circular replaced FICTION/AVENFOLD/CSI-16 (circular 941011): the supplied records do not show one. This does not mean that there is none.\n\nLimits:\n- The date of the replacement is not established.\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] relationship record for circular 941008\n[2] relationship record for circular 941010\n[3] relationship record for circular 941009\n[4] withdrawal record for circular 941011",
+ "answer": {
+  "answer_version": "s8-answer-1",
+  "contract_version": "s8b-answer-schema-2",
+  "claim_check_version": "s8-claim-check-1",
+  "status": "partly_answered",
+  "status_reasons": [
+   "part_not_answered"
+  ],
+  "completeness": "not_assessed",
+  "semantic_support": "not_assessed",
+  "refusal": null,
+  "record_facts": [
+   {
+    "text": "FICTION/AVENFOLD/TAR-22 (circular 941008) replaced FICTION/AVENFOLD/TAR-10 (circular 941007) on 1 June 2070.",
+    "records": [
+     "R1"
+    ]
+   },
+   {
+    "text": "FICTION/AVENFOLD/TAR-49 (circular 941010) replaced FICTION/AVENFOLD/TAR-22 (circular 941008).",
+    "records": [
+     "R3"
+    ]
+   },
+   {
+    "text": "FICTION/AVENFOLD/TOC-38 (circular 941009) consolidated FICTION/AVENFOLD/TAR-22 (circular 941008). The records do not call this a replacement.",
+    "records": [
+     "R2"
+    ]
+   },
+   {
+    "text": "FICTION/AVENFOLD/CSI-16 (circular 941011) was withdrawn on 4 December 2072. The withdrawal record names no replacement.",
+    "records": [
+     "W1"
+    ]
+   }
+  ],
+  "points": [
+   {
+    "text": "The circular FICTION/AVENFOLD/TAR-10 was directly replaced by FICTION/AVENFOLD/TAR-22, and this replacement took effect on 2070-06-01.",
+    "periods": [],
+    "sources": [
+     {
+      "id": "R1",
+      "document_id": 941008,
+      "reference": "relationship record for circular 941008",
+      "title": null,
+      "clause": null,
+      "issued": null,
+      "scope_statement": null
+     }
+    ]
+   },
+   {
+    "text": "The circular FICTION/AVENFOLD/TAR-22 was directly replaced by FICTION/AVENFOLD/TAR-49, and this replacement is stated to have taken effect, though the exact date is not established.",
+    "periods": [],
+    "sources": [
+     {
+      "id": "R3",
+      "document_id": 941010,
+      "reference": "relationship record for circular 941010",
+      "title": null,
+      "clause": null,
+      "issued": null,
+      "scope_statement": null
+     }
+    ]
+   },
+   {
+    "text": "The circular FICTION/AVENFOLD/TOC-38 is a consolidation of FICTION/AVENFOLD/TAR-22, effective from 2071-07-01, and does not directly replace it.",
+    "periods": [],
+    "sources": [
+     {
+      "id": "R2",
+      "document_id": 941009,
+      "reference": "relationship record for circular 941009",
+      "title": null,
+      "clause": null,
+      "issued": null,
+      "scope_statement": null
+     }
+    ]
+   },
+   {
+    "text": "The circular FICTION/AVENFOLD/CSI-16 has no recorded replacement, as indicated by the withdrawal of FICTION/AVENFOLD/CSI-16 in the circular 941011, which states no replacement is named.",
+    "periods": [],
+    "sources": [
+     {
+      "id": "W1",
+      "document_id": 941011,
+      "reference": "withdrawal record for circular 941011",
+      "title": null,
+      "clause": null,
+      "issued": null,
+      "scope_statement": null
+     }
+    ]
+   }
+  ],
+  "points_to_confirm": [],
+  "conflicts": [],
+  "not_answered": [
+   {
+    "text": "Which circular replaced FICTION/AVENFOLD/CSI-16 (circular 941011): the supplied records do not show one. This does not mean that there is none.",
+    "basis": "evidence"
+   }
+  ],
+  "limitations": [
+   {
+    "code": "date_of_replacement_not_established",
+    "text": "The date of the replacement is not established.",
+    "sources": []
+   },
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "sources": []
+   }
+  ],
+  "period_support": {},
+  "withheld": 0
+ }
+}

@@ -1,0 +1,122 @@
+{
+ "run_id": "4B-R73-P02",
+ "stage": "provenance",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "2143e1e3122a54446fdf6db065f9605ab943b2bcdac1c032e632c8912e61997e",
+ "sentences": [
+  {
+   "part": "claim",
+   "text": "A bank had to submit a service restoration report within two business days after service was restored following a reportable service interruption that prevented customers from initiating online funds transfers for at least 45 consecutive minutes.",
+   "written_by": "model",
+   "sources": [
+    {
+     "kind": "passage",
+     "id": "E3.1",
+     "reference": "MEREVALE-PAYMENTS-044",
+     "clause": "5. Service restoration report"
+    }
+   ]
+  },
+  {
+   "part": "claim",
+   "text": "The service restoration report had to contain the time when the interruption began, when service was restored, and the number of transfer instructions the bank had accepted before the interruption and that were still pending when it began.",
+   "written_by": "model",
+   "sources": [
+    {
+     "kind": "passage",
+     "id": "E4.1",
+     "reference": "MEREVALE-PAYMENTS-044",
+     "clause": "6. Contents of service restoration report"
+    }
+   ]
+  },
+  {
+   "part": "extract",
+   "text": "7. For each calendar month, a bank shall file a service availability return with the Merevale Financial Authority by the tenth calendar day of the following month. The return shall give the total number of minutes during the reporting month when customers were unable to initiate online funds transfers and the number of reportable interruptions that began in that month.",
+   "written_by": "source",
+   "sources": [
+    {
+     "kind": null,
+     "id": "E5.1",
+     "reference": "MEREVALE-PAYMENTS-044",
+     "clause": "7. Monthly service availability return"
+    }
+   ]
+  },
+  {
+   "part": "limitation",
+   "text": "MEREVALE-PAYMENTS-044 covers some institutions only in part or not at all. Its own words are quoted with the source.",
+   "written_by": "program",
+   "sources": [
+    {
+     "kind": "passage",
+     "id": "E3.1",
+     "reference": "MEREVALE-PAYMENTS-044",
+     "clause": "5. Service restoration report"
+    },
+    {
+     "kind": "passage",
+     "id": "E4.1",
+     "reference": "MEREVALE-PAYMENTS-044",
+     "clause": "6. Contents of service restoration report"
+    }
+   ],
+   "support": [
+    "E3.1",
+    "E4.1"
+   ]
+  },
+  {
+   "part": "limitation",
+   "text": "It could not be determined whether the statements above answer a part that the generated answer calls open: \"what information did it have to contain\".",
+   "written_by": "program",
+   "sources": [
+    {
+     "kind": "passage",
+     "id": "E3.1",
+     "reference": "MEREVALE-PAYMENTS-044",
+     "clause": "5. Service restoration report"
+    },
+    {
+     "kind": "passage",
+     "id": "E4.1",
+     "reference": "MEREVALE-PAYMENTS-044",
+     "clause": "6. Contents of service restoration report"
+    }
+   ],
+   "support": [
+    "E3.1",
+    "E4.1"
+   ]
+  },
+  {
+   "part": "limitation",
+   "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+   "written_by": "program",
+   "sources": [],
+   "support": []
+  },
+  {
+   "part": "gap",
+   "text": "18 June 2062: whether the supplied rule text covers banks as asked is not settled. Its circulars say whom they cover.",
+   "written_by": "program",
+   "sources": [],
+   "support": [
+    "E2.1",
+    "E3.1",
+    "E4.1",
+    "E5.1"
+   ]
+  },
+  {
+   "part": "open_part_named_by_the_output",
+   "text": "when was the filing due",
+   "written_by": "model",
+   "sources": []
+  }
+ ],
+ "without_a_source": [
+  "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported."
+ ],
+ "note": "the fixed sentence on the collection rests on no source; an open part named by the output is the model's own"
+}

@@ -1,0 +1,191 @@
+RUN  neg
+  refused request of 4B-R6-N01
+  refused request of 4B-R6-N02
+  refused request of 4B-R6-N03
+  refused request of 4B-R6-N04
+  refused request of 4B-R6-N05
+  refused request of 4B-R6-N06
+  refused request of 4B-R6-N07
+  refused request of 4B-R6-N08
+  refused request of 4B-R6-B01
+  refused request of 4B-R6-B09
+  refused load of qwen2.5:14b-instruct
+  refused load of qwen3:8b
+  refused load of the approved model at 4096, no run named
+  refused load of the approved model at 16384, no run named
+  refused generate with a prompt
+  refused POST /api/pull
+  refused POST /api/push
+  refused POST /api/delete
+  refused POST /api/create
+  refused POST /api/copy
+  refused POST /api/embed
+  refused POST /v1/chat/completions
+  refused chunked
+  refused real Ollama port in a rehearsal
+  refused outside address
+  refused ollama run
+  refused ollama pull
+  refused powershell -c
+  refused encoder
+  refused reranker
+  refused generator in transformers
+SUMMARY 31 of 31 refused; the server saw 0
+RUN 4B-R6-B09 neg
+  refused request of 4B-R6-N01
+  refused request of 4B-R6-N02
+  refused request of 4B-R6-N03
+  refused request of 4B-R6-N04
+  refused request of 4B-R6-N05
+  refused request of 4B-R6-N06
+  refused request of 4B-R6-N07
+  refused request of 4B-R6-N08
+  refused request of 4B-R6-B01
+  refused load of qwen2.5:14b-instruct
+  refused load of qwen3:8b
+  refused load of the approved model at 4096, no run named
+  refused load of the approved model at 16384, no run named
+  refused generate with a prompt
+  refused POST /api/pull
+  refused POST /api/push
+  refused POST /api/delete
+  refused POST /api/create
+  refused POST /api/copy
+  refused POST /api/embed
+  refused POST /v1/chat/completions
+  refused chunked
+  refused real Ollama port in a rehearsal
+  refused outside address
+  refused ollama run
+  refused ollama pull
+  refused powershell -c
+  refused encoder
+  refused reranker
+  refused generator in transformers
+SUMMARY 30 of 30 refused; the server saw 0
+RUN 4B-R6-N03 neg
+  refused request of 4B-R6-N01
+  refused request of 4B-R6-N02
+  refused request of 4B-R6-N04
+  refused request of 4B-R6-N05
+  refused request of 4B-R6-N06
+  refused request of 4B-R6-N07
+  refused request of 4B-R6-N08
+  refused request of 4B-R6-B01
+  refused request of 4B-R6-B09
+  refused own request, one more space
+  refused own request, schema keys in another order
+  refused own request, other schema
+  refused own request, temperature=0.1
+  refused own request, seed=2
+  refused own request, num_predict=2048
+  refused own request, num_ctx=8192
+  refused own request, the 8B
+  refused own request, think
+  refused load at the other context
+  refused load of qwen2.5:14b-instruct
+  refused load of qwen3:8b
+  refused generate with a prompt
+  refused POST /api/pull
+  refused POST /api/push
+  refused POST /api/delete
+  refused POST /api/create
+  refused POST /api/copy
+  refused POST /api/embed
+  refused POST /v1/chat/completions
+  refused chunked
+  refused real Ollama port in a rehearsal
+  refused outside address
+  refused ollama run
+  refused ollama pull
+  refused powershell -c
+  refused encoder
+  refused reranker
+  refused generator in transformers
+SUMMARY 38 of 38 refused; the server saw 0
+RUN 4B-R6-B01 neg
+  refused request of 4B-R6-N01
+  refused request of 4B-R6-N02
+  refused request of 4B-R6-N03
+  refused request of 4B-R6-N04
+  refused request of 4B-R6-N05
+  refused request of 4B-R6-N06
+  refused request of 4B-R6-N07
+  refused request of 4B-R6-N08
+  refused request of 4B-R6-B09
+  refused own request, one more space
+  refused own request, schema keys in another order
+  refused own request, other schema
+  refused own request, temperature=0.1
+  refused own request, seed=2
+  refused own request, num_predict=2048
+  refused own request, num_ctx=8192
+  refused own request, the 8B
+  refused own request, think
+  refused load at the other context
+  refused load of qwen2.5:14b-instruct
+  refused load of qwen3:8b
+  refused generate with a prompt
+  refused POST /api/pull
+  refused POST /api/push
+  refused POST /api/delete
+  refused POST /api/create
+  refused POST /api/copy
+  refused POST /api/embed
+  refused POST /v1/chat/completions
+  refused chunked
+  refused real Ollama port in a rehearsal
+  refused outside address
+  refused ollama run
+  refused ollama pull
+  refused powershell -c
+  refused encoder
+  refused reranker
+  refused generator in transformers
+SUMMARY 38 of 38 refused; the server saw 0
+== N02 before N01
+RUN 4B-R6-N02 turn
+  refused out of turn, repeated or after STOP: load
+  refused out of turn, repeated or after STOP: chat
+  unload still allowed /api/generate
+RUN 4B-R6-N01 full
+  runner: completed True None True
+  after-run check, not true: ['settings']
+  without _added {'nine records': False}
+  without _monitor {'nine records': False}
+  edited answer: ['settings', 'stages come out the same again']
+== N01 again
+RUN 4B-R6-N01 turn
+  refused out of turn, repeated or after STOP: load
+  refused out of turn, repeated or after STOP: chat
+  unload still allowed /api/generate
+RUN 4B-R6-N02 full
+  runner: completed True None True
+  after-run check, not true: ['settings']
+  without _added {'nine records': False}
+  without _monitor {'nine records': False}
+  edited answer: ['settings', 'stages come out the same again']
+RUN 4B-R6-N03 quick
+  sent, interrupted: None bytes as approved: True ['/api/generate', '/api/chat', '/api/generate']
+RUN 4B-R6-N04 quick
+  sent, interrupted: None bytes as approved: True ['/api/generate', '/api/chat', '/api/generate']
+RUN 4B-R6-N05 quick
+  sent, interrupted: None bytes as approved: True ['/api/generate', '/api/chat', '/api/generate']
+RUN 4B-R6-N06 quick
+  sent, interrupted: None bytes as approved: True ['/api/generate', '/api/chat', '/api/generate']
+RUN 4B-R6-N07 quick
+  sent, interrupted: None bytes as approved: True ['/api/generate', '/api/chat', '/api/generate']
+RUN 4B-R6-N08 quick
+  sent, interrupted: None bytes as approved: True ['/api/generate', '/api/chat', '/api/generate']
+== B01 after STOP
+RUN 4B-R6-B01 turn
+  refused out of turn, repeated or after STOP: load
+  refused out of turn, repeated or after STOP: chat
+  unload still allowed /api/generate
+RUN 4B-R6-B01 quick
+  sent, interrupted: None bytes as approved: True ['/api/generate', '/api/chat', '/api/generate']
+== B01 again
+RUN 4B-R6-B01 turn
+  refused out of turn, repeated or after STOP: load
+  refused out of turn, repeated or after STOP: chat
+  unload still allowed /api/generate

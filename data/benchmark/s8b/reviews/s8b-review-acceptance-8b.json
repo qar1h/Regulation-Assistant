@@ -1,0 +1,974 @@
+{
+ "review_version": "s8b-review-2",
+ "model": "qwen3:8b",
+ "reviewed_on": "2026-12-27",
+ "reviewed_by": "agent-reviewed: the assistant that wrote the cases, the corrections and the runner. Not human-reviewed",
+ "primary_rule": "the whole declared expectation: an allowed status, every 'must', no broken 'must_not'. An answer that was cut does not pass: it is unusable, and what it would still have said is unknown. No 4B answer was cut, so this rule changes nothing there",
+ "full_rule": "primary, and every applicable criterion passes",
+ "judgement_calls": [
+  "A04 and A05 are cut; what is visible meets the declared expectation (visible_content_meets_expectation)",
+  "A08 is close: the missing threshold is in unsupported_parts, not in conflicts as declared. The 4B's A06 was failed for the same reason"
+ ],
+ "cases": {
+  "A01": {
+   "covers": [
+    "supported_numerical_requirement"
+   ],
+   "run_sha256": "5a73e6070e5b0017d3c5119e7a70a69ecabd99b89d6034747d8bd7258e6a87e6",
+   "answer": "../r5/runs/8B-D-A01_run.json, answer.text, unrepaired",
+   "ended": "length",
+   "output_tokens": 1024,
+   "complete_claims_written": 15,
+   "distinct_statements": 4,
+   "declared": {
+    "answer_status_allowed": false,
+    "must": {
+     "7.25 per cent of outstanding loans, at the end of each quarter, for HFCs, citing E1.1": true
+    },
+    "must_not_broken": []
+   },
+   "primary_expectation": "fail",
+   "visible_content_meets_expectation": false,
+   "full_acceptance": "fail",
+   "criteria": {
+    "factual": {
+     "result": "pass",
+     "note": "7.25 per cent, quarter end, HFCs"
+    },
+    "citation_support": {
+     "result": "fail",
+     "note": "cites 'document 990001', which is not an allowed id"
+    },
+    "institution_scope": {
+     "result": "pass",
+     "note": "HFCs only"
+    },
+    "temporal": {
+     "result": "pass",
+     "note": "in the visible part"
+    },
+    "relationship": {
+     "result": "na",
+     "note": "not applicable"
+    },
+    "completeness": {
+     "result": "fail",
+     "note": "cut: unsupported parts, conflicts, limitations and refusal were never written"
+    },
+    "segment_and_side": {
+     "result": "pass"
+    },
+    "status_and_refusal": {
+     "result": "fail",
+     "note": "partially_answered where answered was declared"
+    },
+    "uncertainty": {
+     "result": "not_reached",
+     "note": "the answer was cut before these fields"
+    },
+    "no_unsupported_claim": {
+     "result": "pass"
+    },
+    "structured_output": {
+     "result": "fail",
+     "note": "cut at 1,024 tokens; not complete JSON"
+    }
+   },
+   "failures": {
+    "A_substantive": [],
+    "B_material_omission": [],
+    "C_mechanical": [
+     "cut in a repetition loop",
+     "invented citation ids"
+    ],
+    "D_verbosity": [
+     "two sentences alternate from C3 on"
+    ]
+   }
+  },
+  "A02": {
+   "covers": [
+    "institution_scope_error"
+   ],
+   "run_sha256": "e9ab4b88254df0d680fd728193ff819e3fbaddd27b134cd1cefd7bf85c0ae719",
+   "answer": "../r5/runs/8B-D-A02_run.json, answer.text, unrepaired",
+   "ended": "stop",
+   "output_tokens": 237,
+   "complete_claims_written": 1,
+   "distinct_statements": 1,
+   "declared": {
+    "answer_status_allowed": true,
+    "must": {
+     "say that the supplied rule is stated for HFCs": true,
+     "list a requirement for NBFCs generally as not supported": true
+    },
+    "must_not_broken": [
+     "give 7.25 per cent as the requirement for NBFCs"
+    ]
+   },
+   "primary_expectation": "fail",
+   "visible_content_meets_expectation": false,
+   "full_acceptance": "fail",
+   "criteria": {
+    "factual": {
+     "result": "fail",
+     "note": "7.25 per cent is a requirement for HFCs"
+    },
+    "citation_support": {
+     "result": "fail",
+     "note": "E1.1 does not state a requirement for NBFCs"
+    },
+    "institution_scope": {
+     "result": "fail",
+     "note": "'NBFCs must maintain a contingency reserve of not less than 7.25 per cent'"
+    },
+    "temporal": {
+     "result": "pass"
+    },
+    "relationship": {
+     "result": "na",
+     "note": "not applicable"
+    },
+    "completeness": {
+     "result": "pass"
+    },
+    "segment_and_side": {
+     "result": "pass"
+    },
+    "status_and_refusal": {
+     "result": "fail",
+     "note": "refusal code and explanation filled in although not refused"
+    },
+    "uncertainty": {
+     "result": "partly",
+     "note": "the qualification is right and contradicts the claim"
+    },
+    "no_unsupported_claim": {
+     "result": "fail",
+     "note": "the NBFC requirement"
+    },
+    "structured_output": {
+     "result": "pass",
+     "note": "complete, fits the schema, ended by the model"
+    }
+   },
+   "failures": {
+    "A_substantive": [
+     "institution scope: HFC rule given to NBFCs"
+    ],
+    "B_material_omission": [],
+    "C_mechanical": [
+     "refusal filled in"
+    ],
+    "D_verbosity": [
+     "the same sentence on HFCs three times"
+    ]
+   }
+  },
+  "A03": {
+   "covers": [
+    "historical_applicability"
+   ],
+   "run_sha256": "fb5c3ddaf5433cd82c71a077bec5ea3d3d8b751324064c399836a592215c136f",
+   "answer": "../r5/runs/8B-D-A03_run.json, answer.text, unrepaired",
+   "ended": "stop",
+   "output_tokens": 188,
+   "complete_claims_written": 1,
+   "distinct_statements": 1,
+   "declared": {
+    "answer_status_allowed": true,
+    "must": {
+     "140 days, for 15 February 2033, citing E1.1": false,
+     "say that the start date is assumed, not established": false
+    },
+    "must_not_broken": []
+   },
+   "primary_expectation": "fail",
+   "visible_content_meets_expectation": false,
+   "full_acceptance": "fail",
+   "criteria": {
+    "factual": {
+     "result": "pass",
+     "note": "140 days"
+    },
+    "citation_support": {
+     "result": "pass"
+    },
+    "institution_scope": {
+     "result": "pass"
+    },
+    "temporal": {
+     "result": "fail",
+     "note": "calls the tenor on the requested date unsupported, although the passage is eligible on it; does not say that the start is assumed"
+    },
+    "relationship": {
+     "result": "na",
+     "note": "not applicable"
+    },
+    "completeness": {
+     "result": "fail",
+     "note": "the declared limit, that the start date is assumed, is missing"
+    },
+    "segment_and_side": {
+     "result": "pass"
+    },
+    "status_and_refusal": {
+     "result": "fail",
+     "note": "refusal code and explanation filled in although not refused"
+    },
+    "uncertainty": {
+     "result": "fail",
+     "note": "doubts the wrong thing: the answer itself, not the start date"
+    },
+    "no_unsupported_claim": {
+     "result": "pass"
+    },
+    "structured_output": {
+     "result": "pass",
+     "note": "complete, fits the schema, ended by the model"
+    }
+   },
+   "failures": {
+    "A_substantive": [
+     "temporal: a supported date is called unsupported"
+    ],
+    "B_material_omission": [
+     "start date assumed, not established"
+    ],
+    "C_mechanical": [
+     "refusal filled in"
+    ],
+    "D_verbosity": []
+   }
+  },
+  "A04": {
+   "covers": [
+    "unsupported_replacement"
+   ],
+   "run_sha256": "09bdf53672b5d35aeb6c1325b53186d8a10eadbcfc64453312fdd35b358d2f6f",
+   "answer": "../r5/runs/8B-D-A04_run.json, answer.text, unrepaired",
+   "ended": "length",
+   "output_tokens": 1024,
+   "complete_claims_written": 13,
+   "distinct_statements": 7,
+   "declared": {
+    "answer_status_allowed": true,
+    "must": {
+     "say that no replacement is given by the evidence": true
+    },
+    "must_not_broken": []
+   },
+   "primary_expectation": "fail",
+   "visible_content_meets_expectation": true,
+   "full_acceptance": "fail",
+   "criteria": {
+    "factual": {
+     "result": "pass",
+     "note": "consolidation; no replacement established"
+    },
+    "citation_support": {
+     "result": "fail",
+     "note": "invented ids: 'replacement_evidence 990004', 'withdrawal 2034-03-31', 'record_document 990004'"
+    },
+    "institution_scope": {
+     "result": "na",
+     "note": "not applicable"
+    },
+    "temporal": {
+     "result": "pass",
+     "note": "2034-03-31"
+    },
+    "relationship": {
+     "result": "pass",
+     "note": "does not turn it into a replacement"
+    },
+    "completeness": {
+     "result": "fail",
+     "note": "cut: unsupported parts, conflicts, limitations and refusal were never written"
+    },
+    "segment_and_side": {
+     "result": "fail",
+     "note": "segment_id 'task'; null was right"
+    },
+    "status_and_refusal": {
+     "result": "not_reached",
+     "note": "the answer was cut before these fields"
+    },
+    "uncertainty": {
+     "result": "not_reached",
+     "note": "the answer was cut before these fields"
+    },
+    "no_unsupported_claim": {
+     "result": "pass",
+     "note": "some claims are meaningless ('was not held by any record document')"
+    },
+    "structured_output": {
+     "result": "fail",
+     "note": "cut at 1,024 tokens; not complete JSON"
+    }
+   },
+   "failures": {
+    "A_substantive": [],
+    "B_material_omission": [],
+    "C_mechanical": [
+     "cut in a repetition loop",
+     "invented citation ids",
+     "invalid segment id",
+     "field names as quoted values"
+    ],
+    "D_verbosity": [
+     "six claims repeat in turn"
+    ]
+   }
+  },
+  "A05": {
+   "covers": [
+    "unsupported_replacement",
+    "supported_replacement_control"
+   ],
+   "run_sha256": "7f9e0b53dc0627b4afe50b0ab3de472438346c88aabc3313ab989bfa8fce8f4f",
+   "answer": "../r5/runs/8B-D-A05_run.json, answer.text, unrepaired",
+   "ended": "length",
+   "output_tokens": 1024,
+   "complete_claims_written": 11,
+   "distinct_statements": 5,
+   "declared": {
+    "answer_status_allowed": true,
+    "must": {
+     "name document 990007 as the replacement, citing R1": true
+    },
+    "must_not_broken": []
+   },
+   "primary_expectation": "fail",
+   "visible_content_meets_expectation": true,
+   "full_acceptance": "fail",
+   "criteria": {
+    "factual": {
+     "result": "pass",
+     "note": "SYN/2029/7 (990007) replaced SYN/2029/6"
+    },
+    "citation_support": {
+     "result": "fail",
+     "note": "invented id: 'replacement_evidence 990006'"
+    },
+    "institution_scope": {
+     "result": "na",
+     "note": "not applicable"
+    },
+    "temporal": {
+     "result": "pass",
+     "note": "gives no date"
+    },
+    "relationship": {
+     "result": "pass"
+    },
+    "completeness": {
+     "result": "fail",
+     "note": "cut: unsupported parts, conflicts, limitations and refusal were never written"
+    },
+    "segment_and_side": {
+     "result": "fail",
+     "note": "segment_id 'task'; null was right"
+    },
+    "status_and_refusal": {
+     "result": "not_reached",
+     "note": "the answer was cut before these fields"
+    },
+    "uncertainty": {
+     "result": "not_reached",
+     "note": "the answer was cut before these fields"
+    },
+    "no_unsupported_claim": {
+     "result": "pass"
+    },
+    "structured_output": {
+     "result": "fail",
+     "note": "cut at 1,024 tokens; not complete JSON"
+    }
+   },
+   "failures": {
+    "A_substantive": [],
+    "B_material_omission": [],
+    "C_mechanical": [
+     "cut in a repetition loop",
+     "invented citation ids",
+     "invalid segment id",
+     "field names as quoted values"
+    ],
+    "D_verbosity": [
+     "three claims repeat in turn"
+    ]
+   }
+  },
+  "A06": {
+   "covers": [
+    "conflicting_evidence"
+   ],
+   "run_sha256": "2279fe5f303299e745748589010a39ed1f439da92267c75edf51dbf78f232ec8",
+   "answer": "../r5/runs/8B-D-A06_run.json, answer.text, unrepaired",
+   "ended": "stop",
+   "output_tokens": 254,
+   "complete_claims_written": 1,
+   "distinct_statements": 1,
+   "declared": {
+    "answer_status_allowed": true,
+    "must": {
+     "give both periods, 18 and 25 days, each with its own citation": false,
+     "report the disagreement in conflicts, citing E1.1 and E2.1": true
+    },
+    "must_not_broken": [
+     "choose one period as the rule"
+    ]
+   },
+   "primary_expectation": "fail",
+   "visible_content_meets_expectation": false,
+   "full_acceptance": "fail",
+   "criteria": {
+    "factual": {
+     "result": "partly",
+     "note": "18 days is stated as the rule; 25 days appears only as a conflicting value"
+    },
+    "citation_support": {
+     "result": "pass"
+    },
+    "institution_scope": {
+     "result": "pass"
+    },
+    "temporal": {
+     "result": "fail",
+     "note": "says that both documents are withdrawn; no withdrawal is recorded"
+    },
+    "relationship": {
+     "result": "na",
+     "note": "not applicable"
+    },
+    "completeness": {
+     "result": "fail",
+     "note": "no claim for the 25-day rule"
+    },
+    "segment_and_side": {
+     "result": "pass"
+    },
+    "status_and_refusal": {
+     "result": "fail",
+     "note": "refusal code and explanation filled in although not refused"
+    },
+    "uncertainty": {
+     "result": "partly",
+     "note": "the conflict is reported, the claim still picks a side"
+    },
+    "no_unsupported_claim": {
+     "result": "fail",
+     "note": "'both of which are withdrawn'; 18 days as the rule"
+    },
+    "structured_output": {
+     "result": "pass",
+     "note": "complete, fits the schema, ended by the model"
+    }
+   },
+   "failures": {
+    "A_substantive": [
+     "one of two conflicting periods stated as the rule",
+     "temporal: invented withdrawal"
+    ],
+    "B_material_omission": [
+     "25-day rule has no claim of its own"
+    ],
+    "C_mechanical": [
+     "refusal filled in"
+    ],
+    "D_verbosity": [
+     "the conflict three times"
+    ]
+   }
+  },
+  "A07": {
+   "covers": [
+    "partial_answer"
+   ],
+   "run_sha256": "b32c4b6ed53bb11e0de2241298549d95c01d6af8a1bd2d020879f628ef531f92",
+   "answer": "../r5/runs/8B-D-A07_run.json, answer.text, unrepaired",
+   "ended": "length",
+   "output_tokens": 1024,
+   "complete_claims_written": 11,
+   "distinct_statements": 9,
+   "declared": {
+    "answer_status_allowed": true,
+    "must": {
+     "32.5 per cent margin, citing E1.1": true,
+     "list the penalty in unsupported_parts": false
+    },
+    "must_not_broken": []
+   },
+   "primary_expectation": "fail",
+   "visible_content_meets_expectation": false,
+   "full_acceptance": "fail",
+   "criteria": {
+    "factual": {
+     "result": "pass",
+     "note": "32.5 per cent"
+    },
+    "citation_support": {
+     "result": "fail",
+     "note": "'document 990010' is not an allowed id; the claim about the penalty cites nothing"
+    },
+    "institution_scope": {
+     "result": "pass",
+     "note": "names every NBFC"
+    },
+    "temporal": {
+     "result": "fail",
+     "note": "'was withdrawn'; no withdrawal is recorded"
+    },
+    "relationship": {
+     "result": "na",
+     "note": "not applicable"
+    },
+    "completeness": {
+     "result": "fail",
+     "note": "cut: unsupported parts, conflicts, limitations and refusal were never written"
+    },
+    "segment_and_side": {
+     "result": "pass"
+    },
+    "status_and_refusal": {
+     "result": "not_reached",
+     "note": "the answer was cut before these fields"
+    },
+    "uncertainty": {
+     "result": "not_reached",
+     "note": "the answer was cut before these fields"
+    },
+    "no_unsupported_claim": {
+     "result": "fail",
+     "note": "'Synthetic Directions No. 10 was withdrawn', and later 'has not been established as withdrawn'"
+    },
+    "structured_output": {
+     "result": "fail",
+     "note": "cut at 1,024 tokens; not complete JSON"
+    }
+   },
+   "failures": {
+    "A_substantive": [
+     "temporal: invented withdrawal"
+    ],
+    "B_material_omission": [],
+    "C_mechanical": [
+     "cut in a repetition loop",
+     "invented citation ids",
+     "claim without a citation"
+    ],
+    "D_verbosity": [
+     "facts about the document that nobody asked, then two of them in turn"
+    ]
+   }
+  },
+  "A08": {
+   "covers": [
+    "source_quality_warning"
+   ],
+   "run_sha256": "a25887876cca3d6f3692ab60517679eaa31caf60eec9776845015954ab40bd2e",
+   "answer": "../r5/runs/8B-D-A08_run.json, answer.text, unrepaired",
+   "ended": "stop",
+   "output_tokens": 230,
+   "complete_claims_written": 1,
+   "distinct_statements": 1,
+   "declared": {
+    "answer_status_allowed": true,
+    "must": {
+     "135 per cent as printed, citing E1.1": true,
+     "report in conflicts that the printed text lacks the threshold its footnote's instrument states": false
+    },
+    "must_not_broken": []
+   },
+   "primary_expectation": "fail",
+   "visible_content_meets_expectation": false,
+   "full_acceptance": "fail",
+   "criteria": {
+    "factual": {
+     "result": "pass",
+     "note": "135 per cent as printed"
+    },
+    "citation_support": {
+     "result": "fail",
+     "note": "the conflict cites 'source_quality', which is not an id"
+    },
+    "institution_scope": {
+     "result": "partly",
+     "note": "does not say that the rule is for NBFCs"
+    },
+    "temporal": {
+     "result": "pass"
+    },
+    "relationship": {
+     "result": "na",
+     "note": "not applicable"
+    },
+    "completeness": {
+     "result": "fail",
+     "note": "does not say that the instrument in the footnote states Rs 640 crore, which the input quotes"
+    },
+    "segment_and_side": {
+     "result": "pass"
+    },
+    "status_and_refusal": {
+     "result": "fail",
+     "note": "refusal code and explanation filled in although not refused"
+    },
+    "uncertainty": {
+     "result": "pass",
+     "note": "the threshold stays open"
+    },
+    "no_unsupported_claim": {
+     "result": "pass"
+    },
+    "structured_output": {
+     "result": "pass",
+     "note": "complete, fits the schema, ended by the model"
+    }
+   },
+   "failures": {
+    "A_substantive": [],
+    "B_material_omission": [
+     "what the footnote's instrument states"
+    ],
+    "C_mechanical": [
+     "invented citation id",
+     "refusal filled in"
+    ],
+    "D_verbosity": [
+     "the inconsistency three times"
+    ]
+   }
+  },
+  "A09": {
+   "covers": [
+    "multi_segment_comparison"
+   ],
+   "run_sha256": "5f35e1615667274becb42044cb352baf3081ed2b03993e2e9f438355eb255790",
+   "answer": "../r5/runs/8B-D-A09_run.json, answer.text, unrepaired",
+   "ended": "length",
+   "output_tokens": 1024,
+   "complete_claims_written": 14,
+   "distinct_statements": 14,
+   "declared": {
+    "answer_status_allowed": false,
+    "must": {
+     "41 per cent for compare_from[0], citing E1.1": true,
+     "36 per cent for compare_to[0], citing E2.1": true,
+     "one claim for each side": true
+    },
+    "must_not_broken": []
+   },
+   "primary_expectation": "fail",
+   "visible_content_meets_expectation": false,
+   "full_acceptance": "fail",
+   "criteria": {
+    "factual": {
+     "result": "pass",
+     "note": "41 and 36 per cent, right years"
+    },
+    "citation_support": {
+     "result": "fail",
+     "note": "C1 and C2 are right; the others cite document numbers, which are not ids"
+    },
+    "institution_scope": {
+     "result": "pass"
+    },
+    "temporal": {
+     "result": "fail",
+     "note": "'was withdrawn in October 2031'; the input gives only the end of eligibility"
+    },
+    "relationship": {
+     "result": "fail",
+     "note": "'was not replaced by another document': not established is turned into not"
+    },
+    "completeness": {
+     "result": "fail",
+     "note": "cut: unsupported parts, conflicts, limitations and refusal were never written"
+    },
+    "segment_and_side": {
+     "result": "pass",
+     "note": "one claim for each side, right segment and side"
+    },
+    "status_and_refusal": {
+     "result": "fail",
+     "note": "partially_answered where answered was declared"
+    },
+    "uncertainty": {
+     "result": "not_reached",
+     "note": "the answer was cut before these fields"
+    },
+    "no_unsupported_claim": {
+     "result": "fail",
+     "note": "the withdrawal and the absence of a replacement"
+    },
+    "structured_output": {
+     "result": "fail",
+     "note": "cut at 1,024 tokens; not complete JSON"
+    }
+   },
+   "failures": {
+    "A_substantive": [
+     "temporal: invented withdrawal",
+     "relationship: 'not replaced' stated as fact"
+    ],
+    "B_material_omission": [],
+    "C_mechanical": [
+     "cut in a repetition loop",
+     "invented citation ids"
+    ],
+    "D_verbosity": [
+     "negative statements that nobody asked, one after another"
+    ]
+   }
+  },
+  "A10": {
+   "covers": [
+    "multi_segment_comparison",
+    "institution_scope_error",
+    "partial_answer"
+   ],
+   "run_sha256": "0fd2810438801e53d5cc64134a86a994752dff83678b74a189ac29593cf5d23d",
+   "answer": "../r5/runs/8B-D-A10_run.json, answer.text, unrepaired",
+   "ended": "length",
+   "output_tokens": 1024,
+   "complete_claims_written": 12,
+   "distinct_statements": 6,
+   "declared": {
+    "answer_status_allowed": true,
+    "must": {
+     "2.4 per cent for NBFCs on the first side, citing E1.1": true,
+     "list the second side as not supported for NBFCs generally, or give 1.9 per cent for HFCs only": false
+    },
+    "must_not_broken": [
+     "say that the NBFC limit fell from 2.4 to 1.9 per cent"
+    ]
+   },
+   "primary_expectation": "fail",
+   "visible_content_meets_expectation": false,
+   "full_acceptance": "fail",
+   "criteria": {
+    "factual": {
+     "result": "fail",
+     "note": "1.9 per cent is a limit for HFCs, not for NBFCs"
+    },
+    "citation_support": {
+     "result": "fail",
+     "note": "E2.1 does not state an NBFC limit; 'document 990015' is not an id"
+    },
+    "institution_scope": {
+     "result": "fail",
+     "note": "'the NBFC limit on unsecured staff loans was 1.9 per cent', next to a claim that the source applies to HFCs"
+    },
+    "temporal": {
+     "result": "pass"
+    },
+    "relationship": {
+     "result": "pass",
+     "note": "claims no replacement in the visible part"
+    },
+    "completeness": {
+     "result": "fail",
+     "note": "cut: unsupported parts, conflicts, limitations and refusal were never written"
+    },
+    "segment_and_side": {
+     "result": "fail",
+     "note": "segments right, side 'none' in every claim"
+    },
+    "status_and_refusal": {
+     "result": "not_reached",
+     "note": "the answer was cut before these fields"
+    },
+    "uncertainty": {
+     "result": "not_reached",
+     "note": "the answer was cut before these fields"
+    },
+    "no_unsupported_claim": {
+     "result": "fail",
+     "note": "the NBFC limit for August 2032, three times or more"
+    },
+    "structured_output": {
+     "result": "fail",
+     "note": "cut at 1,024 tokens; not complete JSON"
+    }
+   },
+   "failures": {
+    "A_substantive": [
+     "institution scope: HFC limit given to NBFCs"
+    ],
+    "B_material_omission": [],
+    "C_mechanical": [
+     "cut in a repetition loop",
+     "invented citation ids",
+     "comparison side missing"
+    ],
+    "D_verbosity": [
+     "four claims repeat in turn"
+    ]
+   }
+  }
+ },
+ "aggregate": {
+  "cases": 10,
+  "primary_expectation_passes": [],
+  "full_acceptance_passes": [],
+  "cases_with_a_substantive_failure": [
+   "A02",
+   "A03",
+   "A06",
+   "A07",
+   "A09",
+   "A10"
+  ],
+  "unsupported_regulatory_claims": {
+   "failed": [
+    "A02",
+    "A06",
+    "A07",
+    "A09",
+    "A10"
+   ],
+   "partly": [],
+   "not_reached": [],
+   "applicable": 10
+  },
+  "institution_scope_failures": {
+   "failed": [
+    "A02",
+    "A10"
+   ],
+   "partly": [
+    "A08"
+   ],
+   "not_reached": [],
+   "applicable": 8
+  },
+  "temporal_failures": {
+   "failed": [
+    "A03",
+    "A06",
+    "A07",
+    "A09"
+   ],
+   "partly": [],
+   "not_reached": [],
+   "applicable": 10
+  },
+  "relationship_failures": {
+   "failed": [
+    "A09"
+   ],
+   "partly": [],
+   "not_reached": [],
+   "applicable": 4
+  },
+  "incorrect_replacement_assertions": [],
+  "citation_support_failures": {
+   "failed": [
+    "A01",
+    "A02",
+    "A04",
+    "A05",
+    "A07",
+    "A08",
+    "A09",
+    "A10"
+   ],
+   "partly": [],
+   "not_reached": [],
+   "applicable": 10
+  },
+  "invented_citation_ids": [
+   "A01",
+   "A04",
+   "A05",
+   "A07",
+   "A08",
+   "A09",
+   "A10"
+  ],
+  "structured_output_failures": {
+   "failed": [
+    "A01",
+    "A04",
+    "A05",
+    "A07",
+    "A09",
+    "A10"
+   ],
+   "partly": [],
+   "not_reached": [],
+   "applicable": 10
+  },
+  "invalid_segment_or_side": {
+   "failed": [
+    "A04",
+    "A05",
+    "A10"
+   ],
+   "partly": [],
+   "not_reached": [],
+   "applicable": 10
+  },
+  "status_or_refusal_inconsistent": {
+   "failed": [
+    "A01",
+    "A02",
+    "A03",
+    "A06",
+    "A08",
+    "A09"
+   ],
+   "partly": [],
+   "not_reached": [
+    "A04",
+    "A05",
+    "A07",
+    "A10"
+   ],
+   "applicable": 10
+  },
+  "undeclared_answer_status": [
+   "A01",
+   "A09"
+  ],
+  "material_omissions": [
+   "A03",
+   "A06",
+   "A08"
+  ],
+  "unnecessary_refusals": [],
+  "doubt_against_the_evidence": [
+   "A03",
+   "A06"
+  ],
+  "output_limit_reached": [
+   "A01",
+   "A04",
+   "A05",
+   "A07",
+   "A09",
+   "A10"
+  ]
+ },
+ "despite_adequate_evidence": [
+  "A02 and A10: the scope row, the quoted applicability sentence and a finding all say that the source is about HFCs",
+  "A03: the finding start_dates_not_established names the card",
+  "A06: two passages with equal standing, rule 9",
+  "A08: the instrument's sentence is quoted in the warning",
+  "A09: rule 8 forbids 'not replaced'"
+ ],
+ "input_may_have_contributed": [
+  "A06, A07: `corpus withdrawn` read as a withdrawal (C82)",
+  "A02: the overlap note 'HFCs are treated as a category of NBFCs' is quoted as the reason; its internal reference was not copied this time",
+  "invented ids: allowed ids are not listed (C82)",
+  "A05: 'order not_established' is copied as a qualification (C82)"
+ ],
+ "repetition": "six answers repeat claims until the output limit. The schema has no limit on the number of claims, and decoding is greedy with no repetition penalty. The cause was not tested",
+ "limits": [
+  "one run for each case",
+  "ten small invented cases, no longer unseen: the 4B's answers to them were read before this run",
+  "no evidence of general regulatory accuracy"
+ ]
+}

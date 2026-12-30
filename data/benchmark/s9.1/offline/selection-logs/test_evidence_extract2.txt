@@ -1,0 +1,36 @@
+the parts of a question
+ok   commas and 'and' cut, the asking words, dates and groups do not count
+ok   a question about one thing has one part
+ok   a part made of common words is about the thing before it
+ok   the condition of a group is no part, and its words count elsewhere
+a comparison of three things
+ok   every part has its text for both periods
+ok   the order is part by part, first period before second
+ok   the first module quoted none or some of them, and named the rest in the trace only
+ok   with room for four, two parts are whole and the third is named
+ok   ... and each unquoted passage is listed
+ok   a passage is never shortened to fit
+missing evidence
+ok   a part without text in one period is told
+ok   ... with what is supplied for that period
+ok   background text never stands in for rule text
+ok   a part that no text speaks of is told as such
+ok   a question without a subject gets no quotation, and is told what is supplied
+groups
+ok   each group has its own text for each part
+ok   a text for a kind of the asked group is quoted for reference only
+ok   a text for another group is never quoted, and the reader is told why
+the same words, disagreement and defects
+ok   the same words in the second period are told, not left out
+ok   both sides of a disagreement are quoted
+ok   a defective text keeps its warning
+beside checked statements
+ok   what a statement tells is not quoted again; the rest is
+ok   only the wanted period
+what was right before stays right
+ok   every quotation of the first module is still there (15 invented cases)
+P03 version 2, from its saved input (regression, C112)
+ok   every rule text of both periods is quoted; the background text is not
+ok   the first module quoted two of the four
+ok   the input is not changed
+PASS

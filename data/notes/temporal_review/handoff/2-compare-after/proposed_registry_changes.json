@@ -1,0 +1,1049 @@
+{
+ "status": "PROPOSED. Not applied to data/parsed/temporary_validity.jsonl",
+ "registry_now": {
+  "path": "data/parsed/temporary_validity.jsonl",
+  "sha256": "dbda78bdedebd93c2aa470c8b636aa20f032c64134b3eba8cb6ec06ed09e9a15",
+  "rows": 10
+ },
+ "existing_rows_changed": 0,
+ "changes": [
+  {
+   "change_id": "PC-01",
+   "action": "add a row",
+   "row_id": "417::clau-28#7.6-higher-limit",
+   "from": "TP-1",
+   "document_id": 417,
+   "official_reference": "REF.DNBS(PD).CC.NO.15/02.01/2000-2001",
+   "chunk_id": "417::clau-28",
+   "scope": "provision",
+   "start_char": 633,
+   "end_char": 1019,
+   "text": "If an NBFC, in view of its current asset -liability profile and the consequential structural mismatches, needs higher tolerance level, it could operate with higher limit sanctioned by its Board / Management Committee giving specific reasons on the need for such higher limit. The discretion to allow a higher tolerance level is intended for a temporary period, i.e. till March 31, 2002.",
+   "end_state": "stated",
+   "last_day": "2002-03-31",
+   "last_day_basis": "stated",
+   "valid_until_if_accepted": "2002-04-01",
+   "applied": "pending_embedding",
+   "evidence": [
+    {
+     "document_id": 417,
+     "quote": "If an NBFC, in view of its current asset -liability profile and the consequential structural mismatches, needs higher tolerance level, it could operate with higher limit sanctioned by its Board / Management Committee giving specific reasons on the need for such higher limit. The discretion to allow a higher tolerance level is intended for a temporary period, i.e. till March 31, 2002",
+     "page": "data/raw/circulars/417.html",
+     "page_sha256": "ea5f142a31a86db44a380a5461d65ef5dc1499ee5fbe4d45c5f3237db2697c3a",
+     "characters_in_page_text": [
+      20793,
+      21178
+     ],
+     "times_on_page": 1
+    }
+   ],
+   "eligibility_now": [
+    {
+     "entry_id": "417::clau-28",
+     "eligible": [
+      {
+       "valid_from": "2001-06-27",
+       "valid_until": "2025-11-28"
+      }
+     ]
+    }
+   ],
+   "expected_effect": "none until the shortened text has an embedding; then the lapsed words are no longer offered after the last day",
+   "not_affected": "the rest of paragraph 7.6, with the 15% limit",
+   "shortened_text_needed": true,
+   "new_embedding_needed": true,
+   "open_question": "Whether RBI prolonged the discretion in a document that is not held is not known. Later circulars on the subject for this group (5072, 5845, 7394) speak of the system without this discretion, which proves nothing about its end."
+  },
+  {
+   "change_id": "PC-02",
+   "action": "add a row",
+   "row_id": "12952::clau-2.15#83-proviso-i",
+   "from": "TP-2",
+   "document_id": 12952,
+   "official_reference": "DOR.STR.REC.271/21.04.048/2025-26",
+   "chunk_id": "12952::clau-2.15",
+   "scope": "provision",
+   "start_char": 354,
+   "end_char": 688,
+   "text": "(i) The difference between the carrying value of such SRs and the valuation arrived at in terms of this clause, as on the next financial reporting date after the date of issuance of these directions, may be provided over a five-year period starting with the financial year ending March 31, 2022 – i.e. from FY 2021-22 till FY 2025-26.",
+   "end_state": "stated",
+   "last_day": "2026-03-31",
+   "last_day_basis": "computed: the last day of FY 2025-26, the last year named. The source names the year, not the day",
+   "valid_until_if_accepted": "2026-04-01",
+   "applied": "pending_embedding",
+   "evidence": [
+    {
+     "document_id": 12952,
+     "quote": "may be provided over a five-year period starting with the financial year ending March 31, 2022 - i.e. from FY 2021-22 till FY 2025-26",
+     "page": "data/raw/live/12952.html",
+     "page_sha256": "a5ff37b13a5db8a3859a335543b728bd6dbc65694bc14868784e4c6b3547549b",
+     "characters_in_page_text": [
+      54217,
+      54350
+     ],
+     "times_on_page": 1
+    },
+    {
+     "document_id": 12952,
+     "quote": "Provided that in respect of valuation of investment in SRs outstanding in the books of NBFCs, as on September 24, 2021, the following treatment shall be applicable",
+     "page": "data/raw/live/12952.html",
+     "page_sha256": "a5ff37b13a5db8a3859a335543b728bd6dbc65694bc14868784e4c6b3547549b",
+     "characters_in_page_text": [
+      53852,
+      54015
+     ],
+     "times_on_page": 1
+    },
+    {
+     "document_id": 12952,
+     "quote": "the provisioning made in each of the financial years in compliance of sub-clause (a) above is not less than one fifth of the required provisioning on this count",
+     "page": "data/raw/live/12952.html",
+     "page_sha256": "a5ff37b13a5db8a3859a335543b728bd6dbc65694bc14868784e4c6b3547549b",
+     "characters_in_page_text": [
+      54579,
+      54739
+     ],
+     "times_on_page": 1
+    }
+   ],
+   "eligibility_now": [
+    {
+     "entry_id": "12952::clau-2.15",
+     "eligible": [
+      {
+       "valid_from": "2026-09-12",
+       "valid_until": null
+      }
+     ]
+    }
+   ],
+   "expected_effect": "none until the shortened text has an embedding; then the lapsed words are no longer offered after the last day",
+   "not_affected": "items (ii) and (iv) of the proviso and all other paragraphs of the passage",
+   "shortened_text_needed": true,
+   "new_embedding_needed": true,
+   "open_question": "The accounts of FY 2025-26 are closed after 31 March 2026, so an entry for that year can still be made later. Item (iii) speaks of 'sub-clause (a)', which does not exist in this numbering; it is read as item (i)."
+  },
+  {
+   "change_id": "PC-03",
+   "action": "add a row",
+   "row_id": "12952::clau-2.15#83-proviso-iii",
+   "from": "TP-2",
+   "document_id": 12952,
+   "official_reference": "DOR.STR.REC.271/21.04.048/2025-26",
+   "chunk_id": "12952::clau-2.15",
+   "scope": "provision",
+   "start_char": 838,
+   "end_char": 1077,
+   "text": "(iii) NBFCs concerned shall put in place a board approved plan to ensure that the provisioning made in each of the financial years in compliance of sub-clause (a) above is not less than one fifth of the required provisioning on this count.",
+   "end_state": "stated",
+   "last_day": "2026-03-31",
+   "last_day_basis": "computed: the last day of FY 2025-26, the last year named. The source names the year, not the day",
+   "valid_until_if_accepted": "2026-04-01",
+   "applied": "pending_embedding",
+   "evidence": [
+    {
+     "document_id": 12952,
+     "quote": "may be provided over a five-year period starting with the financial year ending March 31, 2022 - i.e. from FY 2021-22 till FY 2025-26",
+     "page": "data/raw/live/12952.html",
+     "page_sha256": "a5ff37b13a5db8a3859a335543b728bd6dbc65694bc14868784e4c6b3547549b",
+     "characters_in_page_text": [
+      54217,
+      54350
+     ],
+     "times_on_page": 1
+    },
+    {
+     "document_id": 12952,
+     "quote": "Provided that in respect of valuation of investment in SRs outstanding in the books of NBFCs, as on September 24, 2021, the following treatment shall be applicable",
+     "page": "data/raw/live/12952.html",
+     "page_sha256": "a5ff37b13a5db8a3859a335543b728bd6dbc65694bc14868784e4c6b3547549b",
+     "characters_in_page_text": [
+      53852,
+      54015
+     ],
+     "times_on_page": 1
+    },
+    {
+     "document_id": 12952,
+     "quote": "the provisioning made in each of the financial years in compliance of sub-clause (a) above is not less than one fifth of the required provisioning on this count",
+     "page": "data/raw/live/12952.html",
+     "page_sha256": "a5ff37b13a5db8a3859a335543b728bd6dbc65694bc14868784e4c6b3547549b",
+     "characters_in_page_text": [
+      54579,
+      54739
+     ],
+     "times_on_page": 1
+    }
+   ],
+   "eligibility_now": [
+    {
+     "entry_id": "12952::clau-2.15",
+     "eligible": [
+      {
+       "valid_from": "2026-09-12",
+       "valid_until": null
+      }
+     ]
+    }
+   ],
+   "expected_effect": "none until the shortened text has an embedding; then the lapsed words are no longer offered after the last day",
+   "not_affected": "items (ii) and (iv) of the proviso and all other paragraphs of the passage",
+   "shortened_text_needed": true,
+   "new_embedding_needed": true,
+   "open_question": "The accounts of FY 2025-26 are closed after 31 March 2026, so an entry for that year can still be made later. Item (iii) speaks of 'sub-clause (a)', which does not exist in this numbering; it is read as item (i)."
+  },
+  {
+   "change_id": "PC-04",
+   "action": "add a row",
+   "row_id": "12977::clau-2.14#82-proviso-i",
+   "from": "TP-3",
+   "document_id": 12977,
+   "official_reference": "DOR.STR.REC.246/21.04.048/2025-26",
+   "chunk_id": "12977::clau-2.14",
+   "scope": "provision",
+   "start_char": 1874,
+   "end_char": 2208,
+   "text": "(i) The difference between the carrying value of such SRs and the valuation arrived at in terms of this clause, as on the next financial reporting date after the date of issuance of these directions, may be provided over a five-year period starting with the financial year ending March 31, 2022 – i.e. from FY 2021-22 till FY 2025-26.",
+   "end_state": "stated",
+   "last_day": "2026-03-31",
+   "last_day_basis": "computed: the last day of FY 2025-26, the last year named. The source names the year, not the day",
+   "valid_until_if_accepted": "2026-04-01",
+   "applied": "pending_embedding",
+   "evidence": [
+    {
+     "document_id": 12977,
+     "quote": "may be provided over a five-year period starting with the financial year ending March 31, 2022 - i.e. from FY 2021-22 till FY 2025-26",
+     "page": "data/raw/live/12977.html",
+     "page_sha256": "287918e5fa99e5e6e99e5057083f687e9debdce035988819087c31ac31d47f21",
+     "characters_in_page_text": [
+      52221,
+      52354
+     ],
+     "times_on_page": 1
+    },
+    {
+     "document_id": 12977,
+     "quote": "Provided that in respect of valuation of investment in SRs outstanding in the books of AIFIs, as on September 24, 2021, the following treatment shall be applicable",
+     "page": "data/raw/live/12977.html",
+     "page_sha256": "287918e5fa99e5e6e99e5057083f687e9debdce035988819087c31ac31d47f21",
+     "characters_in_page_text": [
+      51856,
+      52019
+     ],
+     "times_on_page": 1
+    },
+    {
+     "document_id": 12977,
+     "quote": "the provisioning made in each of the financial years in compliance of sub-clause (a) above is not less than one fifth of the required provisioning on this count",
+     "page": "data/raw/live/12977.html",
+     "page_sha256": "287918e5fa99e5e6e99e5057083f687e9debdce035988819087c31ac31d47f21",
+     "characters_in_page_text": [
+      52583,
+      52743
+     ],
+     "times_on_page": 1
+    }
+   ],
+   "eligibility_now": [
+    {
+     "entry_id": "12977::clau-2.14",
+     "eligible": [
+      {
+       "valid_from": "2026-09-12",
+       "valid_until": null
+      }
+     ]
+    }
+   ],
+   "expected_effect": "none until the shortened text has an embedding; then the lapsed words are no longer offered after the last day",
+   "not_affected": "items (ii) and (iv) of the proviso and all other paragraphs of the passage",
+   "shortened_text_needed": true,
+   "new_embedding_needed": true,
+   "open_question": "As for 12952. In addition no version after 31 March 2026 is dated on this page."
+  },
+  {
+   "change_id": "PC-05",
+   "action": "add a row",
+   "row_id": "12977::clau-2.14#82-proviso-iii",
+   "from": "TP-3",
+   "document_id": 12977,
+   "official_reference": "DOR.STR.REC.246/21.04.048/2025-26",
+   "chunk_id": "12977::clau-2.14",
+   "scope": "provision",
+   "start_char": 2358,
+   "end_char": 2597,
+   "text": "(iii) AIFIs concerned shall put in place a board approved plan to ensure that the provisioning made in each of the financial years in compliance of sub-clause (a) above is not less than one fifth of the required provisioning on this count.",
+   "end_state": "stated",
+   "last_day": "2026-03-31",
+   "last_day_basis": "computed: the last day of FY 2025-26, the last year named. The source names the year, not the day",
+   "valid_until_if_accepted": "2026-04-01",
+   "applied": "pending_embedding",
+   "evidence": [
+    {
+     "document_id": 12977,
+     "quote": "may be provided over a five-year period starting with the financial year ending March 31, 2022 - i.e. from FY 2021-22 till FY 2025-26",
+     "page": "data/raw/live/12977.html",
+     "page_sha256": "287918e5fa99e5e6e99e5057083f687e9debdce035988819087c31ac31d47f21",
+     "characters_in_page_text": [
+      52221,
+      52354
+     ],
+     "times_on_page": 1
+    },
+    {
+     "document_id": 12977,
+     "quote": "Provided that in respect of valuation of investment in SRs outstanding in the books of AIFIs, as on September 24, 2021, the following treatment shall be applicable",
+     "page": "data/raw/live/12977.html",
+     "page_sha256": "287918e5fa99e5e6e99e5057083f687e9debdce035988819087c31ac31d47f21",
+     "characters_in_page_text": [
+      51856,
+      52019
+     ],
+     "times_on_page": 1
+    },
+    {
+     "document_id": 12977,
+     "quote": "the provisioning made in each of the financial years in compliance of sub-clause (a) above is not less than one fifth of the required provisioning on this count",
+     "page": "data/raw/live/12977.html",
+     "page_sha256": "287918e5fa99e5e6e99e5057083f687e9debdce035988819087c31ac31d47f21",
+     "characters_in_page_text": [
+      52583,
+      52743
+     ],
+     "times_on_page": 1
+    }
+   ],
+   "eligibility_now": [
+    {
+     "entry_id": "12977::clau-2.14",
+     "eligible": [
+      {
+       "valid_from": "2026-09-12",
+       "valid_until": null
+      }
+     ]
+    }
+   ],
+   "expected_effect": "none until the shortened text has an embedding; then the lapsed words are no longer offered after the last day",
+   "not_affected": "items (ii) and (iv) of the proviso and all other paragraphs of the passage",
+   "shortened_text_needed": true,
+   "new_embedding_needed": true,
+   "open_question": "As for 12952. In addition no version after 31 March 2026 is dated on this page."
+  },
+  {
+   "change_id": "PC-06",
+   "action": "add a row",
+   "row_id": "5073::clau-25",
+   "from": "TP-4",
+   "document_id": 5073,
+   "official_reference": "DNBS(PD)CCNO.157/03.10.001/2009-10",
+   "chunk_id": "5073::clau-25",
+   "scope": "chunk",
+   "start_char": null,
+   "end_char": null,
+   "text": null,
+   "end_state": "not_established",
+   "last_day": "2009-09-30",
+   "last_day_basis": "stated in 4845, not in 5073: the last of its three steps, as in the registered row of 4845",
+   "valid_until_if_accepted": "2009-10-01",
+   "applied": "chunk_end",
+   "evidence": [
+    {
+     "document_id": 5073,
+     "quote": "The Government of India has approved a scheme for providing liquidity support to eligible NBFCs-ND-SI through a Special Purpose Vehicle (SPV) for meeting the temporary liquidity mismatches in the operations",
+     "page": "data/raw/circulars/5073.html",
+     "page_sha256": "2d5cd6244c097f737acb731600ad21bdccf59009950fd94fc70e8601a4e6eae9",
+     "characters_in_page_text": [
+      22539,
+      22745
+     ],
+     "times_on_page": 1
+    },
+    {
+     "document_id": 5073,
+     "quote": "The SPV will purchase the short term papers from eligible NBFCs-ND-SI to meet temporary liquidity mismatches. (Details are given in DNBS (PD) CC.No.136 /03.10.001/2008-09 dated February 18, 2009",
+     "page": "data/raw/circulars/5073.html",
+     "page_sha256": "2d5cd6244c097f737acb731600ad21bdccf59009950fd94fc70e8601a4e6eae9",
+     "characters_in_page_text": [
+      23036,
+      23230
+     ],
+     "times_on_page": 1
+    },
+    {
+     "document_id": 4845,
+     "quote": "The facility would not be available for any paper issued after March 31, 2009 and the SPV would cease to make fresh purchases after June 30, 2009 and would recover all dues by September 30, 2009",
+     "page": "data/raw/circulars/4845.html",
+     "page_sha256": "2d407a26af195fa80a25e956dd4555e9e0e9bc5bf18fcb6cef3124590a9452b9",
+     "characters_in_page_text": [
+      2814,
+      3008
+     ],
+     "times_on_page": 1
+    }
+   ],
+   "eligibility_now": [
+    {
+     "entry_id": "5073::clau-25",
+     "eligible": [
+      {
+       "valid_from": "2009-07-01",
+       "valid_until": "2025-11-28"
+      }
+     ]
+    }
+   ],
+   "expected_effect": "the entry is no longer eligible after the last day",
+   "not_affected": "all other paragraphs of 5073",
+   "shortened_text_needed": false,
+   "new_embedding_needed": false,
+   "open_question": "5073 is dated 1 July 2009, one day after purchases were to stop, and says 'will purchase'. Either the text was out of date when issued, or the dates had been moved by a document that is not held. The sources held do not decide this."
+  },
+  {
+   "change_id": "PC-07",
+   "action": "add a row",
+   "row_id": "5073::clau-26",
+   "from": "TP-4",
+   "document_id": 5073,
+   "official_reference": "DNBS(PD)CCNO.157/03.10.001/2009-10",
+   "chunk_id": "5073::clau-26",
+   "scope": "chunk",
+   "start_char": null,
+   "end_char": null,
+   "text": null,
+   "end_state": "not_established",
+   "last_day": "2009-09-30",
+   "last_day_basis": "stated in 4845, not in 5073: the last of its three steps, as in the registered row of 4845",
+   "valid_until_if_accepted": "2009-10-01",
+   "applied": "chunk_end",
+   "evidence": [
+    {
+     "document_id": 5073,
+     "quote": "The Government of India has approved a scheme for providing liquidity support to eligible NBFCs-ND-SI through a Special Purpose Vehicle (SPV) for meeting the temporary liquidity mismatches in the operations",
+     "page": "data/raw/circulars/5073.html",
+     "page_sha256": "2d5cd6244c097f737acb731600ad21bdccf59009950fd94fc70e8601a4e6eae9",
+     "characters_in_page_text": [
+      22539,
+      22745
+     ],
+     "times_on_page": 1
+    },
+    {
+     "document_id": 5073,
+     "quote": "The SPV will purchase the short term papers from eligible NBFCs-ND-SI to meet temporary liquidity mismatches. (Details are given in DNBS (PD) CC.No.136 /03.10.001/2008-09 dated February 18, 2009",
+     "page": "data/raw/circulars/5073.html",
+     "page_sha256": "2d5cd6244c097f737acb731600ad21bdccf59009950fd94fc70e8601a4e6eae9",
+     "characters_in_page_text": [
+      23036,
+      23230
+     ],
+     "times_on_page": 1
+    },
+    {
+     "document_id": 4845,
+     "quote": "The facility would not be available for any paper issued after March 31, 2009 and the SPV would cease to make fresh purchases after June 30, 2009 and would recover all dues by September 30, 2009",
+     "page": "data/raw/circulars/4845.html",
+     "page_sha256": "2d407a26af195fa80a25e956dd4555e9e0e9bc5bf18fcb6cef3124590a9452b9",
+     "characters_in_page_text": [
+      2814,
+      3008
+     ],
+     "times_on_page": 1
+    }
+   ],
+   "eligibility_now": [
+    {
+     "entry_id": "5073::clau-26",
+     "eligible": [
+      {
+       "valid_from": "2009-07-01",
+       "valid_until": "2025-11-28"
+      }
+     ]
+    }
+   ],
+   "expected_effect": "the entry is no longer eligible after the last day",
+   "not_affected": "all other paragraphs of 5073",
+   "shortened_text_needed": false,
+   "new_embedding_needed": false,
+   "open_question": "5073 is dated 1 July 2009, one day after purchases were to stop, and says 'will purchase'. Either the text was out of date when issued, or the dates had been moved by a document that is not held. The sources held do not decide this."
+  },
+  {
+   "change_id": "PC-08",
+   "action": "add a row",
+   "row_id": "8195::clau-8.1#ap-add-back",
+   "from": "TP-5",
+   "document_id": 8195,
+   "official_reference": "DNBS.(PD)CC.NO.347/03.10.38/2013-14",
+   "chunk_id": "8195::clau-8.1",
+   "scope": "provision",
+   "start_char": 1374,
+   "end_char": 1984,
+   "text": "5 For the calculation of CRAR, the provisioning made towards AP portfolio shall be notionally reckoned as part of NOF and there shall be progressive reduction in such recognition of the provisions for AP portfolio equally over a period of 5 years. Accordingly 100 per cent of the provision made for the AP portfolio as on March 31, 2013 would be added back notionally to NOF for CRAR purposes as on that date. This add-back would be progressively reduced by 20 per cent each year i.e. up to March 2017. An illustration of this has been provided in Annex-3 . No write-back or phased provisioning is permissible.",
+   "end_state": "not_established",
+   "last_day": "2017-03-31",
+   "last_day_basis": "computed from 'up to March 2017'; Annex 3 still adds back 20 for 2016-17",
+   "valid_until_if_accepted": "2017-04-01",
+   "applied": "not_applied",
+   "evidence": [
+    {
+     "document_id": 8195,
+     "quote": "This add-back would be progressively reduced by 20 per cent each year i.e. up to March 2017",
+     "page": "data/raw/circulars/8195.html",
+     "page_sha256": "877506d1d1e76c1894c40178f21e9c911552ed2dc49c1ad4c0f08aaf67d38ba0",
+     "characters_in_page_text": [
+      9898,
+      9989
+     ],
+     "times_on_page": 1
+    },
+    {
+     "document_id": 8195,
+     "quote": "there shall be progressive reduction in such recognition of the provisions for AP portfolio equally over a period of 5 years",
+     "page": "data/raw/circulars/8195.html",
+     "page_sha256": "877506d1d1e76c1894c40178f21e9c911552ed2dc49c1ad4c0f08aaf67d38ba0",
+     "characters_in_page_text": [
+      9610,
+      9734
+     ],
+     "times_on_page": 1
+    },
+    {
+     "document_id": 8195,
+     "quote": "2016-17 -19 20 1 18 17 100 20 2017-18 -2 0 -2 15 17 100 0",
+     "page": "data/raw/circulars/8195.html",
+     "page_sha256": "877506d1d1e76c1894c40178f21e9c911552ed2dc49c1ad4c0f08aaf67d38ba0",
+     "characters_in_page_text": [
+      24654,
+      24711
+     ],
+     "times_on_page": 1
+    }
+   ],
+   "eligibility_now": [],
+   "expected_effect": "none: the document has no search entry (a revised page of a withdrawn circular is never eligible). The row is a record",
+   "not_affected": "the 15 per cent ratio and the rest of the note",
+   "shortened_text_needed": false,
+   "new_embedding_needed": false,
+   "open_question": "The text says 'up to March 2017'; Annex 3 shows 20 for 2016-17 and nothing for 2017-18. Whether the last 20 per cent held during FY 2017-18, until the next balance sheet, is not said."
+  },
+  {
+   "change_id": "PC-09",
+   "action": "add a row",
+   "row_id": "9012::clau-7#ap-add-back",
+   "from": "TP-6",
+   "document_id": 9012,
+   "official_reference": "DNBS.(PD)CC.NO.395/03.10.38/2014-15",
+   "chunk_id": "9012::clau-7",
+   "scope": "provision",
+   "start_char": 1040,
+   "end_char": 1653,
+   "text": "5 c. For the calculation of CRAR, the provisioning made towards AP portfolio shall be notionally reckoned as part of NOF and there shall be progressive reduction in such recognition of the provisions for AP portfolio equally over a period of 5 years. Accordingly 100 per cent of the provision made for the AP portfolio as on March 31, 2013 would be added back notionally to NOF for CRAR purposes as on that date. This add-back would be progressively reduced by 20 per cent each year i.e. up to March 2017. An illustration of this has been provided in Annex-3 . No write-back or phased provisioning is permissible.",
+   "end_state": "not_established",
+   "last_day": "2017-03-31",
+   "last_day_basis": "computed from 'up to March 2017'; Annex 3 still adds back 20 for 2016-17",
+   "valid_until_if_accepted": "2017-04-01",
+   "applied": "not_applied",
+   "evidence": [
+    {
+     "document_id": 9012,
+     "quote": "This add-back would be progressively reduced by 20 per cent each year i.e. up to March 2017",
+     "page": "data/raw/circulars/9012.html",
+     "page_sha256": "f8e30f3ecd4d21072a7781451585d2c8e3a405b9f6fc3f1a9076bb5d178c80dd",
+     "characters_in_page_text": [
+      8477,
+      8568
+     ],
+     "times_on_page": 1
+    },
+    {
+     "document_id": 9012,
+     "quote": "there shall be progressive reduction in such recognition of the provisions for AP portfolio equally over a period of 5 years",
+     "page": "data/raw/circulars/9012.html",
+     "page_sha256": "f8e30f3ecd4d21072a7781451585d2c8e3a405b9f6fc3f1a9076bb5d178c80dd",
+     "characters_in_page_text": [
+      8189,
+      8313
+     ],
+     "times_on_page": 1
+    },
+    {
+     "document_id": 9012,
+     "quote": "2016-17 -19 20 1 18 17 100 20 2017-18 -2 0 -2 15 17 100 0",
+     "page": "data/raw/circulars/9012.html",
+     "page_sha256": "f8e30f3ecd4d21072a7781451585d2c8e3a405b9f6fc3f1a9076bb5d178c80dd",
+     "characters_in_page_text": [
+      22815,
+      22872
+     ],
+     "times_on_page": 1
+    }
+   ],
+   "eligibility_now": [],
+   "expected_effect": "none: the document has no search entry (a revised page of a withdrawn circular is never eligible). The row is a record",
+   "not_affected": "the 15 per cent ratio and the rest of the note",
+   "shortened_text_needed": false,
+   "new_embedding_needed": false,
+   "open_question": "As for 8195. The page holds amendments up to 25 May 2015."
+  },
+  {
+   "change_id": "PC-10",
+   "action": "add a row",
+   "row_id": "12981::clau-50",
+   "from": "UN-1",
+   "document_id": 12981,
+   "official_reference": "DOR.CRE.REC.242/07-01-007/2025-26",
+   "chunk_id": "12981::clau-50",
+   "scope": "chunk",
+   "start_char": null,
+   "end_char": null,
+   "text": null,
+   "end_state": "no_date_in_source",
+   "last_day": null,
+   "last_day_basis": null,
+   "valid_until_if_accepted": null,
+   "applied": "not_applied",
+   "evidence": [
+    {
+     "document_id": 12981,
+     "quote": "The Directions inter alia include a defined sunset clause for the measures",
+     "page": "data/raw/live/12981.html",
+     "page_sha256": "6f66fc5467c7ae0578c2bb75b6475755d59883814b2691c79fbf305c35df1163",
+     "characters_in_page_text": [
+      81548,
+      81622
+     ],
+     "times_on_page": 1
+    }
+   ],
+   "eligibility_now": [
+    {
+     "entry_id": "12981::clau-50",
+     "eligible": [
+      {
+       "valid_from": "2026-09-12",
+       "valid_until": null
+      }
+     ]
+    }
+   ],
+   "expected_effect": "no change of eligibility; a reader can be told that the measure is limited and that its end is not held, as for 4716",
+   "not_affected": "everything",
+   "shortened_text_needed": false,
+   "new_embedding_needed": false,
+   "open_question": "missing: Reserve Bank of India (Trade Relief Measures) Directions, 2025, dated 14 November 2025, and any later change to them"
+  },
+  {
+   "change_id": "PC-11",
+   "action": "add a row",
+   "row_id": "13002::clau-55",
+   "from": "UN-1",
+   "document_id": 13002,
+   "official_reference": "DOR.CRE.REC.NO.221/07-01-006/2025-26",
+   "chunk_id": "13002::clau-55",
+   "scope": "chunk",
+   "start_char": null,
+   "end_char": null,
+   "text": null,
+   "end_state": "no_date_in_source",
+   "last_day": null,
+   "last_day_basis": null,
+   "valid_until_if_accepted": null,
+   "applied": "not_applied",
+   "evidence": [
+    {
+     "document_id": 13002,
+     "quote": "The Directions inter alia include a defined sunset clause for the measures",
+     "page": "data/raw/live/13002.html",
+     "page_sha256": "488e48e24a5dd0700a2df0bfe7b5420c1fde91887f1e1fca0b1eff9eb42405c7",
+     "characters_in_page_text": [
+      82308,
+      82382
+     ],
+     "times_on_page": 1
+    }
+   ],
+   "eligibility_now": [
+    {
+     "entry_id": "13002::clau-55",
+     "eligible": [
+      {
+       "valid_from": "2026-09-12",
+       "valid_until": null
+      }
+     ]
+    }
+   ],
+   "expected_effect": "no change of eligibility; a reader can be told that the measure is limited and that its end is not held, as for 4716",
+   "not_affected": "everything",
+   "shortened_text_needed": false,
+   "new_embedding_needed": false,
+   "open_question": "missing: Reserve Bank of India (Trade Relief Measures) Directions, 2025, dated 14 November 2025, and any later change to them"
+  },
+  {
+   "change_id": "PC-12",
+   "action": "add a row",
+   "row_id": "13028::clau-66",
+   "from": "UN-1",
+   "document_id": 13028,
+   "official_reference": "DOR.CRE.REC.196/07-01-005/2025-26",
+   "chunk_id": "13028::clau-66",
+   "scope": "chunk",
+   "start_char": null,
+   "end_char": null,
+   "text": null,
+   "end_state": "no_date_in_source",
+   "last_day": null,
+   "last_day_basis": null,
+   "valid_until_if_accepted": null,
+   "applied": "not_applied",
+   "evidence": [
+    {
+     "document_id": 13028,
+     "quote": "The Directions inter alia include a defined sunset clause for the measures",
+     "page": "data/raw/live/13028.html",
+     "page_sha256": "4512f1398c76c69d03ae00cde217cb06fbd5ff0a49bf555a32ef4dadedf2a53d",
+     "characters_in_page_text": [
+      136052,
+      136126
+     ],
+     "times_on_page": 1
+    }
+   ],
+   "eligibility_now": [
+    {
+     "entry_id": "13028::clau-66",
+     "eligible": [
+      {
+       "valid_from": "2026-09-12",
+       "valid_until": null
+      }
+     ]
+    }
+   ],
+   "expected_effect": "no change of eligibility; a reader can be told that the measure is limited and that its end is not held, as for 4716",
+   "not_affected": "everything",
+   "shortened_text_needed": false,
+   "new_embedding_needed": false,
+   "open_question": "missing: Reserve Bank of India (Trade Relief Measures) Directions, 2025, dated 14 November 2025, and any later change to them"
+  },
+  {
+   "change_id": "PC-13",
+   "action": "add a row",
+   "row_id": "13124::clau-145",
+   "from": "UN-1",
+   "document_id": 13124,
+   "official_reference": "DOR.CRE.REC.104/07-01-002/2025-26",
+   "chunk_id": "13124::clau-145",
+   "scope": "chunk",
+   "start_char": null,
+   "end_char": null,
+   "text": null,
+   "end_state": "no_date_in_source",
+   "last_day": null,
+   "last_day_basis": null,
+   "valid_until_if_accepted": null,
+   "applied": "not_applied",
+   "evidence": [
+    {
+     "document_id": 13124,
+     "quote": "The Directions inter alia include a defined sunset clause for the measures",
+     "page": "data/raw/live/13124.html",
+     "page_sha256": "05c15e2cc211036b245f6de8a9264cb3d92be4c4b350730edd25f7e8693520e4",
+     "characters_in_page_text": [
+      221507,
+      221581
+     ],
+     "times_on_page": 1
+    }
+   ],
+   "eligibility_now": [
+    {
+     "entry_id": "13124::clau-145",
+     "eligible": [
+      {
+       "valid_from": "2026-09-12",
+       "valid_until": null
+      }
+     ]
+    }
+   ],
+   "expected_effect": "no change of eligibility; a reader can be told that the measure is limited and that its end is not held, as for 4716",
+   "not_affected": "everything",
+   "shortened_text_needed": false,
+   "new_embedding_needed": false,
+   "open_question": "missing: Reserve Bank of India (Trade Relief Measures) Directions, 2025, dated 14 November 2025, and any later change to them"
+  },
+  {
+   "change_id": "PC-14",
+   "action": "add a row",
+   "row_id": "13156::clau-155",
+   "from": "UN-1",
+   "document_id": 13156,
+   "official_reference": "DOR.CRE.REC.73/07-01-001/2025-26",
+   "chunk_id": "13156::clau-155",
+   "scope": "chunk",
+   "start_char": null,
+   "end_char": null,
+   "text": null,
+   "end_state": "no_date_in_source",
+   "last_day": null,
+   "last_day_basis": null,
+   "valid_until_if_accepted": null,
+   "applied": "not_applied",
+   "evidence": [
+    {
+     "document_id": 13156,
+     "quote": "The Directions inter alia include a defined sunset clause for the measures",
+     "page": "data/raw/live/13156.html",
+     "page_sha256": "8a396be98b2305c6bc9a6eed100a2a7429b5c3a8c7f3bead1e473b7abd8cf92c",
+     "characters_in_page_text": [
+      236523,
+      236597
+     ],
+     "times_on_page": 1
+    }
+   ],
+   "eligibility_now": [
+    {
+     "entry_id": "13156::clau-155",
+     "eligible": [
+      {
+       "valid_from": "2026-09-12",
+       "valid_until": null
+      }
+     ]
+    }
+   ],
+   "expected_effect": "no change of eligibility; a reader can be told that the measure is limited and that its end is not held, as for 4716",
+   "not_affected": "everything",
+   "shortened_text_needed": false,
+   "new_embedding_needed": false,
+   "open_question": "missing: Reserve Bank of India (Trade Relief Measures) Directions, 2025, dated 14 November 2025, and any later change to them"
+  },
+  {
+   "change_id": "PC-15",
+   "action": "add a row",
+   "row_id": "13124::clau-159",
+   "from": "UN-2",
+   "document_id": 13124,
+   "official_reference": "DOR.CRE.REC.104/07-01-002/2025-26",
+   "chunk_id": "13124::clau-159",
+   "scope": "chunk",
+   "start_char": null,
+   "end_char": null,
+   "text": null,
+   "end_state": "no_date_in_source",
+   "last_day": null,
+   "last_day_basis": null,
+   "valid_until_if_accepted": null,
+   "applied": "not_applied",
+   "evidence": [
+    {
+     "document_id": 13124,
+     "quote": "It is clarified that the facility is being allowed as a purely temporary measure",
+     "page": "data/raw/live/13124.html",
+     "page_sha256": "05c15e2cc211036b245f6de8a9264cb3d92be4c4b350730edd25f7e8693520e4",
+     "characters_in_page_text": [
+      241790,
+      241870
+     ],
+     "times_on_page": 1
+    }
+   ],
+   "eligibility_now": [
+    {
+     "entry_id": "13124::clau-159",
+     "eligible": [
+      {
+       "valid_from": "2026-09-12",
+       "valid_until": null
+      }
+     ]
+    }
+   ],
+   "expected_effect": "no change of eligibility; a reader can be told that the measure is limited and that its end is not held, as for 4716",
+   "not_affected": "everything",
+   "shortened_text_needed": false,
+   "new_embedding_needed": false,
+   "open_question": "missing: a source that gives an end. The official list names older circulars titled 'Financing of Fertiliser Subsidy Receivables' (1992 to 1994) without a link; they are not held"
+  },
+  {
+   "change_id": "PC-16",
+   "action": "add a row",
+   "row_id": "13156::clau-169",
+   "from": "UN-2",
+   "document_id": 13156,
+   "official_reference": "DOR.CRE.REC.73/07-01-001/2025-26",
+   "chunk_id": "13156::clau-169",
+   "scope": "chunk",
+   "start_char": null,
+   "end_char": null,
+   "text": null,
+   "end_state": "no_date_in_source",
+   "last_day": null,
+   "last_day_basis": null,
+   "valid_until_if_accepted": null,
+   "applied": "not_applied",
+   "evidence": [
+    {
+     "document_id": 13156,
+     "quote": "It is clarified that the facility is being allowed as a purely temporary measure",
+     "page": "data/raw/live/13156.html",
+     "page_sha256": "8a396be98b2305c6bc9a6eed100a2a7429b5c3a8c7f3bead1e473b7abd8cf92c",
+     "characters_in_page_text": [
+      256726,
+      256806
+     ],
+     "times_on_page": 1
+    }
+   ],
+   "eligibility_now": [
+    {
+     "entry_id": "13156::clau-169",
+     "eligible": [
+      {
+       "valid_from": "2026-09-12",
+       "valid_until": null
+      }
+     ]
+    }
+   ],
+   "expected_effect": "no change of eligibility; a reader can be told that the measure is limited and that its end is not held, as for 4716",
+   "not_affected": "everything",
+   "shortened_text_needed": false,
+   "new_embedding_needed": false,
+   "open_question": "missing: a source that gives an end. The official list names older circulars titled 'Financing of Fertiliser Subsidy Receivables' (1992 to 1994) without a link; they are not held"
+  },
+  {
+   "change_id": "PC-17",
+   "action": "add a row",
+   "row_id": "5073::clau-23",
+   "from": "UN-3",
+   "document_id": 5073,
+   "official_reference": "DNBS(PD)CCNO.157/03.10.001/2009-10",
+   "chunk_id": "5073::clau-23",
+   "scope": "chunk",
+   "start_char": null,
+   "end_char": null,
+   "text": null,
+   "end_state": "no_date_in_source",
+   "last_day": null,
+   "last_day_basis": null,
+   "valid_until_if_accepted": null,
+   "applied": "not_applied",
+   "evidence": [
+    {
+     "document_id": 5073,
+     "quote": "have been permitted, as a temporary measure, to raise foreign currency short term borrowings under the approval route",
+     "page": "data/raw/circulars/5073.html",
+     "page_sha256": "2d5cd6244c097f737acb731600ad21bdccf59009950fd94fc70e8601a4e6eae9",
+     "characters_in_page_text": [
+      21058,
+      21175
+     ],
+     "times_on_page": 1
+    }
+   ],
+   "eligibility_now": [
+    {
+     "entry_id": "5073::clau-23",
+     "eligible": [
+      {
+       "valid_from": "2009-07-01",
+       "valid_until": "2025-11-28"
+      }
+     ]
+    }
+   ],
+   "expected_effect": "no change of eligibility; a reader can be told that the measure is limited and that its end is not held, as for 4716",
+   "not_affected": "everything",
+   "shortened_text_needed": false,
+   "new_embedding_needed": false,
+   "open_question": "missing: RBI Press Release 2008-2009/602 of 31 October 2008 and any later one that ended the measure"
+  }
+ ],
+ "expected_shortened_texts": [
+  {
+   "chunk_id": "417::clau-28",
+   "source_segments": [
+    [
+     0,
+     633
+    ]
+   ],
+   "characters": 633,
+   "expected_text_sha256": "28cab6daa8c47c88bb0004b200f43a70a1cdfc0b61fb2a998dc0abb154ebc7d1",
+   "expected_text": "7.6 Within each time bucket, there could be mismatches depending on cash inflows and outflows. While the mismatches upto one year would be relevant since these provide early warning signals of impending liquidity problems, the main focus should be on the short-term mismatches viz., 1-30/31 days. NBFCs, however, are expected to monitor their cumulative mismatches (running total) across all time buckets by establishing internal prudential limits with the approval of the Board / Management Committee. The mismatches ( negative gap ) during 1-30/31 days in normal course may not exceed 15% of the cash outflows in this time bucket. ",
+   "eligible_from": "2002-04-01",
+   "whole_text_after_the_change": "eligible until 2002-03-31"
+  },
+  {
+   "chunk_id": "12952::clau-2.15",
+   "source_segments": [
+    [
+     51,
+     354
+    ],
+    [
+     688,
+     838
+    ],
+    [
+     1077,
+     2962
+    ]
+   ],
+   "characters": 2338,
+   "expected_text_sha256": "eb3b1cd387dd54d6e6e8fc23033ed93e19648122c21792bcf7a12cb720744d1e",
+   "expected_text": "(2) face value of the SRs reduced by the notional provisioning rate applicable if the loans had continued on the books of the transferor. Provided that in respect of valuation of investment in SRs outstanding in the books of NBFCs, as on September 24, 2021, the following treatment shall be applicable:  (ii) Subsequent valuation of investments in such SRs on an ongoing basis shall, however, be strictly in terms of the provisions of these directions.  (iv) Valuation of investments in SRs made by all lenders after the issuance of these directions shall be strictly in terms of the provisions of these directions. 84. (1) Notwithstanding the provisions contained in paragraph 83, or the proviso to paragraph 82, SRs guaranteed by the Government of India shall be valued periodically by reckoning the Net Asset Value (NAV) declared by the ARC based on the recovery ratings received for such instruments. (2) However, any unrealized gain recognized in the Profit and Loss Account on account of fair valuation of such investments shall be deducted from CET 1 capital, or net owned funds and no dividends shall be paid out of such unrealized gains. (3) Any SRs outstanding after the final settlement of the government guarantee or the expiry of the guarantee period, whichever is earlier, shall be valued at ₹1. (4) In the event of the SRs being converted to any other form of instruments as part of resolution, then the valuation and provisioning thereof, for such instruments shall be governed by the provisions as laid down under Reserve Bank of India (Non-Banking Financial Companies – Resolution of Stressed Assets) Directions, 2025 . 85. SRs/PTCs which are not redeemed as at the end of the resolution period (i.e., five years or eight years as the case may be) shall be treated as loss asset in books of the lender and fully provided for. 86. The valuation, classification and other norms applicable to investment in non-SLR instruments prescribed by RBI from time to time shall be applicable to lender’s investment in debentures/ bonds/ SRs /PTCs issued by ARC. However, if any of the above instruments issued by ARC is limited to the actual realisation of the financial assets assigned to the instruments in the concerned scheme, the NBFC shall reckon the NAV obtained from ARC from time to time, for valuation of such investments.",
+   "eligible_from": "2026-09-12 (first day for which the page's text is held)",
+   "whole_text_after_the_change": "never eligible: its last day lies before the first day for which the page's text is held"
+  },
+  {
+   "chunk_id": "12977::clau-2.14",
+   "source_segments": [
+    [
+     130,
+     1874
+    ],
+    [
+     2208,
+     2358
+    ],
+    [
+     2597,
+     3763
+    ]
+   ],
+   "characters": 3060,
+   "expected_text_sha256": "aa5372b86123cbfeb618f5b9d5dcc917911cdc671a3f2b523d7ec0aecb8b481a",
+   "expected_text": "(1) Notwithstanding the provisions contained in paragraph 80, the AIFI can reverse the entire excess provision [viz. sale consideration (-) NBV] to the Profit and Loss Account in the year of transfer if the sale consideration comprises only of cash and SRs guaranteed by the Government of India. Provided that, the non-cash component of the excess provision [viz. excess provision (-) cash received at the time of transfer] shall be deducted from CET 1 capital, and no dividends shall be paid out of this component. 81. Investments by lenders in SRs / PTCs / other securities issued by ARCs shall be valued periodically by reckoning the Net Asset Value (NAV) declared by the ARC based on the recovery ratings received for such instruments. Provided that when transferors invest in the SRs/PTCs issued by ARCs in respect of the stressed loans transferred by them to the ARC, the transferors shall carry the investment in their books on an ongoing basis, until its transfer or realization, at lower of the redemption value of SRs arrived based on the NAV as above, and the NBV of the transferred stressed loan at the time of transfer. 82. If the investment by the transferor in SRs issued against loans transferred by it is more than 10 percent of all SRs issued against the transferred asset, then the valuation of the SRs on the books of the transferor shall be the lower of the following: (1) value arrived at in terms of paragraph 81; and (2) face value of the SRs reduced by the notional provisioning rate applicable if the loans had continued on the books of the transferor. Provided that in respect of valuation of investment in SRs outstanding in the books of AIFIs, as on September 24, 2021, the following treatment shall be applicable:  (ii) Subsequent valuation of investments in such SRs on an ongoing basis shall, however, be strictly in terms of the provisions of these directions.  (iv) Valuation of investments in SRs made by all lenders after the issuance of these directions shall be strictly in terms of the provisions of these directions. 83. (1) Notwithstanding the provisions contained in paragraph 82, or the proviso to paragraph 81, SRs guaranteed by the Government of India shall be valued periodically by reckoning the Net Asset Value (NAV) declared by the ARC based on the recovery ratings received for such instruments. (2) However, any unrealized gain recognized in the Profit and Loss Account on account of fair valuation of such investments shall be deducted from CET 1 capital, and no dividends shall be paid out of such unrealized gains. (3) Any SRs outstanding after the final settlement of the government guarantee or the expiry of the guarantee period, whichever is earlier, shall be valued at ₹1. (4) In the event of the SRs being converted to any other form of instruments as part of resolution, then the valuation and provisioning thereof, for such instruments shall be governed by the provisions as laid down under Reserve Bank of India (All India Financial Institutions – Resolution of Stressed Assets) Directions, 2025 .",
+   "eligible_from": "2026-09-12 (first day for which the page's text is held)",
+   "whole_text_after_the_change": "never eligible: its last day lies before the first day for which the page's text is held"
+  }
+ ],
+ "questions_about_reviewed_entries": [
+  {
+   "entry": "4845::docu-0",
+   "registered_as": "stated, last day 2009-09-30",
+   "question": "5073 (1 July 2009) still says that the SPV 'will purchase', one day after 4845 ends the purchases. Should the end of 4845 be `not_established` as proposed here for 5073?",
+   "effect_on_eligibility": "none: both states end on the same day; only the reason shown to the reader differs",
+   "change_proposed": "none without a further source"
+  },
+  {
+   "entry": "4716::docu-0",
+   "registered_as": "no_date_in_source",
+   "question": "none: the row proposed for 5073 paragraph 30 has the same state",
+   "effect_on_eligibility": "none",
+   "change_proposed": "none"
+  },
+  {
+   "entry": "9623::clau-4 (read and not registered)",
+   "registered_as": "stays whole, because the passage gives both periods",
+   "question": "none: 9079 and 9828 hold the same text and are judged the same way",
+   "effect_on_eligibility": "none",
+   "change_proposed": "none"
+  }
+ ]
+}

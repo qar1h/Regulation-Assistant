@@ -1,0 +1,17 @@
+{
+ "run_id": "4B-R71-B01",
+ "stage": "proposed",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "9a1fb0052a23e8dff1ebfd2d3c49c6dd142e95aaf373742b30fd6a72bb417fde",
+ "note": "the model's own fields, before any check. null: the output is not readable JSON",
+ "fields": {
+  "claims": [],
+  "conflicts": [],
+  "limits": [],
+  "not_answered": [
+   "current minimum Net Owned Fund requirement",
+   "for NBFCs"
+  ]
+ },
+ "raw_text": "{\n  \"claims\": [],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": [\n    \"current minimum Net Owned Fund requirement\",\n    \"for NBFCs\"\n  ]\n}"
+}

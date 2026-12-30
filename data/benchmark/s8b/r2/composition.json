@@ -1,0 +1,130 @@
+{
+ "B01": {
+  "total_prompt_tokens": 8657,
+  "by_category": {
+   "regulatory_passage_text": 4401,
+   "serialization_overhead": 1390,
+   "source_and_citation_identity": 845,
+   "temporal_segments": 685,
+   "prompt_instructions": 652,
+   "structural_limitations_and_roles": 275,
+   "technical_metadata": 235,
+   "institution_scope": 124,
+   "chat_template_and_user_wrapper": 33,
+   "question": 17
+  },
+  "share": {
+   "regulatory_passage_text": 0.5084,
+   "serialization_overhead": 0.1606,
+   "source_and_citation_identity": 0.0976,
+   "temporal_segments": 0.0791,
+   "prompt_instructions": 0.0753,
+   "structural_limitations_and_roles": 0.0318,
+   "technical_metadata": 0.0271,
+   "institution_scope": 0.0143,
+   "chat_template_and_user_wrapper": 0.0038,
+   "question": 0.002
+  },
+  "output_schema_tokens_if_in_prompt": 372,
+  "internal_retrieval_scores": 0,
+  "note": "the generation input carries no retrieval score or rank; the schema is sent as Ollama's `format` (grammar), and whether Ollama also adds it to the prompt is read from prompt_eval_count"
+ },
+ "B03": {
+  "total_prompt_tokens": 9669,
+  "by_category": {
+   "serialization_overhead": 2517,
+   "regulatory_passage_text": 1970,
+   "temporal_segments": 1759,
+   "source_and_citation_identity": 1361,
+   "prompt_instructions": 652,
+   "structural_limitations_and_roles": 526,
+   "graph_relationships": 492,
+   "technical_metadata": 298,
+   "institution_scope": 36,
+   "chat_template_and_user_wrapper": 33,
+   "question": 25
+  },
+  "share": {
+   "serialization_overhead": 0.2603,
+   "regulatory_passage_text": 0.2037,
+   "temporal_segments": 0.1819,
+   "source_and_citation_identity": 0.1408,
+   "prompt_instructions": 0.0674,
+   "structural_limitations_and_roles": 0.0544,
+   "graph_relationships": 0.0509,
+   "technical_metadata": 0.0308,
+   "institution_scope": 0.0037,
+   "chat_template_and_user_wrapper": 0.0034,
+   "question": 0.0026
+  },
+  "output_schema_tokens_if_in_prompt": 372,
+  "internal_retrieval_scores": 0,
+  "note": "the generation input carries no retrieval score or rank; the schema is sent as Ollama's `format` (grammar), and whether Ollama also adds it to the prompt is read from prompt_eval_count"
+ },
+ "B08": {
+  "total_prompt_tokens": 8538,
+  "by_category": {
+   "regulatory_passage_text": 2690,
+   "serialization_overhead": 1658,
+   "source_quality_disclosure": 1140,
+   "temporal_segments": 789,
+   "source_and_citation_identity": 773,
+   "prompt_instructions": 652,
+   "structural_limitations_and_roles": 340,
+   "technical_metadata": 228,
+   "graph_relationships": 167,
+   "question": 40,
+   "chat_template_and_user_wrapper": 33,
+   "institution_scope": 28
+  },
+  "share": {
+   "regulatory_passage_text": 0.3151,
+   "serialization_overhead": 0.1942,
+   "source_quality_disclosure": 0.1335,
+   "temporal_segments": 0.0924,
+   "source_and_citation_identity": 0.0905,
+   "prompt_instructions": 0.0764,
+   "structural_limitations_and_roles": 0.0398,
+   "technical_metadata": 0.0267,
+   "graph_relationships": 0.0196,
+   "question": 0.0047,
+   "chat_template_and_user_wrapper": 0.0039,
+   "institution_scope": 0.0033
+  },
+  "output_schema_tokens_if_in_prompt": 372,
+  "internal_retrieval_scores": 0,
+  "note": "the generation input carries no retrieval score or rank; the schema is sent as Ollama's `format` (grammar), and whether Ollama also adds it to the prompt is read from prompt_eval_count"
+ },
+ "B10": {
+  "total_prompt_tokens": 23932,
+  "by_category": {
+   "serialization_overhead": 6669,
+   "graph_relationships": 4342,
+   "temporal_segments": 3981,
+   "source_and_citation_identity": 2594,
+   "regulatory_passage_text": 2578,
+   "structural_limitations_and_roles": 1322,
+   "institution_scope": 1209,
+   "prompt_instructions": 652,
+   "technical_metadata": 526,
+   "chat_template_and_user_wrapper": 33,
+   "question": 26
+  },
+  "share": {
+   "serialization_overhead": 0.2787,
+   "graph_relationships": 0.1814,
+   "temporal_segments": 0.1663,
+   "source_and_citation_identity": 0.1084,
+   "regulatory_passage_text": 0.1077,
+   "structural_limitations_and_roles": 0.0552,
+   "institution_scope": 0.0505,
+   "prompt_instructions": 0.0272,
+   "technical_metadata": 0.022,
+   "chat_template_and_user_wrapper": 0.0014,
+   "question": 0.0011
+  },
+  "output_schema_tokens_if_in_prompt": 372,
+  "internal_retrieval_scores": 0,
+  "note": "the generation input carries no retrieval score or rank; the schema is sent as Ollama's `format` (grammar), and whether Ollama also adds it to the prompt is read from prompt_eval_count"
+ }
+}

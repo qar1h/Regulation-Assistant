@@ -1,0 +1,69 @@
+{
+  "format": "s8b-case-format-1",
+  "case_id": "N02",
+  "question": {
+    "text": "On 14 October 2057, what retention period did the available circular prescribe for key destruction certificates held by core investment companies, and when did that retention period start for each batch?",
+    "type": "rule_on_a_date",
+    "date": {
+      "first": "2057-10-14",
+      "last": "2057-10-14"
+    },
+    "first_period": null,
+    "second_period": null,
+    "groups": [
+      {
+        "group": "cic",
+        "words": "core investment companies",
+        "use": "asked"
+      }
+    ],
+    "names_circulars": []
+  },
+  "circulars": [
+    {
+      "id": "key-records",
+      "number": 941002,
+      "title": "Avenfold Key Destruction Records Circular",
+      "reference": "FICTION/AVENFOLD/KDR-17",
+      "issued": "2057-08-23",
+      "applicability": {
+        "text": "This Circular applies to core investment companies.",
+        "covers": [
+          {
+            "group": "cic",
+            "words": "core investment companies",
+            "condition": null
+          }
+        ],
+        "does_not_cover": [],
+        "covers_in_part": [],
+        "limited_to": null,
+        "unclear": false
+      },
+      "passages": [
+        {
+          "id": "keys-5",
+          "clause": "5. Retention of key destruction certificates",
+          "text": "5. For each batch of reconciliation keys destroyed, the company shall retain the key destruction certificates for at least 27 months from the date of the entry closing that batch in the key destruction register.",
+          "start": {
+            "day": "2057-08-23",
+            "known": "assumed_from_issue_date"
+          },
+          "end_of_use": null,
+          "use": [
+            {
+              "period": "asked_date",
+              "role": "rule_text"
+            }
+          ],
+          "defect": null
+        }
+      ]
+    }
+  ],
+  "records": {
+    "relationships": [],
+    "withdrawals": [],
+    "texts_not_supplied": []
+  }
+}

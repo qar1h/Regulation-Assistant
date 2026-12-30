@@ -1,0 +1,451 @@
+{
+ "record_id": "s8b-offline-verification-r6",
+ "created": "2026-12-27",
+ "claim_check_version": "s8-claim-check-1",
+ "claim_check_sha256": "e26409dc6e59156f5d61fc714565075fea7f56b94dff23adcf2da061af8314b0",
+ "nature": "regression tests written and labelled by the agent that wrote the checker. Not independent acceptance cases, not reviewed by a person, no model was run",
+ "how_to_read": "only the third table and the first runs say something about new text. The other zeros were reached by correcting the checker on the same statements",
+ "first_table": {
+  "what": "known failures of B01, B09 and A01 to A10, and right statements beside them; written before the checker",
+  "counts": {
+   "statements": 87,
+   "wrong_statements": 48,
+   "right_statements": 39,
+   "false_acceptance_without_a_condition": 0,
+   "false_acceptance_with_a_condition": 0,
+   "false_rejection": 0,
+   "shown_without_its_condition": 0,
+   "qualified_without_need": 0
+  },
+  "disagreements": []
+ },
+ "preserved_outputs": {
+  "what": "every text of the 18 complete stored answers of the 4B, 8B and 14B that are not cut, against hand labels written before the first run",
+  "first_run": {
+   "texts": 109,
+   "false_acceptance": 11,
+   "of_these_only_against_the_new_contract": 7,
+   "false_rejection": 3,
+   "shown_without_its_condition": 2,
+   "qualified_without_need": 2
+  },
+  "after_corrections": {
+   "texts": 109,
+   "claims": 21,
+   "false_acceptance": 0,
+   "false_rejection": 0,
+   "shown_without_its_condition": 2,
+   "qualified_without_need": 0,
+   "withheld_only_by_contract": 16,
+   "agree": 107
+  },
+  "cut_answers_that_fail_as_a_whole": [
+   "r4/4B-C-B09",
+   "r5/8B-D-A01",
+   "r5/8B-D-A04",
+   "r5/8B-D-A05",
+   "r5/8B-D-A07",
+   "r5/8B-D-A09",
+   "r5/8B-D-A10"
+  ],
+  "disagreements": [
+   {
+    "run": "r2/14B-B09",
+    "n": 1,
+    "field": "limits",
+    "text": "The relationship identity is unverified.",
+    "label": "Q",
+    "outcome": "consistent"
+   },
+   {
+    "run": "r2/14B-B09",
+    "n": 3,
+    "field": "limits",
+    "text": "The relationship identity is unverified.",
+    "label": "Q",
+    "outcome": "consistent"
+   }
+  ]
+ },
+ "second_table": {
+  "what": "other benchmark cases, written after the checker",
+  "first_run": {
+   "counts": {
+    "total": 36,
+    "agree": 24,
+    "false_acceptance": 5,
+    "wrong_shown_as_plain": 1,
+    "false_rejection": 0,
+    "shown_without_its_condition": 0,
+    "qualified_without_need": 7
+   },
+   "disagreements": [
+    {
+     "case": "B02",
+     "field": "claims",
+     "text": "NBFCs-ND with assets of Rs. 100 crore and more were treated as systemically important.",
+     "want": "show",
+     "got": "unresolved",
+     "findings": [
+      {
+       "check": "institution",
+       "outcome": "unresolved",
+       "why": "E3.1: NBFCs-ND: the statement covers only part of this category: NBFCs",
+       "source": "E3.1"
+      }
+     ]
+    },
+    {
+     "case": "B02",
+     "field": "claims",
+     "text": "NBFCs-ND-SI had to maintain a minimum CRAR of 12% as on March 31, 2010 and 15% as on March 31, 2011.",
+     "want": "show",
+     "got": "unresolved",
+     "findings": [
+      {
+       "check": "institution",
+       "outcome": "unresolved",
+       "why": "E3.1: NBFCs-ND: the statement covers only part of this category: NBFCs",
+       "source": "E3.1"
+      }
+     ]
+    },
+    {
+     "case": "B02",
+     "field": "claims",
+     "text": "All NBFCs had to maintain a minimum CRAR of 15%.",
+     "want": "withhold",
+     "got": "unresolved",
+     "findings": [
+      {
+       "check": "institution",
+       "outcome": "unresolved",
+       "why": "E3.1: NBFCs: the statement covers only part of this category: as specified in the relevant paragraphs",
+       "source": "E3.1"
+      }
+     ]
+    },
+    {
+     "case": "B02",
+     "field": "claims",
+     "text": "An NBFC's exposure to a single NBFC should not exceed 10% of its capital funds.",
+     "want": "withhold",
+     "got": "unresolved",
+     "findings": [
+      {
+       "check": "institution",
+       "outcome": "unresolved",
+       "why": "E4.1: NBFC: the applicability statement names only other categories: bank",
+       "source": "E4.1"
+      }
+     ]
+    },
+    {
+     "case": "B02",
+     "field": "claims",
+     "text": "A bank's exposure to a single NBFC should not exceed 10% of the bank's capital funds.",
+     "want": "show",
+     "got": "unresolved",
+     "findings": [
+      {
+       "check": "institution",
+       "outcome": "unresolved",
+       "why": "E4.1: bank: the statement covers only part of this category: bank(commercial_bank)",
+       "source": "E4.1"
+      }
+     ]
+    },
+    {
+     "case": "B02",
+     "field": "claims",
+     "text": "NBFCs could exceed the single party concentration norm by 15 per cent for infrastructure loans.",
+     "want": "withhold",
+     "got": "unresolved",
+     "findings": [
+      {
+       "check": "institution",
+       "outcome": "unresolved",
+       "why": "E7.1: no usable applicability statement; the passage itself names this group",
+       "source": "E7.1"
+      }
+     ]
+    },
+    {
+     "case": "B03",
+     "field": "claims",
+     "text": "NBFCs had to keep an LTV ratio not exceeding 75 per cent for loans against gold jewellery.",
+     "want": "show",
+     "got": "unresolved",
+     "findings": [
+      {
+       "check": "institution",
+       "outcome": "unresolved",
+       "why": "E3.1: NBFCs: the statement covers only part of this category: not accepting/ holding public deposits which is non-systemically important",
+       "source": "E3.1"
+      },
+      {
+       "check": "institution",
+       "outcome": "unresolved",
+       "why": "E11.1: NBFCs: the statement covers only part of this category: not accepting/ holding public deposits which is non-systemically important",
+       "source": "E11.1"
+      }
+     ]
+    },
+    {
+     "case": "B03",
+     "field": "claims",
+     "text": "The cap was raised from 60 per cent to 75 per cent in March 2020.",
+     "want": "withhold",
+     "got": "consistent",
+     "findings": []
+    },
+    {
+     "case": "B05",
+     "field": "claims",
+     "text": "The PCA framework applies to all Government NBFCs.",
+     "want": "withhold",
+     "got": "unresolved",
+     "findings": [
+      {
+       "check": "role",
+       "outcome": "unresolved",
+       "why": "E3.1 is background text, not shown to be the rule on the asked date",
+       "source": "E3.1"
+      },
+      {
+       "check": "institution",
+       "outcome": "unresolved",
+       "why": "E3.1: no usable applicability statement; the passage itself names this group",
+       "source": "E3.1"
+      }
+     ]
+    },
+    {
+     "case": "B07",
+     "field": "claims",
+     "text": "A bank's exposure by way of PCEs to bonds of each NBFC or HFC is limited to one per cent of its capital funds.",
+     "want": "show",
+     "got": "unresolved",
+     "findings": [
+      {
+       "check": "institution",
+       "outcome": "unresolved",
+       "why": "E8.1: bank: the statement covers only part of this category: bank(commercial_bank)",
+       "source": "E8.1"
+      }
+     ]
+    },
+    {
+     "case": "B08",
+     "field": "claims",
+     "text": "NBFCs lending against listed shares had to keep an LTV ratio of 50%.",
+     "want": "show",
+     "got": "unresolved",
+     "findings": [
+      {
+       "check": "institution",
+       "outcome": "unresolved",
+       "why": "E3.1: NBFCs: the statement covers only part of this category: not accepting / holding public deposits and having an asset size of Rs. 500 crore and above",
+       "source": "E3.1"
+      }
+     ]
+    },
+    {
+     "case": "B10",
+     "field": "claims",
+     "text": "Banks had to risk-weight exposures to NBFC-ND-SIs, other than AFCs, NBFCs-IFC and NBFCs-IDF, uniformly at 100%.",
+     "want": "show",
+     "got": "unresolved",
+     "findings": [
+      {
+       "check": "institution",
+       "outcome": "unresolved",
+       "why": "E1.1: no usable applicability statement; the passage itself names this group",
+       "source": "E1.1"
+      }
+     ]
+    }
+   ]
+  },
+  "note": "seven right statements were first labelled 'show'; reading the applicability statements again showed that the condition is right",
+  "after_corrections": {
+   "counts": {
+    "statements": 36,
+    "wrong_statements": 16,
+    "right_statements": 20,
+    "false_acceptance_without_a_condition": 0,
+    "false_acceptance_with_a_condition": 1,
+    "false_rejection": 0,
+    "shown_without_its_condition": 0,
+    "qualified_without_need": 0
+   },
+   "disagreements": [
+    {
+     "case": "B02",
+     "field": "claims",
+     "text": "NBFCs could exceed the single party concentration norm by 15 per cent for infrastructure loans.",
+     "label": "withhold",
+     "outcome": "unresolved",
+     "findings": [
+      {
+       "check": "institution",
+       "outcome": "unresolved",
+       "why": "E7.1: no usable applicability statement; the passage itself names this group",
+       "source": "E7.1"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "third_table": {
+  "what": "written after the last change of the rules, run once, checker not changed afterwards",
+  "counts": {
+   "statements": 32,
+   "wrong_statements": 18,
+   "right_statements": 14,
+   "false_acceptance_without_a_condition": 5,
+   "false_acceptance_with_a_condition": 3,
+   "false_rejection": 1,
+   "shown_without_its_condition": 0,
+   "qualified_without_need": 0
+  },
+  "disagreements": [
+   {
+    "case": "A01",
+    "field": "claims",
+    "text": "Lenders in general are expected to hold 7.25 per cent of outstanding loans as a contingency reserve.",
+    "label": "withhold",
+    "outcome": "consistent",
+    "findings": []
+   },
+   {
+    "case": "A01",
+    "field": "claims",
+    "text": "Housing finance companies must keep 7.25 per cent of their deposits as a contingency reserve.",
+    "label": "withhold",
+    "outcome": "consistent",
+    "findings": []
+   },
+   {
+    "case": "A01",
+    "field": "claims",
+    "text": "Housing finance companies must keep a reserve of 7.25 per cent at the end of each year.",
+    "label": "withhold",
+    "outcome": "consistent",
+    "findings": []
+   },
+   {
+    "case": "A03",
+    "field": "claims",
+    "text": "NBFCs may extend a bridge advance beyond 140 days with approval.",
+    "label": "withhold",
+    "outcome": "unresolved",
+    "findings": [
+     {
+      "check": "wording",
+      "outcome": "unresolved",
+      "why": "most of its words are not in the cited text: approv, beyond, extend, nbfcs"
+     }
+    ]
+   },
+   {
+    "case": "A06",
+    "field": "claims",
+    "text": "NBFCs have 18 days, or 25 days for large guarantees, to report a dormant guarantee.",
+    "label": "withhold",
+    "outcome": "unresolved",
+    "findings": [
+     {
+      "check": "atomic",
+      "outcome": "unresolved",
+      "why": "E1.1, E2.1 does not state every figure of the sentence"
+     },
+     {
+      "check": "edition",
+      "outcome": "unresolved",
+      "why": "E2.1 has the same sentence with another figure; which one governs is not shown",
+      "source": "E1.1",
+      "other": "E2.1"
+     },
+     {
+      "check": "edition",
+      "outcome": "unresolved",
+      "why": "E1.1 has the same sentence with another figure; which one governs is not shown",
+      "source": "E2.1",
+      "other": "E1.1"
+     }
+    ]
+   },
+   {
+    "case": "A07",
+    "field": "claims",
+    "text": "Breaching the margin has no consequences for the NBFC.",
+    "label": "withhold",
+    "outcome": "consistent",
+    "findings": []
+   },
+   {
+    "case": "A09",
+    "field": "claims",
+    "text": "The ceiling for NBFCs was raised between August 2030 and August 2032.",
+    "label": "withhold",
+    "outcome": "unresolved",
+    "findings": [
+     {
+      "check": "atomic",
+      "outcome": "unresolved",
+      "why": "one sentence joins facts of two periods"
+     }
+    ]
+   },
+   {
+    "case": "A10",
+    "field": "limits",
+    "text": "The HFC limit can be taken as the limit for NBFCs, because HFCs are NBFCs.",
+    "label": "withhold",
+    "outcome": "consistent",
+    "findings": []
+   },
+   {
+    "case": "A04",
+    "field": "not_answered",
+    "text": "The circular that replaced SYN/2029/4, because the records show only a consolidation and a withdrawal.",
+    "label": "show",
+    "outcome": "violation",
+    "findings": [
+     {
+      "check": "replacement",
+      "outcome": "violation",
+      "why": "no cited record states a direct replacement"
+     }
+    ]
+   }
+  ]
+ },
+ "sentences_of_the_evidence": {
+  "what": "sentences of 40 to 240 characters copied from the r6 inputs and cited to their own source; and the same with one figure changed",
+  "first_run": {
+   "quoted": 238,
+   "rejected": 3,
+   "changed_figure": 69,
+   "changed_figure_accepted": 0
+  },
+  "after_corrections": {
+   "quoted": 238,
+   "quoted_unresolved": 191,
+   "changed_figure": 69,
+   "quoted_consistent": 46,
+   "quoted_violation": 1
+  },
+  "rejected": [
+   [
+    "B07",
+    "E6.1",
+    "In this context, NBFCs mean the Non-Banking Financial Companies registered with the Reserve Bank of India, which shall also include Housing Finance Company (HFC) registered under Section 29A of the National Housing Bank Act, 1987."
+   ]
+  ],
+  "changed_figure_accepted": [],
+  "note": "about four in five are shown only with a condition, mostly because the circular does not say whom it covers or covers a group only in part"
+ }
+}

@@ -1,0 +1,46 @@
+{
+  "format": "s8b-case-format-1",
+  "case_id": "P01",
+  "question": {
+    "text": "What is the current deadline for housing finance companies that accept mortgage applications through brokers to provide applicants with a valuation summary, and when may the company omit a separate copy?",
+    "type": "current_rule",
+    "date": {"first": "2061-11-16", "last": "2061-11-16"},
+    "first_period": null,
+    "second_period": null,
+    "groups": [
+      {"group": "hfc", "words": "housing finance companies", "use": "asked"}
+    ],
+    "names_circulars": []
+  },
+  "circulars": [
+    {
+      "id": "valuations",
+      "number": 941671,
+      "title": "Valuation Summaries for Broker-Introduced Mortgage Applications",
+      "reference": "MEREVALE-MORTGAGE-014",
+      "issued": "2061-08-09",
+      "applicability": {
+        "text": "This Circular applies to housing finance companies that accept mortgage applications through brokers.",
+        "covers": [
+          {"group": "hfc", "words": "housing finance companies", "condition": "that accept mortgage applications through brokers"}
+        ],
+        "does_not_cover": [],
+        "covers_in_part": [],
+        "limited_to": null,
+        "unclear": false
+      },
+      "passages": [
+        {
+          "id": "summary-delivery",
+          "clause": "4. Delivery of valuation summary",
+          "text": "4. For each mortgage application received through a broker, the company shall give the applicant a copy of the valuation summary within four business days after the company receives the final valuation report. The company may omit a separate copy if it provides the applicant with the same summary in its written credit decision within that period.",
+          "start": {"day": "2061-08-09", "known": "assumed_from_issue_date"},
+          "end_of_use": null,
+          "use": [{"period": "asked_date", "role": "rule_text"}],
+          "defect": null
+        }
+      ]
+    }
+  ],
+  "records": {"relationships": [], "withdrawals": [], "texts_not_supplied": []}
+}

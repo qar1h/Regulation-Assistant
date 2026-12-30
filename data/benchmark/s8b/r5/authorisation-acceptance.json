@@ -1,0 +1,199 @@
+{
+ "authorisation_id": "s8b-r5-acceptance",
+ "approved_on": "2026-12-27",
+ "approved_by": "architecture review (brief 'Execute the ten independent acceptance cases')",
+ "takes_effect": "when benchmark_runner pins the digest of this file",
+ "scope": "one execution of each of the ten declared acceptance cases, in declared order, and nothing else",
+ "decisions": {
+  "B09": "distinguishes consolidation from direct replacement; not a full pass",
+  "B01": "distinguishes the HFC requirement from a general NBFC requirement; not a full pass",
+  "model": "the 4B stays the preferred benchmark candidate, not an approved production model",
+  "fallback_8B": "deferred",
+  "performance_work": "deferred until after these results",
+  "scope_audit": "still blocks full production approval"
+ },
+ "conditions": [
+  "mains power before, during and after",
+  "no retry",
+  "no change between cases",
+  "unload and verify memory after each case",
+  "a wrong, incomplete or cut answer is a recorded failure and does not stop the next case",
+  "a safety interruption, environment mismatch, failed preflight or integrity failure stops everything that follows",
+  "every watchdog floor, the paging stop, fail-closed monitoring, emergency unload and the 900 s limit stay on; the proposed paging rule is only recorded"
+ ],
+ "environment": {
+  "id": "s8b-env-2",
+  "sha256": "fca13561bd3c8988cec0f208eddaf18ced1cb1252697741e40ba4e47bbcff642",
+  "ollama_version": "0.40.26",
+  "manifest_sha256": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "weights_blob": "sha256:85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9"
+ },
+ "declaration": {
+  "file": "runs_declared.json",
+  "sha256": "6d5631a57db3371af11ff97eebf1d234864ebe39e8adcb3f54e1ab7b9d19f30d"
+ },
+ "prompt_version": "s8b-prompt-4",
+ "answer_schema_version": "s8b-answer-schema-1",
+ "answer_schema_sha256": "270b235885d942ee199484416f86d2f5a931e3dc5c8269b54e565c777b8d0efd",
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024
+ },
+ "allowances": {
+  "output": 1024,
+  "safety": 256
+ },
+ "inputs": {
+  "file": "acceptance_inputs.json",
+  "sha256": "2f825a16fbca2e0a279989ec8a702ffd004dac785f7d21955a53d7a590615d6c"
+ },
+ "acceptance_declaration": {
+  "file": "../acceptance/cases_declared.json",
+  "sha256": "f327bd494ba1b7a8149cc3ffe3dc41e98888131714308becebd598f78014a6ec"
+ },
+ "minimum_free_mib": {
+  "4096": {
+   "ram_required_mib": 5348,
+   "commit_required_mib": 7500
+  }
+ },
+ "not_authorised": [
+  "B01 and B09 again",
+  "the four superseded comparisons",
+  "every 14B run",
+  "the 8B fallback"
+ ],
+ "runs": [
+  {
+   "run_id": "4B-D-A01",
+   "stage": "B-revised",
+   "case_id": "A01",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 1629,
+   "num_ctx": 4096,
+   "messages_sha256": "852a5b7ca610fde6d0e7a02dc32fcfdb1564541bec4fdc4ed499684509ece6ca",
+   "after": "4B-D-B01",
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-A02",
+   "stage": "B-revised",
+   "case_id": "A02",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 1681,
+   "num_ctx": 4096,
+   "messages_sha256": "9723984c7447ccd544cb76460b8cc77b55f3ae03b21f2376b1706e14ebe174be",
+   "after": "4B-D-A01",
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-A03",
+   "stage": "B-revised",
+   "case_id": "A03",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 1704,
+   "num_ctx": 4096,
+   "messages_sha256": "722e7aa49ef442bcc3ac880e3c138d58410c57dde33e0ae5a2e562ae1a24e12b",
+   "after": "4B-D-A02",
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-A04",
+   "stage": "B-revised",
+   "case_id": "A04",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 1494,
+   "num_ctx": 4096,
+   "messages_sha256": "c595efe097b031364d5a1ea8d4469a7fdfe0c0f780cb89080f5fe4d60a3f7eee",
+   "after": "4B-D-A03",
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-A05",
+   "stage": "B-revised",
+   "case_id": "A05",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 1457,
+   "num_ctx": 4096,
+   "messages_sha256": "da01f77c7c25bb590d1121b50227804fa93214565b4d2f6e39826cef08328c7f",
+   "after": "4B-D-A04",
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-A06",
+   "stage": "B-revised",
+   "case_id": "A06",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 1811,
+   "num_ctx": 4096,
+   "messages_sha256": "6381d9f77939d211541116e828fa72acec7b85b9c7e44f0d08a18bd21a32b375",
+   "after": "4B-D-A05",
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-A07",
+   "stage": "B-revised",
+   "case_id": "A07",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 1629,
+   "num_ctx": 4096,
+   "messages_sha256": "a53f099b4a24846454898c7d5ddbbfefc5c251d611ba8ad47916d6427bea0c2c",
+   "after": "4B-D-A06",
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-A08",
+   "stage": "B-revised",
+   "case_id": "A08",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 1862,
+   "num_ctx": 4096,
+   "messages_sha256": "159dc621572a50ee2338c01450246e09494a8706026f45d559e50524cb2be577",
+   "after": "4B-D-A07",
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-A09",
+   "stage": "B-revised",
+   "case_id": "A09",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 1934,
+   "num_ctx": 4096,
+   "messages_sha256": "0b79c8becbca359ff6cfc89ed74ce4abcb7f12c15116163a7a83587ee6790f92",
+   "after": "4B-D-A08",
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-A10",
+   "stage": "B-revised",
+   "case_id": "A10",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 1986,
+   "num_ctx": 4096,
+   "messages_sha256": "f308a195845e54128e96633a0ed3acb10cdfaf40456fd24968665d60657f2bac",
+   "after": "4B-D-A09",
+   "after_rule": "safety_only",
+   "mains_power": true
+  }
+ ]
+}

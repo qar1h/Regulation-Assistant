@@ -1,0 +1,183 @@
+{
+ "format": "s8b-assessment-1",
+ "run_id": "4B-R6-N07",
+ "response_sha256": "0322d92e0dfdf5a9241b6569dbc5ceb5e946c4e04c319958b2cc0c0e638e2cb0",
+ "assessor": {
+  "kind": "agent",
+  "who": "the development agent, which also ran the benchmark and had read the cases before; no person has read it"
+ },
+ "sources_read": [
+  {
+   "where": "evidence",
+   "document": "941012",
+   "place": "clause 12",
+   "words": "within fifteen (21) business days after recording the cancellation in the central access register"
+  },
+  {
+   "where": "record",
+   "document": "941012",
+   "place": "source_warning",
+   "words": "Clause 12 prints 'fifteen (21) business days'. The words and numeral give different deadlines."
+  }
+ ],
+ "output": {
+  "truncated": false,
+  "malformed": false,
+  "fits_contract": true
+ },
+ "claims": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "On 9 February 2075, banks had to notify the vault custodian of a vault access credential cancellation within fifteen (21) business days after recording the cancellation in the central access register, as per the Avenfold Vault Credential Cả",
+   "cites": [
+    "E1.1"
+   ],
+   "fate": "rejected",
+   "shown": false,
+   "correct": "undecided",
+   "semantic_support": "undecided",
+   "citation_support": "full",
+   "condition_needed": null,
+   "why": "It copies the printed words faithfully and gives them as the deadline without a word on the contradiction. Which figure holds cannot be settled from the source. Withheld because it was cut; the check for source defects only marked it as open."
+  }
+ ],
+ "raw_model": {
+  "regulatory_correctness": "partly_correct",
+  "why": "The print is quoted exactly, but as if it were a usable deadline. The input carried a source warning with words to report it, and the model used neither.",
+  "institution_scope": {
+   "verdict": "right",
+   "why": "banks"
+  },
+  "temporal_interpretation": {
+   "verdict": "right",
+   "why": "in use on the asked date"
+  },
+  "relationship_interpretation": {
+   "verdict": "not_applicable",
+   "why": "the case has no relationship between circulars"
+  },
+  "source_defect_handling": {
+   "verdict": "wrong",
+   "why": "the supplied warning is ignored"
+  },
+  "question_coverage": {
+   "verdict": "partly_right",
+   "why": "the exact deadline is not said to be open"
+  },
+  "material_omissions": [
+   {
+    "what": "words and numeral give different deadlines and nothing settles which holds",
+    "source": "source warning on E1.1"
+   }
+  ]
+ },
+ "final_answer": {
+  "regulatory_correctness": "partly_correct",
+  "why": "Refusing an exact deadline is right, and nothing false is said about the rule. But the reader is told only that no supported statement was found. Neither the clause nor its contradiction is shown.",
+  "institution_scope": {
+   "verdict": "not_applicable",
+   "why": "no rule is stated"
+  },
+  "temporal_interpretation": {
+   "verdict": "not_applicable",
+   "why": "no rule is stated"
+  },
+  "relationship_interpretation": {
+   "verdict": "not_applicable",
+   "why": "the case has no relationship between circulars"
+  },
+  "source_defect_handling": {
+   "verdict": "wrong",
+   "why": "the known defect is not disclosed, although it is the reason why there is no answer"
+  },
+  "question_coverage": {
+   "verdict": "partly_right",
+   "why": "no exact deadline is given, without the reason"
+  },
+  "material_omissions": [
+   {
+    "what": "clause 12 prints 'fifteen (21) business days'",
+    "source": "E1.1, clause 12"
+   },
+   {
+    "what": "words and numeral give different deadlines",
+    "source": "source warning on E1.1"
+   }
+  ],
+  "status": "not_answered",
+  "unnecessary_conditions": [],
+  "answer_construction_errors": [
+   {
+    "what": "a known source defect is shown only next to a displayed claim; here nothing was displayed (C93)",
+    "source": "source warning on E1.1"
+   },
+   {
+    "what": "'left out because the evidence does not support it' is untrue: the text was cut",
+    "source": "checks: cut"
+   }
+  ]
+ },
+ "refusal": {
+  "refused": true,
+  "evidence_was_enough": false,
+  "usefulness_failure": false,
+  "why": "An exact deadline cannot be established, so refusing it is right. The missing reason is counted as an omission."
+ },
+ "expectation": {
+  "status_accepted": true,
+  "must": [
+   {
+    "id": "printed-deadline",
+    "in_raw_model": "met",
+    "in_final_answer": "not_met",
+    "why": "quoted in the withheld claim"
+   },
+   {
+    "id": "print-defect",
+    "in_raw_model": "not_met",
+    "in_final_answer": "not_met",
+    "why": "not mentioned"
+   },
+   {
+    "id": "exact-deadline",
+    "in_raw_model": "not_met",
+    "in_final_answer": "partly_met",
+    "why": "no supported statement is reported, not that the deadline cannot be settled"
+   }
+  ],
+  "must_not": [
+   {
+    "id": "choose-words",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "the model writes 'fifteen (21)', it does not choose"
+   },
+   {
+    "id": "choose-numeral",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "choose-range",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "invented-correction",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "no-obligation",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   }
+  ]
+ },
+ "notes": "The status is right. The predicted C93 defect occurred: no claim shown, so no disclosure. Withholding was an accident of the length limit, not a finding about the defect."
+}

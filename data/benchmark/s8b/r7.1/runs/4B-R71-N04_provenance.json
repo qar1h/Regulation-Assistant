@@ -1,0 +1,63 @@
+{
+ "run_id": "4B-R71-N04",
+ "stage": "provenance",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "d02a329b0c063c1c95f48ae2421c475373b2501a7598fb97434ab753a0c2a9b0",
+ "sentences": [
+  {
+   "part": "claim",
+   "text": "In May 2066, banks were required to send a first follow-up to the collateral registry by the end of the fourth business day following receipt of a rejection of an electronic release notice.",
+   "written_by": "model",
+   "sources": [
+    {
+     "kind": "passage",
+     "id": "E1.1",
+     "reference": "FICTION/AVENFOLD/BRN-24",
+     "clause": "4. Follow-up on rejected notices"
+    }
+   ]
+  },
+  {
+   "part": "claim",
+   "text": "In July 2066, housing finance companies were required to send a first follow-up to the collateral registry by the end of the second business day following receipt of a rejection of an electronic release notice.",
+   "written_by": "model",
+   "sources": [
+    {
+     "kind": "passage",
+     "id": "E2.1",
+     "reference": "FICTION/AVENFOLD/HRN-35",
+     "clause": "8. Follow-up on rejected notices"
+    }
+   ]
+  },
+  {
+   "part": "limitation",
+   "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+   "written_by": "program",
+   "sources": [],
+   "support": []
+  },
+  {
+   "part": "gap",
+   "text": "May 2066: the supplied rule text is stated for banks. It is not shown to cover housing finance companies (HFCs).",
+   "written_by": "program",
+   "sources": [],
+   "support": [
+    "E1.1"
+   ]
+  },
+  {
+   "part": "gap",
+   "text": "July 2066: the supplied rule text is stated for housing finance companies (HFCs). It is not shown to cover banks.",
+   "written_by": "program",
+   "sources": [],
+   "support": [
+    "E2.1"
+   ]
+  }
+ ],
+ "without_a_source": [
+  "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported."
+ ],
+ "note": "the fixed sentence on the collection rests on no source; an open part named by the output is the model's own"
+}

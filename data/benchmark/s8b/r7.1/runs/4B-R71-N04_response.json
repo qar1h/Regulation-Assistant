@@ -1,0 +1,56 @@
+{
+ "text": "{\n  \"claims\": [\n    {\n      \"cites\": [\n        \"E1.1\"\n      ],\n      \"text\": \"In May 2066, banks were required to send a first follow-up to the collateral registry by the end of the fourth business day following receipt of a rejection of an electronic release notice.\"\n    },\n    {\n      \"cites\": [\n        \"E2.1\"\n      ],\n      \"text\": \"In July 2066, housing finance companies were required to send a first follow-up to the collateral registry by the end of the second business day following receipt of a rejection of an electronic release notice.\"\n    }\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": [\n    \"deadline for banks in July 2066\",\n    \"deadline for housing finance companies in May 2066\"\n  ]\n}",
+ "thinking_text": "",
+ "done_reason": "stop",
+ "interrupted": null,
+ "streamed_pieces": 187,
+ "request_sent_at": 1798412910.6615646,
+ "stopped_at_time_limit": false,
+ "reached_output_limit": false,
+ "wall_total_s": 23.536232899990864,
+ "ttft_s": 8.835909799992805,
+ "load_s": 0.0209207,
+ "prompt_eval_count": 1361,
+ "prompt_eval_s": 8.789583,
+ "prompt_tps": 154.84238558302482,
+ "eval_count": 188,
+ "eval_s": 14.700503,
+ "gen_tps": 12.788678047274981,
+ "total_s": 23.5270677,
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024,
+  "num_ctx": 4096
+ },
+ "request_fields": {
+  "model": "qwen3:4b-instruct",
+  "stream": true,
+  "keep_alive": "30m",
+  "options": {
+   "temperature": 0,
+   "seed": 20261223,
+   "num_predict": 1024,
+   "num_ctx": 4096
+  },
+  "format_sha256": "936db66f37d9f4ba7e74b4a995ae6a1ec10d5781d03d26f85bb7108bf67bccfc",
+  "body_sha256": "d4f8526e77d8d1fee595954dfef8e722bbce301d9519e5b8f738ab9787a99b1e"
+ },
+ "final_chunk": {
+  "model": "qwen3:4b-instruct",
+  "created_at": "2026-12-27T23:08:54.1975848Z",
+  "message": {
+   "role": "assistant",
+   "content": ""
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 23527067700,
+  "load_duration": 20920700,
+  "prompt_eval_count": 1361,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 8789583000,
+  "eval_count": 188,
+  "eval_duration": 14700503000
+ }
+}

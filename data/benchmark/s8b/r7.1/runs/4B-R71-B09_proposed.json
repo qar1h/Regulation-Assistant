@@ -1,0 +1,54 @@
+{
+ "run_id": "4B-R71-B09",
+ "stage": "proposed",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "d35185ad36766aaf607eec25c7c955b15476edc0682b55ead3d358f3582d0629",
+ "note": "the model's own fields, before any check. null: the output is not readable JSON",
+ "fields": {
+  "claims": [
+   {
+    "cites": [
+     "R1"
+    ],
+    "text": "The circular DNBS(PD)C.C.NO.42/02.59/2004-05 (RBI/2004-05/69) was consolidated with another circular in 2009, but no direct replacement is shown in the records."
+   },
+   {
+    "cites": [
+     "R2"
+    ],
+    "text": "The circular DNBS(PD)C.C.NO.42/02.59/2004-05 (RBI/2004-05/69) was consolidated with another circular in 2010, but no direct replacement is shown in the records."
+   },
+   {
+    "cites": [
+     "R3"
+    ],
+    "text": "The circular DNBS(PD)C.C.NO.42/02.59/2004-05 (RBI/2004-05/69) was consolidated with another circular in 2012, but no direct replacement is shown in the records."
+   },
+   {
+    "cites": [
+     "R4"
+    ],
+    "text": "The circular DNBS(PD)C.C.NO.42/02.59/2004-05 (RBI/2004-05/69) was consolidated with another circular in 2013, but no direct replacement is shown in the records."
+   },
+   {
+    "cites": [
+     "R5"
+    ],
+    "text": "The circular DNBS(PD)C.C.NO.42/02.59/2004-05 (RBI/2004-05/69) was consolidated with another circular in 2014, but no direct replacement is shown in the records."
+   },
+   {
+    "cites": [
+     "R6"
+    ],
+    "text": "The circular DNBS(PD)C.C.NO.42/02.59/2004-05 (RBI/2004-05/69) was consolidated with another circular in 2015, but no direct replacement is shown in the records."
+   }
+  ],
+  "conflicts": [],
+  "limits": [],
+  "not_answered": [
+   "Which circular directly replaced RBI/2004-05/69?",
+   "Is there a direct replacement shown in the records?"
+  ]
+ },
+ "raw_text": "{\n  \"claims\": [\n    {\"cites\": [\"R1\"], \"text\": \"The circular DNBS(PD)C.C.NO.42/02.59/2004-05 (RBI/2004-05/69) was consolidated with another circular in 2009, but no direct replacement is shown in the records.\"},\n    {\"cites\": [\"R2\"], \"text\": \"The circular DNBS(PD)C.C.NO.42/02.59/2004-05 (RBI/2004-05/69) was consolidated with another circular in 2010, but no direct replacement is shown in the records.\"},\n    {\"cites\": [\"R3\"], \"text\": \"The circular DNBS(PD)C.C.NO.42/02.59/2004-05 (RBI/2004-05/69) was consolidated with another circular in 2012, but no direct replacement is shown in the records.\"},\n    {\"cites\": [\"R4\"], \"text\": \"The circular DNBS(PD)C.C.NO.42/02.59/2004-05 (RBI/2004-05/69) was consolidated with another circular in 2013, but no direct replacement is shown in the records.\"},\n    {\"cites\": [\"R5\"], \"text\": \"The circular DNBS(PD)C.C.NO.42/02.59/2004-05 (RBI/2004-05/69) was consolidated with another circular in 2014, but no direct replacement is shown in the records.\"},\n    {\"cites\": [\"R6\"], \"text\": \"The circular DNBS(PD)C.C.NO.42/02.59/2004-05 (RBI/2004-05/69) was consolidated with another circular in 2015, but no direct replacement is shown in the records.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": [\n    \"Which circular directly replaced RBI/2004-05/69?\",\n    \"Is there a direct replacement shown in the records?\"\n  ]\n}"
+}

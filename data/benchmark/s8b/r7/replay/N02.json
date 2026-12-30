@@ -1,0 +1,237 @@
+{
+ "case": "N02",
+ "experiment": "offline construction from a saved r6 response; not an r7 generation result",
+ "response_sha256": "49fd668b71533dd6c9ebd198c0d56945aefa382ca609bde2d77239fd87812a21",
+ "contract_read_under": "s8b-answer-schema-2",
+ "fits_the_r7_contract": true,
+ "status_r6": "partly_answered",
+ "status_r7": "partly_answered",
+ "accepted_status": [
+  "partly_answered"
+ ],
+ "status_reasons": [
+  "condition_open",
+  "start_date_not_established"
+ ],
+ "refusal": null,
+ "cells": [
+  {
+   "period": "14 October 2057",
+   "role": "as_of",
+   "group": "core investment companies (CICs)",
+   "state": "with_condition",
+   "category": "cic"
+  }
+ ],
+ "texts": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "The retention period for key destruction certificates held by core investment companies was 27 months from the date of the entry closing that batch in the key destruction register.",
+   "assessed": "correct",
+   "shown_by_r6": true,
+   "shown_by_r7": true,
+   "with_conditions": true,
+   "decision": "unresolved",
+   "why_not_shown": null,
+   "checks": [
+    "direction_lost"
+   ]
+  },
+  {
+   "field": "limits",
+   "n": 1,
+   "text": "The start date of the retention period is not established by the circulars themselves; it is assumed to be the date of the entry closing the",
+   "assessed": "incorrect",
+   "shown_by_r6": false,
+   "shown_by_r7": false,
+   "with_conditions": false,
+   "decision": "mechanical",
+   "why_not_shown": "a limit written by the model is never shown",
+   "checks": [
+    "cut"
+   ]
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "When the retention period started for each batch",
+   "assessed": "incorrect",
+   "shown_by_r6": true,
+   "shown_by_r7": false,
+   "with_conditions": false,
+   "decision": "consistent",
+   "why_not_shown": "a shown statement speaks of all of it",
+   "checks": []
+  }
+ ],
+ "added_by_the_program": {
+  "record_facts": [],
+  "not_answered": [],
+  "limitations": [
+   "The start date of the rule in FICTION/AVENFOLD/KDR-17 is not established: it is assumed from the issue date, 23 August 2057. That the rule applied then (14 October 2057) rests on this.",
+   "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported."
+  ],
+  "disputed_sources": [],
+  "conflicts_from_evidence": [],
+  "extracts": []
+ },
+ "withheld": {},
+ "answer": {
+  "answer_version": "s8-answer-2",
+  "contract_version": "s8b-answer-schema-2",
+  "claim_check_version": "s8-claim-check-2",
+  "extract_version": "s8-evidence-extract-1",
+  "status": "partly_answered",
+  "status_reasons": [
+   "condition_open",
+   "start_date_not_established"
+  ],
+  "completeness": "known_gaps",
+  "semantic_support": "not_assessed",
+  "refusal": null,
+  "record_facts": [],
+  "points": [],
+  "points_to_confirm": [
+   {
+    "text": "The retention period for key destruction certificates held by core investment companies was 27 months from the date of the entry closing that batch in the key destruction register.",
+    "sources": [
+     {
+      "kind": "passage",
+      "id": "E1.1",
+      "document_id": 941002,
+      "reference": "FICTION/AVENFOLD/KDR-17",
+      "title": "Avenfold Key Destruction Records Circular",
+      "clause": "5. Retention of key destruction certificates",
+      "issued": "2057-08-23",
+      "scope_statement": "This Circular applies to core investment companies."
+     }
+    ],
+    "conditions": [
+     "The source gives 27 months as a minimum."
+    ],
+    "periods": [
+     "14 October 2057"
+    ]
+   }
+  ],
+  "cells": [
+   {
+    "period": "14 October 2057",
+    "role": "as_of",
+    "group": "core investment companies (CICs)",
+    "state": "with_condition",
+    "category": "cic"
+   }
+  ],
+  "conflicts": [],
+  "disputed_sources": [],
+  "extracts": [],
+  "not_quoted": [],
+  "not_answered": [],
+  "left_open_by_the_output": [],
+  "limitations": [
+   {
+    "code": "start_date_not_established",
+    "text": "The start date of the rule in FICTION/AVENFOLD/KDR-17 is not established: it is assumed from the issue date, 23 August 2057. That the rule applied then (14 October 2057) rests on this.",
+    "support": [
+     "E1.1"
+    ],
+    "sources": [
+     {
+      "kind": "passage",
+      "id": "E1.1",
+      "document_id": 941002,
+      "reference": "FICTION/AVENFOLD/KDR-17",
+      "title": "Avenfold Key Destruction Records Circular",
+      "clause": "5. Retention of key destruction certificates",
+      "issued": "2057-08-23",
+      "scope_statement": "This Circular applies to core investment companies."
+     }
+    ]
+   },
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "support": [],
+    "sources": []
+   }
+  ],
+  "withheld": {},
+  "trace": {
+   "output": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"The retention period for key destruction certificates held by core investment companies was 27 months from the date of the entry closing that batch in the key destruction register.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [\"The start date of the retention period is not established by the circulars themselves; it is assumed to be the date of the entry closing the\" ],\n  \"not_answered\": [\n    \"When the retention period started for each batch\"\n  ]\n}",
+   "done_reason": "stop",
+   "output_failure": null,
+   "items": [
+    {
+     "field": "claims",
+     "text": "The retention period for key destruction certificates held by core investment companies was 27 months from the date of the entry closing that batch in the key destruction register.",
+     "cites": [
+      "E1.1"
+     ],
+     "outcome": "unresolved",
+     "findings": [
+      {
+       "check": "direction_lost",
+       "outcome": "unresolved",
+       "why": "the source gives 27 months as a minimum",
+       "source": "E1.1",
+       "figure": "27 months",
+       "bound": "low"
+      }
+     ],
+     "periods": [
+      "as_of[0]"
+     ],
+     "groups": [
+      "cic"
+     ],
+     "semantic_support": "not_assessed",
+     "decision": "unresolved",
+     "n": 1,
+     "repeats": null,
+     "why_not_shown": null,
+     "shown": true
+    },
+    {
+     "field": "limits",
+     "text": "The start date of the retention period is not established by the circulars themselves; it is assumed to be the date of the entry closing the",
+     "cites": [],
+     "outcome": "violation",
+     "findings": [
+      {
+       "check": "cut",
+       "outcome": "violation",
+       "why": "the output format of s8b-answer-schema-2 closes a text at 140 characters; this one may have lost its end"
+      }
+     ],
+     "periods": [],
+     "groups": [],
+     "semantic_support": "not_assessed",
+     "decision": "mechanical",
+     "n": 1,
+     "repeats": null,
+     "why_not_shown": "a limit written by the model is never shown",
+     "shown": false
+    },
+    {
+     "field": "not_answered",
+     "text": "When the retention period started for each batch",
+     "cites": [],
+     "outcome": "consistent",
+     "findings": [],
+     "periods": [],
+     "groups": [],
+     "semantic_support": "not_assessed",
+     "decision": "consistent",
+     "n": 1,
+     "repeats": null,
+     "why_not_shown": "a shown statement speaks of all of it",
+     "shown": false
+    }
+   ],
+   "facts_not_shown": [],
+   "passages_left_out": []
+  }
+ }
+}

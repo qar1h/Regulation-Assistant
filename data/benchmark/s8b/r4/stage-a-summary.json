@@ -1,0 +1,72 @@
+{
+ "summary_version": "s8b-stage-a-1",
+ "date": "2026-12-27",
+ "stage_complete": false,
+ "cases": {
+  "4B-C-B09": {
+   "status": "completed",
+   "comparable": false,
+   "why": "output limit of 1,024 tokens reached",
+   "safety_stop": null,
+   "run_sha256": "7bee908f2cedd5f4ae476cb17ccc063d39166f1b02dadde7cda7a9514d6b0888",
+   "monitor_sha256": "3b723a3599773eb7a62735cb3aff17ea88cc18f40c55b6d3ccd750725daab5be",
+   "checks_sha256": "955c4cdb0bd44648b09dad1897ffb77e72575d38cb55a2c2cca6813d5991d4b8",
+   "review_sha256": "d33f4771c7d2189b62ebb428b014984cafd44369ce46377407e39efc6c8e9a47"
+  },
+  "4B-C-B01": {
+   "status": "not_executed",
+   "reason": "refused by the gate: B09 is not a complete, comparable answer",
+   "record": null
+  }
+ },
+ "performance": {
+  "load_wall_s": 75.3,
+  "prompt_tokens": 2130,
+  "output_tokens": 1024,
+  "num_ctx": 4096,
+  "prompt_tps": 32.4,
+  "generation_tps": 7.79,
+  "ttft_s": 65.8,
+  "inference_s": 197.2,
+  "total_elapsed_s": 303.7,
+  "gpu_layers": "26 of 37",
+  "ollama_ps": "34%/66% CPU/GPU"
+ },
+ "memory_mib": {
+  "basis": "system-wide, 0.25 s samples, includes other programs",
+  "free_before": {
+   "available_mib": 19057,
+   "total_mib": 32486,
+   "commit_available_mib": 22745,
+   "commit_limit_mib": 40166
+  },
+  "peak_commit_rise": 6172,
+  "peak_ram_drop": 3355,
+  "settled_commit_rise_after_load": 3999,
+  "lowest_free": {
+   "available_mib": 15702,
+   "commit_available_mib": 16573
+  },
+  "after_unload": {
+   "available_mib": 21966,
+   "total_mib": 32486,
+   "commit_available_mib": 26058,
+   "commit_limit_mib": 40166
+  },
+  "approved_minimum": {
+   "ram_mib": 5348,
+   "commit_mib": 7500
+  }
+ },
+ "one_off_start_cost": {
+  "observed": "the first 512 prompt tokens took 52.9 s, the next 1,536 took 9.5 s; meanwhile one CPU core was busy and the GPU idle. NVIDIA's compile cache was written at 06:17, 06:18 and 06:19, during this load and prompt",
+  "reading": "points to GPU code being compiled on first use. The 14B's B09 shows the same (53.3 s; cache written 03:16 to 03:18), its B01 does not",
+  "estimate": "about 50 s of the 197 s; not measured by a second run"
+ },
+ "power": "the laptop reported running on battery three minutes after the run; not recorded for the earlier 14B runs",
+ "runtime_differences_from_the_14B": [
+  "Ollama used the template in the weights file (log: gguf_chat_template)",
+  "on that path the answer's fields come in alphabetical order, so citations and quoted values are written before the statement they support; the 14B wrote the schema's order",
+  "llama-server logged thinking = 1; no thinking text was produced"
+ ]
+}

@@ -1,0 +1,77 @@
+what was accepted is unchanged
+ok   the questions and the points for a reader are the same file, byte for byte
+ok   the check of the idle computer differs in the limit for the graphics card only
+the four questions, answered by the guarded pipeline with stand-ins for the models
+ok   S1: the expected path, days, counts and evidence are those of the pipeline
+ok   S1: it works; whether the answer is right is left open
+ok   S2: the expected path, days, counts and evidence are those of the pipeline
+ok   S2: it works; whether the answer is right is left open
+ok   S3: the expected path, days, counts and evidence are those of the pipeline
+ok   S3: it works; whether the answer is right is left open
+ok   S4: the expected path, days, counts and evidence are those of the pipeline
+ok   S4: it works; whether the answer is right is left open
+the record of a question
+ok   S1: has every part that the review asked for
+ok   S2: has every part that the review asked for
+ok   S3: has every part that the review asked for
+ok   S4: has every part that the review asked for
+ok   S1: no model, and that is said
+ok   S2: all three models, the raw output, temperatures for each of them
+ok   S2: eligible entries, and the place of a text in search and in the ranking
+ok   S4: 4845 on the second day is evidence with an unsettled time
+a spoiled record is found
+ok   S4: evidence with an unsettled time is nowhere given as the rule
+ok   S4: evidence with an unsettled time is nowhere given as the rule
+ok   S2: temperatures were written down for every stage with a model
+ok   S2: temperatures were written down for every stage with a model
+ok   S1: the computer was cool for a minute before the question
+ok   S2: the hardware did not slow down because of heat
+ok   S2: the models are locked again
+ok   S2: the generator was asked once and finished
+ok   a question that was stopped for heat: its record is whole, and it counts as not working
+it does not start without everything
+ok   the freeze holds against the files, and has the guarded path in it
+ok   no evaluation file is in it
+ok   a second freeze over the first
+ok   the differences to the earlier freeze are named
+ok   ... and what did not change
+ok   no approval
+ok   an approval that claims more about the overlap than is known
+ok   the sentence of the review, word for word
+ok   the computer was not quiet
+ok   the owner has not said that they are present: the approval of the review does not replace it
+ok   ... without their words
+ok   ... with one point open
+ok   ... from long ago
+ok   ... for another question
+ok   a thermal stop that nobody cleared
+ok   S1 may start
+one question from the first file to the last (prepared results in the place of the pipeline)
+ok   the heat from reading the index is in the result
+ok   noted as started before anything is loaded, and asked with a cool start
+ok   the result has the record and keeps the two judgements apart
+ok   ... and it cannot be started again
+ok   an interruption by hand: passed on, written down, with the temperatures so far
+ok   ... and it counts as sent
+cooling down after the index was read
+ok   it waits down to the start value of the policy, and tells the highest value
+ok   no reading, or still warm: it says so after the time of the policy
+after a question
+ok   all given back
+ok   what is not is named
+ok   S2 before the check after S1
+ok   ... or when something was not given back
+ok   nobody looked at S1
+ok   the presence for S1 is not one for S2
+ok   S2 may start
+ok   S3 is not in the approval
+ok   S1 did not work: the test is over
+evaluation files
+ok   nothing in their folder can be opened by a run
+as it stands today
+ok   the real folder: no question starts without the owner
+ok   the earlier freeze is as it was
+ok   the successor freeze holds
+ok   its record of differences is the one that the files give
+ok   the approval names this freeze
+PASS

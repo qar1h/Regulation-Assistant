@@ -1,0 +1,38 @@
+a scheme whose end is not established (4845)
+ok   it is evidence, and it is told as open
+ok   each action has its own day, standing and source
+ok   the supporting page is named with its address and hash, and is no citation
+ok   the model gets one note on it, without a day
+ok   a right statement from it is shown only with the condition, and the answer is partial
+ok   ... the condition says that it is not established
+ok   ... and the reader gets the three days and who states them
+ok   the check that found it is named, and it calls nothing expired
+ok   without this layer the same statement was shown without that condition
+ok   a quotation of it is no plain rule text: the open point stands beside it
+ok   in the time that all sources agree on, nothing is marked
+ok   in a comparison only the later side is marked
+ok   ... and a statement on the earlier side has no such condition
+ok   ... one on the later side has
+one provision of a passage: fertilizer finance (13124)
+ok   told as one provision, with no day at all
+ok   the permission has the condition
+ok   the ban beside it, which is not temporary, has none
+ok   nor has the rule on exporters
+ok   a statement that could come from either keeps the condition
+a reference to other Directions with several windows (13028)
+ok   moratorium and longer credit period have different days, and no common end is told
+ok   what continues is kept with its sources
+a passage that tells its own end (9623)
+ok   told as ended by its own words
+ok   the old permission is not shown as a plain statement
+ok   the rule after it has no such condition
+an applied end (12952) and the plan that stays
+ok   the ended option is in no evidence; the valuation rule and the plan are
+ok   the plan is told as one of years that are over
+ok   asked for, the ended option is told as ended, with the day marked as worked out
+all of it
+ok   no checker of any step found a problem
+ok   the checker finds a row that is told otherwise than the register says
+ok   ... and one that is missing
+ok   S8-C itself is unchanged
+PASS

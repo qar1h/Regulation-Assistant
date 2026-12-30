@@ -1,0 +1,25 @@
+{
+ "run_id": "4B-R71-N03",
+ "stage": "status",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "3fec4e52a9197ed8cf3ab2c6fb9879caae678590ff3320095641be1fad8bf829",
+ "status": "partly_answered",
+ "status_reasons": [
+  "open_part_named_by_the_output"
+ ],
+ "completeness": "known_gaps",
+ "semantic_support": "not_assessed",
+ "cells": [
+  {
+   "period": "21 March 2069",
+   "role": "as_of",
+   "group": "housing finance companies (HFCs)",
+   "state": "stated",
+   "category": "hfc"
+  }
+ ],
+ "temporal_certainty": {
+  "start_dates_established": true,
+  "sources": []
+ }
+}

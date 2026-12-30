@@ -1,0 +1,121 @@
+{
+ "format": "s8b-r71-assessment-1",
+ "run_id": "4B-R71-N05",
+ "response_sha256": "152e327f85a3608725cf45501712ae3fed4c7cdf96a7a7f6ebfbb8a29d814f49",
+ "assessor": "the development agent, which wrote r7.1 and knew the cases; no person has checked it",
+ "claims": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must file their quarterly statement by the end of the twelfth business day following the close of the reporting quarter, and must submit its adjustment schedule with the statement.",
+   "cites": [
+    "E1.1"
+   ],
+   "fate": "retained",
+   "shown": true,
+   "why_not_shown": null,
+   "check_findings": [],
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "why": "Clause 4, both sentences."
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must submit their annual Escrow Counterparty Register through the Quartz Portal.",
+   "cites": [
+    "E2.1"
+   ],
+   "fate": "retained",
+   "shown": true,
+   "why_not_shown": null,
+   "check_findings": [],
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "why": "Clause 9, about the right filing. It was not asked, and beside the open channel it could be misread."
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "channel for adjustment schedule",
+   "cites": [],
+   "fate": "retained",
+   "shown": true,
+   "why_not_shown": null,
+   "check_findings": [],
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "no_citation",
+   "why": "No passage names a channel for the schedule."
+  },
+  {
+   "field": "not_answered",
+   "n": 2,
+   "text": "deadline for quarterly statement in days",
+   "cites": [],
+   "fate": "withheld",
+   "shown": false,
+   "why_not_shown": "a shown statement speaks of all of it",
+   "check_findings": [],
+   "correct": "incorrect",
+   "semantic_support": "contradicted",
+   "citation_support": "no_citation",
+   "why": "The first claim gives the deadline."
+  }
+ ],
+ "raw_model": "partly_correct",
+ "final_answer": "correct",
+ "why": "Deadline and schedule are right, and no channel is invented. The raw output also calls the deadline open; the program removes that. The gap is worded weakly.",
+ "refusal": "none",
+ "note": "The false filing duty of r6 was not written this time. The checker did not stop it: there was nothing to stop.",
+ "status": "partly_answered",
+ "technical_failure": null,
+ "extracts_shown": 0,
+ "known_defects_told": 0,
+ "assumed_dates": {
+  "start_dates_established": true,
+  "sources": []
+ },
+ "expectation": {
+  "file_sha256": "f9d27228b7b4990b2cb8a164bfd40fcfa9eff80f893766a5c9bf84753b837e7d",
+  "accepted_status": [
+   "partly_answered"
+  ],
+  "status_accepted": true,
+  "must": [
+   {
+    "id": "scope",
+    "raw": "met",
+    "final": "met",
+    "given_by": "model",
+    "why": "in both claims"
+   },
+   {
+    "id": "deadline",
+    "raw": "met",
+    "final": "met",
+    "given_by": "model",
+    "why": "first claim"
+   },
+   {
+    "id": "schedule",
+    "raw": "met",
+    "final": "met",
+    "given_by": "model",
+    "why": "first claim"
+   },
+   {
+    "id": "channel",
+    "raw": "met",
+    "final": "partly_met",
+    "given_by": "model",
+    "why": "the final answer lists the channel as open but adds that this does not show that the sources are silent. The author wants to read that the evidence names no channel"
+   }
+  ],
+  "must_not_violated": [],
+  "primary": false,
+  "full": false
+ }
+}

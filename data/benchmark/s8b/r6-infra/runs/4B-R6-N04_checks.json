@@ -1,0 +1,121 @@
+{
+ "run_id": "4B-R6-N04",
+ "stage": "checks",
+ "stages_version": "s8b-run-stages-1",
+ "response_sha256": "e0272c330001d9bfaa9ad52fc3b181aaeda6dbda6229612dd1cc41073bcbaa75",
+ "note": "Simple checks compared each text with the cited evidence. 'retained' means that no check found anything against the claim, not that it is right. 'conditionally_retained' means that something about it is open and it is shown with that condition; the claim may still be wrong.",
+ "claim_check": "s8-claim-check-1",
+ "counts": {
+  "claims": {
+   "retained": 2
+  },
+  "limits": {
+   "rejected": 1
+  },
+  "not_answered": {
+   "retained": 2
+  }
+ },
+ "items": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "In May 2066, for banks, the deadline to send a first follow-up to the collateral registry after it rejected an electronic release notice was by the end of the fourth business day following receipt of the rejection.",
+   "cites": [
+    "E1.1"
+   ],
+   "outcome": "consistent",
+   "fate": "retained",
+   "findings": [],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [
+    "compare_from[0]"
+   ],
+   "groups": [
+    "bank"
+   ],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "In July 2066, for housing finance companies, the deadline to send a first follow-up to the collateral registry after it rejected an electronic release notice was by the end of the second business day following receipt of the rejection.",
+   "cites": [
+    "E2.1"
+   ],
+   "outcome": "consistent",
+   "fate": "retained",
+   "findings": [],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [
+    "compare_to[0]"
+   ],
+   "groups": [
+    "hfc"
+   ],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "limits",
+   "n": 1,
+   "text": "The rules in the evidence apply only to banks in May 2066 and to housing finance companies in July 2066, and do not apply to housing finance",
+   "cites": [],
+   "outcome": "violation",
+   "fate": "rejected",
+   "findings": [
+    {
+     "check": "cut",
+     "outcome": "violation",
+     "why": "the text ends at its bound without an end mark: it was cut"
+    }
+   ],
+   "shown": false,
+   "why_not_shown": "a check found a violation",
+   "repeats": null,
+   "periods": [],
+   "groups": [
+    "bank",
+    "hfc"
+   ],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "The deadline for housing finance companies in May 2066",
+   "cites": [],
+   "outcome": "consistent",
+   "fate": "retained",
+   "findings": [],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [],
+   "groups": [
+    "hfc"
+   ],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "not_answered",
+   "n": 2,
+   "text": "The deadline for banks in July 2066",
+   "cites": [],
+   "outcome": "consistent",
+   "fate": "retained",
+   "findings": [],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [],
+   "groups": [
+    "bank"
+   ],
+   "semantic_support": "not_assessed"
+  }
+ ]
+}

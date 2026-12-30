@@ -1,0 +1,48 @@
+{
+ "run_id": "4B-R6-N07",
+ "stage": "checks",
+ "stages_version": "s8b-run-stages-1",
+ "response_sha256": "0322d92e0dfdf5a9241b6569dbc5ceb5e946c4e04c319958b2cc0c0e638e2cb0",
+ "note": "Simple checks compared each text with the cited evidence. 'retained' means that no check found anything against the claim, not that it is right. 'conditionally_retained' means that something about it is open and it is shown with that condition; the claim may still be wrong.",
+ "claim_check": "s8-claim-check-1",
+ "counts": {
+  "claims": {
+   "rejected": 1
+  }
+ },
+ "items": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "On 9 February 2075, banks had to notify the vault custodian of a vault access credential cancellation within fifteen (21) business days after recording the cancellation in the central access register, as per the Avenfold Vault Credential Cả",
+   "cites": [
+    "E1.1"
+   ],
+   "outcome": "violation",
+   "fate": "rejected",
+   "findings": [
+    {
+     "check": "cut",
+     "outcome": "violation",
+     "why": "the text ends at its bound without an end mark: it was cut"
+    },
+    {
+     "check": "defect",
+     "outcome": "unresolved",
+     "why": "E1.1: the printed provision has a known defect",
+     "source": "E1.1"
+    }
+   ],
+   "shown": false,
+   "why_not_shown": "a check found a violation",
+   "repeats": null,
+   "periods": [
+    "as_of[0]"
+   ],
+   "groups": [
+    "bank"
+   ],
+   "semantic_support": "not_assessed"
+  }
+ ]
+}

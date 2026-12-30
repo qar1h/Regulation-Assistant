@@ -1,0 +1,79 @@
+{
+ "review_id": "s8b-architecture-review-r5",
+ "recorded_on": "2026-12-27",
+ "source": "the architecture review's brief 'Execute the ten independent acceptance cases'",
+ "runs": {
+  "4B-D-B09": {
+   "run_sha256": "8e0a1c7144c64af05e60d1d9078e15e51caf8a949ac85328d84f499bebad0cd9",
+   "operator_review_sha256": "0e4b1f2a1a80285afe9bf5d2a8500b9aad9aeb6a0ebc841af4e2280043a6444a"
+  },
+  "4B-D-B01": {
+   "run_sha256": "285421c9086f119bc0269e03c4fdca91bd1b3ece24b6acdcd31d01c0947d6d22",
+   "operator_review_sha256": "9fa2a98afc492e4d0351df3d37294ba3a1f9ad32b37d0f02f154f66625e576fc"
+  }
+ },
+ "decisions": {
+  "B09": "correctly distinguishes consolidation from direct replacement; not a full acceptance pass",
+  "B01": "correctly distinguishes the HFC-specific requirement from a general NBFC requirement; not a full acceptance pass",
+  "structured_output": "both complete",
+  "model": "the 4B remains the preferred benchmark candidate, not an approved production model",
+  "acceptance_cases": "approved for execution",
+  "fallback_8B": "investigation deferred",
+  "performance": "optimisation deferred until after the acceptance results",
+  "scope_audit": "a blocker to full production approval"
+ },
+ "remaining_failures": {
+  "invalid_segment_identifier": {
+   "seen_in": [
+    "B09"
+   ],
+   "kind": "mechanical"
+  },
+  "answer_status_and_refusal_inconsistent": {
+   "seen_in": [
+    "B09",
+    "B01"
+   ],
+   "kind": "mechanical"
+  },
+  "incomplete_citation_coverage": {
+   "seen_in": [
+    "B09: R1 discussed, not cited",
+    "B01: E2.1 gives no amount"
+   ],
+   "kind": "partly mechanical; support needs reading"
+  },
+  "too_definitive_relationship_wording": {
+   "seen_in": [
+    "B09"
+   ],
+   "kind": "interpretation"
+  },
+  "past_transition_presented_as_open": {
+   "seen_in": [
+    "B01"
+   ],
+   "kind": "temporal interpretation; not a formatting fault"
+  },
+  "missing_effective_date_limitation": {
+   "seen_in": [
+    "B01"
+   ],
+   "kind": "omission; the finding is in the input, so its absence can be detected"
+  },
+  "missing_conditions_and_exceptions": {
+   "seen_in": [
+    "B01"
+   ],
+   "kind": "omission; needs reading"
+  },
+  "repetition": {
+   "seen_in": [
+    "B09",
+    "B01"
+   ],
+   "kind": "verbosity"
+  }
+ },
+ "unchanged": "the raw answers and the operator's reviews"
+}

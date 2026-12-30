@@ -1,0 +1,32 @@
+2026-12-29 01:14:59 | gate | BLOCKED program ver
+2026-12-29 01:14:59 | gate | BLOCKED program command /c ver
+2026-12-29 01:14:59 | gate | BLOCKED program cmd /c ver
+2026-12-29 01:15:16 | gate | allowed POST /api/show (show)
+2026-12-29 05:27:18 | run-4B-R73-P01 | BLOCKED program ver
+2026-12-29 05:27:18 | run-4B-R73-P01 | BLOCKED program command /c ver
+2026-12-29 05:27:18 | run-4B-R73-P01 | BLOCKED program cmd /c ver
+2026-12-29 05:27:50 | run-4B-R73-P01 | allowed POST /api/show (show)
+2026-12-29 05:28:01 | run-4B-R73-P01 | allowed POST /api/generate (load 4B-R73-P01)
+2026-12-29 05:28:12 | run-4B-R73-P01 | allowed POST /api/chat (chat 4B-R73-P01)
+2026-12-29 05:28:29 | run-4B-R73-P01 | allowed POST /api/generate (unload)
+2026-12-29 05:29:09 | run-4B-R73-P02 | BLOCKED program ver
+2026-12-29 05:29:09 | run-4B-R73-P02 | BLOCKED program command /c ver
+2026-12-29 05:29:09 | run-4B-R73-P02 | BLOCKED program cmd /c ver
+2026-12-29 05:29:22 | run-4B-R73-P02 | allowed POST /api/show (show)
+2026-12-29 05:29:32 | run-4B-R73-P02 | allowed POST /api/generate (load 4B-R73-P02)
+2026-12-29 05:29:39 | run-4B-R73-P02 | allowed POST /api/chat (chat 4B-R73-P02)
+2026-12-29 05:30:05 | run-4B-R73-P02 | allowed POST /api/generate (unload)
+2026-12-29 05:30:45 | run-4B-R73-P03 | BLOCKED program ver
+2026-12-29 05:30:45 | run-4B-R73-P03 | BLOCKED program command /c ver
+2026-12-29 05:30:45 | run-4B-R73-P03 | BLOCKED program cmd /c ver
+2026-12-29 05:30:58 | run-4B-R73-P03 | allowed POST /api/show (show)
+2026-12-29 05:31:08 | run-4B-R73-P03 | allowed POST /api/generate (load 4B-R73-P03)
+2026-12-29 05:31:15 | run-4B-R73-P03 | allowed POST /api/chat (chat 4B-R73-P03)
+2026-12-29 05:32:08 | run-4B-R73-P03 | allowed POST /api/generate (unload)
+2026-12-29 05:32:50 | run-4B-R73-P04 | BLOCKED program ver
+2026-12-29 05:32:50 | run-4B-R73-P04 | BLOCKED program command /c ver
+2026-12-29 05:32:50 | run-4B-R73-P04 | BLOCKED program cmd /c ver
+2026-12-29 05:33:05 | run-4B-R73-P04 | allowed POST /api/show (show)
+2026-12-29 05:33:16 | run-4B-R73-P04 | allowed POST /api/generate (load 4B-R73-P04)
+2026-12-29 05:33:24 | run-4B-R73-P04 | allowed POST /api/chat (chat 4B-R73-P04)
+2026-12-29 05:33:47 | run-4B-R73-P04 | allowed POST /api/generate (unload)

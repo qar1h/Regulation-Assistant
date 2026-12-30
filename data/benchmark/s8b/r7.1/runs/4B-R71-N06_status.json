@@ -1,0 +1,17 @@
+{
+ "run_id": "4B-R71-N06",
+ "stage": "status",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "de2f5282abf77f688292f0b2cda4caa62b7150ce6a2968605db37c35f25a2f8d",
+ "status": "partly_answered",
+ "status_reasons": [
+  "part_not_answered"
+ ],
+ "completeness": "known_gaps",
+ "semantic_support": "not_assessed",
+ "cells": [],
+ "temporal_certainty": {
+  "start_dates_established": true,
+  "sources": []
+ }
+}

@@ -1,0 +1,36 @@
+{
+ "run_id": "4B-R71-N02",
+ "stage": "status",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "c46dc469474782fb13876c90bb2609402280ba6609a6956bd0025b12c69ba6ba",
+ "status": "partly_answered",
+ "status_reasons": [
+  "application_rests_on_unestablished_start"
+ ],
+ "completeness": "known_gaps",
+ "semantic_support": "not_assessed",
+ "cells": [
+  {
+   "period": "14 October 2057",
+   "role": "as_of",
+   "group": "core investment companies (CICs)",
+   "state": "stated",
+   "category": "cic"
+  }
+ ],
+ "temporal_certainty": {
+  "start_dates_established": false,
+  "sources": [
+   {
+    "source": "E1.1",
+    "reference": "FICTION/AVENFOLD/KDR-17",
+    "states": [
+     "assumed_issue_date"
+    ],
+    "assumed_day": "2057-08-23",
+    "effect": "material",
+    "why": "that the rule applied at the time asked about rests on its start"
+   }
+  ]
+ }
+}

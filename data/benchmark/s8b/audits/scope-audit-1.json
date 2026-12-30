@@ -1,0 +1,1655 @@
+{
+ "audit_id": "s8-scope-audit-1",
+ "nature": "verdicts typed by the assistant that also built the extractor; no person has reviewed them. Pattern matching proposed the documents and chose the excerpts shown. basis source_excerpt (82): typed from excerpts of the parsed source text, of limited length, before the new extractor existed. No document was read from end to end. basis extractor_output (17): added after the new extractor listed them, from its own quotation cut to 420 opening and 120 closing characters, so agreement with the extractor is not independent evidence. revised_after_extraction (4): the reach or verdict was changed after the extractor's output was seen. No evaluation data was read",
+ "denominators": {
+  "documents_with_text": 288,
+  "withdrawn": 275,
+  "live": 13,
+  "already_extracted_by_s8_scope_1": 21,
+  "new_candidates_strict_wording": 26,
+  "other_wordings_read": 52,
+  "basis_source_excerpt": 82,
+  "basis_extractor_output": 17,
+  "revised_after_extraction": 4
+ },
+ "notation": "category(detail); * = the statement covers only part of that category; other:<words> = a group outside the four-category vocabulary; reach 'any' = document or instrument, not separately verified; 'unsettled' = wording exists but settles nothing; 'none' = no statement about whom the document covers",
+ "not_claimed": "complete corpus coverage. Documents that no pattern proposed were not read in full",
+ "documents": {
+  "224": {
+   "group": "other_wording",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "quotes a clause being inserted into another Direction",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "229": {
+   "group": "other_wording",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "one norm for RNBCs, not the document",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "231": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "nbfc*",
+    "other:residuary non-banking company"
+   ],
+   "excluded": [
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "save as provided for in clauses (ii) and (iii)"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "417": {
+   "group": "other_wording",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "retells or announces guidelines of another circular",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "883": {
+   "group": "other_wording",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "quotes a clause being inserted into another Direction",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "1113": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*",
+    "other:residuary non-banking company"
+   ],
+   "excluded": [
+    "nbfc*",
+    "other:mutual benefit financial company"
+   ],
+   "partly": [],
+   "must_quote": [
+    "Government company"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "1173": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "unsettled",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "'These instructions' in one numbered item of a letter with several subjects",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "1289": {
+   "group": "new_candidate",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "quotes a sub-paragraph being inserted into another Direction, about loans, not institutions",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "1330": {
+   "group": "other_wording",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "retells or announces guidelines of another circular",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "3619": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*",
+    "other:residuary non-banking company"
+   ],
+   "excluded": [
+    "nbfc*",
+    "other:mutual benefit financial company"
+   ],
+   "partly": [],
+   "must_quote": [
+    "Government company"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "3620": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "not accepting / holding public deposits",
+    "Government company"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "3622": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "other:auditor of a non-banking financial company"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "addresses auditors, not NBFCs",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "3956": {
+   "group": "other_wording",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "quotes a clause being inserted into another Direction",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "4271": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*",
+    "other:residuary non-banking company"
+   ],
+   "excluded": [
+    "nbfc*",
+    "other:mutual benefit financial company"
+   ],
+   "partly": [],
+   "must_quote": [
+    "Government company"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "4272": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "Government company"
+   ],
+   "note": "added after the first run of the new extractor listed this document; read in the extractor's shortened output only",
+   "basis": "extractor_output",
+   "revised_after_extraction": false
+  },
+  "4278": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "other:auditor of a non-banking financial company"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "addresses auditors, not NBFCs",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "4395": {
+   "group": "other_wording",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "retells or announces guidelines of another circular",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "4494": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "other:auditor of a non-banking financial company"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "addresses auditors, not NBFCs",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "5073": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "other:Residuary Non"
+   ],
+   "partly": [],
+   "must_quote": [
+    "as specified in the relevant paragraphs"
+   ],
+   "note": "applicability varies by paragraph",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "5088": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "other:auditor of a non-banking financial company"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "addresses auditors, not NBFCs",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "5089": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "Government company"
+   ],
+   "note": "added after the first run of the new extractor listed this document; read in the extractor's shortened output only",
+   "basis": "extractor_output",
+   "revised_after_extraction": false
+  },
+  "5092": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc*",
+    "other:residuary non-banking company"
+   ],
+   "excluded": [
+    "nbfc*",
+    "other:mutual benefit financial company"
+   ],
+   "partly": [],
+   "must_quote": [
+    "Government company"
+   ],
+   "note": "added after the first run of the new extractor listed this document; read in the extractor's shortened output only",
+   "basis": "extractor_output",
+   "revised_after_extraction": false
+  },
+  "5805": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc*",
+    "other:residuary non-banking company"
+   ],
+   "excluded": [
+    "nbfc*",
+    "other:mutual benefit financial company"
+   ],
+   "partly": [],
+   "must_quote": [
+    "Government company"
+   ],
+   "note": "added after the first run of the new extractor listed this document; read in the extractor's shortened output only",
+   "basis": "extractor_output",
+   "revised_after_extraction": false
+  },
+  "5806": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "Government company"
+   ],
+   "note": "added after the first run of the new extractor listed this document; read in the extractor's shortened output only",
+   "basis": "extractor_output",
+   "revised_after_extraction": false
+  },
+  "5809": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "unsettled",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "'These guidelines are equally applicable to NBFCs' about an enclosed bank circular. First typed as 'none'; corrected when 8168 was read",
+   "basis": "source_excerpt",
+   "revised_after_extraction": true
+  },
+  "5811": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "other:auditor of a non-banking financial company"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "addresses auditors, not NBFCs",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "5825": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "other:Residuary Non"
+   ],
+   "partly": [],
+   "must_quote": [
+    "as specified in the relevant paragraphs"
+   ],
+   "note": "applicability varies by paragraph",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "6196": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "cic"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [
+    "it holds not less than 90% of its net assets",
+    "issuing guarantees on behalf of group companies"
+   ],
+   "note": "with the conditions that define a CIC",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "6565": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "other:auditor of a non-banking financial company"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "addresses auditors, not NBFCs",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "6576": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*",
+    "other:residuary non-banking company"
+   ],
+   "excluded": [
+    "nbfc*",
+    "other:mutual benefit financial company"
+   ],
+   "partly": [],
+   "must_quote": [
+    "Government company"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "6585": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "Government company"
+   ],
+   "note": "added after the first run of the new extractor listed this document; read in the extractor's shortened output only",
+   "basis": "extractor_output",
+   "revised_after_extraction": false
+  },
+  "6830": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc(idf)"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "6857": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc(mfi)"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "7322": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "other:auditor of a non-banking financial company"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "addresses auditors, not NBFCs",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "7392": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc(mfi)"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "7395": {
+   "group": "other_wording",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "form 'Application: To all Scheduled Commercial Banks (except RRBs)', which has no verb; a known miss",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "7403": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "unsettled",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "states whom the Directions do not cover, never plainly whom they cover. known miss: the sentence stands in a later Part, where the extractor never reads a document statement",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "7409": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "Government company"
+   ],
+   "note": "added after the first run of the new extractor listed this document; read in the extractor's shortened output only",
+   "basis": "extractor_output",
+   "revised_after_extraction": false
+  },
+  "7410": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc*",
+    "other:residuary non-banking company"
+   ],
+   "excluded": [
+    "nbfc*",
+    "other:mutual benefit financial company"
+   ],
+   "partly": [],
+   "must_quote": [
+    "Government company"
+   ],
+   "note": "added after the first run of the new extractor listed this document; read in the extractor's shortened output only",
+   "basis": "extractor_output",
+   "revised_after_extraction": false
+  },
+  "7462": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc(factor)"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "7732": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "cic*"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [
+    "that intend to invest overseas"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "8159": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc(factor)"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "8160": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "other:Residuary Non"
+   ],
+   "partly": [],
+   "must_quote": [
+    "as specified in the relevant paragraphs"
+   ],
+   "note": "applicability varies by paragraph",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "8168": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "unsettled",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "'These guidelines are equally applicable to NBFCs' about an enclosed bank circular; added after the first run of the new extractor listed this document; read in the extractor's shortened output only",
+   "basis": "extractor_output",
+   "revised_after_extraction": false
+  },
+  "8176": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "cic"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [
+    "it holds not less than 90% of its net assets",
+    "issuing guarantees on behalf of group companies"
+   ],
+   "note": "with the conditions that define a CIC",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "8195": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc(mfi)"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "8899": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc"
+   ],
+   "excluded": [
+    "other:Primary Dealers"
+   ],
+   "partly": [],
+   "must_quote": [
+    "except Primary Dealers"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "8985": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc(factor)"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "9000": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "other:auditor of a non-banking financial company"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "addresses auditors, not NBFCs",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "9005": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "other:Residuary Non"
+   ],
+   "partly": [],
+   "must_quote": [
+    "as specified in the relevant paragraphs"
+   ],
+   "note": "added after the first run of the new extractor listed this document; read in the extractor's shortened output only",
+   "basis": "extractor_output",
+   "revised_after_extraction": false
+  },
+  "9010": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "cic"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [
+    "it holds not less than 90% of its net assets",
+    "issuing guarantees on behalf of group companies"
+   ],
+   "note": "with the conditions that define a CIC",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "9079": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "unsettled",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "states whom the Directions do not cover, never plainly whom they cover. known miss: the sentence stands in a later Part, where the extractor never reads a document statement",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "9080": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc*",
+    "other:residuary non-banking company"
+   ],
+   "excluded": [
+    "nbfc*",
+    "other:mutual benefit financial company"
+   ],
+   "partly": [],
+   "must_quote": [
+    "Government company"
+   ],
+   "note": "added after the first run of the new extractor listed this document; read in the extractor's shortened output only",
+   "basis": "extractor_output",
+   "revised_after_extraction": false
+  },
+  "9081": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "unsettled",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "'These guidelines are equally applicable to NBFCs' about an enclosed bank circular; added after the first run of the new extractor listed this document; read in the extractor's shortened output only",
+   "basis": "extractor_output",
+   "revised_after_extraction": false
+  },
+  "9082": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "not accepting / holding public deposits",
+    "Government company"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "9773": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "paragraph 8, 9 and 17 of these Directions shall not apply to an NBFC-MFI"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "9774": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "asset size of Rs. 500 crore and above",
+    "paragraphs 8, 9 and 24 of these Directions shall not apply to an NBFC-MFI"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "9775": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc(nd)*",
+    "nbfc(d)*"
+   ],
+   "excluded": [
+    "cic*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "asset size of Rs.500 crore and above",
+    "shall not apply to a Systemically Important Core Investment Company"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "9776": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc(idf)"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "9818": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "other:auditor of a non-banking financial company"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "addresses auditors, not NBFCs",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "9819": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc(nd)*",
+    "nbfc(d)*"
+   ],
+   "excluded": [
+    "cic*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "asset size of Rs.500 crore and above",
+    "shall not apply to a Systemically Important Core Investment Company"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "9820": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "asset size of Rs. 500 crore and above"
+   ],
+   "note": "added after the first run of the new extractor listed this document; read in the extractor's shortened output only",
+   "basis": "extractor_output",
+   "revised_after_extraction": false
+  },
+  "9825": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc(idf)"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "9829": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc*",
+    "other:residuary non-banking company"
+   ],
+   "excluded": [
+    "nbfc*",
+    "other:mutual benefit financial company"
+   ],
+   "partly": [],
+   "must_quote": [
+    "Government company"
+   ],
+   "note": "added after the first run of the new extractor listed this document; read in the extractor's shortened output only",
+   "basis": "extractor_output",
+   "revised_after_extraction": false
+  },
+  "9830": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "paragraph 8, 9 and 17 of these Directions shall not apply to an NBFC-MFI"
+   ],
+   "note": "added after the first run of the new extractor listed this document; read in the extractor's shortened output only",
+   "basis": "extractor_output",
+   "revised_after_extraction": false
+  },
+  "9832": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "cic"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [
+    "it holds not less than 90% of its net assets",
+    "issuing guarantees on behalf of group companies"
+   ],
+   "note": "with the conditions that define a CIC",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "9833": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc"
+   ],
+   "excluded": [
+    "other:Primary Dealers"
+   ],
+   "partly": [],
+   "must_quote": [
+    "except Primary Dealers"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "9834": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc(factor)"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "9835": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "other:Residuary Non"
+   ],
+   "partly": [],
+   "must_quote": [
+    "as specified in the relevant paragraphs"
+   ],
+   "note": "added after the first run of the new extractor listed this document; read in the extractor's shortened output only",
+   "basis": "extractor_output",
+   "revised_after_extraction": false
+  },
+  "9914": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "unsettled",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "'These guidelines are equally applicable to NBFCs' about an enclosed bank circular; added after the first run of the new extractor listed this document; read in the extractor's shortened output only",
+   "basis": "extractor_output",
+   "revised_after_extraction": false
+  },
+  "9934": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc"
+   ],
+   "excluded": [
+    "other:Primary Dealers"
+   ],
+   "partly": [],
+   "must_quote": [
+    "except Primary Dealers"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "10621": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "other:auditor of a non-banking financial company"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "addresses auditors, not NBFCs",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "10622": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "nbfc*",
+    "nbfc(nd)*"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [
+    "deposit taking non-banking financial companies"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "10999": {
+   "group": "other_wording",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "says which of its two sections serves which asset size; not extracted",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "11137": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "nbfc(p2p)"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "12079": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(commercial_bank)",
+    "bank(urban_cooperative_bank)",
+    "nbfc",
+    "hfc"
+   ],
+   "excluded": [
+    "bank(regional_rural_bank)"
+   ],
+   "partly": [],
+   "must_quote": [
+    "have the option to continue with their extant procedure"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "12208": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc(d)*",
+    "nbfc(nd)*",
+    "cic",
+    "other:Infrastructure Debt Funds"
+   ],
+   "excluded": [
+    "hfc"
+   ],
+   "partly": [],
+   "must_quote": [
+    "not accepting/not intending to accept public funds",
+    "Housing Finance Companies"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "12225": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "other:ARCs"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [
+    "shall not be applicable"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "12256": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "bank(commercial_bank)",
+    "bank(small_finance_bank)",
+    "bank(local_area_bank)",
+    "bank(regional_rural_bank)",
+    "bank(cooperative_bank)",
+    "nbfc",
+    "hfc",
+    "other:Microfinance Institutions"
+   ],
+   "excluded": [
+    "bank(payments_bank)"
+   ],
+   "partly": [],
+   "must_quote": [
+    "excluding Payments Banks"
+   ],
+   "note": "reach first typed as document; the page opens with a letter",
+   "basis": "source_excerpt",
+   "revised_after_extraction": true
+  },
+  "12267": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "other:ARCs"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [
+    "shall not be applicable"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "12290": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "nbfc(ul)",
+    "nbfc(ml)"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "12382": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "bank(commercial_bank)",
+    "bank(cooperative_bank)",
+    "nbfc",
+    "hfc"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "limited to digital lending or DLG arrangements",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "12484": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "other:ARCs"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [
+    "shall not be applicable"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "12514": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "bank(commercial_bank)",
+    "bank(cooperative_bank)",
+    "nbfc",
+    "hfc"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "limited to digital lending or DLG arrangements",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "12669": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "other:asset reconstruction company"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [
+    "under Section 3 of the Securitisation"
+   ],
+   "note": "inline heading. Reach first typed as document; the page opens with a letter",
+   "basis": "source_excerpt",
+   "revised_after_extraction": true
+  },
+  "12704": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "instrument",
+   "included": [
+    "nbfc*",
+    "hfc*"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [
+    "unless otherwise provided",
+    "asset size of ₹500 crore and above"
+   ],
+   "note": "reach first typed as document; the page opens with a letter",
+   "basis": "source_excerpt",
+   "revised_after_extraction": true
+  },
+  "12848": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(commercial_bank)",
+    "bank(cooperative_bank)",
+    "nbfc",
+    "hfc",
+    "other:All-India Financial Institutions"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [
+    "all digital lending activities",
+    "All All-India Financial Institutions"
+   ],
+   "note": "limited to digital lending activities",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "12939": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "hfc"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [
+    "except directions contained in Chapter IX",
+    "registered under Section 29A of the NHB Act, 1987",
+    "Chapter IX shall be applicable to auditors of HFCs"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "12952": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "nbfc(d)",
+    "nbfc(icc)",
+    "nbfc(factor)",
+    "nbfc(mfi)",
+    "nbfc(ifc)",
+    "nbfc(idf)",
+    "hfc"
+   ],
+   "excluded": [
+    "other:MGC",
+    "nbfc(p2p)",
+    "nbfc(aa)",
+    "cic",
+    "other:SPD",
+    "other:NOFHC",
+    "nbfc*",
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "for all layers unless specified otherwise",
+    "These Directions are not applicable for the following",
+    "Type I NBFC",
+    "not availing public funds",
+    "Note: The applicability"
+   ],
+   "note": "under the heading Introduction; seven included and eight excluded groups",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "12957": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "nbfc(d)",
+    "nbfc(icc)",
+    "nbfc(factor)",
+    "nbfc(mfi)",
+    "nbfc(ifc)",
+    "nbfc(idf)",
+    "hfc"
+   ],
+   "excluded": [
+    "other:MGC",
+    "nbfc(aa)",
+    "other:SPD",
+    "other:NOFHC",
+    "nbfc*"
+   ],
+   "partly": [
+    "nbfc(bl)*",
+    "cic",
+    "nbfc(p2p)"
+   ],
+   "must_quote": [
+    "Paragraphs 105, 106 and 107 of Chapter VIII, but no other provision",
+    "Paragraph 21(2) of Chapter III"
+   ],
+   "note": "three kinds of statement: applies, partly applies, does not apply",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "12977": {
+   "group": "new_candidate",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "other:All India Financial Institutions"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [
+    "NaBFID"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "12981": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "other:All India Financial Institutions"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [
+    "NaBFID"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "13002": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(cooperative_bank)"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [
+    "rural co-operative banks shall mean State Co-operative Banks and Central Co-operative Banks"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "13028": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(urban_cooperative_bank)"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [
+    "shall mean Primary Co-operative Banks"
+   ],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "13053": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(regional_rural_bank)"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "13078": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(local_area_bank)"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "13124": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(small_finance_bank)"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": null,
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "13151": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(commercial_bank)"
+   ],
+   "excluded": [
+    "bank(small_finance_bank)",
+    "bank(payments_bank)",
+    "bank(local_area_bank)"
+   ],
+   "partly": [],
+   "must_quote": [
+    "other than Small Finance Banks, Payment Banks, and Local Area Banks"
+   ],
+   "note": "the definition of Commercial Banks excludes three kinds of bank",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  },
+  "13156": {
+   "group": "already_extracted",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(commercial_bank)"
+   ],
+   "excluded": [
+    "bank(small_finance_bank)",
+    "bank(payments_bank)",
+    "bank(local_area_bank)"
+   ],
+   "partly": [],
+   "must_quote": [
+    "other than Small Finance Banks, Payment Banks, and Local Area Banks"
+   ],
+   "note": "the definition of Commercial Banks excludes three kinds of bank",
+   "basis": "source_excerpt",
+   "revised_after_extraction": false
+  }
+ },
+ "correction": "an earlier wording of this file said that every verdict was typed after reading the statement in the source with its surrounding structure. That was not true of the 17"
+}

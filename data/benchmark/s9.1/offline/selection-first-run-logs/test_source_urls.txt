@@ -1,0 +1,18 @@
+  ok   455 url is the list's 
+  ok   455 confirmed by its own page 
+  ok   455 page is the intended circular 
+  ok   456 url is the list's 
+  ok   456 confirmed by its own page 
+  ok   456 page is the intended circular 
+  ok   1149 url is the list's 
+  ok   1149 confirmed by its own page 
+  ok   1149 page is the intended circular 
+  ok   1330 url is the list's 
+  ok   1330 confirmed by its own page 
+  ok   1330 page is the intended circular 
+  ok   no evidence -> no endpoint 
+  ok   page evidence is the form action 
+  ok   a list URL contradicted by the page is not verified 
+  ok   all 294 cached pages were served by the endpoint their URL names 
+
+PASS

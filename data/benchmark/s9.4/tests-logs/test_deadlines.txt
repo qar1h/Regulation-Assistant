@@ -1,0 +1,124 @@
+4845::docu-0
+ok   2009-09-30: the model reads how each action stood, one by one
+ok        ... that an open one keeps no other open, and no day that a statement could repeat
+ok        ... in the request itself
+ok        a statement on purchases is never a plain point; its condition has all three days
+ok        ... and says for the day asked whether purchases were over
+ok        without a statement: no plain answer; the passage is quoted with the three days
+ok   2009-10-01: the model reads how each action stood, one by one
+ok        ... that an open one keeps no other open, and no day that a statement could repeat
+ok        ... in the request itself
+ok        a statement on purchases is never a plain point; its condition has all three days
+ok        ... and says for the day asked whether purchases were over
+ok        without a statement: no plain answer; the passage is quoted with the three days
+ok   2009-12-31: the model reads how each action stood, one by one
+ok        ... that an open one keeps no other open, and no day that a statement could repeat
+ok        ... in the request itself
+ok        a statement on purchases is never a plain point; its condition has all three days
+ok        ... and says for the day asked whether purchases were over
+ok        without a statement: no plain answer; the passage is quoted with the three days
+ok   2010-01-01: the model reads how each action stood, one by one
+ok        ... that an open one keeps no other open, and no day that a statement could repeat
+ok        ... in the request itself
+ok        a statement on purchases is never a plain point; its condition has all three days
+ok        ... and says for the day asked whether purchases were over
+ok        without a statement: no plain answer; the passage is quoted with the three days
+ok   2010-02-15: the model reads how each action stood, one by one
+ok        ... that an open one keeps no other open, and no day that a statement could repeat
+ok        ... in the request itself
+ok        a statement on purchases is never a plain point; its condition has all three days
+ok        ... and says for the day asked whether purchases were over
+ok        without a statement: no plain answer; the passage is quoted with the three days
+ok   2010-03-31: the model reads how each action stood, one by one
+ok        ... that an open one keeps no other open, and no day that a statement could repeat
+ok        ... in the request itself
+ok        a statement on purchases is never a plain point; its condition has all three days
+ok        ... and says for the day asked whether purchases were over
+ok        without a statement: no plain answer; the passage is quoted with the three days
+ok   2010-04-01: nothing was open, so it is background, and no action is called open
+ok        a statement on purchases is never a plain point; its condition has all three days
+ok        ... and says for the day asked whether purchases were over
+ok        without a statement: no plain answer; the passage is quoted with the three days
+5073::clau-25
+ok   2009-09-30: in its settled time, no note
+ok   2009-10-01: the model reads how each action stood, one by one
+ok        ... that an open one keeps no other open, and no day that a statement could repeat
+ok        ... in the request itself
+ok        a statement on purchases is never a plain point; its condition has all three days
+ok        ... and says for the day asked whether purchases were over
+ok        without a statement: no plain answer; the passage is not quoted, since it says nothing on purchases
+ok   2009-12-31: the model reads how each action stood, one by one
+ok        ... that an open one keeps no other open, and no day that a statement could repeat
+ok        ... in the request itself
+ok        a statement on purchases is never a plain point; its condition has all three days
+ok        ... and says for the day asked whether purchases were over
+ok        without a statement: no plain answer; the passage is not quoted, since it says nothing on purchases
+ok   2010-01-01: the model reads how each action stood, one by one
+ok        ... that an open one keeps no other open, and no day that a statement could repeat
+ok        ... in the request itself
+ok        a statement on purchases is never a plain point; its condition has all three days
+ok        ... and says for the day asked whether purchases were over
+ok        without a statement: no plain answer; the passage is not quoted, since it says nothing on purchases
+ok   2010-02-15: the model reads how each action stood, one by one
+ok        ... that an open one keeps no other open, and no day that a statement could repeat
+ok        ... in the request itself
+ok        a statement on purchases is never a plain point; its condition has all three days
+ok        ... and says for the day asked whether purchases were over
+ok        without a statement: no plain answer; the passage is not quoted, since it says nothing on purchases
+ok   2010-03-31: the model reads how each action stood, one by one
+ok        ... that an open one keeps no other open, and no day that a statement could repeat
+ok        ... in the request itself
+ok        a statement on purchases is never a plain point; its condition has all three days
+ok        ... and says for the day asked whether purchases were over
+ok        without a statement: no plain answer; the passage is not quoted, since it says nothing on purchases
+ok   2010-04-01: nothing was open, so it is background, and no action is called open
+ok        a statement on purchases is never a plain point; its condition has all three days
+ok        ... and says for the day asked whether purchases were over
+ok        without a statement: no plain answer; the passage is not quoted, since it says nothing on purchases
+5073::clau-26
+ok   2009-09-30: in its settled time, no note
+ok   2009-10-01: the model reads how each action stood, one by one
+ok        ... that an open one keeps no other open, and no day that a statement could repeat
+ok        ... in the request itself
+ok        a statement on purchases is never a plain point; its condition has all three days
+ok        ... and says for the day asked whether purchases were over
+ok        without a statement: no plain answer; the passage is quoted with the three days
+ok   2009-12-31: the model reads how each action stood, one by one
+ok        ... that an open one keeps no other open, and no day that a statement could repeat
+ok        ... in the request itself
+ok        a statement on purchases is never a plain point; its condition has all three days
+ok        ... and says for the day asked whether purchases were over
+ok        without a statement: no plain answer; the passage is quoted with the three days
+ok   2010-01-01: the model reads how each action stood, one by one
+ok        ... that an open one keeps no other open, and no day that a statement could repeat
+ok        ... in the request itself
+ok        a statement on purchases is never a plain point; its condition has all three days
+ok        ... and says for the day asked whether purchases were over
+ok        without a statement: no plain answer; the passage is quoted with the three days
+ok   2010-02-15: the model reads how each action stood, one by one
+ok        ... that an open one keeps no other open, and no day that a statement could repeat
+ok        ... in the request itself
+ok        a statement on purchases is never a plain point; its condition has all three days
+ok        ... and says for the day asked whether purchases were over
+ok        without a statement: no plain answer; the passage is quoted with the three days
+ok   2010-03-31: the model reads how each action stood, one by one
+ok        ... that an open one keeps no other open, and no day that a statement could repeat
+ok        ... in the request itself
+ok        a statement on purchases is never a plain point; its condition has all three days
+ok        ... and says for the day asked whether purchases were over
+ok        without a statement: no plain answer; the passage is quoted with the three days
+ok   2010-04-01: nothing was open, so it is background, and no action is called open
+ok        a statement on purchases is never a plain point; its condition has all three days
+ok        ... and says for the day asked whether purchases were over
+ok        without a statement: no plain answer; the passage is quoted with the three days
+ok   control: without the register the same statement gets no deadline, so the condition above comes from it
+ok   the circular has no last day
+ok   before, the note did not say which action was over
+everything else is written as before
+ok   P01: the request is that of the version before, to the letter
+ok   P02: the request is that of the version before, to the letter
+ok   P03: the request is that of the version before, to the letter
+ok   P04: the request is that of the version before, to the letter
+ok   so are the other passages that are limited in time
+ok   no store and no model library was loaded
+PASS

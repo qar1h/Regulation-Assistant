@@ -1,0 +1,21 @@
+{
+ "run_id": "4B-R73-P04",
+ "stage": "proposed",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "6ce6519f4fabc89c40851587253c777c298f6039acde61117442e52e3f73e784",
+ "note": "the model's own fields, before any check. null: the output is not readable JSON",
+ "fields": {
+  "claims": [
+   {
+    "cites": [
+     "R1"
+    ],
+    "text": "The Escrow Reconciliation Circular (MEREVALE-ESCROW-037) was replaced by the Escrow Safeguarding Directions (MEREVALE-ESCROW-064), as stated in the relationship between circular 941677 and the reference to MEREVALE-ESCROW-037A, issued on 2065-04-08 and effective from 2065-05-01."
+   }
+  ],
+  "conflicts": [],
+  "limits": [],
+  "not_answered": []
+ },
+ "raw_text": "{\n  \"claims\": [\n    {\"cites\": [\"R1\"], \"text\": \"The Escrow Reconciliation Circular (MEREVALE-ESCROW-037) was replaced by the Escrow Safeguarding Directions (MEREVALE-ESCROW-064), as stated in the relationship between circular 941677 and the reference to MEREVALE-ESCROW-037A, issued on 2065-04-08 and effective from 2065-05-01.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": []\n}"
+}

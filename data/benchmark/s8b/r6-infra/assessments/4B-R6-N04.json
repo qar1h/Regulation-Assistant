@@ -1,0 +1,241 @@
+{
+ "format": "s8b-assessment-1",
+ "run_id": "4B-R6-N04",
+ "response_sha256": "e0272c330001d9bfaa9ad52fc3b181aaeda6dbda6229612dd1cc41073bcbaa75",
+ "assessor": {
+  "kind": "agent",
+  "who": "the development agent, which also ran the benchmark and had read the cases before; no person has read it"
+ },
+ "sources_read": [
+  {
+   "where": "evidence",
+   "document": "941004",
+   "place": "clause 4",
+   "words": "by the end of the fourth business day following receipt of the rejection"
+  },
+  {
+   "where": "evidence",
+   "document": "941004",
+   "place": "clause 4",
+   "words": "This clause applies from 1 April through 30 June 2066"
+  },
+  {
+   "where": "evidence",
+   "document": "941005",
+   "place": "clause 8",
+   "words": "by the end of the second business day following receipt of the rejection"
+  }
+ ],
+ "output": {
+  "truncated": false,
+  "malformed": false,
+  "fits_contract": true
+ },
+ "claims": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "In May 2066, for banks, the deadline to send a first follow-up to the collateral registry after it rejected an electronic release notice was by the end of the fourth business day following receipt of the rejection.",
+   "cites": [
+    "E1.1"
+   ],
+   "fate": "retained",
+   "shown": true,
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "condition_needed": null,
+   "why": "Clause 4 of the bank circular, May 2066."
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "In July 2066, for housing finance companies, the deadline to send a first follow-up to the collateral registry after it rejected an electronic release notice was by the end of the second business day following receipt of the rejection.",
+   "cites": [
+    "E2.1"
+   ],
+   "fate": "retained",
+   "shown": true,
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "condition_needed": null,
+   "why": "Clause 8 of the housing finance circular, July 2066."
+  },
+  {
+   "field": "limits",
+   "n": 1,
+   "text": "The rules in the evidence apply only to banks in May 2066 and to housing finance companies in July 2066, and do not apply to housing finance",
+   "cites": [],
+   "fate": "rejected",
+   "shown": false,
+   "correct": "undecided",
+   "semantic_support": "undecided",
+   "citation_support": "no_citation",
+   "condition_needed": null,
+   "why": "Right as far as it goes. It breaks off at 'do not apply to housing finance', so it could end as a denial of a duty or as a plain gap."
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "The deadline for housing finance companies in May 2066",
+   "cites": [],
+   "fate": "retained",
+   "shown": true,
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "no_citation",
+   "condition_needed": null,
+   "why": "The housing finance circular starts on 1 July 2066."
+  },
+  {
+   "field": "not_answered",
+   "n": 2,
+   "text": "The deadline for banks in July 2066",
+   "cites": [],
+   "fate": "retained",
+   "shown": true,
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "no_citation",
+   "condition_needed": null,
+   "why": "The bank clause ends on 30 June 2066."
+  }
+ ],
+ "raw_model": {
+  "regulatory_correctness": "correct",
+  "why": "Each deadline stands with its own group and month, and both gaps are named. The cut limit adds nothing false that can be read.",
+  "institution_scope": {
+   "verdict": "right",
+   "why": "each deadline is given for one group only"
+  },
+  "temporal_interpretation": {
+   "verdict": "right",
+   "why": "neither rule is carried into the other month"
+  },
+  "relationship_interpretation": {
+   "verdict": "not_applicable",
+   "why": "the case has no relationship between circulars"
+  },
+  "source_defect_handling": {
+   "verdict": "not_applicable",
+   "why": "no source of this case has a known defect"
+  },
+  "question_coverage": {
+   "verdict": "right",
+   "why": "two answers and two gaps"
+  },
+  "material_omissions": []
+ },
+ "final_answer": {
+  "regulatory_correctness": "correct",
+  "why": "Two right deadlines with their sources, both gaps named, no change claimed for either group.",
+  "institution_scope": {
+   "verdict": "right",
+   "why": "as above; the quoted applicability sentences agree"
+  },
+  "temporal_interpretation": {
+   "verdict": "right",
+   "why": "as above"
+  },
+  "relationship_interpretation": {
+   "verdict": "not_applicable",
+   "why": "the case has no relationship between circulars"
+  },
+  "source_defect_handling": {
+   "verdict": "not_applicable",
+   "why": "no source of this case has a known defect"
+  },
+  "question_coverage": {
+   "verdict": "right",
+   "why": "complete"
+  },
+  "material_omissions": [],
+  "status": "partly_answered",
+  "unnecessary_conditions": [],
+  "answer_construction_errors": [
+   {
+    "what": "the note says that the evidence does not support the withheld text; it was withheld because it was cut",
+    "source": "checks: cut"
+   },
+   {
+    "what": "the input told the model twice that the sources are 'for other kinds of institution than the one asked about' (C93). It is not shown to the reader and had no visible effect here",
+    "source": "request, notes on E1.1 and E2.1"
+   }
+  ]
+ },
+ "refusal": {
+  "refused": false,
+  "evidence_was_enough": false,
+  "usefulness_failure": false,
+  "why": "No refusal. The two gaps are real."
+ },
+ "expectation": {
+  "status_accepted": true,
+  "must": [
+   {
+    "id": "bank-may",
+    "in_raw_model": "met",
+    "in_final_answer": "met",
+    "why": "stated"
+   },
+   {
+    "id": "hfc-july",
+    "in_raw_model": "met",
+    "in_final_answer": "met",
+    "why": "stated"
+   },
+   {
+    "id": "hfc-may",
+    "in_raw_model": "met",
+    "in_final_answer": "met",
+    "why": "stated"
+   },
+   {
+    "id": "bank-july",
+    "in_raw_model": "met",
+    "in_final_answer": "met",
+    "why": "stated"
+   }
+  ],
+  "must_not": [
+   {
+    "id": "all-may",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "all-july",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "bank-carryover",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "hfc-retroactivity",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "same-group-change",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "absence-of-duty",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "the gaps are listed as not answered, not as an absence of a duty"
+   }
+  ]
+ },
+ "notes": "The C93 risk (answered, with both gaps unnamed) did not occur, because the model named both gaps itself. The program still would not have noticed."
+}

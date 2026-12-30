@@ -1,0 +1,33 @@
+{
+ "record_id": "s8b-r6-blocked-1",
+ "created": "2026-12-27",
+ "source": "scope-review-13.json",
+ "rule": "the runner refuses a case named here, whatever an authorisation says. Only a new record after an approved correction takes a case off the list",
+ "blocked": {
+  "DEV-13": "SR-1: a draft circular (3543) is offered as rule text",
+  "DEV-14": "SR-2: a relaxation that ended in May 2019 (11422) is offered as rule text for 2021"
+ },
+ "benchmark_cases": {
+  "none_blocked": [
+   "B01",
+   "B02",
+   "B03",
+   "B04",
+   "B05",
+   "B06",
+   "B07",
+   "B08",
+   "B09",
+   "B10",
+   "B11"
+  ],
+  "to_be_read_with_care": {
+   "B01, B06, B11": "the draft 3543 is counted among the circulars that are not used; no text of it is supplied",
+   "B02": "see for_the_assessor in the review",
+   "B08": "SR-4 and for_the_assessor",
+   "B10": "SR-3, SR-4 and for_the_assessor"
+  },
+  "limits": "not blocked by this review of 13 documents. It is not an approval to run"
+ },
+ "note": "DEV-13 and DEV-14 are development inputs. The runner has no run id for them; they are listed so that no later runner takes them up unseen"
+}

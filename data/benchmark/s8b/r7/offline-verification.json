@@ -1,0 +1,364 @@
+{
+ "record_id": "s8b-r7-offline-verification",
+ "created": "2026-12-28",
+ "nature": "written and labelled by the agent that wrote the code. No person has checked it. Handcrafted tests do not establish semantic reliability",
+ "models": {
+  "generator": "none",
+  "encoder": "none loaded; one attempt by test_compact was refused by the guard, because the suite list lacked its --synthetic switch",
+  "reranker": "none",
+  "tokenizer": "the 4B's own tokenizer, offline, for counts"
+ },
+ "suites": {
+  "test_claim_check2": {
+   "exit_code": 0,
+   "passed": 4,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_answer_contract3": {
+   "exit_code": 0,
+   "passed": 20,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_model_view5": {
+   "exit_code": 0,
+   "passed": 14,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_evidence_extract": {
+   "exit_code": 0,
+   "passed": 31,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_answer_build2": {
+   "exit_code": 0,
+   "passed": 61,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_benchmark_r7": {
+   "exit_code": 0,
+   "passed": 47,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_claim_check": {
+   "exit_code": 0,
+   "passed": 27,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_answer_contract": {
+   "exit_code": 0,
+   "passed": 25,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_answer_build": {
+   "exit_code": 0,
+   "passed": 39,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_preserved_outputs": {
+   "exit_code": 0,
+   "passed": 5,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_model_view4": {
+   "exit_code": 0,
+   "passed": 34,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_benchmark_r6": {
+   "exit_code": 0,
+   "passed": 23,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_r6_infrastructure": {
+   "exit_code": 0,
+   "passed": 19,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_case_loader": {
+   "exit_code": 0,
+   "passed": 120,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_benchmark_runner_r6": {
+   "exit_code": 0,
+   "passed": 69,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_benchmark_assessment": {
+   "exit_code": 0,
+   "passed": 28,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_scope": {
+   "exit_code": 0,
+   "passed": 64,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_scope_label": {
+   "exit_code": 0,
+   "passed": 26,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_corrections": {
+   "exit_code": 0,
+   "passed": 60,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_benchmark_r5": {
+   "exit_code": 0,
+   "passed": 59,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_benchmark_8b": {
+   "exit_code": 0,
+   "passed": 40,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_benchmark_runner": {
+   "exit_code": 0,
+   "passed": 101,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_benchmark_views": {
+   "exit_code": 0,
+   "passed": 55,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_model_view:--synthetic": {
+   "exit_code": 0,
+   "passed": 84,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_rerank:--synthetic": {
+   "exit_code": 0,
+   "passed": 145,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_compact:--synthetic": {
+   "exit_code": 0,
+   "passed": 118,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_bm25": {
+   "exit_code": 0,
+   "passed": 47,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_embed_cache": {
+   "exit_code": 0,
+   "passed": 49,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_date_guard": {
+   "exit_code": 0,
+   "passed": 29,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_commencement": {
+   "exit_code": 0,
+   "passed": 41,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_graph": {
+   "exit_code": 0,
+   "passed": 40,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_relationships": {
+   "exit_code": 0,
+   "passed": 83,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_withdrawals": {
+   "exit_code": 0,
+   "passed": 21,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_annex_detection": {
+   "exit_code": 0,
+   "passed": 5,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_live_corpus": {
+   "exit_code": 0,
+   "passed": 17,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_null_rates": {
+   "exit_code": 0,
+   "passed": 6,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_chunk_coverage": {
+   "exit_code": 0,
+   "passed": 24,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_source_urls": {
+   "exit_code": 0,
+   "passed": 17,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_pilot_40": {
+   "exit_code": 0,
+   "passed": 1,
+   "failed": 0,
+   "skipped": 0
+  }
+ },
+ "totals": {
+  "suites": 39,
+  "passed": 1698,
+  "failed": 0,
+  "skipped": 0
+ },
+ "suites_that_ended_with_an_error": [],
+ "not_run": {
+  "would read gold evaluation data": [
+   "test_questions",
+   "test_contracts",
+   "test_provisions",
+   "test_query_parser",
+   "test_search_entries",
+   "test_eligibility"
+  ],
+  "would load the query encoder, a reranker or the stored index": [
+   "test_search",
+   "test_annotate",
+   "test_evidence",
+   "test_index",
+   "test_baseline_naivety",
+   "test_benchmark_rerank"
+  ],
+  "parts left out by --synthetic": [
+   "test_rerank: the real scorer",
+   "test_model_view: the development inputs",
+   "test_compact: the development questions"
+  ],
+  "not run, not affected by r7": [
+   "test_settings",
+   "test_rebuild_consistency"
+  ]
+ },
+ "claim_checker": {
+  "how_to_read": "statement tables. Only a first run says something about unseen wording; the rows that failed there were moved to the development table and the rules were changed. The same agent wrote checks and tables",
+  "development_table": {
+   "statements": 59,
+   "wrong": 25,
+   "right": 34,
+   "r7": "all 59 as wanted, by construction",
+   "r6": {
+    "wrong_shown_plainly": 16,
+    "wrong_shown_with_a_condition": 3,
+    "right_withheld": 2,
+    "shown_without_its_condition": 5,
+    "right_qualified_without_need": 3
+   }
+  },
+  "held_out_1": {
+   "statements": 25,
+   "wrong": 13,
+   "first_run_r7": {
+    "wrong_shown_plainly": 2,
+    "wrong_shown_with_a_condition": 1,
+    "right_withheld": 0,
+    "right_qualified_without_need": 3
+   },
+   "r6": {
+    "wrong_shown_plainly": 8,
+    "wrong_shown_with_a_condition": 2,
+    "right_withheld": 1,
+    "shown_without_its_condition": 1,
+    "right_qualified_without_need": 1
+   },
+   "final_rules": {
+    "wrong_shown_plainly": 0,
+    "wrong_shown_with_a_condition": 1
+   }
+  },
+  "held_out_2": {
+   "statements": 23,
+   "wrong": 12,
+   "first_run_r7": {
+    "wrong_shown_plainly": 3,
+    "wrong_shown_with_a_condition": 1,
+    "right_withheld": 0,
+    "shown_without_its_condition": 1,
+    "right_qualified_without_need": 1
+   },
+   "r6": {
+    "wrong_shown_plainly": 9,
+    "wrong_shown_with_a_condition": 0,
+    "right_withheld": 0,
+    "shown_without_its_condition": 3,
+    "right_qualified_without_need": 1
+   },
+   "final_rules": {
+    "wrong_shown_plainly": 2,
+    "wrong_shown_with_a_condition": 1,
+    "shown_without_its_condition": 1,
+    "right_qualified_without_need": 1
+   }
+  },
+  "own_sentences_of_the_sources": {
+   "tested": 423,
+   "refused": 5,
+   "why": "3 repeat defective words, 2 are stated for another group"
+  },
+  "own_sentences_with_a_changed_figure": {
+   "tested": 171,
+   "refused": 170
+  }
+ },
+ "replay": {
+  "what": "offline construction from the saved r6 responses; not an r7 generation result",
+  "summary": "replay/summary.json",
+  "assessment": "replay/assessment.json"
+ },
+ "guard": {
+  "file": "run_guard/sitecustomize.py",
+  "log": "guard.log",
+  "slips": [
+   "three read-only scripts of the investigation ran without the guard: no project code that loads a model, no connection",
+   "a few empty Python calls by the shell, without any code, ran without the guard"
+  ]
+ }
+}

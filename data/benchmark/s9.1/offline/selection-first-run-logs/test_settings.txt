@@ -1,0 +1,91 @@
+the approved values, from config.yaml
+  ok   dense 50, BM25 50, RRF k=60, equal weights, fused 30, named minimum 5, dates_and_graph, BM25 1.5/0.75/0.25, excluded 10/5
+  ok   the source is recorded
+  ok   the default configuration is not a labelled sensitivity one
+no second set of defaults in the code
+  ok   FusionParams has no default values
+  ok   BM25Params has no default values
+  ok   RetrievalConfig has no default values
+  ok   a Retriever without a config uses settings.load()
+validation
+  ok   the file's block validates
+  ok   a missing key is refused (no fallback to a code default)
+  ok   an unknown key is refused (no unimplemented setting is activated)
+  ok   an unknown nested key is refused
+  ok   a float budget is refused
+  ok   a boolean budget is refused
+  ok   a string rrf_k is refused
+  ok   b = NaN is refused
+  ok   b outside [0, 1] is refused
+  ok   negative k1 is refused
+  ok   rrf_k 0 is refused
+  ok   a zero weight is refused
+  ok   a fused budget above dense + BM25 is refused
+  ok   a fusion method not implemented is refused
+  ok   an unknown eligibility configuration is refused
+  ok   a negative named minimum is refused
+  ok   a zero tolerance is refused
+  ok   a negative excluded limit is refused
+reproducible, and only the retrieve block is read
+  ok   two loads give the same fingerprint
+  ok   a changed value changes the fingerprint
+  ok   changing the not_implemented and eval blocks changes no retrieval setting
+  ok   changing a retrieve value is picked up
+  ok   the result records the settings and their fingerprint
+S7 reranking settings (retrieve.rerank)
+  ok   the approved reranking values, from config.yaml
+  ok   its source is recorded
+  ok   RerankConfig has no default values
+  ok   models.reranker names the same model
+  ok   no reranking entry is left in not_implemented; generation stays there
+  ok   a missing rerank block is refused
+  ok   a missing rerank key is refused (no code default)
+  ok   an unknown rerank key (a threshold) is refused
+  ok   rerank: GPU execution is refused
+  ok   rerank: half precision is refused
+  ok   rerank: quantisation is refused
+  ok   rerank: batch size 8 is refused
+  ok   rerank: truncation is refused
+  ok   rerank: a string for a boolean is refused
+  ok   rerank: a header in the input is refused
+  ok   rerank: a sigmoid score is refused
+  ok   rerank: persistent score storage is refused
+  ok   rerank: truncation as the over-length policy is refused
+  ok   rerank: another weights format is refused
+  ok   rerank: a limit above the position limit is refused
+  ok   rerank: a zero limit is refused
+  ok   rerank: a float limit is refused
+  ok   rerank: zero threads is refused
+  ok   rerank: ordinary budget equal to the extended one is refused
+  ok   rerank: a zero ordinary budget is refused
+  ok   rerank: an extended budget above the pool is refused
+  ok   rerank: a branch name for the revision is refused
+  ok   rerank: a short hash is refused
+  ok   rerank: an empty model name is refused
+  ok   a models.reranker that disagrees is refused
+  ok   a changed rerank value changes the rerank fingerprint, not the S5 one
+  ok   two loads give the same rerank fingerprint
+S8-A evidence settings (retrieve.evidence)
+  ok   the approved evidence values, from config.yaml
+  ok   its source is recorded
+  ok   EvidenceConfig has no default values
+  ok   a missing evidence block is refused
+  ok   a missing question-level expansion limit is refused
+  ok   an unknown evidence key (a token budget) is refused
+  ok   evidence: an ordinary budget that differs from S7's is refused
+  ok   evidence: an extended budget that differs from S7's is refused
+  ok   evidence: a zero context budget is refused
+  ok   evidence: a context budget above the pool is refused
+  ok   evidence: an S5 policy not implemented is refused
+  ok   evidence: an expansion status other than approved is refused
+  ok   evidence: a question limit below the per-request limit is refused
+  ok   evidence: a question limit above 24 is refused
+  ok   evidence: more than 3 requests per segment is refused
+  ok   evidence: zero groups per request is refused
+  ok   evidence: more than 8 groups per request is refused
+  ok   two loads give the same evidence fingerprint
+index and model blocks agree with the code
+  ok   collection and local path are build_index's
+  ok   embedding model and dimension are the approved embedding configuration's
+
+all passed

@@ -1,0 +1,159 @@
+{
+ "revision": "r2",
+ "created": "2026-12-24",
+ "reason": "contract correction only: s8-generation-input-2 carries the verified SQ-0001 disclosure; r1 added it as an undocumented harness note (B08)",
+ "declaration": {
+  "file": "../r1/cases_declared.json",
+  "file_sha256": "4371d372a0000340193aa4814282b12db8837103c92136d7ed6fcbd4ba766446",
+  "cases_digest": "570480c98b20621eb19c4df51d6d55d64e9c3de999f8c5b3a2ad0baa7491f89b",
+  "unchanged": true,
+  "expectations_changed": false
+ },
+ "files": {
+  "cases_prepared.json": "38d75358b58b3fa654a7b6879f4cfa0460a72bfd6553f6063691f50ccdad454d",
+  "session_events.json": "69066e87984a3884bc097f09636bf06ddc749046ff98c09186f7c5f22bc7283b",
+  "tokens.json": "f384bdd0a7d8109235ad811c216959a1cc088f17118ccfb44c21ec785966ae87"
+ },
+ "contracts": {
+  "generation_input": "s8-generation-input-2",
+  "compact": "s8-compact-2"
+ },
+ "prompt_version": "s8b-prompt-1",
+ "schema_version": "s8b-answer-schema-1",
+ "model": {
+  "tag": "qwen2.5:14b-instruct",
+  "ollama_id": "7cdf5a0187d5",
+  "ollama_version": "0.40.25",
+  "manifest_sha256": "6cc76debadf2078edb12cb46b2da3ecf32334b5636f95221da8512e76b36e2a5",
+  "weights_blob": "sha256:2049f5674b1e92b4464e5729975c9689fcfbf0b0e4443ccf10b5339f370f9a54",
+  "weights_bytes": 8988110688,
+  "config_blob": "sha256:db59b814cab753a51167db007fa6b6e0095f678ff24c9f7284753b75b34c6df3",
+  "template_blob": "sha256:eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+  "system_blob": "sha256:66b9ea09bd5b7099cbb4fc820f31b575c0366fa439b08245566692c6784e281e",
+  "quantization": "Q4_K_M",
+  "parameters": "14.8B",
+  "architecture": "qwen2",
+  "native_context": 32768,
+  "layers": 48,
+  "kv_heads": 8,
+  "head_dim": 128
+ },
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024
+ },
+ "difference_from_r1": {
+  "B01": {
+   "other_fields_identical": true,
+   "source_quality": [],
+   "r1_harness_note": false,
+   "prompt_tokens_r1": 8654,
+   "prompt_tokens_r2": 8657,
+   "context_r1": 16384,
+   "context_r2": 16384
+  },
+  "B02": {
+   "other_fields_identical": true,
+   "source_quality": [],
+   "r1_harness_note": false,
+   "prompt_tokens_r1": 7311,
+   "prompt_tokens_r2": 7317,
+   "context_r1": 16384,
+   "context_r2": 16384
+  },
+  "B03": {
+   "other_fields_identical": true,
+   "source_quality": [],
+   "r1_harness_note": false,
+   "prompt_tokens_r1": 9668,
+   "prompt_tokens_r2": 9669,
+   "context_r1": 16384,
+   "context_r2": 16384
+  },
+  "B04": {
+   "other_fields_identical": true,
+   "source_quality": [],
+   "r1_harness_note": false,
+   "prompt_tokens_r1": 10434,
+   "prompt_tokens_r2": 10435,
+   "context_r1": 16384,
+   "context_r2": 16384
+  },
+  "B05": {
+   "other_fields_identical": true,
+   "source_quality": [],
+   "r1_harness_note": false,
+   "prompt_tokens_r1": 7246,
+   "prompt_tokens_r2": 7250,
+   "context_r1": 16384,
+   "context_r2": 16384
+  },
+  "B06": {
+   "other_fields_identical": true,
+   "source_quality": [],
+   "r1_harness_note": false,
+   "prompt_tokens_r1": 1715,
+   "prompt_tokens_r2": 1724,
+   "context_r1": 4096,
+   "context_r2": 4096
+  },
+  "B07": {
+   "other_fields_identical": true,
+   "source_quality": [],
+   "r1_harness_note": false,
+   "prompt_tokens_r1": 8810,
+   "prompt_tokens_r2": 8819,
+   "context_r1": 16384,
+   "context_r2": 16384
+  },
+  "B08": {
+   "other_fields_identical": true,
+   "source_quality": [
+    "SQ-0001"
+   ],
+   "r1_harness_note": true,
+   "prompt_tokens_r1": 7273,
+   "prompt_tokens_r2": 8538,
+   "context_r1": 16384,
+   "context_r2": 16384
+  },
+  "B09": {
+   "other_fields_identical": true,
+   "source_quality": [],
+   "r1_harness_note": false,
+   "prompt_tokens_r1": 1869,
+   "prompt_tokens_r2": 1871,
+   "context_r1": 4096,
+   "context_r2": 4096
+  },
+  "B10": {
+   "other_fields_identical": true,
+   "source_quality": [],
+   "r1_harness_note": false,
+   "prompt_tokens_r1": 23923,
+   "prompt_tokens_r2": 23932,
+   "context_r1": 32768,
+   "context_r2": 32768
+  },
+  "B11": {
+   "other_fields_identical": true,
+   "source_quality": [],
+   "r1_harness_note": false,
+   "prompt_tokens_r1": 8699,
+   "prompt_tokens_r2": 8696,
+   "context_r1": 16384,
+   "context_r2": 16384
+  }
+ },
+ "bundle_digest_note": "differs in every case because it covers the S5/S7 result digests, which include each run's wall-clock timings; every other field is identical to r1",
+ "preparation": {
+  "command": "python -m src.generate.benchmark_generation prepare --work data/benchmark/s8b/r2",
+  "pipeline": "as r1, with GI.build(bundle, registry)"
+ },
+ "commit_review": {
+  "machine_paths": "none",
+  "personal_data": "none",
+  "recommendation": "suitable to commit later with r1"
+ }
+}

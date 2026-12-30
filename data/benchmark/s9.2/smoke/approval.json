@@ -1,0 +1,8 @@
+{
+ "approved_by": "architecture review",
+ "approved_on": "2026-12-30",
+ "scope": "Conditional authorisation for S1 to S4, one at a time. Before S1 the review wants a readiness report, and before each question the confirmation of the project owner, which is not in this file. The file was written by the agent from the review's brief 'Phase 5: Final safety corrections and supervised smoke testing'. The review gave its approval before this freeze existed; the freeze is named here so that nothing else can run under it.",
+ "freeze_sha256": "4b70d913983791185504d3791d7f24528c92c1d7852fe8c624d8b0e283fbeaa8",
+ "questions": ["S1", "S2", "S3", "S4"],
+ "overlap_with_the_evaluation": "The smoke questions were selected from development requirements. Their overlap with the protected evaluation set has not been assessed."
+}

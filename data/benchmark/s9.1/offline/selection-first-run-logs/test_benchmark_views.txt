@@ -1,0 +1,65 @@
+prompt: only the layout description changed
+  ok   the thirteen rules are byte-identical
+  ok   the first paragraph differs only in the prompt version
+  ok   exactly one paragraph is replaced
+  ok   user template, schema and decoding options are the original objects
+  ok   the original declaration still matches the harness
+  ok   a control view is refused outside a declared experiment
+  ok   text holding a chat-control token is refused, not altered
+  ok   each model family has its own chat template
+inputs r3
+  ok   configuration A is r2, by reference and hash, not a copy
+  ok   B is marked as a control that production may not use; C is the candidate
+  ok   all eleven cases
+  ok   stored views equal a fresh rendering and read back to every fact of r2
+  ok   the stored evidence bundles give the stored labels
+tokens
+  ok   the counts can be reproduced
+  ok   configuration A's counts are r2's own
+  ok   the smallest context holds prompt and output allowance, for the larger of the two templates
+the six declared runs
+  ok   exactly the six approved combinations
+  ok   each run names the exact messages it will send
+  ok   each run's prompt and output fit its context
+  ok   schema and options are the original ones
+  ok   not executed, not authorised, and no answer exists
+  ok   every run lists what differs from the original
+  ok   the two original answers are referenced by hash and unchanged
+  ok   the declaration's own digest
+  ok   criteria cover what the original checks missed
+  ok   both cases are marked as known regression cases
+acceptance cases: synthetic, valid, declared
+  ok   all 10 cases render and read back
+  ok   every requested behaviour is covered
+  ok   every case declares what must and must not be said
+  ok   the scope pair: the same passage, asked about HFCs and about NBFCs
+  ok   the replacement pair: consolidation only, against a stated replacement
+  ok   no question repeats a development phrasing or a benchmark case
+  ok   the stored declaration matches the module and was not executed
+  ok   stored inputs equal a fresh build
+4B safety proposal: prepared, not active
+  ok   proposed only
+  ok   exact identity, with the thinking model named as the trap
+  ok   context memory follows from the architecture
+  ok   commit covers weights, context memory, the 14B's largest overhead, margin and floor, plus an allowance for the unmeasured model
+  ok   RAM assumes nothing on the GPU, plus the unchanged 2,048 MiB margin
+  ok   every figure for the 4B is marked as an estimate
+  ok   the harness still knows no 4B: its guards and model are unchanged
+paging rule: records, never acts
+  ok   ten scattered seconds do not signal; ten in a row do
+  ok   a page file growing while pages are written out signals; a growing file alone does not
+  ok   the model's own hard faults rising ten seconds in a row signal
+  ok   Windows' low-memory notice signals only when it stays on
+  ok   a series that was not collected is 'not_collected', never 'quiet'
+  ok   a gap in the readings breaks a run and is reported
+  ok   it cannot unload, stop or reach the watchdog, and the harness does not use it
+  ok   on B01's recorded answer phase the current rule stops and the proposed one would not
+protected files
+  ok   the recovered list is the original, byte for byte
+  ok   the current manifest has its own identity and does not claim to prove the older state
+  ok   only relative paths, nothing personal
+  ok   all 424 original files are unchanged
+  ok   all 452 files of the current manifest are unchanged
+  ok   the 25-record benchmark manifest is itself unchanged and every entry matches
+
+all passed

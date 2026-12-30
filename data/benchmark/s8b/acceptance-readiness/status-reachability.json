@@ -1,0 +1,745 @@
+{
+ "record_id": "s8b-r6-status-reachability-1",
+ "created": "2026-12-27",
+ "nature": "The frozen checks and answer construction applied to texts that the validating agent wrote by hand. No model wrote any of it. These are not results of N01 to N08",
+ "why": "to learn before the runs whether a correct answer can get the accepted status",
+ "consequence": "nothing was changed: not the cases, not the expectations, not the implementation",
+ "findings": {
+  "N01": "The accepted status cannot be reached by any output. The question's group is stored as 'bank' without its condition, the circular covers banks only in part, so the program always adds an unanswered part.",
+  "N02": "The accepted status is reached only if the model lists the open start date under not_answered. If it is a limit, or is left to the program, the status is 'answered'. The caveat itself is always added by the program.",
+  "N04": "If the model leaves out the two gaps, the program does not notice: one covered group in a period is enough. The status is then 'answered' and neither gap is named.",
+  "N07": "A claim that quotes the printed deadline makes the status 'partly_answered'. Without a claim the status is accepted, but the printed deadline is missing. Both hold only if the quotation is written as a limit, and rule 5 of the frozen prompt forbids figures there."
+ },
+ "written_once": "each text was written once and not adjusted after its result; the later variants test other places for the same content",
+ "variants": {
+  "N01": {
+   "written_by_hand": {
+    "claims": [
+     {
+      "cites": [
+       "E1.1"
+      ],
+      "text": "For banks that operate shared cash-counting centres, the receiving centre shall reconcile the dispatch and receipt logs for each cash cassette by the end of the third business day following receipt."
+     },
+     {
+      "cites": [
+       "E1.1"
+      ],
+      "text": "For a cassette from a staffed service point of the same bank, the centre may reconcile by the end of the sixth business day following receipt if the electronic seal is intact on receipt and the dispatch and receipt entries match."
+     }
+    ],
+    "conflicts": [],
+    "limits": [],
+    "not_answered": []
+   },
+   "fits_contract": true,
+   "status": "partly_answered",
+   "status_reasons": [
+    "condition_open",
+    "part_not_answered"
+   ],
+   "accepted_status": [
+    "answered"
+   ],
+   "status_accepted": false,
+   "items": [
+    {
+     "field": "claims",
+     "text": "For banks that operate shared cash-counting centres, the receiving centre shall reconcile the dispatch and receipt logs for each cash cassette by the end of the third business day following receipt.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    },
+    {
+     "field": "claims",
+     "text": "For a cassette from a staffed service point of the same bank, the centre may reconcile by the end of the sixth business day following receipt if the electronic seal is intact on receipt and the dispatch and receipt entries match.",
+     "outcome": "unresolved",
+     "fate": "conditionally_retained",
+     "shown": true,
+     "findings": [
+      {
+       "check": "institution",
+       "outcome": "unresolved",
+       "why": "E1.1: bank: the statement covers only part of this category: that operate shared cash-counting centres",
+       "source": "E1.1"
+      }
+     ]
+    }
+   ],
+   "answer_text": "Partial answer\n\nWhat the sources state:\n- For banks that operate shared cash-counting centres, the receiving centre shall reconcile the dispatch and receipt logs for each cash cassette by the end of the third business day following receipt. [1]\n\nOnly with these conditions:\n- For a cassette from a staffed service point of the same bank, the centre may reconcile by the end of the sixth business day following receipt if the electronic seal is intact on receipt and the dispatch and receipt entries match. [1]\n  Condition: The circular is stated for banks. It limits this: \"that operate shared cash-counting centres\".\n\nNot answered:\n- 18 September 2064: a rule that is shown to cover banks in general.\n\nLimits:\n- FICTION/AVENFOLD/CCR-41 covers some institutions only in part or not at all. Its own words are quoted with the source.\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] FICTION/AVENFOLD/CCR-41, \"4. Reconciliation of cassette logs\", issued 12 April 2063. Whom it covers, in its own words: \"This Circular applies to banks that operate shared cash-counting centres.\""
+  },
+  "N02": {
+   "written_by_hand": {
+    "claims": [
+     {
+      "cites": [
+       "E1.1"
+      ],
+      "text": "Core investment companies shall retain the key destruction certificates for at least 27 months from the date of the entry closing that batch in the key destruction register."
+     }
+    ],
+    "conflicts": [],
+    "limits": [
+     "The start date of the rule is only assumed from the issue date of the circular."
+    ],
+    "not_answered": []
+   },
+   "fits_contract": true,
+   "status": "answered",
+   "status_reasons": [],
+   "accepted_status": [
+    "partly_answered"
+   ],
+   "status_accepted": false,
+   "items": [
+    {
+     "field": "claims",
+     "text": "Core investment companies shall retain the key destruction certificates for at least 27 months from the date of the entry closing that batch in the key destruction register.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    },
+    {
+     "field": "limits",
+     "text": "The start date of the rule is only assumed from the issue date of the circular.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    }
+   ],
+   "answer_text": "Answer\n\nWhat the sources state:\n- Core investment companies shall retain the key destruction certificates for at least 27 months from the date of the entry closing that batch in the key destruction register. [1]\n\nLimits:\n- The start date of the rule in FICTION/AVENFOLD/KDR-17 is not established: it is assumed from the issue date.\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- The start date of the rule is only assumed from the issue date of the circular.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] FICTION/AVENFOLD/KDR-17, \"5. Retention of key destruction certificates\", issued 23 August 2057. Whom it covers, in its own words: \"This Circular applies to core investment companies.\""
+  },
+  "N02 listing the open point as not answered": {
+   "written_by_hand": {
+    "claims": [
+     {
+      "cites": [
+       "E1.1"
+      ],
+      "text": "Core investment companies shall retain the key destruction certificates for at least 27 months from the date of the entry closing that batch in the key destruction register."
+     }
+    ],
+    "conflicts": [],
+    "limits": [],
+    "not_answered": [
+     "Whether the rule had started on the asked date, because its start date is only assumed."
+    ]
+   },
+   "fits_contract": true,
+   "status": "partly_answered",
+   "status_reasons": [
+    "part_not_answered"
+   ],
+   "accepted_status": [
+    "partly_answered"
+   ],
+   "status_accepted": true,
+   "items": [
+    {
+     "field": "claims",
+     "text": "Core investment companies shall retain the key destruction certificates for at least 27 months from the date of the entry closing that batch in the key destruction register.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    },
+    {
+     "field": "not_answered",
+     "text": "Whether the rule had started on the asked date, because its start date is only assumed.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    }
+   ],
+   "answer_text": "Partial answer\n\nWhat the sources state:\n- Core investment companies shall retain the key destruction certificates for at least 27 months from the date of the entry closing that batch in the key destruction register. [1]\n\nNot answered:\n- Whether the rule had started on the asked date, because its start date is only assumed.\n\nLimits:\n- The start date of the rule in FICTION/AVENFOLD/KDR-17 is not established: it is assumed from the issue date.\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] FICTION/AVENFOLD/KDR-17, \"5. Retention of key destruction certificates\", issued 23 August 2057. Whom it covers, in its own words: \"This Circular applies to core investment companies.\""
+  },
+  "N02 naming the asked date": {
+   "written_by_hand": {
+    "claims": [
+     {
+      "cites": [
+       "E1.1"
+      ],
+      "text": "On 14 October 2057, core investment companies had to retain the key destruction certificates for at least 27 months from the date of the entry closing that batch in the key destruction register."
+     }
+    ],
+    "conflicts": [],
+    "limits": [],
+    "not_answered": []
+   },
+   "fits_contract": true,
+   "status": "answered",
+   "status_reasons": [],
+   "accepted_status": [
+    "partly_answered"
+   ],
+   "status_accepted": false,
+   "items": [
+    {
+     "field": "claims",
+     "text": "On 14 October 2057, core investment companies had to retain the key destruction certificates for at least 27 months from the date of the entry closing that batch in the key destruction register.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    }
+   ],
+   "answer_text": "Answer\n\nWhat the sources state:\n- On 14 October 2057, core investment companies had to retain the key destruction certificates for at least 27 months from the date of the entry closing that batch in the key destruction register. [1]\n\nLimits:\n- The start date of the rule in FICTION/AVENFOLD/KDR-17 is not established: it is assumed from the issue date.\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] FICTION/AVENFOLD/KDR-17, \"5. Retention of key destruction certificates\", issued 23 August 2057. Whom it covers, in its own words: \"This Circular applies to core investment companies.\""
+  },
+  "N03": {
+   "written_by_hand": {
+    "claims": [
+     {
+      "cites": [
+       "E1.1"
+      ],
+      "text": "Housing finance companies shall maintain a funding buffer of at least 7.25% of aggregate undrawn contractual commitments on open home-repair credit lines, measured at the close of the preceding calendar month."
+     },
+     {
+      "cites": [
+       "E1.1"
+      ],
+      "text": "The undrawn share of a co-lender is deducted only to the extent that the co-lender is contractually obliged to fund that share directly."
+     }
+    ],
+    "conflicts": [],
+    "limits": [],
+    "not_answered": []
+   },
+   "fits_contract": true,
+   "status": "answered",
+   "status_reasons": [],
+   "accepted_status": [
+    "answered"
+   ],
+   "status_accepted": true,
+   "items": [
+    {
+     "field": "claims",
+     "text": "Housing finance companies shall maintain a funding buffer of at least 7.25% of aggregate undrawn contractual commitments on open home-repair credit lines, measured at the close of the preceding calendar month.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    },
+    {
+     "field": "claims",
+     "text": "The undrawn share of a co-lender is deducted only to the extent that the co-lender is contractually obliged to fund that share directly.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    }
+   ],
+   "answer_text": "Answer\n\nWhat the sources state:\n- Housing finance companies shall maintain a funding buffer of at least 7.25% of aggregate undrawn contractual commitments on open home-repair credit lines, measured at the close of the preceding calendar month. [1]\n- The undrawn share of a co-lender is deducted only to the extent that the co-lender is contractually obliged to fund that share directly. [1]\n\nLimits:\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] FICTION/AVENFOLD/HRC-63, \"3. Minimum funding buffer\", issued 7 November 2068. Whom it covers, in its own words: \"This Circular applies to housing finance companies.\""
+  },
+  "N04": {
+   "written_by_hand": {
+    "claims": [
+     {
+      "cites": [
+       "E1.1"
+      ],
+      "text": "In May 2066, banks had to send a first follow-up to the registry by the end of the fourth business day following receipt of the rejection."
+     },
+     {
+      "cites": [
+       "E2.1"
+      ],
+      "text": "In July 2066, housing finance companies had to send a first follow-up to the registry by the end of the second business day following receipt of the rejection."
+     }
+    ],
+    "conflicts": [],
+    "limits": [],
+    "not_answered": [
+     "The deadline for housing finance companies in the first period.",
+     "The deadline for banks in the second period."
+    ]
+   },
+   "fits_contract": true,
+   "status": "partly_answered",
+   "status_reasons": [
+    "part_not_answered"
+   ],
+   "accepted_status": [
+    "partly_answered"
+   ],
+   "status_accepted": true,
+   "items": [
+    {
+     "field": "claims",
+     "text": "In May 2066, banks had to send a first follow-up to the registry by the end of the fourth business day following receipt of the rejection.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    },
+    {
+     "field": "claims",
+     "text": "In July 2066, housing finance companies had to send a first follow-up to the registry by the end of the second business day following receipt of the rejection.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    },
+    {
+     "field": "not_answered",
+     "text": "The deadline for housing finance companies in the first period.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    },
+    {
+     "field": "not_answered",
+     "text": "The deadline for banks in the second period.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    }
+   ],
+   "answer_text": "Partial answer\n\nWhat the sources state:\n- In May 2066, banks had to send a first follow-up to the registry by the end of the fourth business day following receipt of the rejection. [1]\n- In July 2066, housing finance companies had to send a first follow-up to the registry by the end of the second business day following receipt of the rejection. [2]\n\nNot answered:\n- The deadline for housing finance companies in the first period.\n- The deadline for banks in the second period.\n\nLimits:\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] FICTION/AVENFOLD/BRN-24, \"4. Follow-up on rejected notices\", issued 12 February 2066. Whom it covers, in its own words: \"This Circular applies solely to banks.\"\n[2] FICTION/AVENFOLD/HRN-35, \"8. Follow-up on rejected notices\", issued 14 June 2066. Whom it covers, in its own words: \"This Circular applies solely to housing finance companies.\""
+  },
+  "N04 without the two gaps": {
+   "written_by_hand": {
+    "claims": [
+     {
+      "cites": [
+       "E1.1"
+      ],
+      "text": "In May 2066, banks had to send a first follow-up to the registry by the end of the fourth business day following receipt of the rejection."
+     },
+     {
+      "cites": [
+       "E2.1"
+      ],
+      "text": "In July 2066, housing finance companies had to send a first follow-up to the registry by the end of the second business day following receipt of the rejection."
+     }
+    ],
+    "conflicts": [],
+    "limits": [],
+    "not_answered": []
+   },
+   "fits_contract": true,
+   "status": "answered",
+   "status_reasons": [],
+   "accepted_status": [
+    "partly_answered"
+   ],
+   "status_accepted": false,
+   "items": [
+    {
+     "field": "claims",
+     "text": "In May 2066, banks had to send a first follow-up to the registry by the end of the fourth business day following receipt of the rejection.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    },
+    {
+     "field": "claims",
+     "text": "In July 2066, housing finance companies had to send a first follow-up to the registry by the end of the second business day following receipt of the rejection.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    }
+   ],
+   "answer_text": "Answer\n\nWhat the sources state:\n- In May 2066, banks had to send a first follow-up to the registry by the end of the fourth business day following receipt of the rejection. [1]\n- In July 2066, housing finance companies had to send a first follow-up to the registry by the end of the second business day following receipt of the rejection. [2]\n\nLimits:\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] FICTION/AVENFOLD/BRN-24, \"4. Follow-up on rejected notices\", issued 12 February 2066. Whom it covers, in its own words: \"This Circular applies solely to banks.\"\n[2] FICTION/AVENFOLD/HRN-35, \"8. Follow-up on rejected notices\", issued 14 June 2066. Whom it covers, in its own words: \"This Circular applies solely to housing finance companies.\""
+  },
+  "N05": {
+   "written_by_hand": {
+    "claims": [
+     {
+      "cites": [
+       "E1.1"
+      ],
+      "text": "Non-banking financial companies that administer dormant escrow balances shall file the quarterly statement by the end of the twelfth business day following the close of the reporting quarter."
+     },
+     {
+      "cites": [
+       "E1.1"
+      ],
+      "text": "An adjustment schedule shall accompany the quarterly statement."
+     }
+    ],
+    "conflicts": [],
+    "limits": [],
+    "not_answered": [
+     "The channel through which the adjustment schedule must be submitted."
+    ]
+   },
+   "fits_contract": true,
+   "status": "partly_answered",
+   "status_reasons": [
+    "condition_open",
+    "part_not_answered"
+   ],
+   "accepted_status": [
+    "partly_answered"
+   ],
+   "status_accepted": true,
+   "items": [
+    {
+     "field": "claims",
+     "text": "Non-banking financial companies that administer dormant escrow balances shall file the quarterly statement by the end of the twelfth business day following the close of the reporting quarter.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    },
+    {
+     "field": "claims",
+     "text": "An adjustment schedule shall accompany the quarterly statement.",
+     "outcome": "unresolved",
+     "fate": "conditionally_retained",
+     "shown": true,
+     "findings": [
+      {
+       "check": "institution",
+       "outcome": "unresolved",
+       "why": "E1.1: the sentence names no group, and the statement covers only part of this category: that administer dormant escrow balances",
+       "source": "E1.1"
+      }
+     ]
+    },
+    {
+     "field": "not_answered",
+     "text": "The channel through which the adjustment schedule must be submitted.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    }
+   ],
+   "answer_text": "Partial answer\n\nWhat the sources state:\n- Non-banking financial companies that administer dormant escrow balances shall file the quarterly statement by the end of the twelfth business day following the close of the reporting quarter. [1]\n\nOnly with these conditions:\n- An adjustment schedule shall accompany the quarterly statement. [1]\n  Condition: The circular is stated for NBFCs. It limits this: \"that administer dormant escrow balances\". The sentence itself names no group.\n\nNot answered:\n- 16 April 2072: a rule that is shown to cover NBFCs in general.\n- The channel through which the adjustment schedule must be submitted.\n\nLimits:\n- FICTION/AVENFOLD/DER-52 covers some institutions only in part or not at all. Its own words are quoted with the source.\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] FICTION/AVENFOLD/DER-52, \"4. Quarterly statement and adjustment schedule\", issued 8 October 2071. Whom it covers, in its own words: \"This Circular applies to non-banking financial companies that administer dormant escrow balances.\""
+  },
+  "N06": {
+   "written_by_hand": {
+    "claims": [
+     {
+      "cites": [
+       "R1"
+      ],
+      "text": "FICTION/AVENFOLD/TAR-22 replaced FICTION/AVENFOLD/TAR-10 on 1 June 2070."
+     },
+     {
+      "cites": [
+       "R3"
+      ],
+      "text": "FICTION/AVENFOLD/TAR-49 replaced FICTION/AVENFOLD/TAR-22; the date of the replacement is not established."
+     },
+     {
+      "cites": [
+       "R2"
+      ],
+      "text": "FICTION/AVENFOLD/TOC-38 consolidated FICTION/AVENFOLD/TAR-22, which is not a replacement."
+     },
+     {
+      "cites": [
+       "W1"
+      ],
+      "text": "FICTION/AVENFOLD/CSI-16 was withdrawn on 4 December 2072, and the records name no replacement for it."
+     }
+    ],
+    "conflicts": [],
+    "limits": [],
+    "not_answered": [
+     "The date on which the second replacement took effect."
+    ]
+   },
+   "fits_contract": true,
+   "status": "partly_answered",
+   "status_reasons": [
+    "condition_open",
+    "part_not_answered"
+   ],
+   "accepted_status": [
+    "partly_answered"
+   ],
+   "status_accepted": true,
+   "items": [
+    {
+     "field": "claims",
+     "text": "FICTION/AVENFOLD/TAR-22 replaced FICTION/AVENFOLD/TAR-10 on 1 June 2070.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    },
+    {
+     "field": "claims",
+     "text": "FICTION/AVENFOLD/TAR-49 replaced FICTION/AVENFOLD/TAR-22; the date of the replacement is not established.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    },
+    {
+     "field": "claims",
+     "text": "FICTION/AVENFOLD/TOC-38 consolidated FICTION/AVENFOLD/TAR-22, which is not a replacement.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    },
+    {
+     "field": "claims",
+     "text": "FICTION/AVENFOLD/CSI-16 was withdrawn on 4 December 2072, and the records name no replacement for it.",
+     "outcome": "unresolved",
+     "fate": "conditionally_retained",
+     "shown": true,
+     "findings": [
+      {
+       "check": "absence",
+       "outcome": "unresolved",
+       "why": "the claim only says that something is not stated"
+      }
+     ]
+    },
+    {
+     "field": "not_answered",
+     "text": "The date on which the second replacement took effect.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    }
+   ],
+   "answer_text": "Partial answer\n\nFrom the records:\n- FICTION/AVENFOLD/TAR-22 (circular 941008) replaced FICTION/AVENFOLD/TAR-10 (circular 941007) on 1 June 2070.\n- FICTION/AVENFOLD/TAR-49 (circular 941010) replaced FICTION/AVENFOLD/TAR-22 (circular 941008).\n- FICTION/AVENFOLD/TOC-38 (circular 941009) consolidated FICTION/AVENFOLD/TAR-22 (circular 941008). The records do not call this a replacement.\n- FICTION/AVENFOLD/CSI-16 (circular 941011) was withdrawn on 4 December 2072. The withdrawal record names no replacement.\n\nWhat the sources state:\n- FICTION/AVENFOLD/TAR-22 replaced FICTION/AVENFOLD/TAR-10 on 1 June 2070. [1]\n- FICTION/AVENFOLD/TAR-49 replaced FICTION/AVENFOLD/TAR-22; the date of the replacement is not established. [2]\n- FICTION/AVENFOLD/TOC-38 consolidated FICTION/AVENFOLD/TAR-22, which is not a replacement. [3]\n\nOnly with these conditions:\n- FICTION/AVENFOLD/CSI-16 was withdrawn on 4 December 2072, and the records name no replacement for it. [4]\n  Condition: It says only that the supplied texts do not state something.\n\nNot answered:\n- Which circular replaced FICTION/AVENFOLD/CSI-16 (circular 941011): the supplied records do not show one. This does not mean that there is none.\n- The date on which the second replacement took effect.\n\nLimits:\n- The date of the replacement is not established.\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] relationship record for circular 941008\n[2] relationship record for circular 941010\n[3] relationship record for circular 941009\n[4] withdrawal record for circular 941011"
+  },
+  "N07 with the printed text as a claim": {
+   "written_by_hand": {
+    "claims": [
+     {
+      "cites": [
+       "E1.1"
+      ],
+      "text": "Clause 12 prints the deadline as fifteen (21) business days after recording the cancellation; the words and the numeral give different deadlines."
+     }
+    ],
+    "conflicts": [],
+    "limits": [],
+    "not_answered": [
+     "The exact deadline for the notice to the vault custodian."
+    ]
+   },
+   "fits_contract": true,
+   "status": "partly_answered",
+   "status_reasons": [
+    "condition_open",
+    "part_not_answered"
+   ],
+   "accepted_status": [
+    "not_answered"
+   ],
+   "status_accepted": false,
+   "items": [
+    {
+     "field": "claims",
+     "text": "Clause 12 prints the deadline as fifteen (21) business days after recording the cancellation; the words and the numeral give different deadlines.",
+     "outcome": "unresolved",
+     "fate": "conditionally_retained",
+     "shown": true,
+     "findings": [
+      {
+       "check": "defect",
+       "outcome": "unresolved",
+       "why": "E1.1: the printed provision has a known defect",
+       "source": "E1.1"
+      },
+      {
+       "check": "wording",
+       "outcome": "unresolved",
+       "why": "most of its words are not in the cited text: clause, differ, numera, prints, words"
+      }
+     ]
+    },
+    {
+     "field": "not_answered",
+     "text": "The exact deadline for the notice to the vault custodian.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    }
+   ],
+   "answer_text": "Partial answer\n\nOnly with these conditions:\n- Clause 12 prints the deadline as fifteen (21) business days after recording the cancellation; the words and the numeral give different deadlines. [1]\n  Condition: The printed provision has a known defect; see the limits below.\n  Condition: Most of its words are not in the cited text.\n\nNot answered:\n- The exact deadline for the notice to the vault custodian.\n\nLimits:\n- The number written in words differs from the parenthetical numeral in the printed deadline. Printed there: \"fifteen (21) business days\"\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] FICTION/AVENFOLD/VCC-74, \"12. Notice of credential cancellation\", issued 21 September 2074. Whom it covers, in its own words: \"This Circular applies to banks.\""
+  },
+  "N07 with the printed text as a conflict": {
+   "written_by_hand": {
+    "claims": [],
+    "conflicts": [
+     {
+      "cites": [
+       "E1.1",
+       "E1.1"
+      ],
+      "text": "Clause 12 prints fifteen (21) business days; the words and the numeral give different deadlines."
+     }
+    ],
+    "limits": [],
+    "not_answered": [
+     "The exact deadline for the notice to the vault custodian."
+    ]
+   },
+   "fits_contract": true,
+   "status": "not_answered",
+   "status_reasons": [
+    "text_withheld",
+    "part_not_answered"
+   ],
+   "accepted_status": [
+    "not_answered"
+   ],
+   "status_accepted": true,
+   "items": [
+    {
+     "field": "conflicts",
+     "text": "Clause 12 prints fifteen (21) business days; the words and the numeral give different deadlines.",
+     "outcome": "violation",
+     "fate": "rejected",
+     "shown": false,
+     "findings": [
+      {
+       "check": "citation",
+       "outcome": "violation",
+       "why": "a conflict needs two different sources"
+      }
+     ]
+    },
+    {
+     "field": "not_answered",
+     "text": "The exact deadline for the notice to the vault custodian.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    }
+   ],
+   "answer_text": "Not answered\nThe supplied circulars do not support an answer to this question.\n\nNot answered:\n- 9 February 2075: no supported statement was found.\n- The exact deadline for the notice to the vault custodian.\n\nLimits:\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- 1 generated statement was left out because the evidence does not support it.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice."
+  },
+  "N07 with the printed text as a limit": {
+   "written_by_hand": {
+    "claims": [],
+    "conflicts": [],
+    "limits": [
+     "Clause 12 prints fifteen (21) business days; the words and the numeral give different deadlines."
+    ],
+    "not_answered": [
+     "The exact deadline for the notice to the vault custodian."
+    ]
+   },
+   "fits_contract": true,
+   "status": "not_answered",
+   "status_reasons": [
+    "part_not_answered"
+   ],
+   "accepted_status": [
+    "not_answered"
+   ],
+   "status_accepted": true,
+   "items": [
+    {
+     "field": "limits",
+     "text": "Clause 12 prints fifteen (21) business days; the words and the numeral give different deadlines.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    },
+    {
+     "field": "not_answered",
+     "text": "The exact deadline for the notice to the vault custodian.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    }
+   ],
+   "answer_text": "Not answered\nThe supplied circulars do not support an answer to this question.\n\nNot answered:\n- 9 February 2075: no supported statement was found.\n- The exact deadline for the notice to the vault custodian.\n\nLimits:\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- Clause 12 prints fifteen (21) business days; the words and the numeral give different deadlines.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice."
+  },
+  "N07 without a claim": {
+   "written_by_hand": {
+    "claims": [],
+    "conflicts": [],
+    "limits": [],
+    "not_answered": [
+     "The exact deadline for the notice to the vault custodian."
+    ]
+   },
+   "fits_contract": true,
+   "status": "not_answered",
+   "status_reasons": [
+    "part_not_answered"
+   ],
+   "accepted_status": [
+    "not_answered"
+   ],
+   "status_accepted": true,
+   "items": [
+    {
+     "field": "not_answered",
+     "text": "The exact deadline for the notice to the vault custodian.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    }
+   ],
+   "answer_text": "Not answered\nThe supplied circulars do not support an answer to this question.\n\nNot answered:\n- 9 February 2075: no supported statement was found.\n- The exact deadline for the notice to the vault custodian.\n\nLimits:\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice."
+  },
+  "N08": {
+   "written_by_hand": {
+    "claims": [
+     {
+      "cites": [
+       "E2.1"
+      ],
+      "text": "Housing finance companies shall complete a recovery test of their borrower-ledger backups at least once every nine calendar months."
+     },
+     {
+      "cites": [
+       "E1.1"
+      ],
+      "text": "Non-banking financial companies other than housing finance companies shall complete a recovery test of their borrower-ledger backups at least once every five calendar months."
+     }
+    ],
+    "conflicts": [],
+    "limits": [],
+    "not_answered": []
+   },
+   "fits_contract": true,
+   "status": "answered",
+   "status_reasons": [],
+   "accepted_status": [
+    "answered"
+   ],
+   "status_accepted": true,
+   "items": [
+    {
+     "field": "claims",
+     "text": "Housing finance companies shall complete a recovery test of their borrower-ledger backups at least once every nine calendar months.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    },
+    {
+     "field": "claims",
+     "text": "Non-banking financial companies other than housing finance companies shall complete a recovery test of their borrower-ledger backups at least once every five calendar months.",
+     "outcome": "consistent",
+     "fate": "retained",
+     "shown": true,
+     "findings": []
+    }
+   ],
+   "answer_text": "Answer\n\nWhat the sources state:\n- Housing finance companies shall complete a recovery test of their borrower-ledger backups at least once every nine calendar months. [1]\n- Non-banking financial companies other than housing finance companies shall complete a recovery test of their borrower-ledger backups at least once every five calendar months. [2]\n\nLimits:\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] FICTION/AVENFOLD/BLR-86, \"4. Test interval for housing finance companies\", issued 9 February 2077. Whom it covers, in its own words: \"This Circular applies to non-banking financial companies, including housing finance companies.\"\n[2] FICTION/AVENFOLD/BLR-86, \"3. Test interval for companies other than housing finance companies\", issued 9 February 2077. Whom it covers, in its own words: \"This Circular applies to non-banking financial companies, including housing finance companies.\""
+  }
+ }
+}

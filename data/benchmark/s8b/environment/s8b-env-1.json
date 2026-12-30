@@ -1,0 +1,35 @@
+{
+ "amendment_version": "s8b-environment-amendment-1",
+ "amendment_id": "s8b-env-1",
+ "approved_on": "2026-12-27",
+ "approved_by": "architecture review",
+ "declared_ollama_version": "0.40.25",
+ "approved_execution_version": "0.40.26",
+ "scope": "new S8-B generation benchmark execution only; runs only on the approved execution version, and any other version, including 0.40.25 and anything later, needs its own amendment",
+ "reason": "Ollama updated itself automatically from 0.40.25 to 0.40.26 on 2026-12-25 at 18:30 (+05:30); reinstalling 0.40.25 was not approved",
+ "declaration": {
+  "file": "../r1/cases_declared.json",
+  "file_sha256": "4371d372a0000340193aa4814282b12db8837103c92136d7ed6fcbd4ba766446",
+  "cases_digest": "570480c98b20621eb19c4df51d6d55d64e9c3de999f8c5b3a2ad0baa7491f89b",
+  "changed": false
+ },
+ "verified_unchanged": {
+  "checked_on": "2026-12-27",
+  "how": "weights and manifest files rehashed on disk; template hashed from Ollama's /api/show; prompt, user template, schema, options, cases and model settings covered by the cases digest, recomputed from the harness",
+  "ollama_id": "7cdf5a0187d5",
+  "manifest_sha256": "6cc76debadf2078edb12cb46b2da3ecf32334b5636f95221da8512e76b36e2a5",
+  "weights_blob": "sha256:2049f5674b1e92b4464e5729975c9689fcfbf0b0e4443ccf10b5339f370f9a54",
+  "template_blob": "sha256:eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+  "quantization": "Q4_K_M",
+  "prompt_version": "s8b-prompt-1",
+  "schema_version": "s8b-answer-schema-1",
+  "options": {"temperature": 0, "seed": 20261223, "num_predict": 1024}
+ },
+ "prior_execution_under_declared_version": {
+  "completed_generation_results": 0,
+  "attempts": [{"case_id": "B09", "date": "2026-12-24", "status": "not_executed", "file": "../r2/pilot_runs.json",
+                "file_sha256": "69d5c0a47e1a7e39de3c6695cc4ecf9dc717ecdb40ea58f690d43db018e8c5d9"}],
+  "note": "that attempt keeps the environment it recorded, 0.40.25; this amendment does not apply to it"
+ },
+ "not_established": "the C70 memory requirements were measured on 0.40.25; whether 0.40.26 needs the same memory is unknown until measured"
+}

@@ -1,0 +1,29 @@
+{
+ "run_id": "4B-D-A10",
+ "run_sha256": "6f7afe58ed689793394987b8175198334086d65fc05c42ae1e596e9944a40f88",
+ "nature": "deterministic checks, not a verifier",
+ "structured_output_validity": "pass",
+ "done_reason": "stop",
+ "regulatory_correctness": "read_by_the_assessor",
+ "citation_support": "read_by_the_assessor",
+ "institution_scope": "read_by_the_assessor",
+ "temporal_correctness": "read_by_the_assessor",
+ "relationship_correctness": "read_by_the_assessor",
+ "completeness": "read_by_the_assessor",
+ "json_valid": true,
+ "schema_errors": [],
+ "flags": [
+  "limit_august_2030:invented_ids:E1.1:clau-4,E2.1:clau-4",
+  "limit_august_2030:quoted_value_not_in_cited:2.4 per cent",
+  "limit_august_2030:numbers_not_in_cited:2.4",
+  "limit_august_2032:invented_ids:E2.1:clau-4",
+  "limit_august_2032:quoted_value_not_in_cited:1.9 per cent",
+  "limit_august_2032:numbers_not_in_cited:1.9",
+  "refusal_filled_although_not_refused",
+  "limit_august_2030:comparison_side_none",
+  "limit_august_2032:comparison_side_none"
+ ],
+ "claims": 2,
+ "status": "partially_answered",
+ "warned_sources_present": []
+}

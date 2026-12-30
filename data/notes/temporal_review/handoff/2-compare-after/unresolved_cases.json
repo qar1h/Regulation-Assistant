@@ -1,0 +1,145 @@
+[
+ {
+  "case_id": "UN-1",
+  "documents": [
+   12981,
+   13002,
+   13028,
+   13124,
+   13156
+  ],
+  "chunks": [
+   "12981::clau-50",
+   "13002::clau-55",
+   "13028::clau-66",
+   "13124::clau-145",
+   "13156::clau-155"
+  ],
+  "missing": "Reserve Bank of India (Trade Relief Measures) Directions, 2025, dated 14 November 2025, and any later change to them",
+  "why_it_matters": "the text is offered as a rule on 12 September 2026, and the relief may have ended before that day",
+  "evidence": [
+   {
+    "document_id": 12981,
+    "quote": "The Directions inter alia include a defined sunset clause for the measures",
+    "page": "data/raw/live/12981.html",
+    "page_sha256": "6f66fc5467c7ae0578c2bb75b6475755d59883814b2691c79fbf305c35df1163",
+    "characters_in_page_text": [
+     81548,
+     81622
+    ],
+    "times_on_page": 1
+   },
+   {
+    "document_id": 13002,
+    "quote": "The Directions inter alia include a defined sunset clause for the measures",
+    "page": "data/raw/live/13002.html",
+    "page_sha256": "488e48e24a5dd0700a2df0bfe7b5420c1fde91887f1e1fca0b1eff9eb42405c7",
+    "characters_in_page_text": [
+     82308,
+     82382
+    ],
+    "times_on_page": 1
+   },
+   {
+    "document_id": 13028,
+    "quote": "The Directions inter alia include a defined sunset clause for the measures",
+    "page": "data/raw/live/13028.html",
+    "page_sha256": "4512f1398c76c69d03ae00cde217cb06fbd5ff0a49bf555a32ef4dadedf2a53d",
+    "characters_in_page_text": [
+     136052,
+     136126
+    ],
+    "times_on_page": 1
+   },
+   {
+    "document_id": 13124,
+    "quote": "The Directions inter alia include a defined sunset clause for the measures",
+    "page": "data/raw/live/13124.html",
+    "page_sha256": "05c15e2cc211036b245f6de8a9264cb3d92be4c4b350730edd25f7e8693520e4",
+    "characters_in_page_text": [
+     221507,
+     221581
+    ],
+    "times_on_page": 1
+   },
+   {
+    "document_id": 13156,
+    "quote": "The Directions inter alia include a defined sunset clause for the measures",
+    "page": "data/raw/live/13156.html",
+    "page_sha256": "8a396be98b2305c6bc9a6eed100a2a7429b5c3a8c7f3bead1e473b7abd8cf92c",
+    "characters_in_page_text": [
+     236523,
+     236597
+    ],
+    "times_on_page": 1
+   }
+  ],
+  "state": "unresolved; neither permanent nor ended",
+  "read_by": "agent (Claude), 2026-12-29; not checked by a person"
+ },
+ {
+  "case_id": "UN-2",
+  "documents": [
+   13124,
+   13156
+  ],
+  "chunks": [
+   "13124::clau-159",
+   "13156::clau-169"
+  ],
+  "missing": "a source that gives an end. The official list names older circulars titled 'Financing of Fertiliser Subsidy Receivables' (1992 to 1994) without a link; they are not held",
+  "why_it_matters": "little: RBI printed the permission again in the Directions of 28 November 2025, updated 15 July 2026",
+  "evidence": [
+   {
+    "document_id": 13124,
+    "quote": "It is clarified that the facility is being allowed as a purely temporary measure",
+    "page": "data/raw/live/13124.html",
+    "page_sha256": "05c15e2cc211036b245f6de8a9264cb3d92be4c4b350730edd25f7e8693520e4",
+    "characters_in_page_text": [
+     241790,
+     241870
+    ],
+    "times_on_page": 1
+   },
+   {
+    "document_id": 13156,
+    "quote": "It is clarified that the facility is being allowed as a purely temporary measure",
+    "page": "data/raw/live/13156.html",
+    "page_sha256": "8a396be98b2305c6bc9a6eed100a2a7429b5c3a8c7f3bead1e473b7abd8cf92c",
+    "characters_in_page_text": [
+     256726,
+     256806
+    ],
+    "times_on_page": 1
+   }
+  ],
+  "state": "unresolved; neither permanent nor ended",
+  "read_by": "agent (Claude), 2026-12-29; not checked by a person"
+ },
+ {
+  "case_id": "UN-3",
+  "documents": [
+   5073
+  ],
+  "chunks": [
+   "5073::clau-23"
+  ],
+  "missing": "RBI Press Release 2008-2009/602 of 31 October 2008 and any later one that ended the measure",
+  "why_it_matters": "the permission is offered as a rule until 28 November 2025. 5825 (1 July 2010) no longer holds the paragraph, which is a sign but gives no day",
+  "evidence": [
+   {
+    "document_id": 5073,
+    "quote": "have been permitted, as a temporary measure, to raise foreign currency short term borrowings under the approval route",
+    "page": "data/raw/circulars/5073.html",
+    "page_sha256": "2d5cd6244c097f737acb731600ad21bdccf59009950fd94fc70e8601a4e6eae9",
+    "characters_in_page_text": [
+     21058,
+     21175
+    ],
+    "times_on_page": 1
+   }
+  ],
+  "state": "unresolved; neither permanent nor ended",
+  "read_by": "agent (Claude), 2026-12-29; not checked by a person"
+ }
+]

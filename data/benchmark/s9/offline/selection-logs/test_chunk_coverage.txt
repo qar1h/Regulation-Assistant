@@ -1,0 +1,30 @@
+=== synthetic documents ===
+  ok   long section (one huge <p>) 
+  ok     long section (one huge <p>): within 4000 chars 
+  ok   unbroken run longer than the limit 
+  ok     unbroken run longer than the limit: within 4000 chars 
+  ok   table text outside <p> 
+  ok     table text outside <p>: within 4000 chars 
+  ok   list items and bare text outside <p> 
+  ok     list items and bare text outside <p>: within 4000 chars 
+  ok   stacked headings 
+  ok     stacked headings: within 4000 chars 
+  ok   trailing heading with no body 
+  ok     trailing heading with no body: within 4000 chars 
+  ok   text before the first detected clause 
+  ok     text before the first detected clause: within 4000 chars 
+  ok   no boundaries at all 
+  ok     no boundaries at all: within 4000 chars 
+
+=== a split clause keeps its identity ===
+  ok   split into several parts 
+  ok   every part keeps clause_ref, number and the paragraph-6 effective date 
+  ok   parts numbered 1..n of n 
+  ok   ids unique 
+  ok   later parts repeat a little of the previous one 
+  ok   parts start at a sentence 
+
+=== whole corpus, re-chunked from the cached pages ===
+  ok   all 4,640,431 non-space characters present exactly once (8478 chunks) 
+
+PASS

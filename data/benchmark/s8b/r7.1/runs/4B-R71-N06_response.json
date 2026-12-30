@@ -1,0 +1,56 @@
+{
+ "text": "{\n  \"claims\": [\n    {\"cites\": [\"R1\"], \"text\": \"The circular FICTION/AVENFOLD/TAR-10 was directly replaced by FICTION/AVENFOLD/TAR-22, and this replacement took effect on 2070-06-01.\"},\n    {\"cites\": [\"R3\"], \"text\": \"The circular FICTION/AVENFOLD/TAR-22 was directly replaced by FICTION/AVENFOLD/TAR-49, and this replacement is stated to have taken effect, though the exact date is not established.\"},\n    {\"cites\": [\"R2\"], \"text\": \"The circular FICTION/AVENFOLD/TOC-38 is a consolidation of FICTION/AVENFOLD/TAR-22, effective from 2071-07-01, and does not directly replace it.\"},\n    {\"cites\": [\"W1\"], \"text\": \"The circular FICTION/AVENFOLD/CSI-16 is not shown to have been replaced in the records, and the circular 941011 indicates no direct replacement for it.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": []\n}",
+ "thinking_text": "",
+ "done_reason": "stop",
+ "interrupted": null,
+ "streamed_pieces": 273,
+ "request_sent_at": 1798413099.7051039,
+ "stopped_at_time_limit": false,
+ "reached_output_limit": false,
+ "wall_total_s": 31.699813699990045,
+ "ttft_s": 9.126999300002353,
+ "load_s": 0.0064638,
+ "prompt_eval_count": 1442,
+ "prompt_eval_s": 9.102751,
+ "prompt_tps": 158.41364879694063,
+ "eval_count": 274,
+ "eval_s": 22.572973,
+ "gen_tps": 12.138409947152287,
+ "total_s": 31.6909143,
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024,
+  "num_ctx": 4096
+ },
+ "request_fields": {
+  "model": "qwen3:4b-instruct",
+  "stream": true,
+  "keep_alive": "30m",
+  "options": {
+   "temperature": 0,
+   "seed": 20261223,
+   "num_predict": 1024,
+   "num_ctx": 4096
+  },
+  "format_sha256": "b5f67e9701a94a31052572a4999b14e3a561315cb7deceee5b671f844a28b031",
+  "body_sha256": "f1848ee1883e16e4a02943fb8345c95732f388e0de4d9247ed794769db96f76f"
+ },
+ "final_chunk": {
+  "model": "qwen3:4b-instruct",
+  "created_at": "2026-12-27T23:12:11.4052932Z",
+  "message": {
+   "role": "assistant",
+   "content": ""
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 31690914300,
+  "load_duration": 6463800,
+  "prompt_eval_count": 1442,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 9102751000,
+  "eval_count": 274,
+  "eval_duration": 22572973000
+ }
+}

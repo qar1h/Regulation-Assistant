@@ -1,0 +1,89 @@
+a complete answer
+  ok   the longer deadline is stated with its condition
+  ok   the same in two claims
+  ok   the main deadline
+  ok   the basis of a percentage, with what is excluded
+  ok   one and many: leases and a lease
+  ok   what a period runs from is not the start of the rule
+  ok   a line that does not say which period stays uncertain
+  ok   the period without its starting point
+  ok   another starting point is not it
+  ok   the start of the rule is still another question
+a partial answer
+  ok   only the main deadline is stated: the longer one stays open
+  ok   the basis without the exclusion is not called complete
+  ok   a channel of another filing does not answer it
+  ok   nor with shared words in one claim
+  ok   the channel of the census is stated
+  ok   a kind of information that nobody gives
+  ok   a part of no known kind, with words of the answer: uncertain
+  ok   a part of no known kind, on something else
+  ok   a frequency word that differs
+words and figures alone
+  ok   two duties in one sentence: the channel is not that of the return
+  ok   but its deadline is
+  ok   a time that is not an alternative
+  ok   a minimum is no maximum
+  ok   a filing deadline is no retention period
+  ok   a line that does not say which deadline
+  ok   a penalty is not any amount
+  ok   two longer deadlines are asked for, one is stated
+  ok   the longer deadline without its exception
+  ok   a longer deadline for something else
+  ok   a deduction in unlisted words is missed by the claim
+  ok   a plain figure is no minimum
+  ok   a portal after 'to'
+  ok   an extract is no interpreted answer
+  ok   a claim that stands only with a condition settles nothing
+groups and periods
+  ok   both groups stated
+  ok   a part that names one group, which is stated
+  ok   the deadline of the one is not that of the other
+  ok   a group that nobody asked about
+  ok   a comparison with both sides
+  ok   with one side only
+  ok   a line that names the side that is stated
+  ok   a line that names a time nobody asked about is never called answered
+records
+  ok   a replacement that a record states is not listed as open
+  ok   its date stays open where the record does not establish it
+the uncertain result
+  ok   it has its own reason, and claims no known gap
+  ok   it names the part and the sources of the statements
+the state of the start dates
+  ok   no claim: not assessed
+  ok   a failed output: not assessed
+  ok   the present rule with an assumed start: answered, the assumption told
+  ok   a stated start
+  ok   several printed dates: unresolved
+  ok   a past date with an assumed start stays partial
+  ok   one of each: mixed, and each source named
+  ok   a question about records only: not applicable
+  ok   the start is asked for: assessed even without a claim
+nothing else moves
+  ok   BUF: as r7.1 builds it
+  ok   GRID: as r7.1 builds it
+  ok   OTHER: as r7.1 builds it
+  ok   OLD: as r7.1 builds it
+  ok   REL: as r7.1 builds it
+  ok   DEF: as r7.1 builds it
+  ok   PAIR: as r7.1 builds it
+  ok   LAMP: as r7.1 builds it
+  ok   RAFT: as r7.1 builds it
+  ok   the evidence is not changed
+the ten known cases with right answers
+  ok   N01: status
+  ok   N02: status
+  ok   N03: status
+  ok   N04: status
+  ok   N05: status
+  ok   N06: status
+  ok   N07: status
+  ok   N08: status
+  ok   B01: status
+  ok   B09: status
+  ok   N01: the saved response
+  ok   N03: the saved response
+  ok   N05: the saved response
+
+all passed

@@ -1,0 +1,112 @@
+{
+ "run_id": "4B-R73-P02",
+ "stage": "extracts",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "2143e1e3122a54446fdf6db065f9605ab943b2bcdac1c032e632c8912e61997e",
+ "note": "quoted evidence, not an answer; it never raises the status",
+ "extracts": [
+  {
+   "kind": "reference",
+   "text": "7. For each calendar month, a bank shall file a service availability return with the Merevale Financial Authority by the tenth calendar day of the following month. The return shall give the total number of minutes during the reporting month when customers were unable to initiate online funds transfers and the number of reportable interruptions that began in that month.",
+   "text_span": [
+    0,
+    371
+   ],
+   "piece_id": "E5.1:p1",
+   "card_id": "E5",
+   "characters": 371,
+   "sources": [
+    {
+     "id": "E5.1",
+     "document_id": 941672,
+     "reference": "MEREVALE-PAYMENTS-044",
+     "title": "Online Transfer Service Interruption Reporting Directions",
+     "clause": "7. Monthly service availability return",
+     "issued": "2062-01-19",
+     "scope_statement": "These Directions apply to banks that provide online funds transfers to customers."
+    }
+   ],
+   "periods": [
+    "18 June 2062"
+   ],
+   "dates": {
+    "valid_from": "2062-02-06",
+    "valid_until": null,
+    "start_established": true,
+    "start_dates": [
+     {
+      "unit_id": "941672::monthly-return",
+      "effective_from": "2062-02-06",
+      "start_date_state": "established",
+      "established": true
+     }
+    ],
+    "text_as_of": [
+     "2062-01-19"
+    ],
+    "revised_in_place": false
+   },
+   "applicability": {
+    "state": "stated",
+    "statement": "These Directions apply to banks that provide online funds transfers to customers.",
+    "asked_groups": [
+     {
+      "group": "banks",
+      "outcome": "overlap_not_established"
+     }
+    ]
+   },
+   "reasons": [
+    {
+     "code": "scope_not_shown",
+     "text": "The circular is stated for banks (that provide online funds transfers to customers). It is not shown to cover banks as asked.",
+     "sources": [
+      "E5.1"
+     ]
+    }
+   ],
+   "warnings": [],
+   "supports_an_answer": false,
+   "relevance": {
+    "question_words": [
+     "restoring",
+     "online",
+     "funds",
+     "transfers",
+     "reportable",
+     "service",
+     "interruption",
+     "information",
+     "contain"
+    ],
+    "found": [
+     "online",
+     "funds",
+     "transfers",
+     "reportable",
+     "service",
+     "interruption"
+    ],
+    "means": "shared words only; it does not show that the passage answers the question"
+   },
+   "roles": [
+    "applicable_rule_evidence"
+   ]
+  }
+ ],
+ "not_quoted": [],
+ "left_out": [
+  {
+   "source": "E1.1",
+   "why": "background text only"
+  },
+  {
+   "source": "E2.1",
+   "why": "too few words of the question"
+  },
+  {
+   "source": "E4.1",
+   "why": "too few words of the question"
+  }
+ ]
+}

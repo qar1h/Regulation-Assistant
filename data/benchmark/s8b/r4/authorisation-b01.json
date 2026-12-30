@@ -1,0 +1,62 @@
+{
+ "authorisation_id": "s8b-b01-only",
+ "prepared_on": "2026-12-27",
+ "approved_by": "architecture review (brief 'Complete Stage A with B01 only')",
+ "takes_effect": "only when benchmark_runner pins the digest of this file; until then the runner refuses the run",
+ "scope": "one execution of 4B-C-B01 and nothing else",
+ "supersedes_condition": "s8b-stage-a let B01 follow only a complete, comparable B09. That was stricter than the brief. The file and its refusal stay as they are",
+ "despite": "B09's answer-quality failure and its cut output; not despite any safety protection",
+ "conditions": [
+  "mains power",
+  "no retry",
+  "every watchdog floor, the paging stop, fail-closed monitoring, emergency unload and the 900 s limit stay on"
+ ],
+ "environment": {
+  "id": "s8b-env-2",
+  "sha256": "fca13561bd3c8988cec0f208eddaf18ced1cb1252697741e40ba4e47bbcff642",
+  "ollama_version": "0.40.26",
+  "manifest_sha256": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "weights_blob": "sha256:85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9"
+ },
+ "inputs": {
+  "file": "inputs.json",
+  "sha256": "18e69beca51cbde06823456a4c851dfd7681182d3ab398fd61caedf51fc039f7",
+  "amendment_sha256": "d81e707d6f3030e1b70b48cdaaf1fb86d1282982a45b385e5c7c32a49c8581d2"
+ },
+ "prompt_version": "s8b-prompt-3",
+ "answer_schema_version": "s8b-answer-schema-1",
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024
+ },
+ "allowances": {
+  "output": 1024,
+  "safety": 256
+ },
+ "minimum_free_mib": {
+  "ram_required_mib": 7148,
+  "commit_required_mib": 9300
+ },
+ "not_authorised": [
+  "B09 again",
+  "configuration B",
+  "every 14B run",
+  "B03",
+  "the 8B fallback",
+  "the ten acceptance cases"
+ ],
+ "runs": [
+  {
+   "run_id": "4B-C-B01",
+   "case_id": "B01",
+   "model": "qwen3:4b-instruct",
+   "configuration": "C",
+   "prompt_tokens": 8011,
+   "num_ctx": 16384,
+   "messages_sha256": "a65815088137aaef1ebef8ac5d7a16b393063890a5164d63caf949553ebccbf2",
+   "after": null,
+   "mains_power": true
+  }
+ ]
+}

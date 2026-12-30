@@ -1,0 +1,113 @@
+{
+  "format": "s8b-case-format-1",
+  "case_id": "N06",
+  "question": {
+    "text": "Which circulars, if any, directly replaced FICTION/AVENFOLD/TAR-10 and FICTION/AVENFOLD/TAR-22, and when did those replacements take effect? What relationship does FICTION/AVENFOLD/TOC-38 have to FICTION/AVENFOLD/TAR-22, and what do the records show about the disposition of FICTION/AVENFOLD/CSI-16 and any replacement for it?",
+    "type": "relationship",
+    "date": null,
+    "first_period": null,
+    "second_period": null,
+    "groups": [],
+    "names_circulars": [
+      "archive-first",
+      "archive-second",
+      "archive-digest",
+      "index-schedule"
+    ]
+  },
+  "circulars": [
+    {
+      "id": "archive-first",
+      "number": 941007,
+      "title": "Avenfold Trade Archive Retention Circular",
+      "reference": "FICTION/AVENFOLD/TAR-10",
+      "issued": "2067-03-16",
+      "applicability": null,
+      "passages": []
+    },
+    {
+      "id": "archive-second",
+      "number": 941008,
+      "title": "Avenfold Trade Archive Retention Circular, Second Series",
+      "reference": "FICTION/AVENFOLD/TAR-22",
+      "issued": "2070-02-11",
+      "applicability": null,
+      "passages": []
+    },
+    {
+      "id": "archive-digest",
+      "number": 941009,
+      "title": "Avenfold Trade Operations Compendium",
+      "reference": "FICTION/AVENFOLD/TOC-38",
+      "issued": "2071-05-19",
+      "applicability": null,
+      "passages": []
+    },
+    {
+      "id": "archive-third",
+      "number": 941010,
+      "title": "Avenfold Trade Archive Retention Circular, Third Series",
+      "reference": "FICTION/AVENFOLD/TAR-49",
+      "issued": "2073-10-13",
+      "applicability": null,
+      "passages": []
+    },
+    {
+      "id": "index-schedule",
+      "number": 941011,
+      "title": "Avenfold Custodial Slip Index Circular",
+      "reference": "FICTION/AVENFOLD/CSI-16",
+      "issued": "2068-01-22",
+      "applicability": null,
+      "passages": []
+    }
+  ],
+  "records": {
+    "relationships": [
+      {
+        "id": "replace-first",
+        "type": "replacement",
+        "acting": "archive-second",
+        "affected": {
+          "circular": "archive-first"
+        },
+        "date": {
+          "day": "2070-06-01",
+          "known": "established"
+        }
+      },
+      {
+        "id": "consolidate-second",
+        "type": "consolidation",
+        "acting": "archive-digest",
+        "affected": {
+          "circular": "archive-second"
+        },
+        "date": {
+          "day": "2071-07-01",
+          "known": "established"
+        }
+      },
+      {
+        "id": "replace-second",
+        "type": "replacement",
+        "acting": "archive-third",
+        "affected": {
+          "circular": "archive-second"
+        },
+        "date": {
+          "day": null,
+          "known": "unknown"
+        }
+      }
+    ],
+    "withdrawals": [
+      {
+        "id": "withdraw-index",
+        "circular": "index-schedule",
+        "day": "2072-12-04"
+      }
+    ],
+    "texts_not_supplied": []
+  }
+}

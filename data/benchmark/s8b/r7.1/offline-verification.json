@@ -1,0 +1,108 @@
+{
+ "record_id": "s8b-r71-offline-verification",
+ "created": "2026-12-28",
+ "models": "none loaded; the 4B's tokenizer offline, for counts",
+ "guard": "verified before the tests: 8 of 8 forbidden attempts refused",
+ "suites": {
+  "test_answer_build3": {
+   "exit_code": 0,
+   "passed": 42,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_benchmark_runner_r71": {
+   "exit_code": 0,
+   "passed": 77,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_answer_build2": {
+   "exit_code": 0,
+   "passed": 61,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_benchmark_r7": {
+   "exit_code": 0,
+   "passed": 47,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_claim_check2": {
+   "exit_code": 0,
+   "passed": 4,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_answer_contract3": {
+   "exit_code": 0,
+   "passed": 20,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_model_view5": {
+   "exit_code": 0,
+   "passed": 14,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_evidence_extract": {
+   "exit_code": 0,
+   "passed": 31,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_r7_freeze": {
+   "exit_code": 0,
+   "passed": 17,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_benchmark_r6": {
+   "exit_code": 0,
+   "passed": 23,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_r6_infrastructure": {
+   "exit_code": 0,
+   "passed": 19,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_benchmark_runner_r6": {
+   "exit_code": 0,
+   "passed": 69,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_benchmark_runner": {
+   "exit_code": 0,
+   "passed": 101,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_case_loader": {
+   "exit_code": 0,
+   "passed": 120,
+   "failed": 0,
+   "skipped": 0
+  }
+ },
+ "totals": {
+  "suites": 14,
+  "passed": 645,
+  "failed": 0,
+  "skipped": 0
+ },
+ "deselected": {
+  "why": "r7.1 changes no shared infrastructure: only new files stand beside the frozen ones",
+  "model_free_suites_not_run_again": 27,
+  "suites_that_need_gold_data_a_model_or_the_index": 12,
+  "not_affected": [
+   "test_settings",
+   "test_rebuild_consistency"
+  ],
+  "last_full_model_free_run": "r7/offline-verification.json: 39 suites, 1,698 passed"
+ }
+}

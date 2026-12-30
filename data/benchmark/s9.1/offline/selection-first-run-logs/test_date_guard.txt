@@ -1,0 +1,36 @@
+  ok        7: got=None         expected=None         via not-found
+  ok      229: got=None         expected=None         via not-found
+  ok      419: got=2001-06-27   expected=2001-06-27   via letterhead-dated
+  ok       45: got=1999-05-25   expected=1999-05-25   via date-only-paragraph
+  ok     5322: got=2009-10-22   expected=2009-10-22   via p[align=right]
+  ok    12225: got=2022-02-10   expected=2022-02-10   via p[align=right]
+  ok      632: got=2002-04-22   expected=2002-04-22   via letterhead-dated
+  ok    12848: got=2025-05-08   expected=2025-05-08   via p[align=right]
+
+  -- synthetic pages --
+  ok   cited circular mid-sentence, page has no date of its own -> null: got=None expected=None
+  ok   own letterhead beats a cited circular that appears BEFORE it: got=2001-06-27 expected=2001-06-27
+  ok   date on the document's own reference line is still accepted: got=2005-10-04 expected=2005-10-04
+
+  -- full parser: date printed outside <p>, and pages with none --
+  ok   1281: got=2003-07-31 expected=2003-07-31
+  ok   3543: got=2007-05-21 expected=2007-05-21
+  ok   4845: got=2009-02-18 expected=2009-02-18
+  ok   4860: got=2009-03-02 expected=2009-03-02
+  ok   7: got=None expected=None
+  ok   8: got=None expected=None
+  ok   228: got=None expected=None
+  ok   229: got=None expected=None
+  ok   231: got=None expected=None
+  ok   1330: got=None expected=None
+
+  -- date strings --
+  ok   'June 30,2013': got=2013-06-30 expected=2013-06-30
+  ok   'May 25,2015': got=2015-05-25 expected=2015-05-25
+  ok   'January 2,1998': got=1998-01-02 expected=1998-01-02
+  ok   'October 22 , 2009': got=2009-10-22 expected=2009-10-22
+  ok   'July 1, 2010': got=2010-07-01 expected=2010-07-01
+  ok   'Febraury 10, 2022': got=2022-02-10 expected=2022-02-10
+  ok   8985 update_history: got=['2015-05-25'] expected=['2015-05-25']
+
+PASS

@@ -1,0 +1,161 @@
+settings: retrieve.evidence
+  ok   budgets equal the approved rerank budgets
+  ok   expansion limits are approved: 1 request per segment, 3 groups per request, 12 per question
+  ok   an evidence budget that differs from S7's is refused
+  ok   an expansion status other than approved is refused
+  ok   an unbuilt S5 selection policy is refused
+  ok   the fingerprint is stable and ignores the source label
+scope: explicit statements only (synthetic HFC, NBFC and bank Directions)
+  ok   statements are found whatever the heading (606's is under Introduction, C78); a title gives none (608)
+  ok   each states its groups: a list is read, and auditors of an NBFC are their own group
+  ok   the statement's own exception is kept unlocated
+  ok   a dash qualifier records an NBFC sub-type
+  ok   HFC question against the HFC Directions: match
+  ok   NBFC question against the HFC Directions: overlap, never match or mismatch
+  ok   HFC question against the NBFC Directions: overlap (HFCs are a category of NBFC, F16)
+  ok   bank question against the HFC Directions: mismatch
+  ok   NBFC question against the SFB Directions: mismatch
+  ok   SFB question against the SFB Directions: match
+  ok   bank question (no sub-type) against the SFB Directions: overlap
+  ok   NBFC question against NBFC-Factor Directions: overlap (sub-type)
+  ok   a list is read, so it decides for the groups it names, and only for them
+  ok   'every auditor of an NBFC' is not an NBFC rule
+  ok   a heading excluding HFCs in the Upper Layer: overlap for HFCs, not mismatch
+  ok   a title naming HFCs establishes nothing
+  ok   a passage inherits its document's statement, with the source quoted
+  ok   a passage exclusion makes the passage mixed
+supported date: S5 and S7 bundles, one implementation
+  ok   the checker passes on the S5 bundle
+  ok   the checker passes on the S7 bundle
+  ok   preparation changes no input
+  ok   S5 policy fused_rank_order and S7 lists give the same shape: 5 ordinary, 3 extended
+  ok   both fill every card with the same keys
+  ok   S5 rank fields: rerank position and score not applicable
+  ok   S7 rank fields present
+  ok   the exact SearchEntry text travels
+  ok   an identical-text group is one card with one citation per source identity, in entry order
+  ok   ...the registry warning sits on 530's citation only
+  ok   ...and each citation has its own page identity from the list URL
+  ok   amendments of 507 are documented with their provision, never masked or invalidating
+  ok   ...and the passage text is unchanged
+  ok   coexisting editions: the group is on both citations, order not established
+  ok   a relationship with both identities resolved is verified relationship evidence
+  ok   C63: a link to another endpoint is unverified even from the superseding side
+  ok   excluded records: text unavailable and legal end kept apart
+  ok   no record supports an applicable rule
+  ok   a withdrawal record for the named document
+  ok   structural findings: amendment, source quality, editions, C63 identity
+  ok   supported and limited, not blocked: ready for generation assessment
+  ok   NBFC question, no explicit statement in these sources: scope not established, never staleness
+generation input: source text kept apart from everything else
+  ok   the generation-input check passes
+  ok   every card's exact text is in the evidence channel only
+  ok   allowed ids include cards, citations, pieces and records
+  ok   source text copied into the constraints is caught
+  ok   source text inside citation metadata is caught
+  ok   an allowed id that does not resolve is caught
+  ok   a missing boundary statement is caught
+  ok   no prompt is built
+generation input 2: the verified source-quality disclosure, on its own source only
+  ok   version 2; one disclosure, for SQ-T1, listing exactly the citations that carry it
+  ok   531 has the same text and is in the evidence, but carries no warning and is not listed
+  ok   the disclosure itself, not only its id: source, provision, description, quotations, scope limits
+  ok   the citation keeps its id-level warning; the evidence channel is unchanged
+  ok   no registry while a citation carries a warning: refused, never an id alone
+  ok   a registry with another fingerprint is refused
+  ok   an entry without its verified fields is refused (the annotation fixture's REG)
+  ok   the same result with the registry switched off: no warning, no registry needed, an empty channel
+  ok   a dropped disclosure is caught
+  ok   a disclosure spread to the identical-text source is caught
+  ok   the warning id put on the identical-text source in the evidence channel is caught
+  ok   a disclosure stripped to its id is caught
+  ok   an altered supporting quotation is caught (compared with the verified registry)
+  ok   a quotation not marked as source text is caught
+  ok   a duplicated disclosure is caught
+  ok   the channel removed entirely is caught
+checker: negative cases
+  ok   checker: changed card text
+  ok   checker: a card from another segment's search
+  ok   checker: citations out of entry order
+  ok   checker: a duplicate id
+  ok   checker: a citation id of another card
+  ok   checker: a piece span outside the text
+  ok   checker: an extra ordinary card over budget
+  ok   checker: a mandatory card counted against the budget
+  ok   checker: a reference resolved without a confirmed resolution
+  ok   checker: an unverified relationship presented as verified
+  ok   checker: an excluded record supporting an applicable rule
+  ok   checker: an excluded record with the wrong role
+  ok   checker: a title establishing scope
+  ok   checker: a mismatch without an explicit statement
+  ok   checker: an amendment that masks text
+  ok   checker: semantic sufficiency claimed
+  ok   checker: a scope finding counted as staleness
+  ok   checker: a recorded field differing from its recomputation
+  ok   checker: another annotation
+  ok   checker: another scope rule set
+  ok   prepare refuses an annotation of another input
+  ok   prepare refuses an S5 handoff as if it were S7's annotation input
+requested references: confirmed, ambiguous and heading-only reach evidence preparation (cleanup B)
+  ok   b5: confirmed paragraph 7 is resolved; 6 and Annex III are reference candidates, never resolved
+  ok   b5: a candidate kept only for its reference is ambiguous_reference_candidate; one that ranks into a budget list stays rule evidence of its rank and still resolves nothing
+  ok   b5: segment references keep all three statuses
+  ok   b5: ambiguous and heading-only references block that part; the request is partial
+  ok   b5: the checker passes
+  ok   b7: confirmed paragraph 7 is resolved; 6 and Annex III are reference candidates, never resolved
+  ok   b7: a candidate kept only for its reference is ambiguous_reference_candidate; one that ranks into a budget list stays rule evidence of its rank and still resolves nothing
+  ok   b7: segment references keep all three statuses
+  ok   b7: ambiguous and heading-only references block that part; the request is partial
+  ok   b7: the checker passes
+  ok   checker: a reference candidate presented as the provision is caught
+  ok   checker: a candidate retained only for an unresolved reference without that role is caught
+snapshot gap: named document text only, never a general rule
+  ok   b5: gap segment; the named document's text is document-specific, the rest context
+  ok   b5: nothing supports an applicable rule; partial, with the snapshot_gap code
+  ok   b7: gap segment; the named document's text is document-specific, the rest context
+  ok   b7: nothing supports an applicable rule; partial, with the snapshot_gap code
+  ok   S5 context budget: the first context_budget groups in pool order
+  ok   an unnamed gap question has no structural evidence
+  ok   a date after the reference date is an unsupported request
+expansion (s8-expansion-2): pool remainder first, bounded, targeted, never rescored
+  ok   opportunities list the overflow and the pool remainder, now expandable
+  ok   S5 pool remainder: fused positions 9 to 30 in fused order
+  ok   S7 pool remainder: rerank positions 9 to 30 in rerank order
+  ok   a request without a reason is refused
+  ok   more groups than the per-request bound are refused
+  ok   a group already listed in the segment is refused (no duplicate addition)
+  ok   overflow is refused while pool-remainder groups remain
+  ok   ...and on S7 too
+  ok   a target without a known kind is refused
+  ok   a pool group is not overflow
+  ok   S5 pool remainder: requested_expansion, outside every budget, fused ranks kept, not scored
+  ok   ...cards are the pool's own: text and members unchanged
+  ok   ...the ordinary and extended lists are unchanged
+  ok   ...the checker passes with the layer
+  ok   ...and fails without it
+  ok   a second request on the segment exceeds the per-segment bound
+  ok   a targeted overflow request is allowed before the pool remainder, and recorded
+  ok   ...the checker passes
+  ok   S7 pool remainder: S7 score and rerank position copied, never rescored
+  ok   ...no model evaluation was added
+  ok   ...the checker passes
+  ok   ...a pool-remainder score that differs from S7's fails invariant 4b
+  ok   S7 overflow is refused for the segment once the pool request used its quota
+  ok   S7 targeted overflow: request_overflow scores them, separately; never ordinary
+  ok   ...the checker passes
+  ok   ...a second S7 request is refused
+  ok   ...and so is a pool request on the same segment (S7 overflow counts against it)
+  ok   no method expands on its own
+expansion limits across segments of one question
+  ok   the year splits into two searched segments with different eligible sets
+  ok   a group of another segment's search is refused (no cross-segment expansion)
+  ok   one request in each segment: six additions, checker clean
+  ok   the question-level limit counts additions across segments
+  ok   ...a request that fits the remainder of the question limit is allowed
+  ok   ...and the checker reports a bundle over the question limit (invariant 4b)
+sufficiency: comparisons and periods (structure only)
+  ok   an open-ended comparison keeps the absent side absent
+  ok   one side without evidence: one_side_available
+  ok   period coverage counts days by structural status
+
+all passed

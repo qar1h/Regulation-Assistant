@@ -1,0 +1,38 @@
+{
+ "run_id": "4B-R71-N07",
+ "stage": "disclosures",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "06688ec402e4d312603fd9c35c5a8d46feb9feabc079b1c355e05631e6d39a88",
+ "known_defects": [
+  {
+   "registry_id": "SQ-SYN-1",
+   "status": "unresolved",
+   "text": "The number written in words differs from the parenthetical numeral in the printed deadline.",
+   "sources": [
+    {
+     "kind": "passage",
+     "id": "E1.1",
+     "document_id": 941012,
+     "reference": "FICTION/AVENFOLD/VCC-74",
+     "title": "Avenfold Vault Credential Cancellation Circular",
+     "clause": "12. Notice of credential cancellation",
+     "issued": "2074-09-21",
+     "scope_statement": "This Circular applies to banks."
+    }
+   ],
+   "affected": [
+    "E1.1"
+   ],
+   "bears_on_the_question": true,
+   "printed": [
+    {
+     "document_id": 941012,
+     "role": "printed_text",
+     "quote": "fifteen (21) business days",
+     "disputed": true
+    }
+   ]
+  }
+ ],
+ "conflicts": []
+}

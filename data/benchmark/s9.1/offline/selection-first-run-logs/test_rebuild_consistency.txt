@@ -1,0 +1,45 @@
+=== the mutability rule itself (F7): evidence, never the title ===
+  ok   'Master Direction' title alone is immutable 
+  ok   an update stamp makes it mutable 
+  ok   a Previous Versions link makes it mutable 
+
+=== nothing went missing ===
+  ok   281 documents, 6 PDF shells 
+  ok   13 live documents 
+  ok   every non-shell document has chunks, and only those 
+  ok   every non-shell document has a commencement record 
+  ok   676 relationships, by type 
+  ok   confidence tiers as measured in F4 (144 / 66 / 65) 
+  ok   chunk ids unique 
+  ok   chunk count 8478 in the expected range 
+
+=== chunks agree with their parent document ===
+  ok   mutable 
+  ok   text_as_of 
+  ok   status 
+  ok   era 
+  ok   tier 
+
+=== effective dates trace to the commencement record ===
+  ok   chunk effective_from and its status 
+  ok   relationship issue date, effective date and status 
+
+=== live documents: text_as_of is the download day, not the parse day ===
+  ok   live text_as_of 
+
+=== saved records equal a fresh parse of the cached page ===
+  ok   91 documents re-parsed, none stale 
+
+=== coverage.csv equals a fresh run of src.graph.coverage (C33) ===
+  ok   coverage.csv is current 
+  ok   a changed relationship makes coverage.csv stale 
+
+=== S2: provision_spans.jsonl and units.jsonl equal a fresh build ===
+  ok   provision_spans.jsonl is current 
+  ok   units.jsonl is current (and reads the current overlay) 
+  ok   a moved chunk text makes provision_spans.jsonl stale 
+
+=== S4: search_entries.jsonl equals a fresh build ===
+  ok   search_entries.jsonl is current 
+
+PASS

@@ -1,0 +1,2825 @@
+{
+ "index_version": "search-index-2",
+ "validity_version": "s1-validity-2",
+ "why": "C91 (documents that are drafts) and C92 (provisions given for a limited time). The first index is kept unchanged",
+ "inputs": {
+  "data/index/units.jsonl": "9e39cf69144bcb15d8dcfeac46ccdd187b1ec89dad8a06e44ac2ab029faf6919",
+  "data/index/search_entries.jsonl": "b0c29e03ea86134ee802573ffd18b6308ef07b5b692c78b66d4645234a3357b4",
+  "data/graph/regulatory_status.jsonl": "5a0c37dd785bb2696120204c9f6930b128a06c6edb24477591dfe13dec862aa8",
+  "data/parsed/temporary_validity.jsonl": "dbda78bdedebd93c2aa470c8b636aa20f032c64134b3eba8cb6ec06ed09e9a15"
+ },
+ "units": {
+  "before": 9482,
+  "after": 9482,
+  "changed": [
+   {
+    "unit_id": "1149::para-0",
+    "document_id": 1149,
+    "before": {
+     "from": "2008-01-24",
+     "until": "2026-07-31",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1149::para-1",
+    "document_id": 1149,
+    "before": {
+     "from": "2008-01-24",
+     "until": "2026-07-31",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1149::para-2",
+    "document_id": 1149,
+    "before": {
+     "from": "2008-01-24",
+     "until": "2026-07-31",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1149::para-3",
+    "document_id": 1149,
+    "before": {
+     "from": "2008-01-24",
+     "until": "2026-07-31",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1149::para-4",
+    "document_id": 1149,
+    "before": {
+     "from": "2008-01-24",
+     "until": "2026-07-31",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1149::para-5",
+    "document_id": 1149,
+    "before": {
+     "from": "2008-01-24",
+     "until": "2026-07-31",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1149::para-6",
+    "document_id": 1149,
+    "before": {
+     "from": "2008-01-24",
+     "until": "2026-07-31",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1149::para-7",
+    "document_id": 1149,
+    "before": {
+     "from": "2008-01-24",
+     "until": "2026-07-31",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1149::para-8",
+    "document_id": 1149,
+    "before": {
+     "from": "2008-01-24",
+     "until": "2026-07-31",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1149::para-9",
+    "document_id": 1149,
+    "before": {
+     "from": "2008-01-24",
+     "until": "2026-07-31",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1149::para-10",
+    "document_id": 1149,
+    "before": {
+     "from": "2008-01-24",
+     "until": "2026-07-31",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-0",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-1",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-2",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-3",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-4",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-5",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-6",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-7",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-8",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-9",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-10",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-11",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-12",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-13",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-14",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-15",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-16",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-17",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-18",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-19",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-20",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-21",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-22",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-23",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-24",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-25",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-26",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-27",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-28",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-29",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-30",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-31",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-32",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-33",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-34",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-35",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-36",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-37",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-38",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-39",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-40",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-41",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-42",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-43",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-44",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-45",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-46",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-47",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-48",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-49",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-50",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-51",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-52",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-53",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-54",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-55",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-56",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-57",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-58",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-59",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-60",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-61",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-62",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-63",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-64",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-65",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-66",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-67",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-68",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-69",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-70",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-71",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-72",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-73",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-74",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-75",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-76",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-77",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-78",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-79",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-80",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-81",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-82",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-83",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-84",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-85",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-86",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-87",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-88",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-89",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-90",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-91",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-92",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-93",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-94",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-95",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-96",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-97",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-98",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-99",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-100",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-101",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-102",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-103",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-104",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-105",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-106",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-107",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-108",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-109",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-110",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-111",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-112",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-113",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-114",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-115",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-116",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-117",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-118",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-119",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-120",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-121",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-122",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-123",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-124",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-125",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-126",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-127",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-128",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-129",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-130",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-131",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-132",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-133",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-134",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-135",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-136",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-137",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-138",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-139",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-140",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-141",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-142",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-143",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-144",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-145",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-146",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-147",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-148",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-149",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-150",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-151",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-152",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-153",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-154",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-155",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-156",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-157",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-158",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-159",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-160",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-161",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-162",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-163",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-164",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-165",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-166",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-167",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-168",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-169",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "1330::clau-170",
+    "document_id": 1330,
+    "before": {
+     "never": "start_date_unknown"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "3543::para-0",
+    "document_id": 3543,
+    "before": {
+     "from": "2007-05-21",
+     "until": "2026-07-31",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "3543::para-1",
+    "document_id": 3543,
+    "before": {
+     "from": "2007-05-21",
+     "until": "2026-07-31",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "3543::para-2",
+    "document_id": 3543,
+    "before": {
+     "from": "2007-05-21",
+     "until": "2026-07-31",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "3543::para-3",
+    "document_id": 3543,
+    "before": {
+     "from": "2007-05-21",
+     "until": "2026-07-31",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "3543::para-4",
+    "document_id": 3543,
+    "before": {
+     "from": "2007-05-21",
+     "until": "2026-07-31",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "3543::para-5",
+    "document_id": 3543,
+    "before": {
+     "from": "2007-05-21",
+     "until": "2026-07-31",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "3543::para-6",
+    "document_id": 3543,
+    "before": {
+     "from": "2007-05-21",
+     "until": "2026-07-31",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "never": "not_operative_draft"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "4845::docu-0",
+    "document_id": 4845,
+    "before": {
+     "from": "2009-02-18",
+     "until": "2025-11-28",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "from": "2009-02-18",
+     "until": "2009-10-01",
+     "ends_by": "temporary_period_ended"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "11396::docu-0",
+    "document_id": 11396,
+    "before": {
+     "from": "2018-10-19",
+     "until": "2025-11-28",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "from": "2018-10-19",
+     "until": "2019-04-01",
+     "ends_by": "temporary_period_ended"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "11422::docu-0",
+    "document_id": 11422,
+    "before": {
+     "from": "2018-11-29",
+     "until": "2025-11-28",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "from": "2018-11-29",
+     "until": "2020-07-01",
+     "ends_by": "temporary_period_ended"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "11567::docu-0",
+    "document_id": 11567,
+    "before": {
+     "from": "2019-05-29",
+     "until": "2025-11-28",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "from": "2019-05-29",
+     "until": "2020-01-01",
+     "ends_by": "temporary_period_ended"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "11775::docu-0",
+    "document_id": 11775,
+    "before": {
+     "from": "2019-12-31",
+     "until": "2025-11-28",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "from": "2019-12-31",
+     "until": "2020-07-01",
+     "ends_by": "temporary_period_ended"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "11925::clau-0",
+    "document_id": 11925,
+    "before": {
+     "from": "2020-07-01",
+     "until": "2025-11-28",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "from": "2020-07-01",
+     "until": "2021-01-01",
+     "ends_by": "temporary_end_not_established"
+    },
+    "same_change_in_every_configuration": true
+   },
+   {
+    "unit_id": "11925::clau-1",
+    "document_id": 11925,
+    "before": {
+     "from": "2020-07-01",
+     "until": "2025-11-28",
+     "ends_by": "withdrawn"
+    },
+    "after": {
+     "from": "2020-07-01",
+     "until": "2021-01-01",
+     "ends_by": "temporary_end_not_established"
+    },
+    "same_change_in_every_configuration": true
+   }
+  ],
+  "removed": [],
+  "added": [],
+  "changed_by_document": {
+   "1149": 11,
+   "1330": 171,
+   "3543": 7,
+   "4845": 1,
+   "11396": 1,
+   "11422": 1,
+   "11567": 1,
+   "11775": 1,
+   "11925": 2
+  }
+ },
+ "search_entries": {
+  "before": 5013,
+  "after": 4995,
+  "removed": [
+   "1149::para-0",
+   "1149::para-1",
+   "1149::para-10",
+   "1149::para-2",
+   "1149::para-3",
+   "1149::para-4",
+   "1149::para-5",
+   "1149::para-6",
+   "1149::para-7",
+   "1149::para-8",
+   "1149::para-9",
+   "3543::para-0",
+   "3543::para-1",
+   "3543::para-2",
+   "3543::para-3",
+   "3543::para-4",
+   "3543::para-5",
+   "3543::para-6"
+  ],
+  "added": [],
+  "text_changed": [],
+  "dates_changed": [
+   {
+    "entry_id": "4845::docu-0",
+    "before": [
+     [
+      "2009-02-18",
+      "2025-11-28"
+     ]
+    ],
+    "after": [
+     [
+      "2009-02-18",
+      "2009-10-01"
+     ]
+    ]
+   },
+   {
+    "entry_id": "11396::docu-0",
+    "before": [
+     [
+      "2018-10-19",
+      "2025-11-28"
+     ]
+    ],
+    "after": [
+     [
+      "2018-10-19",
+      "2019-04-01"
+     ]
+    ]
+   },
+   {
+    "entry_id": "11422::docu-0",
+    "before": [
+     [
+      "2018-11-29",
+      "2025-11-28"
+     ]
+    ],
+    "after": [
+     [
+      "2018-11-29",
+      "2020-07-01"
+     ]
+    ]
+   },
+   {
+    "entry_id": "11567::docu-0",
+    "before": [
+     [
+      "2019-05-29",
+      "2025-11-28"
+     ]
+    ],
+    "after": [
+     [
+      "2019-05-29",
+      "2020-01-01"
+     ]
+    ]
+   },
+   {
+    "entry_id": "11775::docu-0",
+    "before": [
+     [
+      "2019-12-31",
+      "2025-11-28"
+     ]
+    ],
+    "after": [
+     [
+      "2019-12-31",
+      "2020-07-01"
+     ]
+    ]
+   },
+   {
+    "entry_id": "11925::clau-0",
+    "before": [
+     [
+      "2020-07-01",
+      "2025-11-28"
+     ]
+    ],
+    "after": [
+     [
+      "2020-07-01",
+      "2021-01-01"
+     ]
+    ]
+   },
+   {
+    "entry_id": "11925::clau-1",
+    "before": [
+     [
+      "2020-07-01",
+      "2025-11-28"
+     ]
+    ],
+    "after": [
+     [
+      "2020-07-01",
+      "2021-01-01"
+     ]
+    ]
+   }
+  ],
+  "new_texts": []
+ },
+ "eligible_entries_before_and_after": {
+  "dates_only": {
+   "2007-05-20": [
+    959,
+    959
+   ],
+   "2007-05-21": [
+    966,
+    959
+   ],
+   "2008-01-24": [
+    1067,
+    1049
+   ],
+   "2009-02-18": [
+    1325,
+    1307
+   ],
+   "2009-09-30": [
+    1939,
+    1921
+   ],
+   "2009-10-01": [
+    1939,
+    1920
+   ],
+   "2018-10-19": [
+    3674,
+    3655
+   ],
+   "2018-11-28": [
+    3675,
+    3656
+   ],
+   "2018-11-29": [
+    3676,
+    3657
+   ],
+   "2019-03-31": [
+    3680,
+    3661
+   ],
+   "2019-04-01": [
+    3680,
+    3660
+   ],
+   "2019-05-29": [
+    3681,
+    3661
+   ],
+   "2019-12-31": [
+    3684,
+    3664
+   ],
+   "2020-01-01": [
+    3684,
+    3663
+   ],
+   "2020-06-30": [
+    3684,
+    3663
+   ],
+   "2020-07-01": [
+    3686,
+    3663
+   ],
+   "2020-12-31": [
+    3698,
+    3675
+   ],
+   "2021-01-01": [
+    3698,
+    3673
+   ],
+   "2023-01-01": [
+    3832,
+    3807
+   ],
+   "2025-11-27": [
+    4011,
+    3986
+   ],
+   "2025-11-28": [
+    627,
+    609
+   ],
+   "2026-07-30": [
+    627,
+    609
+   ],
+   "2026-07-31": [
+    0,
+    0
+   ],
+   "2026-09-12": [
+    1001,
+    1001
+   ]
+  },
+  "dates_and_graph": {
+   "2007-05-20": [
+    959,
+    959
+   ],
+   "2007-05-21": [
+    966,
+    959
+   ],
+   "2008-01-24": [
+    1067,
+    1049
+   ],
+   "2009-02-18": [
+    1325,
+    1307
+   ],
+   "2009-09-30": [
+    1939,
+    1921
+   ],
+   "2009-10-01": [
+    1939,
+    1920
+   ],
+   "2018-10-19": [
+    3618,
+    3599
+   ],
+   "2018-11-28": [
+    3619,
+    3600
+   ],
+   "2018-11-29": [
+    3620,
+    3601
+   ],
+   "2019-03-31": [
+    3624,
+    3605
+   ],
+   "2019-04-01": [
+    3624,
+    3604
+   ],
+   "2019-05-29": [
+    3625,
+    3605
+   ],
+   "2019-12-31": [
+    3628,
+    3608
+   ],
+   "2020-01-01": [
+    3628,
+    3607
+   ],
+   "2020-06-30": [
+    3628,
+    3607
+   ],
+   "2020-07-01": [
+    3630,
+    3607
+   ],
+   "2020-12-31": [
+    3642,
+    3619
+   ],
+   "2021-01-01": [
+    3642,
+    3617
+   ],
+   "2023-01-01": [
+    3776,
+    3751
+   ],
+   "2025-11-27": [
+    3933,
+    3908
+   ],
+   "2025-11-28": [
+    610,
+    592
+   ],
+   "2026-07-30": [
+    610,
+    592
+   ],
+   "2026-07-31": [
+    0,
+    0
+   ],
+   "2026-09-12": [
+    1001,
+    1001
+   ]
+  },
+  "dates_and_graph_assumed_dates": {
+   "2007-05-20": [
+    959,
+    959
+   ],
+   "2007-05-21": [
+    966,
+    959
+   ],
+   "2008-01-24": [
+    1067,
+    1049
+   ],
+   "2009-02-18": [
+    1302,
+    1284
+   ],
+   "2009-09-30": [
+    1882,
+    1864
+   ],
+   "2009-10-01": [
+    1882,
+    1863
+   ],
+   "2018-10-19": [
+    3461,
+    3442
+   ],
+   "2018-11-28": [
+    3462,
+    3443
+   ],
+   "2018-11-29": [
+    3463,
+    3444
+   ],
+   "2019-03-31": [
+    3467,
+    3448
+   ],
+   "2019-04-01": [
+    3467,
+    3447
+   ],
+   "2019-05-29": [
+    3468,
+    3448
+   ],
+   "2019-12-31": [
+    3471,
+    3451
+   ],
+   "2020-01-01": [
+    3471,
+    3450
+   ],
+   "2020-06-30": [
+    3471,
+    3450
+   ],
+   "2020-07-01": [
+    3473,
+    3450
+   ],
+   "2020-12-31": [
+    3485,
+    3462
+   ],
+   "2021-01-01": [
+    3485,
+    3460
+   ],
+   "2023-01-01": [
+    3619,
+    3594
+   ],
+   "2025-11-27": [
+    3758,
+    3733
+   ],
+   "2025-11-28": [
+    610,
+    592
+   ],
+   "2026-07-30": [
+    610,
+    592
+   ],
+   "2026-07-31": [
+    0,
+    0
+   ],
+   "2026-09-12": [
+    1001,
+    1001
+   ]
+  },
+  "sensitivity_unverified_closures": {
+   "2007-05-20": [
+    959,
+    959
+   ],
+   "2007-05-21": [
+    966,
+    959
+   ],
+   "2008-01-24": [
+    1067,
+    1049
+   ],
+   "2009-02-18": [
+    1302,
+    1284
+   ],
+   "2009-09-30": [
+    1882,
+    1864
+   ],
+   "2009-10-01": [
+    1882,
+    1863
+   ],
+   "2018-10-19": [
+    3461,
+    3442
+   ],
+   "2018-11-28": [
+    3462,
+    3443
+   ],
+   "2018-11-29": [
+    3463,
+    3444
+   ],
+   "2019-03-31": [
+    3467,
+    3448
+   ],
+   "2019-04-01": [
+    3467,
+    3447
+   ],
+   "2019-05-29": [
+    3468,
+    3448
+   ],
+   "2019-12-31": [
+    3471,
+    3451
+   ],
+   "2020-01-01": [
+    3471,
+    3450
+   ],
+   "2020-06-30": [
+    3471,
+    3450
+   ],
+   "2020-07-01": [
+    3473,
+    3450
+   ],
+   "2020-12-31": [
+    3485,
+    3462
+   ],
+   "2021-01-01": [
+    3485,
+    3460
+   ],
+   "2023-01-01": [
+    3619,
+    3594
+   ],
+   "2025-11-27": [
+    3754,
+    3729
+   ],
+   "2025-11-28": [
+    610,
+    592
+   ],
+   "2026-07-30": [
+    610,
+    592
+   ],
+   "2026-07-31": [
+    0,
+    0
+   ],
+   "2026-09-12": [
+    1001,
+    1001
+   ]
+  }
+ },
+ "vectors": {
+  "from_cache": 4995,
+  "embedded": 0,
+  "model_loaded": false
+ },
+ "waiting_for_an_embedding": [
+  {
+   "row_id": "11442::docu-0#2-3",
+   "entry_id": "11442::docu-0",
+   "variant": "whole_unit",
+   "characters": 1368,
+   "text_hash": "9687c4d942662106d1fffcae98233989a3f1fbf6e377afb0d19aea69e7b25709",
+   "has_vector": true,
+   "from": "2018-12-28",
+   "text": null
+  },
+  {
+   "row_id": "11442::docu-0#2-3",
+   "entry_id": "11442::docu-0|minus:11442::docu-0#2-3",
+   "variant": "spans_cut",
+   "characters": 737,
+   "text_hash": "8d914dc0a3fa7165b1b54ebf9a8a66dcfa163b919af35cd4845bebfadf731dfa",
+   "has_vector": false,
+   "from": "2019-04-01",
+   "text": "RBI/2018-19/98 DBR.BP.BC.No.17/21.04.098/2018-19 December 28, 2018 All Scheduled Commercial Banks (Excluding RRBs) & Small Finance Banks (SFBs) Dear Sir, Basel III Framework on Liquidity Standards - Liquidity Coverage Ratio (LCR), FALLCR against credit disbursed to NBFCs and HFCs Please refer to our circular dated October 19, 2018 on the captioned subject.  4. It may be noted that with effect from April 1, 2019, banks shall be guided by the instructions contained in circular DBR.No.BP.BC.43/21.01.003/2016-17 dated December 01, 2016 in terms of which banks’ exposures to a single NBFC shall be restricted to 15 percent of their eligible capital base (Tier-1 capital). Yours faithfully, (Saurav Sinha) Chief General Manager-in-Charge"
+  },
+  {
+   "row_id": "11949::clau-2#2.2-last-sentence",
+   "entry_id": "11949::clau-2",
+   "variant": "whole_unit",
+   "characters": 890,
+   "text_hash": "0d1d85cbdd1a817cf2c25baa2738f6f06897decea6526a0acc1edf5957db7ffb",
+   "has_vector": true,
+   "from": "2020-08-13",
+   "text": null
+  },
+  {
+   "row_id": "11949::clau-2#2.2-last-sentence",
+   "entry_id": "11949::clau-2|minus:11949::clau-2#2.2-last-sentence",
+   "variant": "spans_cut",
+   "characters": 626,
+   "text_hash": "f86e9e3ddc926a16be21df399fd8475c8f54137b808c9ac50a9a8f7a7d75b1f8",
+   "has_vector": false,
+   "from": "2023-04-01",
+   "text": "2. Definition of Adjusted Net worth (ANW) 2.1 Reference is drawn to para 3 (i) of the Master Direction on Core Investment Companies (Reserve Bank) Directions, 2016 . While computing Adjusted Net Worth (ANW), the amount representing any direct or indirect capital contribution made by one CIC in another CIC, to the extent such amount exceeds ten per cent of Owned Funds of the investing CIC, shall be deducted. All other terms and conditions for computation of ANW remain the same. 2.2 The deduction requirement shall take immediate effect for any investment made by a CIC in another CIC after date of issue of this circular. "
+  }
+ ]
+}

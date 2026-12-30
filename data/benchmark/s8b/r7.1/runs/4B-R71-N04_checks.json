@@ -1,0 +1,99 @@
+{
+ "run_id": "4B-R71-N04",
+ "stage": "checks",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "d02a329b0c063c1c95f48ae2421c475373b2501a7598fb97434ab753a0c2a9b0",
+ "note": "'retained' means that no check found anything against the text, not that it is right",
+ "claim_check": "s8-claim-check-2",
+ "counts": {
+  "claims": {
+   "retained": 2
+  },
+  "not_answered": {
+   "withheld": 2
+  }
+ },
+ "withheld_by_decision": {},
+ "items": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "In May 2066, banks were required to send a first follow-up to the collateral registry by the end of the fourth business day following receipt of a rejection of an electronic release notice.",
+   "cites": [
+    "E1.1"
+   ],
+   "outcome": "consistent",
+   "decision": "consistent",
+   "fate": "retained",
+   "findings": [],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [
+    "compare_from[0]"
+   ],
+   "groups": [
+    "bank"
+   ],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "In July 2066, housing finance companies were required to send a first follow-up to the collateral registry by the end of the second business day following receipt of a rejection of an electronic release notice.",
+   "cites": [
+    "E2.1"
+   ],
+   "outcome": "consistent",
+   "decision": "consistent",
+   "fate": "retained",
+   "findings": [],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [
+    "compare_to[0]"
+   ],
+   "groups": [
+    "hfc"
+   ],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "deadline for banks in July 2066",
+   "cites": [],
+   "outcome": "consistent",
+   "decision": "consistent",
+   "fate": "withheld",
+   "findings": [],
+   "shown": false,
+   "why_not_shown": "the evidence already shows this gap",
+   "repeats": null,
+   "periods": [],
+   "groups": [
+    "bank"
+   ],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "not_answered",
+   "n": 2,
+   "text": "deadline for housing finance companies in May 2066",
+   "cites": [],
+   "outcome": "consistent",
+   "decision": "consistent",
+   "fate": "withheld",
+   "findings": [],
+   "shown": false,
+   "why_not_shown": "the evidence already shows this gap",
+   "repeats": null,
+   "periods": [],
+   "groups": [
+    "hfc"
+   ],
+   "semantic_support": "not_assessed"
+  }
+ ]
+}

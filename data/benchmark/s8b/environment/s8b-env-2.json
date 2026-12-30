@@ -1,0 +1,46 @@
+{
+ "approval_version": "s8b-model-environment-1",
+ "approval_id": "s8b-env-2",
+ "approved_on": "2026-12-27",
+ "approved_by": "architecture review",
+ "scope": "S8-B benchmark runs of qwen3:4b-instruct that a separate authorisation names; not a production approval",
+ "ollama_version": "0.40.26",
+ "based_on": {"proposal": "proposal-qwen3-4b-instruct.json", "note": "the proposal stays as written; this file is the approval"},
+ "identity": {
+  "tag": "qwen3:4b-instruct",
+  "ollama_id": "0edcdef34593",
+  "manifest_sha256": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "manifest_note": "Ollama keeps the registry manifest as a blob and writes its own copy with one more entry that points to it; the digest is the registry's and the blob's",
+  "weights_blob": "sha256:85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9",
+  "weights_bytes": 2497280480,
+  "template_blob": "sha256:eade0a07cac7712787bbce23d12f9306adb4781d873d1df6e16f7840fa37afec",
+  "template_in_use_sha256": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+  "template_note": "template_blob is the registry's. Ollama 0.40.26 reports and uses the template inside the weights file for this model; the runner checks that one",
+  "parameters_blob": "sha256:0914c7781e001948488d937994217538375b4fd8c1466c5e7a625221abd3ea7a",
+  "config_blob": "sha256:b72accf9724e93698c57cbd3b1af2d3341b3d05ec2089d86d273d97964853cd2",
+  "quantization": "Q4_K_M",
+  "general_name": "Qwen3 4B Instruct 2507",
+  "parameter_count": 4022468096,
+  "native_context": 262144,
+  "default_parameters": {"temperature": 0.7, "top_k": 20, "top_p": 0.8, "repeat_penalty": 1, "stop": ["<|im_start|>", "<|im_end|>"]},
+  "verified_on": "2026-12-27",
+  "how_verified": "registry manifest hashed before the download; every layer rehashed on disk after it; name, parameter count and context read from the weights file"
+ },
+ "thinking": {
+  "model": "not a thinking model",
+  "ollama_lists_the_capability": true,
+  "why": "the chat template inside the weights file mentions think tags",
+  "request": "the original request, with no think field. Ollama then sets the flag on by default; the template ignores it, so the prompt is the same. Any thinking text is recorded apart from the answer"
+ },
+ "requirements": {
+  "nature": "estimated requirements, approved provisionally; not measured",
+  "unit": "MiB",
+  "per_context": {
+   "4096": {"ram_required_mib": 5348, "commit_required_mib": 7500},
+   "8192": {"ram_required_mib": 5948, "commit_required_mib": 8100},
+   "16384": {"ram_required_mib": 7148, "commit_required_mib": 9300},
+   "32768": {"ram_required_mib": 9448, "commit_required_mib": 11600}
+  }
+ },
+ "protections": "the harness's own, unchanged: floors 1,500 RAM and 512 commit, paging stop, 900 s limit, fail-closed readings, unload"
+}

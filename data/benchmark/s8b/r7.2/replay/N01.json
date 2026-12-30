@@ -1,0 +1,147 @@
+{
+ "experiment": "offline construction from a saved r7.1 response; not a generation of r7.2",
+ "case": "N01",
+ "status": {
+  "r7.1": "partly_answered",
+  "r7.2": "answered"
+ },
+ "status_reasons": {
+  "r7.1": [
+   "open_part_named_by_the_output"
+  ],
+  "r7.2": []
+ },
+ "completeness": {
+  "r7.1": "known_gaps",
+  "r7.2": "not_established"
+ },
+ "open_parts": {
+  "r7.1": [
+   "later deadline usage"
+  ],
+  "r7.2": []
+ },
+ "temporal_certainty": {
+  "r7.1": {
+   "start_dates_established": true,
+   "sources": []
+  },
+  "r7.2": {
+   "state": "established",
+   "start_dates_established": true,
+   "established_sources": [
+    "E1.1"
+   ],
+   "sources": []
+  }
+ },
+ "texts": [
+  {
+   "field": "claims",
+   "n": 1,
+   "cites": [
+    "E1.1"
+   ],
+   "text": "As of 18 September 2064, banks that operate shared cash-counting centres must reconcile cassette logs by the end of the third business day following receipt, unless the cassette was dispatched from a staffed service point of the same bank and the electronic seal is intact on receipt with matching dispatch and receipt entries, in which case they may reconcile by the end of the sixth business day following receipt.",
+   "assessed": "correct",
+   "r7.1": "shown",
+   "r7.2": "shown",
+   "r7.1_findings": [],
+   "r7.2_findings": [],
+   "r7.2_why_not_shown": null,
+   "coverage": null
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "cites": [],
+   "text": "later deadline usage",
+   "assessed": "incorrect",
+   "r7.1": "shown",
+   "r7.2": "removed: answered",
+   "r7.1_findings": [],
+   "r7.2_findings": [],
+   "r7.2_why_not_shown": "shown statements give this information, as their sources do",
+   "coverage": "established"
+  }
+ ],
+ "limitations_added": [],
+ "limitations_removed": [],
+ "withheld": {
+  "r7.1": {},
+  "r7.2": {}
+ },
+ "parts_that_changed": [],
+ "same_text_for_the_reader": false,
+ "response_sha256": "360ca2d6c464245917ad5abdfff8856d0a0ad663d97b7793f5cee7c001778001",
+ "r7.1_is_reproduced": true,
+ "accepted_status": [
+  "answered"
+ ],
+ "answer": {
+  "answer_version": "s8-answer-4",
+  "contract_version": "s8b-answer-schema-3",
+  "claim_check_version": "s8-claim-check-3",
+  "extract_version": "s8-evidence-extract-1",
+  "status": "answered",
+  "status_reasons": [],
+  "completeness": "not_established",
+  "semantic_support": "not_assessed",
+  "refusal": null,
+  "record_facts": [],
+  "points": [
+   {
+    "text": "As of 18 September 2064, banks that operate shared cash-counting centres must reconcile cassette logs by the end of the third business day following receipt, unless the cassette was dispatched from a staffed service point of the same bank and the electronic seal is intact on receipt with matching dispatch and receipt entries, in which case they may reconcile by the end of the sixth business day following receipt.",
+    "sources": [
+     {
+      "kind": "passage",
+      "id": "E1.1",
+      "document_id": 941001,
+      "reference": "FICTION/AVENFOLD/CCR-41",
+      "title": "Avenfold Cash Cassette Reconciliation Circular",
+      "clause": "4. Reconciliation of cassette logs",
+      "issued": "2063-04-12",
+      "scope_statement": "This Circular applies to banks that operate shared cash-counting centres."
+     }
+    ],
+    "conditions": [],
+    "periods": [
+     "18 September 2064"
+    ]
+   }
+  ],
+  "points_to_confirm": [],
+  "cells": [
+   {
+    "period": "18 September 2064",
+    "role": "as_of",
+    "group": "banks",
+    "state": "stated",
+    "category": "bank"
+   }
+  ],
+  "conflicts": [],
+  "disputed_sources": [],
+  "extracts": [],
+  "not_quoted": [],
+  "not_answered": [],
+  "left_open_by_the_output": [],
+  "limitations": [
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "support": [],
+    "sources": []
+   }
+  ],
+  "withheld": {},
+  "temporal_certainty": {
+   "state": "established",
+   "start_dates_established": true,
+   "established_sources": [
+    "E1.1"
+   ],
+   "sources": []
+  }
+ }
+}

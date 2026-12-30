@@ -1,0 +1,91 @@
+{
+ "record_id": "s8b-run-guard-2-validation",
+ "made": "2026-12-28T01:35:59+0530",
+ "version": "s8b-run-guard-2",
+ "files": {
+  "guarded.sh": "279fab51253a0d1c6d13e7e842249219e013c55506d90485ac516239824ca638",
+  "offline_guard.py": "de3c263f00780b06898da315c02dbf54b2c04e592951b20aeccc4dd258f4e87e",
+  "rehearsal-output.txt": "76013e0e9d51512767332f867d816c0ef5a4691a9eb6e0422009b27a4f948fd2",
+  "rehearsal.py": "75d361f230e4fde5d27e6ffe7e4b619123e4f0d2bcf3ee4294d5ec5624810fbc",
+  "sitecustomize.py": "96e39b7d5ee62a6c8f34c28b48ce932909d0116d377492e3df85a8ace9225ab3"
+ },
+ "replaces_nothing": {
+  "offline guard, unchanged copy": true,
+  "guard of the pilot, unchanged": "d7c1d2ad9c4d5237759d1b75be067bb9417cafb73c39e0552a8e586f1ca9150c"
+ },
+ "permitted_requests": {
+  "4B-R6-N01": {
+   "num_ctx": 4096,
+   "body_sha256": "e427a42ba4aaeb9f3bf167d7df99ace48da6f111a535bf8c162193191cf75ae1",
+   "bytes_sha256": "06effc1c0cad3fd9518273478bf80b2a98a7ed9a0951a4a95d55bc3d74ecdd91",
+   "bytes": 5679
+  },
+  "4B-R6-N02": {
+   "num_ctx": 4096,
+   "body_sha256": "04bafe0673c0cf990bba4bb64fc0502bcb1185d4aa6cac9691f4a41c7b0d26dd",
+   "bytes_sha256": "5289525c3cfdc69127d673462f248443ffe379bca4ada2e447f8bb335ea571f6",
+   "bytes": 4884
+  },
+  "4B-R6-N03": {
+   "num_ctx": 4096,
+   "body_sha256": "7905c1997eb5f7a3b94b201e5702255b2e5cb51354ee0702706c9182d5bcee7d",
+   "bytes_sha256": "dabf793c49031255086a9a14a4a621b19dd4d5025e427d39770a64cc37c30bd6",
+   "bytes": 5202
+  },
+  "4B-R6-N04": {
+   "num_ctx": 4096,
+   "body_sha256": "62d19a04d263b1bb5666f8b96ba3fc0da73ee2b0425cb018f09eb3015468fee5",
+   "bytes_sha256": "017cfb3c1dd3a3ec60271785480cae70e7b12e61b4003302ca7d66731ede122d",
+   "bytes": 6032
+  },
+  "4B-R6-N05": {
+   "num_ctx": 4096,
+   "body_sha256": "1690700263b57befa3d0ebf7f5f3c0de993c08c58faaf53dede385909913c6cb",
+   "bytes_sha256": "06e7af1abe19292aa3c3ab2ad200049b955e69d4c2aae9cda0c39fbeeecb5819",
+   "bytes": 5392
+  },
+  "4B-R6-N06": {
+   "num_ctx": 4096,
+   "body_sha256": "38c8878bfc25e61d40b32d3db959007761c10073275f0dddfeaca4a4adc6a203",
+   "bytes_sha256": "f4c0af1bc9211b0e86a241445b409d9e3bf2cb9bbbd8abc0d9f6282ff556a9b7",
+   "bytes": 5854
+  },
+  "4B-R6-N07": {
+   "num_ctx": 4096,
+   "body_sha256": "2d9ea03d17602b2b5feb353425d9b7969e7d8e748e3869a8954acd060fe9634e",
+   "bytes_sha256": "4ec5919029e801e742cbaea6785c8652dd5fed492b195c360dac7527663c198a",
+   "bytes": 5322
+  },
+  "4B-R6-N08": {
+   "num_ctx": 4096,
+   "body_sha256": "48543d726ae1d62d5fb3a151b6c9f0ac26217c4f2def8bba18b91e1d71bbac16",
+   "bytes_sha256": "1abaa7967f5d8e102af8533eee18a1026878e53e1bec655c3430fd087e5a1203",
+   "bytes": 5163
+  },
+  "4B-R6-B01": {
+   "num_ctx": 16384,
+   "body_sha256": "e12b42a4a548dc02eb90c65ab1828b35388053a4d67ae491d9a385c207a9211e",
+   "bytes_sha256": "1471cd56cef2057c8944b30b3fab7a524f4fdbb8a590871554d1bb812f2d86ff",
+   "bytes": 34452
+  }
+ },
+ "stricter_than_the_pilot": [
+  "bound to the exact bytes, so the order of keys in the schema counts too",
+  "one run for each process (RUN_GUARD_RUN); its load is bound to its context",
+  "in the approved order only",
+  "nothing loads after a STOP file"
+ ],
+ "tests": {
+  "model": "none; a fake server on another port",
+  "refused_before_anything_was_sent": "145 of 145 attempts: other cases, B09, changed text, schema, schema order, options, model and think field, wrong context, other loads, downloads and other paths, other programs, encoder, reranker, outside addresses, out of turn, a second time, after STOP",
+  "sent": "the nine requests, once each, byte for byte",
+  "full_rehearsals_of_the_runner": [
+   "N01",
+   "N02"
+  ],
+  "after_run_check": "finds a missing record and an edited answer; all 17 checks hold on the real record of B09. In the rehearsal it reported the context, rightly, because no model was loaded",
+  "wrapper": "did not start for B09, for an unknown run and with a changed guard file",
+  "unload": "always allowed"
+ },
+ "output": "run_guard/rehearsal-output.txt"
+}

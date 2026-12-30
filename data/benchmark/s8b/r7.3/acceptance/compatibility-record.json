@@ -1,0 +1,33 @@
+{
+ "record_id": "s8b-r73-p03-compatibility",
+ "original_P03": {
+  "complied_with_specification_4": true,
+  "application_validation": "failed: refused by the frozen loader",
+  "cause": "the frozen question parser cannot read a comparison whose sides are ranges of several months (C109)",
+  "model_loaded": false,
+  "generation": "none",
+  "case_sha256": "4201bc7f264d3bde09ea6c8704d78d7eb83f8d6476cd3cbe69a7cacf5d063e9f",
+  "expected_sha256": "ca517a2f7415445fa965dd98110a14749e8552599682eaf847ac16668569217a",
+  "report": "stop-report.md",
+  "status": "a research finding; not corrected"
+ },
+ "P03_version_2": {
+  "author": "the independent author",
+  "internal_case_id": "P03",
+  "change": "the question's period wording, the two period end dates, and the date phrases of four expected points; nothing else",
+  "case_sha256": "29280617e4f3cdb9c0f99a2605743191861b9840c670b041ab9b4faaeaff5fb3",
+  "expected_sha256": "dda112e34d1f034125e5f85f35c76d63683e490c943aa431ede1a3a96849e26a"
+ },
+ "P01_P02_P04": "unchanged",
+ "model_answers_to_any_version_of_P03_before_this_experiment": 0,
+ "files_of_the_stopped_attempt": {
+  "stop-report.md": "8ec363a3537eab122a4bd438d3f5931f3eb23568df7fd9531019064d31662619",
+  "case-validation.json": "636ab1e271cc3ea6478ff8bddb2fab422216655f5f8f12333146d7e0f32239b0",
+  "evidence-first.md": "f170b4c6d0f05049e7a9f180ef1667acc6b75a736c886d1bfbacb6368eabb34a",
+  "evidence-first.sha256": "6312892ecdf3344e0c569c5ffe3434767a6cf710fcbff8850465449be24220b0",
+  "status-reach.json": "19eca11aa23126a3359cc57bf80680b70c49c6845e8cb646e32adf999c3481b7",
+  "status_reach.py": "255e903b64d0fbaa21efdc19b06c3b755107e6dfefa09840376f28f1a7778265",
+  "validate.py": "c1e8b1f7b009967dda4149afb0bfa80ad7944fad1b4b8e43df6e63fbbcd3430c"
+ },
+ "historical_assertion": "tests/test_r73_freeze.py asserts 'no approval, no run, no fresh case'. That described the moment of the freeze, before the cases were written. It fails since they were delivered, and the approval and the runs are two more reasons. The test is frozen and unchanged; the implementation identities are checked by its other 33 checks, which hold"
+}

@@ -1,0 +1,329 @@
+{
+ "reference_date": "2026-12-23",
+ "cold_load": {
+  "imports": 0.006184700003359467,
+  "entries_units_documents": 3.6694122000044445,
+  "embedding_cache_vectors": 8.353608899997198,
+  "qdrant_open": 1.7503157000028295,
+  "excluded_lookup_and_keyword_index": 4.603353099999367,
+  "query_model_load_and_first_encode": 3.1898757000017213
+ },
+ "cases": [
+  {
+   "case": "single_date",
+   "run": "cold",
+   "question": "What was the prudential norm for NBFC investments on 15 March 2011?",
+   "state": "retrieved",
+   "parse_seconds": 0.05494800000451505,
+   "timings": {
+    "excluded_lookup": 0.008762199999182485,
+    "query_embedding": 0.13203630001225974,
+    "dense_search": 0.23150670000177342,
+    "grouping_fusion": 0.012480599994887598,
+    "bm25_build": 0.5384714999963762,
+    "bm25_search": 0.00477149999642279,
+    "total": 0.9435099999973318
+   },
+   "segments": 1,
+   "segments_searched": 1,
+   "searches_run": 1,
+   "searches_reused": 0,
+   "query_embeddings": 1,
+   "eligible_entries": [
+    2394
+   ],
+   "digest": "be1dcbc59f2c281a6f03bb9d67a32b76a3f888f5823424c57bbffcb7e0cb8c59"
+  },
+  {
+   "case": "single_date",
+   "run": "repeated",
+   "question": "What was the prudential norm for NBFC investments on 15 March 2011?",
+   "state": "retrieved",
+   "parse_seconds": 0.0012751000031130388,
+   "timings": {
+    "excluded_lookup": 0.008970599999884143,
+    "query_embedding": 3.7999998312443495e-06,
+    "dense_search": 0.18758050000178628,
+    "grouping_fusion": 0.01223219998064451,
+    "bm25_build": 0.04616840000380762,
+    "bm25_search": 0.005649600003380328,
+    "total": 0.265874899996561
+   },
+   "segments": 1,
+   "segments_searched": 1,
+   "searches_run": 1,
+   "searches_reused": 0,
+   "query_embeddings": 1,
+   "eligible_entries": [
+    2394
+   ],
+   "digest": "be1dcbc59f2c281a6f03bb9d67a32b76a3f888f5823424c57bbffcb7e0cb8c59"
+  },
+  {
+   "case": "month",
+   "run": "cold",
+   "question": "What were the rules on loans against gold jewellery in August 2013?",
+   "state": "retrieved",
+   "parse_seconds": 0.0008200000011129305,
+   "timings": {
+    "excluded_lookup": 0.010115999990375713,
+    "query_embedding": 0.13258519998635165,
+    "dense_search": 0.24536319999606349,
+    "grouping_fusion": 0.019400200006202795,
+    "bm25_build": 0.3354098999989219,
+    "bm25_search": 0.010482700003194623,
+    "total": 0.7721519000042463
+   },
+   "segments": 1,
+   "segments_searched": 1,
+   "searches_run": 1,
+   "searches_reused": 0,
+   "query_embeddings": 1,
+   "eligible_entries": [
+    3014
+   ],
+   "digest": "e86e92241ccfd9e70751d9a7c4061ef55d446395b0fa16c33b37cf1986d31bf4"
+  },
+  {
+   "case": "month",
+   "run": "repeated",
+   "question": "What were the rules on loans against gold jewellery in August 2013?",
+   "state": "retrieved",
+   "parse_seconds": 0.0013199999957578257,
+   "timings": {
+    "excluded_lookup": 0.006065099980332889,
+    "query_embedding": 6.100002792663872e-06,
+    "dense_search": 0.19901199999731034,
+    "grouping_fusion": 0.013973699999041855,
+    "bm25_build": 0.07775240000046324,
+    "bm25_search": 0.007289799992577173,
+    "total": 0.31237529999634717
+   },
+   "segments": 1,
+   "segments_searched": 1,
+   "searches_run": 1,
+   "searches_reused": 0,
+   "query_embeddings": 1,
+   "eligible_entries": [
+    3014
+   ],
+   "digest": "e86e92241ccfd9e70751d9a7c4061ef55d446395b0fa16c33b37cf1986d31bf4"
+  },
+  {
+   "case": "year",
+   "run": "cold",
+   "question": "What were the NBFC rules on bank finance in 2022?",
+   "state": "retrieved",
+   "parse_seconds": 0.0007559999939985573,
+   "timings": {
+    "excluded_lookup": 0.09427760001563001,
+    "query_embedding": 0.1300275999965379,
+    "dense_search": 2.022352799991495,
+    "grouping_fusion": 0.22125920004327781,
+    "bm25_build": 1.4261772000027122,
+    "bm25_search": 0.06878089997917414,
+    "total": 4.141728999995394
+   },
+   "segments": 8,
+   "segments_searched": 8,
+   "searches_run": 8,
+   "searches_reused": 0,
+   "query_embeddings": 1,
+   "eligible_entries": [
+    3667,
+    3688,
+    3690,
+    3712,
+    3728,
+    3729,
+    3745,
+    3776
+   ],
+   "digest": "c7fa0e60453b9bf6531a683e8099c1c75b6ad0bcd3840db75ad6d564ef70a25e"
+  },
+  {
+   "case": "year",
+   "run": "repeated",
+   "question": "What were the NBFC rules on bank finance in 2022?",
+   "state": "retrieved",
+   "parse_seconds": 0.001223200000822544,
+   "timings": {
+    "excluded_lookup": 0.08723680004186463,
+    "query_embedding": 4.3000036384910345e-06,
+    "dense_search": 2.039483799962909,
+    "grouping_fusion": 0.1988431999925524,
+    "bm25_build": 0.9295054000103846,
+    "bm25_search": 0.06069680003565736,
+    "total": 3.3855149000009988
+   },
+   "segments": 8,
+   "segments_searched": 8,
+   "searches_run": 8,
+   "searches_reused": 0,
+   "query_embeddings": 1,
+   "eligible_entries": [
+    3667,
+    3688,
+    3690,
+    3712,
+    3728,
+    3729,
+    3745,
+    3776
+   ],
+   "digest": "c7fa0e60453b9bf6531a683e8099c1c75b6ad0bcd3840db75ad6d564ef70a25e"
+  },
+  {
+   "case": "comparison",
+   "run": "cold",
+   "question": "How did the cooling-off period rules differ between 2023 and 2025?",
+   "state": "retrieved",
+   "parse_seconds": 0.0010737999982666224,
+   "timings": {
+    "excluded_lookup": 0.08728059999702964,
+    "query_embedding": 0.14354470001126174,
+    "dense_search": 3.536810500008869,
+    "grouping_fusion": 0.26728990001720376,
+    "bm25_build": 1.6697898999991594,
+    "bm25_search": 0.14141910000762437,
+    "total": 6.136304200001177
+   },
+   "segments": 13,
+   "segments_searched": 13,
+   "searches_run": 13,
+   "searches_reused": 0,
+   "query_embeddings": 1,
+   "eligible_entries": [
+    3776,
+    3778,
+    3799,
+    3805,
+    3806,
+    3811,
+    3894,
+    3896,
+    3919,
+    3931,
+    3932,
+    3933,
+    610
+   ],
+   "digest": "803e16b7df5bbd739ec398f1d2b44161a79d83dbbbfe3aa4f20bd935b96405f9"
+  },
+  {
+   "case": "comparison",
+   "run": "repeated",
+   "question": "How did the cooling-off period rules differ between 2023 and 2025?",
+   "state": "retrieved",
+   "parse_seconds": 0.0008013000042410567,
+   "timings": {
+    "excluded_lookup": 0.08435800003644545,
+    "query_embedding": 2.3000029614195228e-06,
+    "dense_search": 3.108851800003322,
+    "grouping_fusion": 0.2820083000115119,
+    "bm25_build": 1.602055300041684,
+    "bm25_search": 0.13960189999488648,
+    "total": 5.337908799992874
+   },
+   "segments": 13,
+   "segments_searched": 13,
+   "searches_run": 13,
+   "searches_reused": 0,
+   "query_embeddings": 1,
+   "eligible_entries": [
+    3776,
+    3778,
+    3799,
+    3805,
+    3806,
+    3811,
+    3894,
+    3896,
+    3919,
+    3931,
+    3932,
+    3933,
+    610
+   ],
+   "digest": "803e16b7df5bbd739ec398f1d2b44161a79d83dbbbfe3aa4f20bd935b96405f9"
+  },
+  {
+   "case": "current",
+   "run": "cold",
+   "question": "What is the current minimum Net Owned Fund requirement for NBFCs?",
+   "state": "retrieved",
+   "parse_seconds": 0.0007842000050004572,
+   "timings": {
+    "excluded_lookup": 0.009906199993565679,
+    "query_embedding": 0.13003159999789204,
+    "dense_search": 0.2586909999954514,
+    "grouping_fusion": 0.009055900009116158,
+    "bm25_build": 0.6900682999985293,
+    "bm25_search": 0.0022675000072922558,
+    "total": 1.1069929000077536
+   },
+   "segments": 1,
+   "segments_searched": 1,
+   "searches_run": 1,
+   "searches_reused": 0,
+   "query_embeddings": 1,
+   "eligible_entries": [
+    1001
+   ],
+   "digest": "7715368a3d983408a81e1c000e4d267f9fdf51bb5032e6ffd2df7b3c2435400b"
+  },
+  {
+   "case": "current",
+   "run": "repeated",
+   "question": "What is the current minimum Net Owned Fund requirement for NBFCs?",
+   "state": "retrieved",
+   "parse_seconds": 0.0008921999979065731,
+   "timings": {
+    "excluded_lookup": 0.00965350000478793,
+    "query_embedding": 2.4000037228688598e-06,
+    "dense_search": 0.18227590000606142,
+    "grouping_fusion": 0.005628200000501238,
+    "bm25_build": 0.0545029000059003,
+    "bm25_search": 0.002654600000823848,
+    "total": 0.25775059999432415
+   },
+   "segments": 1,
+   "segments_searched": 1,
+   "searches_run": 1,
+   "searches_reused": 0,
+   "query_embeddings": 1,
+   "eligible_entries": [
+    1001
+   ],
+   "digest": "7715368a3d983408a81e1c000e4d267f9fdf51bb5032e6ffd2df7b3c2435400b"
+  }
+ ],
+ "memory_mib": {
+  "after_load": [
+   2304.88671875,
+   4286.09765625
+  ],
+  "peak_after_cases": [
+   2371.078125,
+   4377.2578125
+  ]
+ },
+ "memory_note": "(peak working set, peak private bytes) of the whole process, MiB",
+ "repeat_identical": true,
+ "dev_examples": {
+  "rows": 44,
+  "by_state": {
+   "retrieved": 31,
+   "needs_clarification": 8,
+   "undated": 2,
+   "unsupported_only": 2,
+   "invalid_input": 1
+  }
+ },
+ "counters": {
+  "query_embeddings": 41,
+  "searches_run": 127,
+  "refused_unretrievable": 9,
+  "segments_unsupported": 2
+ }
+}

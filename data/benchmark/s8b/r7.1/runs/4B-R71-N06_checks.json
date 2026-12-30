@@ -1,0 +1,94 @@
+{
+ "run_id": "4B-R71-N06",
+ "stage": "checks",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "de2f5282abf77f688292f0b2cda4caa62b7150ce6a2968605db37c35f25a2f8d",
+ "note": "'retained' means that no check found anything against the text, not that it is right",
+ "claim_check": "s8-claim-check-2",
+ "counts": {
+  "claims": {
+   "told_from_records": 4
+  }
+ },
+ "withheld_by_decision": {},
+ "items": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "The circular FICTION/AVENFOLD/TAR-10 was directly replaced by FICTION/AVENFOLD/TAR-22, and this replacement took effect on 2070-06-01.",
+   "cites": [
+    "R1"
+   ],
+   "outcome": "consistent",
+   "decision": "consistent",
+   "fate": "told_from_records",
+   "findings": [],
+   "shown": false,
+   "why_not_shown": "the records already say this",
+   "repeats": null,
+   "periods": [],
+   "groups": [],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "The circular FICTION/AVENFOLD/TAR-22 was directly replaced by FICTION/AVENFOLD/TAR-49, and this replacement is stated to have taken effect, though the exact date is not established.",
+   "cites": [
+    "R3"
+   ],
+   "outcome": "consistent",
+   "decision": "consistent",
+   "fate": "told_from_records",
+   "findings": [],
+   "shown": false,
+   "why_not_shown": "the records already say this",
+   "repeats": null,
+   "periods": [],
+   "groups": [],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "claims",
+   "n": 3,
+   "text": "The circular FICTION/AVENFOLD/TOC-38 is a consolidation of FICTION/AVENFOLD/TAR-22, effective from 2071-07-01, and does not directly replace it.",
+   "cites": [
+    "R2"
+   ],
+   "outcome": "consistent",
+   "decision": "consistent",
+   "fate": "told_from_records",
+   "findings": [],
+   "shown": false,
+   "why_not_shown": "the records already say this",
+   "repeats": null,
+   "periods": [],
+   "groups": [],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "claims",
+   "n": 4,
+   "text": "The circular FICTION/AVENFOLD/CSI-16 is not shown to have been replaced in the records, and the circular 941011 indicates no direct replacement for it.",
+   "cites": [
+    "W1"
+   ],
+   "outcome": "unresolved",
+   "decision": "unresolved",
+   "fate": "told_from_records",
+   "findings": [
+    {
+     "check": "absence",
+     "outcome": "unresolved",
+     "why": "the claim only says that something is not stated"
+    }
+   ],
+   "shown": false,
+   "why_not_shown": "the records already say this",
+   "repeats": null,
+   "periods": [],
+   "groups": [],
+   "semantic_support": "not_assessed"
+  }
+ ]
+}

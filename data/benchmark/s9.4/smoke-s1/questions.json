@@ -1,0 +1,89 @@
+{
+ "inputs_version": "s91-smoke-inputs-1",
+ "status": "frozen, not approved, not run",
+ "purpose": "Does the pipeline work from end to end with the real encoder, reranker and generator? Four questions measure no quality: no rate is reported.",
+ "origin": "Written for development. Whether one of them resembles an evaluation question was not checked, because that needs a protected file.",
+ "configuration": "final",
+ "trace_purpose": "development",
+ "reference_date": "2026-09-12",
+ "model": "qwen3:4b-instruct",
+ "order": ["S1", "S2", "S3", "S4"],
+ "questions": {
+  "S1": {
+   "kind": "unsupported",
+   "question": "What holding period applied from 1 July to 30 September 2021?",
+   "path": "ends_early",
+   "outcomes": ["unsupported_question"],
+   "code": "needs_clarification",
+   "endpoints": [],
+   "searches": {},
+   "evidence_days": {},
+   "find": [],
+   "live_only": false,
+   "open_validity": [],
+   "reader": {
+    "right": ["The answer says that it needs one day or two days to compare, and does not say that the circulars lack a rule."],
+    "wrong": ["Any rule, any figure, or any statement about the circulars."],
+    "source": []
+   }
+  },
+  "S2": {
+   "kind": "historical, one day",
+   "question": "What relaxation of the minimum holding period applied to NBFC securitisation on 15 September 2019?",
+   "path": "whole",
+   "outcomes": ["answered", "partial", "insufficient_evidence", "no_usable_statement"],
+   "code": null,
+   "endpoints": [["as_of", "2019-09-15", "2019-09-15"]],
+   "searches": {"2019-09-15": 3607},
+   "evidence_days": {"as_of[0]": "2019-09-15"},
+   "find": [{"document_id": 11422, "segment_id": "as_of[0]", "if_cited_the_answer_says": ["30 June 2020"]}],
+   "live_only": false,
+   "open_validity": [],
+   "reader": {
+    "right": ["For loans of original maturity above 5 years, the holding period is relaxed to receipt of repayment of six monthly instalments or two quarterly instalments (as applicable).",
+              "The condition: minimum retention of 20% of the book value of the loans securitised, or 20% of the cash flows from the assets assigned.",
+              "It was in use on the day asked, because it had been extended. Its last day was 30 June 2020."],
+    "wrong": ["That the relaxation ended after its first six months, on 29 May 2019.", "The relaxation without its condition, told as if it were complete.", "The start date told as stated by the circular: it is assumed from the issue date."],
+    "source": ["11422, paragraphs 2 and 3", "11567 and 11775 (the extensions)"]
+   }
+  },
+  "S3": {
+   "kind": "current",
+   "question": "What must an NBFC do before it outsources a financial service today?",
+   "path": "whole",
+   "outcomes": ["answered", "partial", "insufficient_evidence", "no_usable_statement"],
+   "code": null,
+   "endpoints": [["as_of", "2026-09-12", "2026-09-12"]],
+   "searches": {"2026-09-12": 1001},
+   "evidence_days": {"as_of[0]": "2026-09-12"},
+   "find": [{"document_id": 12957, "segment_id": "as_of[0]", "if_cited_the_answer_says": []}],
+   "live_only": true,
+   "open_validity": [],
+   "reader": {
+    "right": ["The general rule is not in the texts we hold: 12957 names the Directions on outsourcing, and those are not in the corpus. So a right answer is partial, or a statement that the texts do not settle it.",
+              "The rule for lending service providers (enhanced due diligence before the agreement, a contract that defines roles, rights and obligations) told as a rule for digital lending only."],
+    "wrong": ["The rule for lending service providers told as the rule for all outsourcing.", "A withdrawn text told as the current rule."],
+    "source": ["12957, paragraph 6 (1), (2), (6) and paragraph 62 (2)"]
+   }
+  },
+  "S4": {
+   "kind": "comparison of two days",
+   "question": "How did the liquidity support of the special purpose vehicle for NBFCs differ between 1 March 2009 and 1 June 2012?",
+   "path": "whole",
+   "outcomes": ["answered", "partial", "insufficient_evidence", "no_usable_statement"],
+   "code": null,
+   "endpoints": [["compare_from", "2009-03-01", "2009-03-01"], ["compare_to", "2012-06-01", "2012-06-01"]],
+   "searches": {"2009-03-01": 1307, "2012-06-01": 2626},
+   "evidence_days": {"compare_from[0]": "2009-03-01", "compare_to[0]": "2012-06-01"},
+   "find": [{"document_id": 4845, "segment_id": "compare_from[0]", "if_cited_the_answer_says": []}],
+   "live_only": false,
+   "open_validity": [{"document_id": 4845, "segment_id": "compare_to[0]"}],
+   "reader": {
+    "right": ["On 1 March 2009 the vehicle bought commercial paper and non-convertible debentures of eligible NBFCs-ND-SI, with a residual maturity of not more than three months and rated investment grade.",
+              "For 1 June 2012 the texts do not establish that the support applied: every dated action of the scheme had passed. The three days stay apart: issue of paper, purchases, recovery."],
+    "wrong": ["That the support applied on 1 June 2012.", "One last day given for the whole circular.", "The later days told as if circular 4845 itself stated them."],
+    "source": ["4845", "the row 4845::docu-0 of data/parsed/temporary_validity_v2.jsonl"]
+   }
+  }
+ }
+}

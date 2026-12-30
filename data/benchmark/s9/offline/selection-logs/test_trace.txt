@@ -1,0 +1,32 @@
+stages
+ok   each trace has its own id
+ok   all twelve stages are listed from the start, as not reached
+ok   a stage that ran has its time
+ok   a stage that runs inside another says so and claims no time of its own
+ok   a skipped stage has its reason
+ok   a stage that fails is recorded as failed, with its error
+ok   an unknown stage is refused
+what is left out
+ok   the home folder, the account name and a secret of the environment
+ok   the rest stays
+ok   the question is kept as it was asked
+saving
+ok   one file, named by the id
+ok   saving again replaces it and leaves nothing else
+ok   the module knows no network
+the checker
+ok   a whole trace passes
+ok   refused: a stage that ran after one that failed
+ok   refused: a stage that is missing
+ok   refused: an unknown status
+ok   refused: a citation of something that was not supplied
+ok   refused: evidence that no search found
+ok   refused: evidence of a period that was not asked
+ok   refused: a reranked text that was not in the pool
+ok   refused: a sentence given to the model that it did not write
+ok   refused: a technical failure told as a finding
+ok   refused: a technical failure under the name of missing evidence
+ok   refused: a model called for a skipped question
+ok   refused: a failed stage with an ordinary answer
+ok   checking changes nothing
+PASS

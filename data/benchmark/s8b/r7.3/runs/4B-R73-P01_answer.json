@@ -1,0 +1,103 @@
+{
+ "run_id": "4B-R73-P01",
+ "stage": "answer",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "3945235f8f70a96cd0b4efd334f71042b5afcb17409456efb84d1b516ba62872",
+ "answer_build": "s8-answer-5",
+ "text": "Answer\n\nWhat the sources state:\n- Housing finance companies that accept mortgage applications through brokers must provide applicants with a copy of the valuation summary within four business days after receiving the final valuation report, and may omit a separate copy if the same valuation summary is provided in the written credit decision within that period. [1]\n\nLimits:\n- The start date of the rule in MEREVALE-MORTGAGE-014 is not established: it is assumed from the issue date, 9 August 2061. This answer assumes that it had started by 16 November 2061. [1]\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- Whether every part of the question is answered was not checked.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] MEREVALE-MORTGAGE-014, \"4. Delivery of valuation summary\", issued 9 August 2061. Whom it covers, in its own words: \"This Circular applies to housing finance companies that accept mortgage applications through brokers.\"",
+ "answer": {
+  "answer_version": "s8-answer-5",
+  "contract_version": "s8b-answer-schema-3",
+  "claim_check_version": "s8-claim-check-4",
+  "extract_version": "s8-evidence-extract-1",
+  "status": "answered",
+  "status_reasons": [],
+  "completeness": "not_established",
+  "semantic_support": "not_assessed",
+  "refusal": null,
+  "record_facts": [],
+  "points": [
+   {
+    "text": "Housing finance companies that accept mortgage applications through brokers must provide applicants with a copy of the valuation summary within four business days after receiving the final valuation report, and may omit a separate copy if the same valuation summary is provided in the written credit decision within that period.",
+    "sources": [
+     {
+      "kind": "passage",
+      "id": "E1.1",
+      "document_id": 941671,
+      "reference": "MEREVALE-MORTGAGE-014",
+      "title": "Valuation Summaries for Broker-Introduced Mortgage Applications",
+      "clause": "4. Delivery of valuation summary",
+      "issued": "2061-08-09",
+      "scope_statement": "This Circular applies to housing finance companies that accept mortgage applications through brokers."
+     }
+    ],
+    "conditions": [],
+    "periods": [
+     "16 November 2061"
+    ]
+   }
+  ],
+  "points_to_confirm": [],
+  "cells": [
+   {
+    "period": "16 November 2061",
+    "role": "as_of",
+    "group": "housing finance companies (HFCs)",
+    "state": "stated",
+    "category": "hfc"
+   }
+  ],
+  "conflicts": [],
+  "disputed_sources": [],
+  "extracts": [],
+  "not_quoted": [],
+  "not_answered": [],
+  "left_open_by_the_output": [],
+  "limitations": [
+   {
+    "code": "start_date_not_established",
+    "text": "The start date of the rule in MEREVALE-MORTGAGE-014 is not established: it is assumed from the issue date, 9 August 2061. This answer assumes that it had started by 16 November 2061.",
+    "support": [
+     "E1.1"
+    ],
+    "sources": [
+     {
+      "kind": "passage",
+      "id": "E1.1",
+      "document_id": 941671,
+      "reference": "MEREVALE-MORTGAGE-014",
+      "title": "Valuation Summaries for Broker-Introduced Mortgage Applications",
+      "clause": "4. Delivery of valuation summary",
+      "issued": "2061-08-09",
+      "scope_statement": "This Circular applies to housing finance companies that accept mortgage applications through brokers."
+     }
+    ],
+    "effect": "disclosed_assumption"
+   },
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "support": [],
+    "sources": []
+   }
+  ],
+  "withheld": {},
+  "temporal_certainty": {
+   "state": "assumed",
+   "start_dates_established": false,
+   "established_sources": [],
+   "sources": [
+    {
+     "source": "E1.1",
+     "reference": "MEREVALE-MORTGAGE-014",
+     "states": [
+      "assumed_issue_date"
+     ],
+     "assumed_day": "2061-08-09",
+     "effect": "disclosed_assumption",
+     "why": "the question is about the present rule, and the circular was issued before the day asked about"
+    }
+   ]
+  }
+ }
+}

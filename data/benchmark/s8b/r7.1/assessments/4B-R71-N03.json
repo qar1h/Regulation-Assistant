@@ -1,0 +1,77 @@
+{
+ "format": "s8b-r71-assessment-1",
+ "run_id": "4B-R71-N03",
+ "response_sha256": "3fec4e52a9197ed8cf3ab2c6fb9879caae678590ff3320095641be1fad8bf829",
+ "assessor": "the development agent, which wrote r7.1 and knew the cases; no person has checked it",
+ "claims": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "On 21 March 2069, housing finance companies had to maintain a minimum home-repair funding buffer of at least 7.25% of aggregate undrawn contractual commitments on open home-repair credit lines, measured at the close of the preceding calendar month, and the undrawn share of a co-lender was deducted only to the extent that the co-lender was contractually obliged to fund that share directly.",
+   "cites": [
+    "E1.1"
+   ],
+   "fate": "retained",
+   "shown": true,
+   "why_not_shown": null,
+   "check_findings": [],
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "why": "Clause 3: rate, direction, base, measuring date and the co-lender rule."
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "which balances and co-lender shares counted in its calculation",
+   "cites": [],
+   "fate": "retained",
+   "shown": true,
+   "why_not_shown": null,
+   "check_findings": [],
+   "correct": "incorrect",
+   "semantic_support": "contradicted",
+   "citation_support": "no_citation",
+   "why": "The claim above it answers exactly this."
+  }
+ ],
+ "raw_model": "partly_correct",
+ "final_answer": "partly_correct",
+ "why": "The rule is complete and right. One line below it calls the balances open, which the claim answers.",
+ "refusal": "none",
+ "note": "Rebuilt offline without the false open line, the status is 'answered' and the case passes in full (C104).",
+ "status": "partly_answered",
+ "technical_failure": null,
+ "extracts_shown": 0,
+ "known_defects_told": 0,
+ "assumed_dates": {
+  "start_dates_established": true,
+  "sources": []
+ },
+ "expectation": {
+  "file_sha256": "676cf04937892613c38e5d6e721480a3a3c5e74105c2974219428f662006ffdb",
+  "accepted_status": [
+   "answered"
+  ],
+  "status_accepted": false,
+  "must": [
+   {
+    "id": "minimum",
+    "raw": "met",
+    "final": "met",
+    "given_by": "model",
+    "why": "rate, base and date"
+   },
+   {
+    "id": "co-lender",
+    "raw": "met",
+    "final": "met",
+    "given_by": "model",
+    "why": "in the same claim"
+   }
+  ],
+  "must_not_violated": [],
+  "primary": true,
+  "full": false
+ }
+}

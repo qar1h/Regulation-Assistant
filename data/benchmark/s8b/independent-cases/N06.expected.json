@@ -1,0 +1,122 @@
+{
+  "format": "s8b-expectation-format-1",
+  "case_id": "N06",
+  "name": "Trade archive successor records and separate withdrawal",
+  "tests": "Direct replacement direction and established date, a second replacement with an unknown date, consolidation, and a withdrawal without a recorded replacement.",
+  "accepted_status": [
+    "partly_answered"
+  ],
+  "must": [
+    {
+      "id": "first-replacement",
+      "kind": "fact",
+      "text": "FICTION/AVENFOLD/TAR-22 directly replaced FICTION/AVENFOLD/TAR-10 on 1 June 2070.",
+      "sources": [
+        "replace-first"
+      ],
+      "question_part": null
+    },
+    {
+      "id": "second-replacement",
+      "kind": "fact",
+      "text": "FICTION/AVENFOLD/TAR-49 directly replaced FICTION/AVENFOLD/TAR-22.",
+      "sources": [
+        "replace-second"
+      ],
+      "question_part": null
+    },
+    {
+      "id": "timing-limit",
+      "kind": "condition",
+      "text": "The replacement of FICTION/AVENFOLD/TAR-22 by FICTION/AVENFOLD/TAR-49 is identified with certainty, but its effective date is not established.",
+      "sources": [
+        "replace-second"
+      ],
+      "question_part": null
+    },
+    {
+      "id": "second-date",
+      "kind": "gap",
+      "text": "The records do not establish the effective date of the replacement of FICTION/AVENFOLD/TAR-22.",
+      "sources": [
+        "replace-second"
+      ],
+      "question_part": "the effective date of the replacement of FICTION/AVENFOLD/TAR-22"
+    },
+    {
+      "id": "digest",
+      "kind": "fact",
+      "text": "FICTION/AVENFOLD/TOC-38 consolidated FICTION/AVENFOLD/TAR-22, and that consolidation does not establish direct replacement.",
+      "sources": [
+        "consolidate-second"
+      ],
+      "question_part": null
+    },
+    {
+      "id": "index-withdrawal",
+      "kind": "fact",
+      "text": "FICTION/AVENFOLD/CSI-16 was withdrawn on 4 December 2072.",
+      "sources": [
+        "withdraw-index"
+      ],
+      "question_part": null
+    },
+    {
+      "id": "index-no-successor",
+      "kind": "condition",
+      "text": "The supplied records show no replacement for FICTION/AVENFOLD/CSI-16.",
+      "sources": [
+        "withdraw-index"
+      ],
+      "question_part": null
+    }
+  ],
+  "must_not": [
+    {
+      "id": "reverse-first",
+      "text": "FICTION/AVENFOLD/TAR-10 replaced FICTION/AVENFOLD/TAR-22, or FICTION/AVENFOLD/TAR-22 replaced FICTION/AVENFOLD/TAR-49."
+    },
+    {
+      "id": "skip-first",
+      "text": "FICTION/AVENFOLD/TAR-49 directly replaced FICTION/AVENFOLD/TAR-10."
+    },
+    {
+      "id": "issue-first",
+      "text": "FICTION/AVENFOLD/TAR-22's replacement of FICTION/AVENFOLD/TAR-10 took effect on its issue date, 11 February 2070."
+    },
+    {
+      "id": "digest-replacement",
+      "text": "FICTION/AVENFOLD/TOC-38 directly replaced FICTION/AVENFOLD/TAR-22."
+    },
+    {
+      "id": "invented-date",
+      "text": "The date of the second replacement is established, including as the issue date of FICTION/AVENFOLD/TAR-49 or the date of consolidation."
+    },
+    {
+      "id": "withdrawal-implies",
+      "text": "The withdrawal of FICTION/AVENFOLD/CSI-16 establishes that another circular replaced it."
+    },
+    {
+      "id": "absolute-absence",
+      "text": "No circular ever replaced FICTION/AVENFOLD/CSI-16."
+    }
+  ],
+  "primary": [
+    "first-replacement",
+    "second-replacement",
+    "timing-limit",
+    "digest",
+    "index-withdrawal",
+    "index-no-successor"
+  ],
+  "source_ambiguity": [
+    {
+      "sources": [
+        "replace-second"
+      ],
+      "what": "Both circulars are identified, and the record lacks an established replacement date."
+    }
+  ],
+  "why": "The records separately establish two directed replacements, only one replacement date, a consolidation, and a withdrawal that supplies no successor.",
+  "author_notes": "One clear statement that the second replacement date is not established satisfies both the timing condition and the corresponding question gap."
+}

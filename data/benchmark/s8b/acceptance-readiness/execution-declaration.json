@@ -1,0 +1,102 @@
+{
+ "record_id": "s8b-r6-execution-declaration-1",
+ "created": "2026-12-27",
+ "status": "declared, not authorised. Nothing here allows a run",
+ "model": "qwen3:4b-instruct",
+ "environment": "s8b-env-2",
+ "contract_freeze_sha256": "3d2444187b4082151779aaa7e1f340fa5ada5e6de7dee4514a0fe572d30e2d6f",
+ "infrastructure_freeze_sha256": "20846e2a214d2bebcd6eda8377bc09c9d0ec56bd7534c5149f1a7b9a9a20beb8",
+ "inputs": {
+  "file": "readiness.json",
+  "sha256": "dfa048238a82ac590c6283b5d1317f636838491cd9afd880c5c80cc178775796"
+ },
+ "stages": [
+  {
+   "stage": 1,
+   "runs": [
+    "4B-R6-B09"
+   ],
+   "draft": "draft-1-pilot.json",
+   "draft_sha256": "8fb5651cbb3631324ee5cfc206695aeae3827e46e08735ebd1f48bd1b072dfd5",
+   "purpose": "first contact of the r6 runner with the real runtime. Known regression input; no independent result"
+  },
+  {
+   "stage": 2,
+   "runs": [
+    "4B-R6-N01",
+    "4B-R6-N02",
+    "4B-R6-N03",
+    "4B-R6-N04",
+    "4B-R6-N05",
+    "4B-R6-N06",
+    "4B-R6-N07",
+    "4B-R6-N08",
+    "4B-R6-B01"
+   ],
+   "draft": "draft-2-acceptance.json",
+   "draft_sha256": "aa762ac7ca504709597540b714926ab9d50b3d30dbeba416c0103389163dcb60",
+   "purpose": "N01 to N08 (independent), then B01 (known regression input)",
+   "opens_when": "the pilot gate below is met, a person has read the pilot's records, and the reviewer approves and pins this draft separately"
+  }
+ ],
+ "order": [
+  "4B-R6-B09",
+  "4B-R6-N01",
+  "4B-R6-N02",
+  "4B-R6-N03",
+  "4B-R6-N04",
+  "4B-R6-N05",
+  "4B-R6-N06",
+  "4B-R6-N07",
+  "4B-R6-N08",
+  "4B-R6-B01"
+ ],
+ "why_this_order": "B09 has the smallest regression context and earlier results to compare with. B01 is last because it needs 16,384 tokens and the most memory: a safety stop there cannot cost an independent case",
+ "pilot_gate": [
+  "run record: status completed, no safety stop, model unloaded, memory recovered",
+  "prompt count difference 0 and no sign of truncation of the prompt",
+  "request_is_the_saved_one is true",
+  "all eight r6 files exist: request, response, parsed, proposed, checks, answer, added, monitor, beside the run record",
+  "the response file holds the raw text, unchanged, and proposed.raw_text equals it",
+  "making the five stage records again from the saved response gives the same records (into a scratch folder)",
+  "checks: one row for each text of the model, with its fate and findings",
+  "answer: the shown texts are exactly the rows marked as shown, plus what `added` lists",
+  "monitor: memory, paging, power and phase marks are present for load, prompt, generation and unload"
+ ],
+ "after_every_run": [
+  "the first four points of the pilot gate are checked before the next run starts. The frozen `safety_only` rule checks only the first two by itself, so the operator checks the saved request and the stage files"
+ ],
+ "stops_everything": [
+  "a safety stop or watchdog trip",
+  "severe paging",
+  "the time limit of 900 s, which the harness treats as an interruption",
+  "loss of mains power before a run",
+  "a model that does not unload, or memory that does not return",
+  "a changed frozen file, case, expectation or request",
+  "a missing or inconsistent record of the runner"
+ ],
+ "stops_nothing": [
+  "a wrong, partial, refused, cut or malformed answer: it is a result"
+ ],
+ "kept_from_the_existing_harness": [
+  "watchdogs and memory floors",
+  "free RAM and commit required before a load: 5,348 / 7,500 MiB at 4,096 and 7,148 / 9,300 MiB at 16,384",
+  "paging stop",
+  "900 s time limit",
+  "mains power",
+  "no other model loaded",
+  "unload and recovery check"
+ ],
+ "no_retry": "one attempt for each run id. No repair of an output, no change between runs",
+ "reporting": [
+  "B09 and B01 are reported as known regression inputs, apart from N01 to N08",
+  "no single accuracy figure",
+  "the raw model output and the final answer are judged apart",
+  "for N01, N02, N04 and N07 the status is reported beside the content, with status-reachability.json, which was written before the runs"
+ ],
+ "independence": "If anything is changed because of these cases, it is recorded as a development correction, and the cases it used are not called unseen tests of it. The validating agent has read all eight cases and has passed hand-written answers through the frozen checks",
+ "needed_before_stage_2": [
+  "the case files must stand in data/benchmark/s8b/independent-cases/, byte for byte, because the frozen runner reads only there",
+  "a decision on the status findings"
+ ]
+}

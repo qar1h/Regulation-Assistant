@@ -1,0 +1,125 @@
+whole expressions
+  ok   by the twenty-fifth day
+  ok   by the twenty fifth day
+  ok   by the fifth day
+  ok   by the thirty-first day
+  ok   by the Twenty-First Day
+  ok   by the fortieth day
+  ok   by the hundredth day
+  ok   by the one hundred and fifth day
+  ok   by the hundred and twentieth day
+  ok   within twenty-five days
+  ok   within twenty five days
+  ok   within five days
+  ok   within twenty - five days
+  ok   within twenty‑five days
+  ok   within twenty-five working days
+  ok   within twenty five clear working days
+  ok   within two hundred days
+  ok   within a hundred days
+  ok   within one hundred and twenty days
+  ok   within one hundred twenty-five days
+  ok   within two thousand five hundred days
+  ok   seventy-five per cent
+  ok   twenty-five lakh
+  ok   ninety-nine crore
+the same number in figures and in words
+  ok   by the 25th day = by the twenty-fifth day
+  ok   within 25 days = within twenty-five days
+  ok   within 120 days = within one hundred and twenty days
+  ok   45 per cent = forty-five per cent
+  ok   ₹35 crore = thirty-five crore
+  ok   22 working days = twenty-two working days
+neighbours that are no compound
+  ok   between five and ten days
+  ok   the first five days
+  ok   the twenty-first twenty-four hours
+  ok   in five days, twenty days later
+  ok   between one hundred and two hundred days
+  ok   one two-year bond
+  ok   someone fifthly often
+a compound that is not regular gives no figure at all
+  ok   one-fifth of the loans
+  ok   two-thirds of the loans
+  ok   one fifth of the loans
+  ok   by the twenty fifteenth day
+  ok   within twenty eleven days
+  ok   within two dozen days
+  ok   within two and a half years
+  ok   within a few hundred days
+  ok   within 2 hundred days
+  ok   five–ten days
+  ok   one crore twenty-five lakh
+  ok   ₹1 crore 25 lakh
+  ok   by the 1,025th day
+  ok   three million days
+  ok   the other figures beside it are still read
+larger numbers, mixed numbers and ranges
+  ok   8428 regular numbers up to 999,999, each in four spellings
+  ok   one to three years
+  ok   forty to fifty per cent
+  ok   twenty to twenty-five days
+  ok   5 to twenty-five days
+  ok   one to three hundred days
+  ok   between one hundred and two thousand days
+  ok   between one hundred and one hundred and fifty days
+  ok   one thousand and two hundred days
+  ok   between one thousand and two thousand days
+  ok   one third party audit in 2 days
+  ok   see paragraph 3/4 and form 1/2
+  ok   one and one-half times: one expression, not read
+  ok   one and one fourth per cent: one expression, not read
+  ok   two and a quarter per cent: one expression, not read
+  ok   2 and a half years: one expression, not read
+  ok   one-and-a-half times: one expression, not read
+  ok   one hundred and two thirds per cent: one expression, not read
+  ok   2½ years: one expression, not read
+  ok   ½ per cent: one expression, not read
+  ok   1/2 per cent: one expression, not read
+  ok   1 1/2 per cent: one expression, not read
+  ok   12 3/4 per cent: one expression, not read
+  ok   half a dozen days: one expression, not read
+  ok   half a hundred days: one expression, not read
+  ok   a range with an end that is not read
+dates, amounts and references, as in r7.2
+  ok   In 2057, the fee was ₹2,058, and from 4 July 2059, it is 2060 crore.
+  ok   circular 2057, which followed
+  ok   TST.KL/12/2057-58, which followed
+  ok   From 3 May 2057, banks file it.
+  ok   a loan of ₹20,57,000, repaid
+  ok   kept for 2000 days, then burnt
+  ok   7.25% of loans
+  ok   4. The bank shall file within 12 days.
+  ok   all of them in one sentence
+claims against their sources
+  ok   Banks had to lodge the orchid ledger by the ...: the right forms
+  ok   Banks had to lodge the orchid ledger by the ...: the wrong figures, as figures
+  ok   Banks had to answer a ferry complaint within...: the right forms
+  ok   Banks had to answer a ferry complaint within...: the wrong figures, as figures
+  ok   Banks had to keep a glacier reserve of not l...: the right forms
+  ok   Banks had to keep a glacier reserve of not l...: the wrong figures, as figures
+  ok   Banks had to store harvest films for {} mont...: the right forms
+  ok   Banks had to store harvest films for {} mont...: the wrong figures, as figures
+  ok   Banks could not lend more than {} lakh again...: the right forms
+  ok   Banks could not lend more than {} lakh again...: the wrong figures, as figures
+expressions that cannot be read
+  ok   the same whole expression stands in the source
+  ok   the same with other joints
+  ok   a fraction is not taken from a mixed number
+  ok   nor a whole number from one with a fraction sign
+  ok   commas make no other expression
+  ok   another one: unresolved, never consistent
+  ok   no part of it supports a claim
+  ok   the reader sees it only with its condition
+in the answer
+  ok   r7.2 showed the wrong deadline
+  ok   r7.3 does not
+  ok   the right one is shown
+  ok   r7.2 took the 22nd for the 2nd, which is not later than the third
+  ok   a later deadline in a compound number is known to be later
+  ok   an unread expression that the claims lack keeps a part uncertain
+versions
+  ok   r7.3
+  ok   r7.2 and r6 read as before
+
+all passed

@@ -1,0 +1,54 @@
+{
+ "record_id": "s8b-r73-acceptance-validation-1",
+ "freeze_sha256": "d4cadebc7902004cbb6f378032a6014f8a7f777192e0d00477676cf0e2317b47",
+ "file_hashes_as_approved": true,
+ "cases": {
+  "P01": {
+   "loads": true,
+   "prompt_tokens": 1021,
+   "num_ctx": 4096,
+   "room_left_after_output": 2051,
+   "evidence_not_in_the_input": [],
+   "request_bytes": 5448,
+   "request_bytes_sha256": "223eeb92c85d0be48901af7c7b762385328c7d6eac83215dd2038c8412a647e1",
+   "same_request_when_expected_file_is": {
+    "changed": true,
+    "removed": true,
+    "corrupt": true
+   }
+  },
+  "P02": {
+   "loads": true,
+   "prompt_tokens": 1438,
+   "num_ctx": 4096,
+   "room_left_after_output": 1634,
+   "evidence_not_in_the_input": [],
+   "request_bytes": 6925,
+   "request_bytes_sha256": "f08546b75f1c646c941fdf2903e5d6d4542fd159e932b9a68fe6f2798a8eb006",
+   "same_request_when_expected_file_is": {
+    "changed": true,
+    "removed": true,
+    "corrupt": true
+   }
+  },
+  "P03": {
+   "loads": false,
+   "refused": "P03.case.json is not a valid case: [{\"code\": \"date_differs_from_the_question\", \"at\": \"question\", \"why\": \"the question speaks of [('2063-07-01', '2063-07-01'), ('2063-09-30', '2063-09-30'), ('2064-04-01', '2064-04-01')], the case of [('2063-07-01', '2063-09-30'), ('2064-04-01', '2064-06-30')]\"}]"
+  },
+  "P04": {
+   "loads": true,
+   "prompt_tokens": 984,
+   "num_ctx": 4096,
+   "room_left_after_output": 2088,
+   "evidence_not_in_the_input": [],
+   "request_bytes": 4942,
+   "request_bytes_sha256": "169c7dc8d1b9e34472137551ab754a0544ea1339c4a0330e34d3e7f443e7691e",
+   "same_request_when_expected_file_is": {
+    "changed": true,
+    "removed": true,
+    "corrupt": true
+   }
+  }
+ },
+ "frozen_files_after": true
+}

@@ -1,0 +1,103 @@
+=== a reference is the same instrument however RBI punctuates it ===
+  ok   slash or hyphen before the year
+  ok   RBI's '193 dated DG (VL)-2007'
+  ok   circular punctuation and long year
+  ok   RBI/ prefix ignored
+  ok   misprinted 1920 is 192
+  ok   DFC.118 is not DFC.119
+  ok   CC 19 is not CC 193
+  ok   a bare number identifies nothing
+  ok   empty reference
+
+=== annex headings decide the relationship type ===
+  ok   Annex III: List of circulars to be repealed
+  ok   List of Circulars or part thereof repealed with the issuance
+  ok   List of Circulars Consolidated in the Master Circular
+  ok   List of Circulars
+  ok   the row's date is read
+  ok   dotted dates are day first
+  ok   a link with no visible text is not evidence
+  ok   an unlinked repeal row is still a repeal
+  ok   12704: three unlinked repeals
+
+=== phrases decide the relationship type ===
+  ok   stands amended
+  ok   partial modification
+  ok   in supersession of
+  ok   'Previous guidelines superceded'
+  ok   4494: a document never supersedes its own notification
+
+=== classification ===
+  ok   direction: 2 replaces 1
+  ok   whole replacement with a stated date closes the document
+  ok   amends/part never closes the document
+  ok   consolidates/unspecified never closes the document
+  ok   partially_withdraws/part never closes the document
+  ok   replaces/unspecified never closes the document
+  ok   a reprint does not replace
+  ok   but a Master Circular's own 'previous guidelines' line does
+
+=== effective-date provenance ===
+  ok   stated -> stated
+  ok     closing date only if stated
+  ok   assumed_issue_date -> assumed_from_issue_date
+  ok     closing date only if stated
+  ok   restated -> inherited_from_older_instrument
+  ok     closing date only if stated
+  ok   publication_date_unknown -> publication_date_unavailable
+  ok     closing date only if stated
+  ok   issue_date_unknown -> unknown
+  ok     closing date only if stated
+  ok   unparsed_clause -> unknown
+  ok     closing date only if stated
+  ok   multiple -> multiple_stated
+  ok     closing date only if stated
+  ok   a missing date stays missing
+  ok   several dates are all kept
+  ok   absorbed after issue: date unknown
+
+=== duplicates and evidence ===
+  ok   one record per pair and type
+  ok   every quote kept
+  ok   every reference kept
+  ok   sources listed
+  ok   amending and replacing are separate records
+  ok   two spellings of one reference are one record
+  ok   unresolved statements make no record
+
+=== the official list: agreement and disagreement are both recorded ===
+  ok   reference resolved to an id through the list
+  ok   absent is flagged
+  ok   link and reference naming different documents
+  ok   a reused number with another date is another circular
+  ok   and is not resolved to it
+
+=== reviewed relationships must quote the page ===
+  ok   quote found
+  ok   invented quote rejected
+
+=== the real corpus ===
+  ok   12848 replaces 11920 from 2025-05-08
+  ok   12848 replaces 12382 from 2025-05-08
+  ok   12848 replaces 12514 from 2025-05-08
+  ok   10621 replaces 4494
+  ok   10622's misdated row is 7323
+  ok   12719 withdraws one paragraph of 12030
+  ok   9843 -> 8994 -> 8115 -> 7395 annual chain
+  ok   the only wrong link is 7394's
+
+=== decisions of 2026-12-21 (findings.md F13) ===
+  ok   12704 replaces 10622, date only assumed
+  ok   10622 -> 9824 is not an edge
+  ok   it is kept as an unresolved candidate
+  ok   709 amends 1113 and 9651 amends 6857
+  ok   709's rule starts on 2003-03-31
+  ok   7778 amends the two 2007 Directions
+  ok   8600 amends the two 2007 Directions
+  ok   only a complete, direct replacement ends a document
+  ok   12079's 15 older circulars are kept outside the graph
+  ok   no self-reference
+  ok   C16's five dates
+  ok   saved file is what the code builds
+
+PASS

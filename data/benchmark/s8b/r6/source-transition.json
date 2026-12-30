@@ -1,0 +1,95 @@
+{
+ "record_id": "s8b-r6-source-transition",
+ "created": "2026-12-27",
+ "authorised_by": "brief 'S8-B - Generation contract redesign and scope audit', sections 2 to 12",
+ "protected_files_changed": [],
+ "before": "hashes taken at the start of the task, before any change",
+ "changed": [
+  {
+   "file": "src/generate/acceptance_cases.py",
+   "sha256_before": "7bc3abf8d21b4bc7bbd9337bd88e3d4e879435fb7dde9db07b1cb3ef66a4ae35",
+   "sha256_after": "a203b5ae4f8ae5ad3b9253caa4ddabdd3e530c708982a223206ee7689265b515",
+   "authorised_change": "build and build2 take the scope reader as a parameter; the cases are unchanged"
+  },
+  {
+   "file": "src/generate/benchmark_r5.py",
+   "sha256_before": "402ae422d61512e1b12462da36b38f81ae449320ad50061a60e938a9f4c99e1d",
+   "sha256_after": "21e6cc31205cc8a9b51effc8960900251695a003d6f64bcfcc75c9c1010140d9",
+   "authorised_change": "pinned to the frozen revision 2 of the scope reader, so that r5 reproduces"
+  },
+  {
+   "file": "src/generate/evidence_validation.py",
+   "sha256_before": "58c69d3f0dd8ca4817fef50de4d487228eab323cea825b691628273b5fe6ddbc",
+   "sha256_after": "7006b84061ffd15891d0f92ae0657a2611a7bc2edcc5cb897cc94fc8bd85d7f3",
+   "authorised_change": "checks the reach 'item'; reads audit 2 beside audit 1"
+  },
+  {
+   "file": "src/generate/scope.py",
+   "sha256_before": "7deb1ce25b36d8931f556e7fb619790a21e08ad1f1875483487dd65585e6da8a",
+   "sha256_after": "e525a757389e94d73717cd9cf896a49c14738745197b91a8a353faa24da34b21",
+   "authorised_change": "revision 3: item reach, two missed statement forms, one exclusion kept with its condition (scope audit 2)"
+  },
+  {
+   "file": "tests/test_benchmark_r5.py",
+   "sha256_before": "b14ca9b0ed0dc42a290928d1b7bbb313c2710663209c7b83e3eaddbe8ce332bc",
+   "sha256_after": "5186aa2eb78337d2e47470514060ceba0d94240310accc94f4e38baab3c4d5c2",
+   "authorised_change": "imports the frozen revision 2"
+  },
+  {
+   "file": "tests/test_evidence.py",
+   "sha256_before": "db4a7a921c384a2ed21dc65b7927388b81a90a17ece99e120d6dc0aba1188b6d",
+   "sha256_after": "3917d1a5df02d1371b8186688715fb80629cf1c8ef5ec69acd9a1fadd5659374",
+   "authorised_change": "the counts of scope statements follow revision 3: 109, 112, 101 (were 108, 111, 99)"
+  },
+  {
+   "file": "tests/test_scope.py",
+   "sha256_before": "ab413fbc67f230ba22ac13beffe8b694f4417708e81cd956d58d0dbf2a700a09",
+   "sha256_after": "c9412035b84fb0abcb0b7b7a0334b5c6527f93116f55f2d971ecd66416961e1c",
+   "authorised_change": "tests for revision 3 and both audits"
+  }
+ ],
+ "documentation_changed": {
+  "CLAUDE.md": "phase table, test notes",
+  "data/notes/corrections.md": "C86 to C89",
+  "data/notes/findings.md": "F42 to F44",
+  "data/notes/log.md": "entry of 2026-12-27",
+  "data/notes/phase5_architecture_plan.md": "decisions and what was built"
+ },
+ "new": {
+  "src/generate/scope_v2.py": "48b78ee16da9e4047b08a34f2cde4eefaa97bcc2efe74f76ca462ad035f9c99b",
+  "src/generate/model_view4.py": "0005fe6f200ac523d8cfd26ae87d0180d407d8314e79c140d4d731fc63fdaf47",
+  "src/generate/model_view4_check.py": "04cb0ce050965b252ab600cac1dd31871c0c3c9109b1a5ff3fbf92bf2aa2005d",
+  "src/generate/answer_contract.py": "4b352a26e07a5bdc34d6838b121f7a7b76af120a2a10ea6b0100cb02f8b01074",
+  "src/generate/claim_check.py": "e26409dc6e59156f5d61fc714565075fea7f56b94dff23adcf2da061af8314b0",
+  "src/generate/answer_build.py": "d92416209b99feaf3e0cf621fdff9b24592941740676d14a5799daf9b70857e4",
+  "src/generate/benchmark_r6.py": "9b8f5c5b1f1f692d50ffa897d841fe18391551386b2a89017ebd534f0838c646",
+  "tests/test_model_view4.py": "a74f187ab3445a12787546fb647faecd20e0c3d2598e4a951e2b76f1a5b0b2c8",
+  "tests/test_claim_check.py": "2862bebf8223437d6bdbafd0437d378abf58183853762077763099234877932a",
+  "tests/claim_cases.py": "a1155c3e2ccc2fa92d8dfd9af83e3256c5e860e9eaccee548f18e1f11c259feb",
+  "tests/claim_cases_second.py": "6670481b46e762d09ec454738b277d92a209272a954616c37aa858a0c5c7c7a4",
+  "tests/claim_cases_third.py": "9a378cb96ff670692c290f238785f0f40ea76fa0825c4ba071af1f9004e7493d",
+  "tests/preserved_labels.py": "944ad6014c3ac011e485fdc7a799e5832d4b5fa15ebf260e2d8d727bd9f7bcf7",
+  "tests/preserved_outputs.py": "27d6f3a23125ebc152223dcd81ff28d2b2c5e28681e0baf031e4bdc23080796d",
+  "tests/test_preserved_outputs.py": "70948a3e97020743b45520ad1ce2a4c382756e5a92a4cf440dd21dca3b56351a",
+  "tests/quoted_sentences.py": "26b671f48e6dc8ad585164dc331f75c56fe4ddcd7a7c62316b419121849d51e6",
+  "tests/test_answer_contract.py": "155287974794a7eb03acf06fafe661eaf0701b3eaa258771563d68f5d944b45e",
+  "tests/test_answer_build.py": "96dce09bd06d2f12248ff57fa2cae1a9749c703c8330e95f0802bbcdff96d55a",
+  "tests/test_benchmark_r6.py": "6a055489684e129bbc98e7fe032fd3b0def401f1985fa8a0510b93f8efa604e8",
+  "tests/offline_verification.py": "ebfc1b89b4f1520ddbf96a01a9d29b4ef2c5bbc5d60d482579ccd1c51d992752"
+ },
+ "not_changed": [
+  "src/baseline",
+  "src/retrieve",
+  "src/index",
+  "src/graph",
+  "src/parse",
+  "config.yaml",
+  "the stored vectors and the Qdrant store"
+ ],
+ "suites": {
+  "run": 43,
+  "passed": 43,
+  "failed": []
+ },
+ "models": "no generator and no reranker was loaded or run. The query encoder bge-m3 ran for the 44 development inputs and inside existing suites"
+}

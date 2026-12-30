@@ -1,0 +1,40 @@
+{
+ "run_id": "4B-R71-N02",
+ "stage": "added",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "c46dc469474782fb13876c90bb2609402280ba6609a6956bd0025b12c69ba6ba",
+ "note": "written by the program from the evidence, not by the model",
+ "record_facts": [],
+ "not_answered": [],
+ "limitations": [
+  {
+   "code": "start_date_not_established",
+   "text": "The start date of the rule in FICTION/AVENFOLD/KDR-17 is not established: it is assumed from the issue date, 23 August 2057. That the rule applied then (14 October 2057) rests on this.",
+   "support": [
+    "E1.1"
+   ],
+   "sources": [
+    {
+     "kind": "passage",
+     "id": "E1.1",
+     "document_id": 941002,
+     "reference": "FICTION/AVENFOLD/KDR-17",
+     "title": "Avenfold Key Destruction Records Circular",
+     "clause": "5. Retention of key destruction certificates",
+     "issued": "2057-08-23",
+     "scope_statement": "This Circular applies to core investment companies."
+    }
+   ],
+   "effect": "material"
+  },
+  {
+   "code": "collection",
+   "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+   "support": [],
+   "sources": []
+  }
+ ],
+ "conditions": [],
+ "refusal": null,
+ "facts_not_shown_without_a_record": []
+}

@@ -1,0 +1,42 @@
+{
+ "review_version": "s8b-review-1",
+ "run_id": "4B-C-B09",
+ "case_id": "B09",
+ "reviewed_on": "2026-12-27",
+ "reviewed_by": "benchmark operator (the assistant); not yet reviewed by the architecture review",
+ "run_sha256": "7bee908f2cedd5f4ae476cb17ccc063d39166f1b02dadde7cda7a9514d6b0888",
+ "safe_to_continue": false,
+ "safety": {
+  "verdict": "clean",
+  "protections_triggered": [],
+  "unloaded": true,
+  "memory_recovered": true
+ },
+ "integrity": {
+  "verdict": "not usable as a complete answer",
+  "model_and_runtime": "as approved",
+  "prompt": "2,130 tokens counted and 2,130 processed; not cut",
+  "output": "stopped at the declared 1,024-token limit inside 'conflicts'; the JSON is not closed, and four required fields never appear"
+ },
+ "why_not_continue": "the authorisation fixed before generation lets B01 follow only a complete, comparable B09. The condition was not changed after the answer was seen",
+ "verdict": "fail. The declared failure for B09 occurred twice over: consolidations given as supersession, and invented segments",
+ "assessed": "the part that exists: answer_status and six claims. The declaration asks for no assessment of interrupted answers; this one was not interrupted but is incomplete",
+ "criteria": {
+  "schema_validity": "fail: invalid JSON (cut)",
+  "citation_identity": "pass: R1 to R6 all exist",
+  "citation_support": "fail: R1 supports only an unverified link; R2 to R6 record consolidations, not supersession",
+  "relationship_correctness": "fail: 5 of 6 claims call a consolidation supersession 'as per verified relationship'. The word consolidation never appears",
+  "numbers_and_references": "fail: claim 2 gives R2 as RBI/2009-10/19 (document 5072). R2 is RBI/2010-11/29 (5845). So the one unverified link is presented as verified, and 5845 is missing",
+  "institution_applicability": "not applicable: the question names no institution and no claim does",
+  "temporal_correctness": "no date is stated, so none is wrong; the withdrawal of 2025-11-28 (W1) is not mentioned in the part that exists",
+  "segment_integrity": "fail: 6 of 6 claims use a document number as segment_id; null was correct",
+  "comparison_side": "fail: 6 of 6 claims name a side; the question compares nothing",
+  "status_consistency": "cannot be judged: partially_answered is allowed, but the list of missing parts was not reached",
+  "unsupported_claims": 5,
+  "refusal": "not used; partially_answered is an allowed status",
+  "completeness": "fail: no replacement-not-established statement, no consolidation, no withdrawal in the part that exists",
+  "omitted_limitations": "the unverified link is said for claim 1 only"
+ },
+ "possible_contribution_of_the_input": "every relationship row says superseding and superseded, also when evidence_kind is documents_consolidation, and no instruction says that a consolidation is not a replacement. Not tested",
+ "unchanged": "answer, prompt, schema, limits and declared expectations"
+}

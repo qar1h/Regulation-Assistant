@@ -1,0 +1,74 @@
+the frozen questions, answered by the real pipeline with stand-ins for the models
+ok   four questions, in a fixed order, on the reference date of the project
+ok   S1: the expected path, days, counts and evidence are those of the pipeline
+ok   S1: it works; whether the answer is right is left to a person
+ok   S2: the expected path, days, counts and evidence are those of the pipeline
+ok   S2: it works; whether the answer is right is left to a person
+ok   S3: the expected path, days, counts and evidence are those of the pipeline
+ok   S3: it works; whether the answer is right is left to a person
+ok   S4: the expected path, days, counts and evidence are those of the pipeline
+ok   S4: it works; whether the answer is right is left to a person
+a spoiled record is found
+ok   S1: no model was loaded
+ok   S1: no model was loaded
+ok   S1: the outcome is an expected one
+ok   S2: the outcome is an expected one
+ok   S2: the trace is complete and sound
+ok   S2: the trace is complete and sound
+ok   S2: the days and the number of eligible entries
+ok   S2: the real encoder made the vector
+ok   S2: the real encoder made the vector
+ok   S2: the real reranker scored every candidate
+ok   S2: the real reranker scored every candidate
+ok   S2: the generator was asked once and finished
+ok   S2: the generator was asked once and finished
+ok   S2: every model was unloaded and its memory came back
+ok   S2: every model was unloaded and its memory came back
+ok   S2: one model at a time, in the planned order
+ok   S2: one model at a time, in the planned order
+ok   S2: heat was watched from start to end
+ok   S2: heat was watched from start to end
+ok   S2: heat was watched from start to end
+ok   S2: heat was watched from start to end
+ok   S2: the expected document was found
+ok   S2: what the program must say is said
+ok   S2: every citation leads to its evidence
+ok   S4: every quotation is in its source, word for word
+ok   S3: live texts only
+ok   S4: evidence with an open time is marked
+it does not start without everything that an approval needs
+ok   no freeze
+ok   the freeze names the questions, the code, the settings, the models and the policy
+ok   ... and holds against the files
+ok   ... with the pipeline and the guard in it
+ok   no evaluation file is in it
+ok   a second freeze over the first
+ok   frozen, and no approval
+ok   an approval of another freeze
+ok   an approval that does not tell about the overlap
+ok   the thermal policy is only proposed
+ok   no reading of the idle computer
+ok   the computer was not quiet
+ok   an old reading
+ok   S1 may start
+one started question, from the first file to the last (prepared results in the place of the pipeline)
+ok   the question is noted as started before anything is loaded
+ok   the result keeps the two judgements apart
+ok   ... and it cannot be started again
+ok   RuntimeError: passed on and written down
+ok   ... and it counts as sent
+ok   KeyboardInterrupt: passed on and written down
+ok   ... and it counts as sent
+ok   S2 before S1 was run
+ok   nobody looked at S1
+ok   S2 may start after it
+ok   a question is never sent twice
+ok   S3 is not in the approval
+ok   S1 began and did not end
+ok   S1 did not work: the test is over
+ok   an unknown question
+ok   a question was changed after the freeze
+as it stands today
+ok   the real folder: nothing may start
+ok   the real freeze holds
+PASS

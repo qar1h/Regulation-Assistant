@@ -1,0 +1,74 @@
+{
+ "run_id": "4B-R71-N03",
+ "stage": "answer",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "3fec4e52a9197ed8cf3ab2c6fb9879caae678590ff3320095641be1fad8bf829",
+ "answer_build": "s8-answer-3",
+ "text": "Partial answer\n\nWhat the sources state:\n- On 21 March 2069, housing finance companies had to maintain a minimum home-repair funding buffer of at least 7.25% of aggregate undrawn contractual commitments on open home-repair credit lines, measured at the close of the preceding calendar month, and the undrawn share of a co-lender was deducted only to the extent that the co-lender was contractually obliged to fund that share directly. [1]\n\nLeft open by the generated answer. This does not show that the sources are silent:\n- which balances and co-lender shares counted in its calculation\n\nLimits:\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- Other parts of the question may be open too. That was not checked.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] FICTION/AVENFOLD/HRC-63, \"3. Minimum funding buffer\", issued 7 November 2068. Whom it covers, in its own words: \"This Circular applies to housing finance companies.\"",
+ "answer": {
+  "answer_version": "s8-answer-3",
+  "contract_version": "s8b-answer-schema-3",
+  "claim_check_version": "s8-claim-check-2",
+  "extract_version": "s8-evidence-extract-1",
+  "status": "partly_answered",
+  "status_reasons": [
+   "open_part_named_by_the_output"
+  ],
+  "completeness": "known_gaps",
+  "semantic_support": "not_assessed",
+  "refusal": null,
+  "record_facts": [],
+  "points": [
+   {
+    "text": "On 21 March 2069, housing finance companies had to maintain a minimum home-repair funding buffer of at least 7.25% of aggregate undrawn contractual commitments on open home-repair credit lines, measured at the close of the preceding calendar month, and the undrawn share of a co-lender was deducted only to the extent that the co-lender was contractually obliged to fund that share directly.",
+    "sources": [
+     {
+      "kind": "passage",
+      "id": "E1.1",
+      "document_id": 941003,
+      "reference": "FICTION/AVENFOLD/HRC-63",
+      "title": "Avenfold Home-Repair Credit Buffer Circular",
+      "clause": "3. Minimum funding buffer",
+      "issued": "2068-11-07",
+      "scope_statement": "This Circular applies to housing finance companies."
+     }
+    ],
+    "conditions": [],
+    "periods": [
+     "21 March 2069"
+    ]
+   }
+  ],
+  "points_to_confirm": [],
+  "cells": [
+   {
+    "period": "21 March 2069",
+    "role": "as_of",
+    "group": "housing finance companies (HFCs)",
+    "state": "stated",
+    "category": "hfc"
+   }
+  ],
+  "conflicts": [],
+  "disputed_sources": [],
+  "extracts": [],
+  "not_quoted": [],
+  "not_answered": [],
+  "left_open_by_the_output": [
+   "which balances and co-lender shares counted in its calculation"
+  ],
+  "limitations": [
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "support": [],
+    "sources": []
+   }
+  ],
+  "withheld": {},
+  "temporal_certainty": {
+   "start_dates_established": true,
+   "sources": []
+  }
+ }
+}

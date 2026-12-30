@@ -1,0 +1,91 @@
+{
+ "format": "s8b-case-format-1",
+ "case_id": "X01",
+ "question": {
+  "text": "How many printed route maps did a bank have to keep at each ferry desk on 12 May 2052, and what was the fine for keeping fewer?",
+  "type": "rule_on_a_date",
+  "date": {
+   "first": "2052-05-12",
+   "last": "2052-05-12"
+  },
+  "first_period": null,
+  "second_period": null,
+  "groups": [
+   {
+    "group": "bank",
+    "words": "a bank",
+    "use": "asked"
+   }
+  ],
+  "names_circulars": []
+ },
+ "circulars": [
+  {
+   "id": "maps",
+   "number": 900001,
+   "title": "Ferry Desk Order",
+   "reference": "EXAMPLE/FD/1",
+   "issued": "2050-03-01",
+   "applicability": {
+    "text": "This Order applies to banks that run a ferry desk. It does not apply to Housing Finance Companies.",
+    "covers": [
+     {
+      "group": "bank",
+      "words": "banks",
+      "condition": "that run a ferry desk"
+     }
+    ],
+    "does_not_cover": [
+     {
+      "group": "hfc",
+      "words": "Housing Finance Companies",
+      "condition": null
+     }
+    ],
+    "covers_in_part": [],
+    "limited_to": null,
+    "unclear": false
+   },
+   "passages": [
+    {
+     "id": "maps-6",
+     "clause": "6. Printed matter",
+     "text": "6. At least four printed route maps shall be kept at each ferry desk.",
+     "start": {
+      "day": "2050-03-01",
+      "known": "assumed_from_issue_date"
+     },
+     "end_of_use": null,
+     "use": [
+      {
+       "period": "asked_date",
+       "role": "rule_text"
+      }
+     ],
+     "defect": null
+    }
+   ]
+  },
+  {
+   "id": "later",
+   "number": 900002,
+   "title": "Ferry Desk Order, Revised",
+   "reference": "EXAMPLE/FD/2",
+   "issued": "2055-08-20",
+   "applicability": null,
+   "passages": []
+  }
+ ],
+ "records": {
+  "relationships": [],
+  "withdrawals": [],
+  "texts_not_supplied": [
+   {
+    "id": "later-text",
+    "circular": "later",
+    "period": "asked_date",
+    "reason": "starts_after_period"
+   }
+  ]
+ }
+}

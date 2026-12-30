@@ -1,0 +1,23 @@
+{
+ "run_id": "4B-R71-N03",
+ "stage": "proposed",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "3fec4e52a9197ed8cf3ab2c6fb9879caae678590ff3320095641be1fad8bf829",
+ "note": "the model's own fields, before any check. null: the output is not readable JSON",
+ "fields": {
+  "claims": [
+   {
+    "cites": [
+     "E1.1"
+    ],
+    "text": "On 21 March 2069, housing finance companies had to maintain a minimum home-repair funding buffer of at least 7.25% of aggregate undrawn contractual commitments on open home-repair credit lines, measured at the close of the preceding calendar month, and the undrawn share of a co-lender was deducted only to the extent that the co-lender was contractually obliged to fund that share directly."
+   }
+  ],
+  "conflicts": [],
+  "limits": [],
+  "not_answered": [
+   "which balances and co-lender shares counted in its calculation"
+  ]
+ },
+ "raw_text": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"On 21 March 2069, housing finance companies had to maintain a minimum home-repair funding buffer of at least 7.25% of aggregate undrawn contractual commitments on open home-repair credit lines, measured at the close of the preceding calendar month, and the undrawn share of a co-lender was deducted only to the extent that the co-lender was contractually obliged to fund that share directly.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": [\n    \"which balances and co-lender shares counted in its calculation\"\n  ]\n}"
+}

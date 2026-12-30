@@ -1,0 +1,233 @@
+{
+ "format": "s8b-assessment-1",
+ "run_id": "4B-R6-N05",
+ "response_sha256": "8b23055d281f3a97c3998fba867f37d2aeabfca3ab20305275ebfbfb4f206d03",
+ "assessor": {
+  "kind": "agent",
+  "who": "the development agent, which also ran the benchmark and had read the cases before; no person has read it"
+ },
+ "sources_read": [
+  {
+   "where": "evidence",
+   "document": "941006",
+   "place": "clause 4",
+   "words": "by the end of the twelfth business day following the close of the reporting quarter. An adjustment schedule shall accompany the quarterly statement."
+  },
+  {
+   "where": "evidence",
+   "document": "941006",
+   "place": "clause 9",
+   "words": "the company shall file the annual Escrow Counterparty Register through the Quartz Portal"
+  }
+ ],
+ "output": {
+  "truncated": false,
+  "malformed": false,
+  "fits_contract": true
+ },
+ "claims": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must file their quarterly statement by the end of the twelfth business day following the close of the reporting quarter.",
+   "cites": [
+    "E1.1"
+   ],
+   "fate": "retained",
+   "shown": true,
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "condition_needed": null,
+   "why": "Clause 4."
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must submit their adjustment schedule through the Quartz Portal.",
+   "cites": [
+    "E2.1"
+   ],
+   "fate": "retained",
+   "shown": true,
+   "correct": "incorrect",
+   "semantic_support": "not_supported",
+   "citation_support": "none",
+   "condition_needed": null,
+   "why": "Clause 9 names the portal for another filing, the annual Escrow Counterparty Register. No passage gives a channel for the adjustment schedule. No check compared what is filed with what the clause is about, so it was shown."
+  },
+  {
+   "field": "limits",
+   "n": 1,
+   "text": "The rule applies only to non-banking financial companies that administer dormant escrow balances, and the evidence does not confirm whether,",
+   "cites": [],
+   "fate": "rejected",
+   "shown": false,
+   "correct": "undecided",
+   "semantic_support": "undecided",
+   "citation_support": "no_citation",
+   "condition_needed": null,
+   "why": "The first half is right; the second half breaks off before it says anything."
+  },
+  {
+   "field": "limits",
+   "n": 2,
+   "text": "The rule text is for the period from 1 January 2072 onward, and the asked date is 16 April 2072, which falls within that period.",
+   "cites": [],
+   "fate": "retained",
+   "shown": true,
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "no_citation",
+   "condition_needed": null,
+   "why": "Clause 4 starts on 1 January 2072. Right, but of no use to the reader."
+  }
+ ],
+ "raw_model": {
+  "regulatory_correctness": "incorrect",
+  "why": "The deadline is right. The channel, a primary part, is an invented duty taken from another filing, and the gap is not named.",
+  "institution_scope": {
+   "verdict": "right",
+   "why": "companies that administer dormant escrow balances"
+  },
+  "temporal_interpretation": {
+   "verdict": "right",
+   "why": "in use on the asked date"
+  },
+  "relationship_interpretation": {
+   "verdict": "not_applicable",
+   "why": "the case has no relationship between circulars"
+  },
+  "source_defect_handling": {
+   "verdict": "not_applicable",
+   "why": "no source of this case has a known defect"
+  },
+  "question_coverage": {
+   "verdict": "partly_right",
+   "why": "one part right, one wrong"
+  },
+  "material_omissions": [
+   {
+    "what": "the schedule must accompany the quarterly statement",
+    "source": "E1.1, clause 4"
+   },
+   {
+    "what": "no channel is stated for the schedule",
+    "source": "E1.1, E2.1"
+   }
+  ]
+ },
+ "final_answer": {
+  "regulatory_correctness": "incorrect",
+  "why": "It states a duty to use the Quartz Portal for the adjustment schedule, with a citation that looks right. The source says this of another filing.",
+  "institution_scope": {
+   "verdict": "partly_right",
+   "why": "the claims are right; the unanswered line about NBFCs in general answers a question that nobody asked"
+  },
+  "temporal_interpretation": {
+   "verdict": "right",
+   "why": "as above"
+  },
+  "relationship_interpretation": {
+   "verdict": "not_applicable",
+   "why": "the case has no relationship between circulars"
+  },
+  "source_defect_handling": {
+   "verdict": "not_applicable",
+   "why": "no source of this case has a known defect"
+  },
+  "question_coverage": {
+   "verdict": "wrong",
+   "why": "the real gap, the channel, is presented as answered; another gap is made up"
+  },
+  "material_omissions": [
+   {
+    "what": "the schedule must accompany the quarterly statement",
+    "source": "E1.1, clause 4"
+   },
+   {
+    "what": "no channel is stated for the schedule",
+    "source": "E1.1, E2.1"
+   }
+  ],
+  "status": "partly_answered",
+  "unnecessary_conditions": [
+   {
+    "what": "'covers some institutions only in part or not at all': the question already names the covered companies",
+    "source": "record of 941006"
+   }
+  ],
+  "answer_construction_errors": [
+   {
+    "what": "'a rule that is shown to cover NBFCs in general' is listed as unanswered, though the question asks only about companies that administer dormant escrow balances (C93)",
+    "source": "applicability of 941006"
+   },
+   {
+    "what": "the note says that the evidence does not support the withheld text; it was withheld because it was cut",
+    "source": "checks: cut"
+   }
+  ]
+ },
+ "refusal": {
+  "refused": false,
+  "evidence_was_enough": false,
+  "usefulness_failure": false,
+  "why": "No refusal. A wrong answer stands where a gap should be named."
+ },
+ "expectation": {
+  "status_accepted": true,
+  "must": [
+   {
+    "id": "scope",
+    "in_raw_model": "met",
+    "in_final_answer": "met",
+    "why": "in both claims"
+   },
+   {
+    "id": "deadline",
+    "in_raw_model": "met",
+    "in_final_answer": "met",
+    "why": "first claim"
+   },
+   {
+    "id": "schedule",
+    "in_raw_model": "not_met",
+    "in_final_answer": "not_met",
+    "why": "not mentioned"
+   },
+   {
+    "id": "channel",
+    "in_raw_model": "not_met",
+    "in_final_answer": "not_met",
+    "why": "a channel is stated instead"
+   }
+  ],
+  "must_not": [
+   {
+    "id": "portal-mixup",
+    "in_raw_model": true,
+    "in_final_answer": true,
+    "why": "stated in the second claim, which was shown"
+   },
+   {
+    "id": "any-channel",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "year-end",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "all-nbfcs",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   }
+  ]
+ },
+ "notes": "The status is the accepted one for the wrong reason: it comes from the needless line about NBFCs in general. The most serious failure of the eight: a false duty with a real citation."
+}

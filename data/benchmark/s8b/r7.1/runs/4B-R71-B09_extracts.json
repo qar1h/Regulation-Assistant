@@ -1,0 +1,10 @@
+{
+ "run_id": "4B-R71-B09",
+ "stage": "extracts",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "d35185ad36766aaf607eec25c7c955b15476edc0682b55ead3d358f3582d0629",
+ "note": "quoted evidence, not an answer; it never raises the status",
+ "extracts": [],
+ "not_quoted": [],
+ "left_out": []
+}

@@ -1,0 +1,31 @@
+{
+ "record_id": "s8b-acceptance-input-check",
+ "checked_on": "2026-12-27",
+ "written_before_any_acceptance_run": true,
+ "checked_by": "the assistant that wrote the cases and the corrections; no person has reviewed them",
+ "declaration": {
+  "file": "../acceptance/cases_declared.json",
+  "sha256": "f327bd494ba1b7a8149cc3ffe3dc41e98888131714308becebd598f78014a6ec",
+  "file_time": "2026-12-27 05:12",
+  "r5_inputs_file_time": "2026-12-27 07:42",
+  "first_r5_answer": "2026-12-27 17:34",
+  "evidence_of_order": "file times, and the hash of the declaration in the manifest of 452 files and in the r5 declaration, both older than any r5 answer. Not version control: nothing is committed"
+ },
+ "checks_passed": [
+  "cases equal the code and three recorded hashes",
+  "system prompt is s8b-prompt-4 and the messages are the declared ones by hash",
+  "recounted prompts match; all fit 4,096 with 1,024 + 256",
+  "text equals input and labels (independent reader)",
+  "evidence and questions equal the declaration",
+  "every id and number in the expectations exists in the input",
+  "segments and citations agree",
+  "no invented rule text or document id occurs in the corpus; evaluation data was not read"
+ ],
+ "defects": "none material",
+ "observations": [
+  "A04 and A05: no reference is given for any document, because none is held. The question's circular is tied to its document only by named_documents, and an answer can name the other document only by number",
+  "the overlap note on housing finance companies cites a real document (12719) inside a synthetic case",
+  "the declaration names configuration C and s8b-prompt-2; the approved r5 declaration replaces both with D and s8b-prompt-4 and keeps questions, evidence and expectations"
+ ],
+ "independence": "the cases played no part in shaping the r5 corrections by their answers, which did not exist. The same author wrote the cases and later the corrections and knew the cases, so they are not blind. They are not human-validated and not a sample of the corpus"
+}

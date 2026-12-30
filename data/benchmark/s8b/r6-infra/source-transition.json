@@ -1,0 +1,50 @@
+{
+ "record_id": "s8b-r6-infra-source-transition",
+ "created": "2026-12-27",
+ "authorised_by": "brief 'S8-B - Prepare frozen r6 for independent acceptance testing', sections 4, 6 and 7",
+ "protected_files_changed": [],
+ "frozen_contract_files_changed": [],
+ "before": "hashes taken at the start of the contract-redesign task and its own transition record",
+ "changed": [
+  {
+   "file": "src/generate/benchmark_generation.py",
+   "sha256_before": "2c7c18c4e7155b8c54e2b8a6eb15c53ff17d87f616943bc286bf43dca8999b4c",
+   "sha256_after": "340ca6853eed80e5392ff5d1d51087961735700529134d213f41ce8c70957691",
+   "authorised_change": "the request body is built in chat_body, so that it can be saved before it is sent; an optional output format (the default is the old one); the answer record also keeps the hash of the body and Ollama's final message"
+  },
+  {
+   "file": "src/generate/benchmark_runner.py",
+   "sha256_before": "5cc3d796348d61e384310075e0aabc4bf9209aa5ef71977897dd595312bfbe9d",
+   "sha256_after": "50e7dc6191b379c12ab4c9bf09be0ee56deb72d4687f2336ee94b088b0b68ca7",
+   "authorised_change": "r6 run ids go to benchmark_runner_r6 for folder, approval, request and records; no gate, limit or older run is changed"
+  }
+ ],
+ "new": {
+  "src/generate/benchmark_assessment.py": "14e40f83a3fd8fea63747c40fcbc9fc4271a1f6ecb19564e29a5ddd2d55d6107",
+  "src/generate/benchmark_pins_r6.py": "3d9ea800ae5c379956d155885950c4e458cd17c130a2f0546ccac6e891090a1d",
+  "src/generate/benchmark_runner_r6.py": "9e9193612eb7c99b19638a5b6fda5ce5aef5445cd5b968d1c62d195eecffb636",
+  "src/generate/case_loader.py": "e99e98d6cbb35428f1915b47ff7d5f91eedc2f66f7d465e5822830129839a488",
+  "tests/loader_fixtures.py": "a0f5606dfe8a79b7d7604d1748b20c61b185f4c77fe9b790425fe8c87a868498",
+  "tests/test_benchmark_assessment.py": "7f9055d4ef005f368f424fe69e5e6cdf789f7eca76dec7662ac9ea4e8fe5cf7e",
+  "tests/test_benchmark_runner_r6.py": "3e1b68a432233b137c474e02c11a9a84292f0c65b576668d92e7cb8540c6fab7",
+  "tests/test_case_loader.py": "31ba7d82e358fb52d67f0b28b4a9530fe6b1d8cf960b705111b5c56c2c6f6399",
+  "tests/test_r6_infrastructure.py": "78f3c803e48dea5ffc030873e16c14ccef05d1a07eba1759dbb11543cbba6343"
+ },
+ "documentation_changed": {
+  "CLAUDE.md": "phase table, test notes",
+  "data/notes/corrections.md": "C90 to C92",
+  "data/notes/findings.md": "F45, F46",
+  "data/notes/log.md": "entry of 2026-12-27",
+  "data/notes/phase5_architecture_plan.md": "decisions and what was built",
+  "data/benchmark/manifests/README.json": "names the new list"
+ },
+ "not_changed": [
+  "the nine frozen r6 implementation files and the specification",
+  "r6 inputs",
+  "checker tables",
+  "baseline",
+  "retrieval, ranking and eligibility",
+  "embeddings, graph and index",
+  "config.yaml"
+ ]
+}

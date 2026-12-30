@@ -1,0 +1,28 @@
+{
+ "run_id": "4B-R6-N02",
+ "stage": "added",
+ "stages_version": "s8b-run-stages-1",
+ "response_sha256": "85fe6eeb57d1a6a8260884e0c101a180ec2dcfa85a3be84884ba343dfd6954f5",
+ "note": "written by the program from the evidence, not by the model",
+ "record_facts": [],
+ "limitations": [
+  {
+   "code": "start_date_not_established",
+   "text": "The start date of the rule in FICTION/AVENFOLD/KDR-17 is not established: it is assumed from the issue date.",
+   "sources": [
+    "E1.1"
+   ]
+  },
+  {
+   "code": "collection",
+   "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+   "sources": []
+  }
+ ],
+ "conditions": [],
+ "not_answered": [],
+ "period_support": {
+  "asked_date": "stated"
+ },
+ "refusal": null
+}

@@ -1,0 +1,104 @@
+{
+ "run_id": "4B-R73-P04",
+ "stage": "added",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "6ce6519f4fabc89c40851587253c777c298f6039acde61117442e52e3f73e784",
+ "note": "written by the program from the evidence, not by the model",
+ "record_facts": [
+  {
+   "kind": "withdrawal",
+   "text": "MEREVALE-ESCROW-037 (circular 941676) was withdrawn on 1 May 2065. The withdrawal record names no replacement.",
+   "provenance": [
+    {
+     "kind": "withdrawal_record",
+     "id": "W1",
+     "relationship_id": null,
+     "type": "withdrawal",
+     "acting": null,
+     "affected": 941676,
+     "date": "2065-05-01",
+     "date_established": true
+    }
+   ],
+   "records": [
+    "W1"
+   ],
+   "sources": [
+    {
+     "kind": "withdrawal_record",
+     "id": "W1",
+     "relationship_id": null,
+     "type": "withdrawal",
+     "acting": null,
+     "affected": 941676,
+     "date": "2065-05-01",
+     "date_established": true,
+     "document_id": 941676,
+     "reference": "Withdrawal record: MEREVALE-ESCROW-037 (circular 941676), withdrawn on 1 May 2065",
+     "title": null,
+     "clause": null,
+     "issued": null,
+     "scope_statement": null
+    }
+   ]
+  }
+ ],
+ "not_answered": [
+  {
+   "code": "no_replacement_in_records",
+   "text": "Which circular replaced MEREVALE-ESCROW-037A: the supplied records do not show one. This does not mean that there is none.",
+   "support": [
+    "R1"
+   ]
+  },
+  {
+   "code": "no_replacement_in_records",
+   "text": "Which circular replaced MEREVALE-ESCROW-037 (circular 941676): the supplied records do not show one. This does not mean that there is none.",
+   "support": [
+    "W1"
+   ]
+  }
+ ],
+ "limitations": [
+  {
+   "code": "circular_not_identified",
+   "text": "A record links MEREVALE-ESCROW-064 (circular 941677) to an older circular that is not identified with certainty. It is not used here.",
+   "support": [
+    "R1"
+   ],
+   "sources": [
+    {
+     "kind": "relationship_record",
+     "id": "R1",
+     "relationship_id": "rel:25977b24f9ebf97d",
+     "type": "replacement_of_whole_document",
+     "statement_kind": "direct_statement",
+     "acting": 941677,
+     "affected": null,
+     "pair_identity": "not_verified",
+     "date": "2065-05-01",
+     "date_basis": "stated",
+     "date_established": true,
+     "document_id": 941677,
+     "reference": "Relationship record rel:25977b24f9ebf97d: MEREVALE-ESCROW-064 (circular 941677) replaced an older circular that is not identified with certainty. Date: 1 May 2065, established",
+     "title": null,
+     "clause": null,
+     "issued": null,
+     "scope_statement": null
+    }
+   ]
+  },
+  {
+   "code": "collection",
+   "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+   "support": [],
+   "sources": []
+  }
+ ],
+ "conditions": [],
+ "refusal": {
+  "code": "no_replacement_in_records",
+  "text": "The supplied records do not show a replacement. This does not mean that there is none."
+ },
+ "facts_not_shown_without_a_record": []
+}

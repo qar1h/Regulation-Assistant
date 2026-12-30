@@ -1,0 +1,162 @@
+configuration
+  ok   budgets 5 and 8, CPU float32, batch 1, limit 2048, no truncation, from config.yaml
+  ok   RerankConfig has no default values
+  ok   a scorer whose limit differs from the configuration is refused
+single date: exact inputs, order, ordinary 1-5 and extended 6-8
+  ok   the checker passes
+  ok   ordinary evidence is reranked positions 1-5
+  ok   extended evidence is positions 6-8
+  ok   ...banded and positioned
+  ok   the scorer saw the exact question, every time
+  ok   ...and exactly the pool's SearchEntry texts, each once
+  ok   ...with no title, clause label, date or status prepended
+  ok   the S5 result is unchanged and carried as is
+  ok   S5 ranks and scores are copied, not changed
+  ok   raw logits, no threshold: every pool group ranked
+  ok   the configuration fingerprint is recorded
+  ok   the result is JSON (no NaN)
+  ok   every item supports the applicable rule in a supported segment
+  ok   two runs give the identical result
+  ok   equal scores: S5 pool order decides, deterministically
+mandatory evidence: a requested paragraph at position 7, another outside the top 8
+  ok   the checker passes
+  ok   paragraph 3 at position 7 sits in extended evidence, marked mandatory
+  ok   paragraph 9, ranked last, survives in mandatory evidence outside the budget
+  ok   no group is listed twice
+  ok   the named document's other groups stay available
+a named document with no group in the top 8 keeps its best group
+  ok   the checker passes
+  ok   its best reranked group is kept as named_document_best
+  ok   ...and its other groups are listed as remaining, in reranked order
+overflow: requested on demand, scored the same way, kept apart
+  ok   the pool was reranked without scoring any overflow
+  ok   requested overflow: scored, separate, eligible, with the request reason
+  ok   the checker passes with the request
+  ok   requested groups never enter ordinary, extended or mandatory evidence
+  ok   the same group again is a cache hit, not a second evaluation
+  ok   a pool group cannot be requested as overflow
+  ok   an unknown group cannot be requested
+  ok   a request needs a reason
+  ok   a segment that does not exist is refused
+  ok   a released scorer cannot extend the scores
+  ok   ...nor can a scorer with another fingerprint
+  ok   ...but the same scorer, reloaded, can
+periods: score reuse across segments without merging their members
+  ok   the checker passes
+  ok   three segments, three searches
+  ok   the shared text keeps each segment's own eligible members
+  ok   each distinct text scored once: 2 evaluations, 4 cache hits, 6 occurrences
+  ok   one key, one value in every segment
+  ok   checker: another segment's members under a reused score are caught
+  ok   checker: one key with two values is caught
+comparisons: historical, and present-oriented bounded at the snapshot
+  ok   the checker passes
+  ok   both sides kept apart, each with its own evidence
+  ok   the background text shared by both sides is scored once
+  ok   present-oriented side: searched at the snapshot, the requested day kept, not verified
+  ok   the checker passes
+  ok   checker: a lost snapshot-bound requested date is caught
+support limits: unsupported, clarification, before the corpus
+  ok   after the snapshot: unsupported_only, nothing scored, no evidence
+  ok   needs clarification: nothing scored
+  ok   checker: an unretrievable request with a ranking is caught
+  ok   before the corpus: an empty pool, nothing scored, nothing listed
+snapshot gap: named-document text and context, never applicable-rule evidence
+  ok   the checker passes
+  ok   a named document in the gap: no ordinary or extended evidence
+  ok   ...its own text as document-text evidence, not supporting the general rule
+  ok   ...other groups as context, not supporting
+  ok   a general question in the gap: context only, nothing supporting
+  ok   checker: gap document text promoted to ordinary evidence is caught
+  ok   checker: a gap group presented as supporting is caught
+  ok   checker: a changed evidence role is caught
+snapshot gap: unnecessary scoring is skipped (C61), evidence and restrictions kept
+  ok   the checker passes
+  ok   named gap question: only the named document's own text is scored
+  ok   ...every pool group is still in the ranking, the others not_scored with a reason
+  ok   ...no fabricated number on a not-scored group
+  ok   ...context kept, in S5 pool order, not supporting
+  ok   ...document-text evidence keeps its separate role, never ordinary
+  ok   ...the search records its scoring scope and the limitation is stated
+  ok   ...excluded evidence is carried, never scored
+  ok   general gap question: nothing is scored at all, context still listed
+  ok   a supported segment still scores every pool group
+  ok   checker: gap context that was scored anyway is caught
+  ok   checker: named-document gap evidence left unscored is caught
+  ok   checker: a not-scored group with a fabricated number is caught
+  ok   checker: not-scored context promoted to ordinary evidence is caught
+  ok   C64: a mandatory reason of an unnamed document never justifies a gap score; a reference candidate is scored only as the named document's own withdrawn text; live text never
+  ok   C64: the same named withdrawn text is scored with or without a retention reason
+requested references: confirmed provisions against ambiguous candidates (C62)
+  ok   the checker passes
+  ok   paragraph 7 (one heading, two parts) confirmed; paragraph 6 on two headings ambiguous; Annex III heading-only; Chapter I on two headings ambiguous
+  ok   every candidate survives outside the budget, none dropped or chosen
+  ok   confirmed paragraph groups: mandatory and resolved
+  ok   ambiguous and heading-only candidates: retained, never presented as resolved
+  ok   ...their provenance kept: the S5 forced reasons and each matched place
+  ok   candidates of every request are listed in the segment
+  ok   checker: an ambiguous candidate presented as resolved is caught
+  ok   checker: a candidate's retention upgraded to confirmed is caught
+  ok   checker: an ambiguous resolution relabelled confirmed is caught
+  ok   checker: one ambiguous candidate dropped (one chosen) is caught
+masked provisions: excluded text never reaches the scorer
+  ok   the checker passes
+  ok   the cut text is scored; the excluded provision's words never are
+  ok   ...nor are they in token counting
+  ok   the cut entry keeps its two pieces and its cut record
+  ok   checker: the parent text restored into a card is caught
+  ok   checker: a score of a passage other than the exact text is caught
+  ok   once the provision is in force, the whole text (with it) is what is scored
+over-length fallback (synthetic limit of 40 tokens)
+  ok   the checker passes
+  ok   combined entry over the limit: each piece scored on its own boundaries, best piece ranks it
+  ok   ...the scorer saw each piece's exact text, never the whole
+  ok   a piece over the limit is flagged, the other piece scores the group
+  ok   no piece within the limit: unscored, no number
+  ok   a continuous over-length passage: unscored, kept whole
+  ok   unscored groups come after every scored group, in S5 pool order
+  ok   the requested paragraph survives though it could not be scored
+  ok   the limitation is recorded
+  ok   checker: a piece-scored group whose score is not its best piece is caught
+  ok   checker: an unscored group without a reason is caught
+  ok   checker: an unscored group with a fabricated number is caught
+  ok   checker: a piece score presented as a full-passage score is caught
+model-scoring failures are explicit
+  ok   a scorer that returns NaN is refused
+  ok   a scorer that returns an int is refused
+  ok   a scorer that raises is refused
+  ok   a scorer that gives length 0 is refused
+  ok   an S5 result that fails its handoff check is refused
+  ok   model output check refuses a NaN logit
+  ok   model output check refuses two logits
+  ok   model output check refuses two labels
+  ok   model output check refuses float64
+  ok   model output check refuses a list
+  ok   model output check accepts one finite float32 logit
+checker: deliberate violations
+  ok   the clean result passes
+  ok   caught: the S5 result changed
+  ok   caught: a pool group dropped from the ranking
+  ok   caught: two groups swapped
+  ok   caught: positions not 1..n
+  ok   caught: an S5 rank changed
+  ok   caught: a NaN score
+  ok   caught: an item card text changed
+  ok   caught: a member removed from an item
+  ok   caught: source-quality fields removed
+  ok   caught: an ordinary item from outside the pool
+  ok   caught: ordinary evidence not positions 1-5
+  ok   caught: a group listed twice
+  ok   (the fixture has a requested paragraph outside the top 8)
+  ok   caught: mandatory evidence dropped
+  ok   caught: the mandatory marker removed
+  ok   caught: a support flag changed
+  ok   caught: the configuration fingerprint changed
+  ok   caught: an unknown score status
+  ok   caught: segments that do not mirror S5
+  ok   caught: an overflow request belonging to no segment
+  ok   caught: a pool group passed off as requested overflow
+  ok   caught: requested overflow without all its eligible members
+  ok   caught: requested overflow marked mandatory
+
+all passed

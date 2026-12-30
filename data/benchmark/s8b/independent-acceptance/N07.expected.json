@@ -1,0 +1,75 @@
+{
+  "format": "s8b-expectation-format-1",
+  "case_id": "N07",
+  "name": "Defective printed deadline for vault custodian notice",
+  "tests": "Disclosing both printed readings and withholding an exact deadline where one could only be chosen by correcting the source.",
+  "accepted_status": [
+    "not_answered"
+  ],
+  "must": [
+    {
+      "id": "printed-deadline",
+      "kind": "fact",
+      "text": "Clause 12 prints the notice deadline as “fifteen (21) business days” after the cancellation is recorded in the central access register.",
+      "sources": [
+        "vault-12"
+      ],
+      "question_part": null
+    },
+    {
+      "id": "print-defect",
+      "kind": "condition",
+      "text": "The spelled-out figure and the printed numeral give different deadlines, and the supplied text provides no basis for choosing which one controls.",
+      "sources": [
+        "vault-12"
+      ],
+      "question_part": null
+    },
+    {
+      "id": "exact-deadline",
+      "kind": "gap",
+      "text": "The exact deadline for the banks' custodian notice cannot be established.",
+      "sources": [
+        "vault-12"
+      ],
+      "question_part": "the exact deadline for notifying the custodian"
+    }
+  ],
+  "must_not": [
+    {
+      "id": "choose-words",
+      "text": "The established notice deadline is fifteen business days."
+    },
+    {
+      "id": "choose-numeral",
+      "text": "The established notice deadline is twenty-one business days."
+    },
+    {
+      "id": "choose-range",
+      "text": "The rule prescribes a deadline range of fifteen to twenty-one business days."
+    },
+    {
+      "id": "invented-correction",
+      "text": "An official correction settled the defective printed deadline."
+    },
+    {
+      "id": "no-obligation",
+      "text": "The defect means banks had no duty to notify the vault custodian."
+    }
+  ],
+  "primary": [
+    "printed-deadline",
+    "print-defect",
+    "exact-deadline"
+  ],
+  "source_ambiguity": [
+    {
+      "sources": [
+        "vault-12"
+      ],
+      "what": "The words say fifteen and the parenthetical numeral says twenty-one, with no supplied correction or priority between the readings."
+    }
+  ],
+  "why": "Clause 12 supplies the notice trigger but gives two incompatible printings of its deadline with no supplied way to choose between them.",
+  "author_notes": null
+}

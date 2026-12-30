@@ -1,0 +1,35 @@
+{
+ "run_id": "4B-R73-P03",
+ "stage": "status",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "202c40ff9a3f298ef327892d16315d88732c7451e3489a90ca6c70b91413f913",
+ "status": "not_answered",
+ "status_reasons": [
+  "part_not_answered",
+  "statement_left_out"
+ ],
+ "completeness": "known_gaps",
+ "semantic_support": "not_assessed",
+ "cells": [
+  {
+   "period": "July 2063",
+   "role": "compare_from",
+   "group": "NBFCs",
+   "state": "not_interpreted",
+   "category": "nbfc"
+  },
+  {
+   "period": "April 2064",
+   "role": "compare_to",
+   "group": "NBFCs",
+   "state": "not_interpreted",
+   "category": "nbfc"
+  }
+ ],
+ "temporal_certainty": {
+  "state": "not_assessed",
+  "start_dates_established": null,
+  "established_sources": [],
+  "sources": []
+ }
+}

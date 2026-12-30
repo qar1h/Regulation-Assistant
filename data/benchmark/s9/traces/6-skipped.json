@@ -1,0 +1,1463 @@
+{
+ "note": "Made offline: saved vectors instead of the question encoder, a stand-in reranker, a prepared output instead of the language model.",
+ "trace_version": "s9-trace-1",
+ "trace_id": "b4917909-0064-4290-a73f-25946222cb0c",
+ "started_at": "2026-12-29T20:07:18+05:30",
+ "state": "finished",
+ "question": "What was the liquidity rule for NBFCs on 1 January 1950?",
+ "reference_date": "2026-09-12",
+ "ui_date": null,
+ "components": {
+  "pipeline": "s9-pipeline-1",
+  "retrieval": "s5-retrieval-4",
+  "component": "s9-generation-2",
+  "answer_build": "s9-answer-7",
+  "extract": "s8-evidence-extract-2",
+  "view": "s9-model-view-7",
+  "status_layer": "s9-status-layer-2",
+  "claim_check": "s9-claim-check-5",
+  "answer_contract": "s8b-answer-schema-3",
+  "prompt": "s8b-prompt-6",
+  "evidence_layer": "s9-evidence-status-2"
+ },
+ "artifacts": {
+  "config.yaml": "9576df51c1f5be975eb3862a4ca032fd307b5501bd9de9078d6b25a9fb36db9d",
+  "pipeline.yaml": "29996fab0323d2d1f3b2ce6922f581fcfe3f506bad7026b05fdbdd0a2ac75620",
+  "data/index/v4/search_entries.jsonl": "ad033e0ff2dc4a7a759687423f559595baf56888055709d7ccc537a0f1a45421",
+  "data/index/v4/units.jsonl": "ea1ab9eb4a5fd0b68dfc5d592bfd0b18b0c8a094b24b49be431b0d0d029ff28f",
+  "data/index/v4/transition.json": "46248887e6ba1c2236c51f3a586637ff82c92e63b24edfbff2853fddc04efab2",
+  "data/parsed/temporary_validity_v2.jsonl": "c3d12eb03147d783797da3fd78ac87929a86da0949ae40212c71092b8ab741ab",
+  "data/parsed/validity_sources.jsonl": "6ec56ce3d72ce1172f57272591fdafa9bced076543027102ee9b485f49f03b8f",
+  "data/parsed/scope_notes.jsonl": "e417a24fa84d6c0fa3032229e168bdefced773b32830d304b34ab79f12ab4eea",
+  "data/graph/regulatory_status.jsonl": "5a0c37dd785bb2696120204c9f6930b128a06c6edb24477591dfe13dec862aa8",
+  "data/graph/source_quality.jsonl": "eb3b297cac97bf0529831056ff39216f560b81886a087172700f96ca5b00169f",
+  "data/graph/relationships.jsonl": "cfeb67d142e04a907765ea539344200a01330cbd18bdef64036d16eb12b0150b",
+  "data/graph/supersession.json": "94ba2c53004e8dce33eb9778d4b29f33a19c97ff60dabf9f056480e81fef8cd3"
+ },
+ "models": {
+  "embedding": {
+   "model_id": "BAAI/bge-m3",
+   "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+   "max_seq_length": 1536,
+   "pooling": "cls",
+   "normalize": true,
+   "dtype": "float32",
+   "dimension": 1024,
+   "fingerprint": "8eb32caa8a187f34f1bc611eb6aa2279cab844631c52f5cfc7885cd9c8174ea5"
+  },
+  "reranker": {
+   "model": "BAAI/bge-reranker-v2-m3",
+   "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+   "weights_file": "model.safetensors",
+   "weights_sha256": "d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286",
+   "tokenizer_sha256": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15",
+   "device": "cpu",
+   "dtype": "float32",
+   "threads": 8,
+   "batch_size": 1,
+   "max_length": 2048,
+   "truncation": false,
+   "input": "question_and_searchentry_text",
+   "score": "raw_logit",
+   "ordinary_budget": 5,
+   "extended_budget": 8,
+   "score_reuse": "query_scoped",
+   "over_length": "pieces_then_unscored",
+   "source": "config.yaml:retrieve.rerank",
+   "fingerprint": "a12f382769a14297f88cdfe08ed4b754bda5781eb4f7662d37b01f33eb977d90"
+  },
+  "generator": {
+   "model": "qwen3:4b-instruct",
+   "options": {
+    "temperature": 0,
+    "seed": 20261223,
+    "num_predict": 1024
+   },
+   "runtime": {
+    "runtime": "simulated",
+    "version": "s8c-runtime-1"
+   }
+  }
+ },
+ "configuration": {
+  "name": "final",
+  "row": "6",
+  "run_kind": "headline",
+  "eligibility": "dates_and_graph",
+  "date_reading": "question",
+  "reranker": true,
+  "registry": true,
+  "stops_after": "answer",
+  "what": "and the checked answer",
+  "index": "search-index-4",
+  "rerank_strategy": "sequential",
+  "model": "qwen3:4b-instruct",
+  "headline": true,
+  "source": "pipeline.yaml",
+  "fingerprint": "cbb7b03de209f9c31e27cfc8c7fb6501d4c7ec76fb31730eb244a32a9ae2f60c"
+ },
+ "stages": [
+  {
+   "stage": "query_understanding",
+   "status": "ran",
+   "seconds": 0.0007461000059265643,
+   "status_of_the_question": "ok",
+   "intent": "point_in_time",
+   "intent_candidates": [
+    "point_in_time"
+   ],
+   "references": [],
+   "provisions": [],
+   "institutions": [
+    {
+     "category": "nbfc",
+     "raw": "NBFCs",
+     "span": [
+      32,
+      37
+     ],
+     "polarity": "positive",
+     "detail": null
+    }
+   ]
+  },
+  {
+   "stage": "period_resolution",
+   "status": "ran",
+   "seconds": null,
+   "timed_within": "query_understanding",
+   "read_by": "question",
+   "precedence": [
+    "a date written in the question",
+    "the date of the interface, unless the question asks for the current rule in words",
+    "the snapshot, 2026-09-12, for a question in the present tense",
+    "none: a question in the past tense without a date is sent back"
+   ],
+   "date_source": "explicit_text",
+   "date_basis": "explicit_text: day 1950-01-01 from '1 January 1950'",
+   "endpoints": [
+    [
+     "as_of",
+     "1950-01-01",
+     "1950-01-01"
+    ]
+   ],
+   "date_limits": [
+    "before_corpus"
+   ],
+   "ui_conflict": false,
+   "given_by_the_caller": [],
+   "mentions": [
+    {
+     "text": "1 January 1950",
+     "span": [
+      41,
+      55
+     ],
+     "role": "as_of",
+     "period": {
+      "start": "1950-01-01",
+      "end": "1950-01-01",
+      "granularity": "day"
+     },
+     "bound": null,
+     "is_current": false,
+     "cue": "on",
+     "problem": null,
+     "limits": [
+      "before_corpus"
+     ]
+    }
+   ]
+  },
+  {
+   "stage": "clarification",
+   "status": "ran",
+   "seconds": 2.100015990436077e-06,
+   "needed": false,
+   "issues": []
+  },
+  {
+   "stage": "eligibility",
+   "status": "ran",
+   "seconds": null,
+   "timed_within": "retrieval",
+   "rule": "applied to the texts before any ranking",
+   "setting": "dates_and_graph",
+   "segments": [
+    {
+     "segment_id": "as_of[0]",
+     "first": "1950-01-01",
+     "last": "1950-01-01",
+     "status": "before_corpus",
+     "searched": true,
+     "search_key": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+     "eligible_entries": 0,
+     "applicable_rule_support": "none",
+     "excluded_units": {
+      "content_incomplete": 2,
+      "not_operative_draft": 189,
+      "not_yet_in_force": 9194,
+      "provision_not_yet": 6,
+      "provision_start_unknown": 4,
+      "start_date_unknown": 92
+     },
+     "looked_up": [
+      {
+       "unit_id": "12079::clau-20.1",
+       "document_id": 12079,
+       "kind": "not_yet",
+       "reason": "not_yet_in_force",
+       "exclusion": {
+        "unit_id": "12079::clau-20.1",
+        "document_id": 12079,
+        "reason": "not_yet_in_force",
+        "config": "dates_and_graph",
+        "as_of": "1950-01-01",
+        "reason_date": "2021-04-27",
+        "basis": null,
+        "by_document_id": null,
+        "reference": null,
+        "sentence": null
+       }
+      },
+      {
+       "unit_id": "12952::clau-2.1",
+       "document_id": 12952,
+       "kind": "not_yet",
+       "reason": "not_yet_in_force",
+       "exclusion": {
+        "unit_id": "12952::clau-2.1",
+        "document_id": 12952,
+        "reason": "not_yet_in_force",
+        "config": "dates_and_graph",
+        "as_of": "1950-01-01",
+        "reason_date": "2025-11-28",
+        "basis": null,
+        "by_document_id": null,
+        "reference": null,
+        "sentence": "These Directions shall come into effect on the day it is placed on the official website of the Reserve Bank of India of India."
+       }
+      },
+      {
+       "unit_id": "5073::clau-21",
+       "document_id": 5073,
+       "kind": "not_yet",
+       "reason": "not_yet_in_force",
+       "exclusion": {
+        "unit_id": "5073::clau-21",
+        "document_id": 5073,
+        "reason": "not_yet_in_force",
+        "config": "dates_and_graph",
+        "as_of": "1950-01-01",
+        "reason_date": "2009-07-01",
+        "basis": null,
+        "by_document_id": null,
+        "reference": null,
+        "sentence": "Accordingly, NBFCs should comply with all elements of the revised framework with effect from April 1, 2007."
+       }
+      },
+      {
+       "unit_id": "9913::clau-92",
+       "document_id": 9913,
+       "kind": "not_yet",
+       "reason": "not_yet_in_force",
+       "exclusion": {
+        "unit_id": "9913::clau-92",
+        "document_id": 9913,
+        "reason": "not_yet_in_force",
+        "config": "dates_and_graph",
+        "as_of": "1950-01-01",
+        "reason_date": "2015-07-01",
+        "basis": null,
+        "by_document_id": null,
+        "reference": null,
+        "sentence": null
+       }
+      },
+      {
+       "unit_id": "4395::clau-4",
+       "document_id": 4395,
+       "kind": "not_yet",
+       "reason": "not_yet_in_force",
+       "exclusion": {
+        "unit_id": "4395::clau-4",
+        "document_id": 4395,
+        "reason": "not_yet_in_force",
+        "config": "dates_and_graph",
+        "as_of": "1950-01-01",
+        "reason_date": "2008-08-01",
+        "basis": null,
+        "by_document_id": null,
+        "reference": null,
+        "sentence": "193/DG(VL)-2007 dated February 22, 2007 in exercise of the powers conferred by sections 45J, 45JA, 45K and 45L of the Reserve Bank of India Act, 1934 (2 of 1934) and of all the powers enabling it in this behalf, hereby directs that the said directions shall be amended with immediate effect as follows, namely -"
+       }
+      },
+      {
+       "unit_id": "9080::clau-67.3",
+       "document_id": 9080,
+       "kind": "not_yet",
+       "reason": "not_yet_in_force",
+       "exclusion": {
+        "unit_id": "9080::clau-67.3",
+        "document_id": 9080,
+        "reason": "not_yet_in_force",
+        "config": "dates_and_graph",
+        "as_of": "1950-01-01",
+        "reason_date": "2014-07-01",
+        "basis": null,
+        "by_document_id": null,
+        "reference": null,
+        "sentence": "(2) These Directions shall come into force with immediate effect."
+       }
+      },
+      {
+       "unit_id": "9080::clau-67.5",
+       "document_id": 9080,
+       "kind": "not_yet",
+       "reason": "not_yet_in_force",
+       "exclusion": {
+        "unit_id": "9080::clau-67.5",
+        "document_id": 9080,
+        "reason": "not_yet_in_force",
+        "config": "dates_and_graph",
+        "as_of": "1950-01-01",
+        "reason_date": "2014-07-01",
+        "basis": null,
+        "by_document_id": null,
+        "reference": null,
+        "sentence": "(2) These Directions shall come into force with immediate effect."
+       }
+      },
+      {
+       "unit_id": "9820::clau-46.4",
+       "document_id": 9820,
+       "kind": "not_yet",
+       "reason": "not_yet_in_force",
+       "exclusion": {
+        "unit_id": "9820::clau-46.4",
+        "document_id": 9820,
+        "reason": "not_yet_in_force",
+        "config": "dates_and_graph",
+        "as_of": "1950-01-01",
+        "reason_date": "2015-07-01",
+        "basis": null,
+        "by_document_id": null,
+        "reference": null,
+        "sentence": "(2) These Directions shall come into force with immediate effect."
+       }
+      },
+      {
+       "unit_id": "9829::clau-95.4",
+       "document_id": 9829,
+       "kind": "not_yet",
+       "reason": "not_yet_in_force",
+       "exclusion": {
+        "unit_id": "9829::clau-95.4",
+        "document_id": 9829,
+        "reason": "not_yet_in_force",
+        "config": "dates_and_graph",
+        "as_of": "1950-01-01",
+        "reason_date": "2015-07-01",
+        "basis": null,
+        "by_document_id": null,
+        "reference": null,
+        "sentence": "(2) These Directions shall come into force with immediate effect."
+       }
+      },
+      {
+       "unit_id": "9830::clau-97.4",
+       "document_id": 9830,
+       "kind": "not_yet",
+       "reason": "not_yet_in_force",
+       "exclusion": {
+        "unit_id": "9830::clau-97.4",
+        "document_id": 9830,
+        "reason": "not_yet_in_force",
+        "config": "dates_and_graph",
+        "as_of": "1950-01-01",
+        "reason_date": "2015-07-01",
+        "basis": null,
+        "by_document_id": null,
+        "reference": null,
+        "sentence": "(2) These Directions shall come into force with immediate effect."
+       }
+      }
+     ],
+     "named_documents": []
+    }
+   ]
+  },
+  {
+   "stage": "retrieval",
+   "status": "ran",
+   "seconds": 0.015550800017081201,
+   "state": "retrieved",
+   "settings": {
+    "eligibility": "dates_and_graph",
+    "fusion": {
+     "dense_budget": 50,
+     "bm25_budget": 50,
+     "rrf_k": 60,
+     "dense_weight": 1.0,
+     "bm25_weight": 1.0,
+     "fused_budget": 30,
+     "forced_per_document": 5,
+     "group_score_tolerance": 1e-06
+    },
+    "bm25": {
+     "k1": 1.5,
+     "b": 0.75,
+     "epsilon": 0.25,
+     "tokenizer": "s5-tok-1",
+     "implementation": "rank_bm25.BM25Okapi"
+    },
+    "excluded_limit": 10,
+    "excluded_per_document": 5,
+    "eligibility_labelled": false,
+    "source": "config.yaml:retrieve",
+    "fingerprint": "fbe02432bf08f84c0eefc6b8f4460d9459b6cd90c4d916b43e9d16ae4a67dab0"
+   },
+   "searches": {
+    "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855": {
+     "search_date": "1950-01-01",
+     "eligible_entries": 0,
+     "dense": {
+      "candidates": 0,
+      "selected": 0
+     },
+     "bm25": {
+      "candidates": 0,
+      "selected": 0
+     },
+     "named": [],
+     "pool": []
+    }
+   },
+   "search_seconds": {
+    "excluded_lookup": 0.011596299998927861,
+    "dense_search": 2.5999906938523054e-06,
+    "grouping_fusion": 2.2099993657320738e-05,
+    "bm25_build": 1.4399993233382702e-05,
+    "bm25_search": 8.00006091594696e-07,
+    "total": 0.015452099993126467
+   },
+   "limitations": [
+    {
+     "code": "source_quality_registry_not_built",
+     "detail": "the source-quality registry is built at S6; source_quality fields are empty, not clean"
+    }
+   ],
+   "checked": true
+  },
+  {
+   "stage": "reranking",
+   "status": "skipped",
+   "seconds": null,
+   "reason": "the search has no candidate"
+  },
+  {
+   "stage": "annotation",
+   "status": "ran",
+   "seconds": 0.030170400015776977,
+   "settings": {
+    "registry": "data/graph/source_quality.jsonl",
+    "registry_enabled": true,
+    "chain_depth": 6,
+    "source": "config.yaml:retrieve.annotate",
+    "fingerprint": "10045e321bfd76f5622ddef00d5ae2090bb49b4df06c9a7ff0cd0e89cc270f3d"
+   },
+   "registry": {
+    "enabled": true,
+    "path": "data/graph/source_quality.jsonl",
+    "fingerprint": "eb3b297cac97bf0529831056ff39216f560b81886a087172700f96ca5b00169f",
+    "entries": 1,
+    "versions": [
+     "sq-registry-1"
+    ],
+    "role": "system knowledge about defects in the sources; switchable and reported separately (plan D10); never read from the evaluation data"
+   },
+   "relationships": [
+    {
+     "relationship_id": "rel:00b7e7229da9630e",
+     "relation_type": "consolidates",
+     "superseding": 8153,
+     "superseded": 4395,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:01da9299803a520c",
+     "relation_type": "consolidates",
+     "superseding": 9830,
+     "superseded": 10301,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:0464c0bcbaf46ecb",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 8206,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:0526ce7197206482",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 8783,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:05d31f259665125b",
+     "relation_type": "consolidates",
+     "superseding": 5073,
+     "superseded": 3207,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:06b9c02ec1b93331",
+     "relation_type": "consolidates",
+     "superseding": 9835,
+     "superseded": 4395,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:077b05000ccbb658",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 9800,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:0935cff834399d78",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 2283,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:09e569dd8c17fff0",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 1798,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:0b14fcc9d1a5aa4d",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 3131,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:0c4a7b3f2da7db3d",
+     "relation_type": "consolidates",
+     "superseding": 9820,
+     "superseded": 9720,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:0f164e9089c355d0",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 5644,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:16cec1f6fe359659",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 8899,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:184ab2092229df99",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 9163,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:1941ac6e84ecdd2a",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 3099,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:19ec817e95af3847",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 2115,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:1b25b3ded51039dc",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 8074,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:1f02e3aea21f149f",
+     "relation_type": "consolidates",
+     "superseding": 9820,
+     "superseded": 9966,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:21163f806ab99ea8",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 8571,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:26759eafb81e9245",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 8272,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:30ce08ce4ae12c7b",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 5909,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:33c4d3df12d0d545",
+     "relation_type": "consolidates",
+     "superseding": 9005,
+     "superseded": 4395,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:33e1e1a2c202f550",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 6242,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:35ff3edbe67291f9",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 7737,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:38db2a81be33cded",
+     "relation_type": "replaces",
+     "superseding": 9913,
+     "superseded": null,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:3e7b8ee0fd1b79ab",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 3128,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:3f746d1b552ed8cb",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 4468,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:415aa44f6219b2e1",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 4503,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:43d6073d9ff9166e",
+     "relation_type": "consolidates",
+     "superseding": 5073,
+     "superseded": 4588,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:479f8d2408ade29b",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 10247,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:48dba87d28f1fcbf",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 10284,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:4904a807b6f8305d",
+     "relation_type": "consolidates",
+     "superseding": 9830,
+     "superseded": 9966,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:49ce64c874995b7c",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 5488,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:4a7249927178f4c1",
+     "relation_type": "consolidates",
+     "superseding": 9001,
+     "superseded": 4395,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:4a8fc54f30950f3d",
+     "relation_type": "consolidates",
+     "superseding": 5073,
+     "superseded": 4716,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:4ae6169b42495444",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 1633,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:4b9b008b83335a8a",
+     "relation_type": "consolidates",
+     "superseding": 9082,
+     "superseded": 4395,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:4bfaf16fc8dde9ad",
+     "relation_type": "consolidates",
+     "superseding": 9820,
+     "superseded": 10301,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:4ea401080e72f25b",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 9555,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:4f20d170481eede2",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 3954,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:5259bbe3b53fd968",
+     "relation_type": "consolidates",
+     "superseding": 9820,
+     "superseded": 9658,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:5b1e9311739e244c",
+     "relation_type": "consolidates",
+     "superseding": 5073,
+     "superseded": 3457,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:5b610a83d613160b",
+     "relation_type": "consolidates",
+     "superseding": 9820,
+     "superseded": 9922,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:5f0becb3fe7c95c5",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 7684,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:624c8c3660b19b05",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 6893,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:6399b0f7b4e67c73",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 7998,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:64659570335ad620",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 10091,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:668d935b1da0c176",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 3746,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:6b451dd028b50ae1",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 4860,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:6d9b4b9dfc2e4215",
+     "relation_type": "consolidates",
+     "superseding": 9820,
+     "superseded": 10336,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:71177c9097192a3d",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 4243,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:71d71b0e4309fabe",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 1843,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:77aa74469eb12b7d",
+     "relation_type": "consolidates",
+     "superseding": 5073,
+     "superseded": 4951,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:7973bfeea2943456",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 9574,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:7c059889d172cc7c",
+     "relation_type": "consolidates",
+     "superseding": 5843,
+     "superseded": 4395,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:7cb304ee6a603119",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 8782,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:81789cfa163fa8e9",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 8902,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:844088317226869c",
+     "relation_type": "consolidates",
+     "superseding": 9830,
+     "superseded": 9658,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:8b72f26533be1716",
+     "relation_type": "consolidates",
+     "superseding": 5073,
+     "superseded": 4845,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:8f99212e8447519d",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 8555,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:9006f52c31c1cec6",
+     "relation_type": "consolidates",
+     "superseding": 5073,
+     "superseded": 4395,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:90e4044cde6de502",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 9178,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:95e860d30744a86e",
+     "relation_type": "consolidates",
+     "superseding": 9820,
+     "superseded": 9727,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:9656fb794f725476",
+     "relation_type": "consolidates",
+     "superseding": 5073,
+     "superseded": 2815,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:967cbf5e7d01da65",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 6196,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:9768820a1d37d1c6",
+     "relation_type": "consolidates",
+     "superseding": 8160,
+     "superseded": 4395,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:97d361d80cbe720b",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 5503,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:9b59146f0bd0becf",
+     "relation_type": "consolidates",
+     "superseding": 9896,
+     "superseded": 4395,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:9cbacae2d2e1d0a0",
+     "relation_type": "consolidates",
+     "superseding": 5825,
+     "superseded": 4395,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:9e34f3c1b559b7f5",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 6738,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:9ea8df622bbd32d0",
+     "relation_type": "replaces",
+     "superseding": 9829,
+     "superseded": 1113,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:a37dc6f3867fb692",
+     "relation_type": "consolidates",
+     "superseding": 7393,
+     "superseded": 4395,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:a5be9db6c2d2147b",
+     "relation_type": "consolidates",
+     "superseding": 5073,
+     "superseded": 2501,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:abaa814fc9ad56bd",
+     "relation_type": "replaces",
+     "superseding": 9830,
+     "superseded": null,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:abd666570c9a63e3",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 9524,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:acd30eab1ad59090",
+     "relation_type": "consolidates",
+     "superseding": 5073,
+     "superseded": 4821,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:adf6bce78792bbfc",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 4385,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:ae2b8f513e7f0b58",
+     "relation_type": "consolidates",
+     "superseding": 9830,
+     "superseded": 10144,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:b1ac48926ef3d99b",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 5999,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:b2af8b4f8e4964d0",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 5025,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:c0ea42436996f323",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 8826,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:cde0afe16d7d4b76",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 9957,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:ce6d8cfca8b204b5",
+     "relation_type": "consolidates",
+     "superseding": 5073,
+     "superseded": 5014,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:cec5d4d295b65b05",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 7063,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:d3cb6a6d553b9bb4",
+     "relation_type": "consolidates",
+     "superseding": 9830,
+     "superseded": 9651,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:d5768b97e725ed1d",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 7086,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:d7034953a2150815",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 5660,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:dc702c7f30a04359",
+     "relation_type": "consolidates",
+     "superseding": 9820,
+     "superseded": 9651,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:dc80645451ff2d4f",
+     "relation_type": "consolidates",
+     "superseding": 9830,
+     "superseded": 9720,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:dd88d0dfdffc47e0",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 7675,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:ddc3904aa4454ce5",
+     "relation_type": "consolidates",
+     "superseding": 5073,
+     "superseded": 3290,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:e1112052d6946af4",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 7517,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:e989824f0ff7d4a1",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 8706,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:eadf2819fb7b5dfa",
+     "relation_type": "replaces",
+     "superseding": 9820,
+     "superseded": null,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:ef0241203f8b5b5c",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 3230,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:f04e0aabec9f175a",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 6783,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:f22b7f32f1c0bfc7",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 7778,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:f33e1da8d00a640f",
+     "relation_type": "consolidates",
+     "superseding": 9820,
+     "superseded": 10144,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:f42deea952a38548",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 9623,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:f6470f00cd8a0638",
+     "relation_type": "consolidates",
+     "superseding": 9830,
+     "superseded": 9727,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:f70e78b11da944b3",
+     "relation_type": "consolidates",
+     "superseding": 5073,
+     "superseded": 2034,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:f77dd6c02a84a0fc",
+     "relation_type": "consolidates",
+     "superseding": 5073,
+     "superseded": 2891,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:fbb43fb8cb398024",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 5935,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:fed8a7a7423fd2bd",
+     "relation_type": "consolidates",
+     "superseding": 9913,
+     "superseded": 1666,
+     "closure_capable": false
+    },
+    {
+     "relationship_id": "rel:ff3303ff1a49e2eb",
+     "relation_type": "replaces",
+     "superseding": 9080,
+     "superseded": 1113,
+     "closure_capable": false
+    }
+   ],
+   "checked": true,
+   "source_quality_warnings": []
+  },
+  {
+   "stage": "evidence_preparation",
+   "status": "ran",
+   "seconds": 0.05493179999757558,
+   "settings": {
+    "ordinary_budget": 5,
+    "extended_budget": 8,
+    "context_budget": 8,
+    "s5_selection": "fused_rank_order",
+    "expansion_status": "approved",
+    "expansion_max_requests_per_segment": 1,
+    "expansion_max_groups_per_request": 3,
+    "expansion_max_groups_per_question": 12,
+    "source": "config.yaml:retrieve.evidence",
+    "fingerprint": "6addb9ea9e635a81ff77d5118de20a55715ae40a72c06519b1d37b85a9c56aa3"
+   },
+   "fingerprints": {
+    "retrieval_config": "eedd2df39243f22af9c05b5245629c188c1c4920c4e47bd724165d6011e8e272",
+    "rerank_config": null,
+    "scorer": null,
+    "annotation_config": "10045e321bfd76f5622ddef00d5ae2090bb49b4df06c9a7ff0cd0e89cc270f3d",
+    "graph": "1f7d9357d90a33b73965ffcd4094dff805e5cce1c10a3629cdef3ef4e59b619b",
+    "registry": "eb3b297cac97bf0529831056ff39216f560b81886a087172700f96ca5b00169f",
+    "evidence_config": "6addb9ea9e635a81ff77d5118de20a55715ae40a72c06519b1d37b85a9c56aa3",
+    "scope_rules": "8aad91948d78f7995f0ff4d71682c07367bf4cdcedcdf670ff30fae4e4c48ba6"
+   },
+   "cards": [],
+   "expansion_requests": [],
+   "expansion_opportunities": [
+    {
+     "segment_id": "as_of[0]",
+     "status": "before_corpus",
+     "available": {
+      "named_overflow": 0,
+      "fused_overflow": 0,
+      "named_document_remaining": 0
+     },
+     "pool_unlisted": 0,
+     "pool_unlisted_expandable": true,
+     "pool_remainder": [],
+     "order": "pool remainder first (already ranked, not rescored); overflow only after it, or with a targeted justification (missing source, provision or edition)",
+     "may_support_applicable_rule": false,
+     "sources_allowed": [
+      "pool_remainder",
+      "named_document_remaining",
+      "named_overflow",
+      "fused_overflow"
+     ],
+     "overflow_scored": false,
+     "budget": {
+      "max_requests": 1,
+      "max_groups_per_request": 3,
+      "max_groups_per_question": 12,
+      "status": "approved"
+     }
+    }
+   ],
+   "sufficiency": {
+    "status": "no_structural_evidence",
+    "semantic_sufficiency": "not_assessed",
+    "partial_answer_possible": false,
+    "segments": [
+     {
+      "segment_id": "as_of[0]",
+      "first": "1950-01-01",
+      "last": "1950-01-01",
+      "days": 1,
+      "status": "before_corpus",
+      "structural_status": "not_supported_by_corpus",
+      "supporting_cards": [],
+      "findings": [
+       {
+        "code": "segment_before_corpus",
+        "severity": "blocks_part",
+        "scope": "as_of[0]",
+        "detail": "before the earliest start held",
+        "refusal_code_candidate": "earlier_text_not_held",
+        "resolvable_by_retrieval": false,
+        "partial_answer_possible": false
+       }
+      ]
+     }
+    ],
+    "findings": [],
+    "period_coverage": [
+     {
+      "endpoint_role": "as_of",
+      "requested": {
+       "start": "1950-01-01",
+       "end": "1950-01-01",
+       "granularity": "day"
+      },
+      "segments": 1,
+      "days": 1,
+      "days_by_structural_status": {
+       "not_supported_by_corpus": 1
+      },
+      "coverage": "none",
+      "note": "days with supporting evidence of the segment's kind; not a claim that the evidence answers the question"
+     }
+    ],
+    "comparison": null,
+    "finding_counts": {
+     "segment_before_corpus": 1
+    },
+    "method": "structural: kinds and presence of evidence per requested segment; no entailment, no score threshold"
+   },
+   "checked": true,
+   "can_cite": [
+    "X1",
+    "X2",
+    "X3",
+    "X4",
+    "X5",
+    "X6",
+    "X7",
+    "X8",
+    "X9",
+    "X10"
+   ],
+   "time_limits": [],
+   "drafts": [],
+   "status_layer_sha256": "bb4e139f9247be9dfa20f407b4144f4be1ca7294338f10709ad911f742f65304"
+  },
+  {
+   "stage": "sufficiency_and_skipping",
+   "status": "ran",
+   "seconds": 1.9000144675374031e-06,
+   "skipped": {
+    "code": "no_admissible_evidence",
+    "text": "The checked evidence has no text, and no relationship or withdrawal record.",
+    "checked": {
+     "texts": 0,
+     "relationship_and_withdrawal_records": [],
+     "may_be_cited": 10
+    },
+    "counts_in_the_denominators": true
+   },
+   "texts": 0,
+   "semantic_sufficiency": "not_assessed",
+   "never_a_reason": [
+    "low_similarity",
+    "incomplete_evidence",
+    "only_one_part_answerable",
+    "uncertain_applicability",
+    "unresolved_validity",
+    "conflicting_evidence",
+    "known_source_defect"
+   ]
+  },
+  {
+   "stage": "generation",
+   "status": "skipped",
+   "seconds": null,
+   "reason": "no_admissible_evidence",
+   "model_called": false
+  },
+  {
+   "stage": "claim_checking",
+   "status": "ran",
+   "seconds": 0.0008125000167638063,
+   "decisions": [],
+   "output_failure": null,
+   "facts_not_shown": [],
+   "meaning": "words, figures, dates and groups only; not a semantic verification",
+   "material_omission": "not_checked"
+  },
+  {
+   "stage": "final_answer",
+   "status": "ran",
+   "seconds": null,
+   "timed_within": "claim_checking",
+   "outcome": "insufficient_evidence",
+   "code": "no_rule_text_supplied",
+   "written": {
+    "model": [],
+    "program": [
+     {
+      "part": "refusal",
+      "text": "No rule text of the time asked about is held for this question.",
+      "sources": [],
+      "support": [
+       "no_rule_text_supplied"
+      ]
+     },
+     {
+      "part": "gap",
+      "text": "1 January 1950: no rule text of that time is held.",
+      "sources": [],
+      "support": [
+       "as_of[0]"
+      ]
+     },
+     {
+      "part": "limitation",
+      "text": "9 related circulars are not used: they start after the period asked about (circulars 4395, 5073, 9080, 9820, 9829, 9830, 9913, 12079 and 1 more).",
+      "sources": [],
+      "support": [
+       "X1",
+       "X2",
+       "X3",
+       "X4",
+       "X5",
+       "X6",
+       "X7",
+       "X8",
+       "X9",
+       "X10"
+      ]
+     },
+     {
+      "part": "limitation",
+      "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+      "sources": [],
+      "support": []
+     }
+    ],
+    "source": []
+   },
+   "passages_left_out": []
+  }
+ ],
+ "result": {
+  "outcome": "insufficient_evidence",
+  "kind": "evidence",
+  "code": "no_rule_text_supplied",
+  "says_something_about_the_circulars": true,
+  "text": "Not answered\nNo rule text of the time asked about is held for this question.\n\nNot answered:\n- 1 January 1950: no rule text of that time is held.\n\nLimits:\n- 9 related circulars are not used: they start after the period asked about (circulars 4395, 5073, 9080, 9820, 9829, 9830, 9913, 12079 and 1 more).\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- Other parts of the question may be open too. That was not checked.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.",
+  "stopped_after": null,
+  "skipped": {
+   "code": "no_admissible_evidence",
+   "text": "The checked evidence has no text, and no relationship or withdrawal record.",
+   "checked": {
+    "texts": 0,
+    "relationship_and_withdrawal_records": [],
+    "may_be_cited": 10
+   },
+   "counts_in_the_denominators": true
+  },
+  "run_kind": "headline",
+  "headline": true
+ },
+ "seconds": 2.290818700013915
+}

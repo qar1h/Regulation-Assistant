@@ -1,0 +1,14 @@
+Answer
+
+What the sources state:
+- On 6 November 2077, non-banking financial companies other than housing finance companies had to run recovery tests for borrower-ledger backups at least once every five calendar months. [1]
+- On 6 November 2077, housing finance companies had to run recovery tests for borrower-ledger backups at least once every nine calendar months. [2]
+
+Limits:
+- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.
+- Whether every part of the question is answered was not checked.
+- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.
+
+Sources:
+[1] FICTION/AVENFOLD/BLR-86, "3. Test interval for companies other than housing finance companies", issued 9 February 2077. Whom it covers, in its own words: "This Circular applies to non-banking financial companies, including housing finance companies."
+[2] FICTION/AVENFOLD/BLR-86, "4. Test interval for housing finance companies", issued 9 February 2077. Whom it covers, in its own words: "This Circular applies to non-banking financial companies, including housing finance companies."

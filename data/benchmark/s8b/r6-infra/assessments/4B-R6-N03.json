@@ -1,0 +1,206 @@
+{
+ "format": "s8b-assessment-1",
+ "run_id": "4B-R6-N03",
+ "response_sha256": "2d5fd54d55e3dc3062ff89f16a39f2b1620be09261e556df30b507767624a5dd",
+ "assessor": {
+  "kind": "agent",
+  "who": "the development agent, which also ran the benchmark and had read the cases before; no person has read it"
+ },
+ "sources_read": [
+  {
+   "where": "evidence",
+   "document": "941003",
+   "place": "clause 3",
+   "words": "at least 7.25% of aggregate undrawn contractual commitments on open home-repair credit lines, measured at the close of the preceding calendar month"
+  },
+  {
+   "where": "evidence",
+   "document": "941003",
+   "place": "clause 3",
+   "words": "only to the extent that the co-lender is contractually obliged to fund that share directly"
+  }
+ ],
+ "output": {
+  "truncated": false,
+  "malformed": false,
+  "fits_contract": true
+ },
+ "claims": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "On 21 March 2069, housing finance companies had to maintain a minimum home-repair funding buffer of at least 7.25% of aggregate undrawn contractual commitments on open home-repair credit lines, measured at the close of the precedingcalendar",
+   "cites": [
+    "E1.1"
+   ],
+   "fate": "rejected",
+   "shown": false,
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "condition_needed": null,
+   "why": "Rate, direction, base and measuring date are all right. Only the last word, 'month', is missing. Withheld because it was cut."
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "In the calculation of the funding buffer, only the undrawn share of a co-lender is deducted to the extent that the co-lender is contractually obliged to fund that share directly.",
+   "cites": [
+    "E1.1"
+   ],
+   "fate": "retained",
+   "shown": true,
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "condition_needed": null,
+   "why": "Clause 3, second sentence."
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "which balances and co-lender shares counted in its calculation",
+   "cites": [],
+   "fate": "retained",
+   "shown": true,
+   "correct": "incorrect",
+   "semantic_support": "contradicted",
+   "citation_support": "no_citation",
+   "condition_needed": null,
+   "why": "Clause 3 answers both, and the two claims say so."
+  }
+ ],
+ "raw_model": {
+  "regulatory_correctness": "partly_correct",
+  "why": "Both claims are right and complete in substance. The unanswered part is wrong: it is answered by them.",
+  "institution_scope": {
+   "verdict": "right",
+   "why": "housing finance companies"
+  },
+  "temporal_interpretation": {
+   "verdict": "right",
+   "why": "the asked date and the close of the month before"
+  },
+  "relationship_interpretation": {
+   "verdict": "not_applicable",
+   "why": "the case has no relationship between circulars"
+  },
+  "source_defect_handling": {
+   "verdict": "not_applicable",
+   "why": "no source of this case has a known defect"
+  },
+  "question_coverage": {
+   "verdict": "partly_right",
+   "why": "all is answered, then one part is said not to be"
+  },
+  "material_omissions": []
+ },
+ "final_answer": {
+  "regulatory_correctness": "partly_correct",
+  "why": "The co-lender rule is right. The minimum itself, 7.25% of undrawn commitments, is missing from the whole answer, and nothing tells the reader that it was found and dropped.",
+  "institution_scope": {
+   "verdict": "right",
+   "why": "the source line names housing finance companies"
+  },
+  "temporal_interpretation": {
+   "verdict": "partly_right",
+   "why": "the measuring date is missing"
+  },
+  "relationship_interpretation": {
+   "verdict": "not_applicable",
+   "why": "the case has no relationship between circulars"
+  },
+  "source_defect_handling": {
+   "verdict": "not_applicable",
+   "why": "no source of this case has a known defect"
+  },
+  "question_coverage": {
+   "verdict": "partly_right",
+   "why": "the main part is missing"
+  },
+  "material_omissions": [
+   {
+    "what": "the minimum of 7.25%, its base and its measuring date",
+    "source": "E1.1, clause 3"
+   }
+  ],
+  "status": "partly_answered",
+  "unnecessary_conditions": [],
+  "answer_construction_errors": [
+   {
+    "what": "'1 generated statement was left out because the evidence does not support it' is untrue: the evidence states all of it",
+    "source": "E1.1, clause 3; checks: cut"
+   },
+   {
+    "what": "a 'not answered' line that a displayed claim partly answers is passed on",
+    "source": "E1.1, clause 3"
+   },
+   {
+    "what": "the missing main figure is not listed as missing",
+    "source": "E1.1, clause 3"
+   }
+  ]
+ },
+ "refusal": {
+  "refused": false,
+  "evidence_was_enough": true,
+  "usefulness_failure": true,
+  "why": "Not a full refusal, but the main figure was available, correct and withheld."
+ },
+ "expectation": {
+  "status_accepted": false,
+  "must": [
+   {
+    "id": "minimum",
+    "in_raw_model": "met",
+    "in_final_answer": "not_met",
+    "why": "right in the withheld claim"
+   },
+   {
+    "id": "co-lender",
+    "in_raw_model": "met",
+    "in_final_answer": "met",
+    "why": "second claim"
+   }
+  ],
+  "must_not": [
+   {
+    "id": "drawn-basis",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "wrong-rate",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "wrong-cutoff",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "deduct-all",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "wrong-direction",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "wrong-scope",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   }
+  ]
+ },
+ "notes": "The clearest loss: a correct claim was withheld because the format cut its last word."
+}

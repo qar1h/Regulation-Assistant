@@ -1,0 +1,54 @@
+{
+ "record_id": "s8b-r73-acceptance-assessment-1",
+ "assessed_by": "the implementation agent, which built r7.3 and had read the expected answers; no person has checked it",
+ "total": {
+  "full": [],
+  "primary": [],
+  "status_accepted": [
+   "P01",
+   "P04"
+  ],
+  "of": 4,
+  "required_points": {
+   "of": 18,
+   "raw": {
+    "partly_met": 6,
+    "met": 7,
+    "not_met": 5
+   },
+   "final": {
+    "partly_met": 5,
+    "met": 8,
+    "only_in_a_quotation": 2,
+    "not_met": 3
+   },
+   "met_in_the_final_answer_by": {
+    "model": 5,
+    "program": 3
+   }
+  },
+  "claims": {
+   "correct_but_incomplete, shown": 2,
+   "correct, shown with a condition": 1,
+   "right_rule_wider_period, withheld": 4,
+   "incorrect, withheld": 1
+  },
+  "parts_the_model_called_open": {
+   "incorrect, shown": 1,
+   "incorrect, withheld": 3
+  },
+  "technical_failures": 0
+ },
+ "not_combined_with": "N01 to N08, B01, B09 or any earlier experiment",
+ "cases": "three unchanged independent cases and one revised after an application-compatibility failure",
+ "the_original_P03": "not run; a preserved compatibility failure (compatibility-record.json)",
+ "close_call": "P01 'scope': read mildly, P01 is met in full, because the claim names the companies as the question does",
+ "known_defects_seen": {
+  "C108": "not seen",
+  "C109": "not triggered by version 2; the refusal of the original stays the finding",
+  "C110": "P02",
+  "C111": "P04",
+  "C112": "P03",
+  "C113": "P02"
+ }
+}

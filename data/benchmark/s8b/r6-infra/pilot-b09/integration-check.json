@@ -1,0 +1,58 @@
+{
+ "record_id": "s8b-r6-pilot-integration-1",
+ "made": "2026-12-28T01:19:45+0530",
+ "run_id": "4B-R6-B09",
+ "how": "a separate script read the nine saved files; the stage records were made again from the saved response, without a model",
+ "files": {
+  "4B-R6-B09_added.json": "abe291a951a6ce133a726b173fa84bced59bca79b6c6761b3b5b2e66e764f3d9",
+  "4B-R6-B09_answer.json": "d088eae751065b92566e70c984aa2ae537eeed042fe367cf853c8a62475f17ed",
+  "4B-R6-B09_checks.json": "7c61fad90d3a4a9f1a534353847a8ebe81daffcd86555a36349dcb23b919afec",
+  "4B-R6-B09_monitor.json": "68944eb7298841f00a91129004ea4ac8753ce2e6f054e9bb434d555f6a5af2df",
+  "4B-R6-B09_parsed.json": "20e120f80ef12c4add8398930dd32dbc1cabc0223c1e82de2ea69909b8af5081",
+  "4B-R6-B09_proposed.json": "2687289147830f17734adb91ba71e75b1d8815c1dd942b80c8d4e0365531ba4c",
+  "4B-R6-B09_request.json": "5bbed350a910ec47a8e8a837e0531fa35983d7b09ef1d09cc36a28ecec8abf38",
+  "4B-R6-B09_response.json": "ba254a556d514264dcbded76a437f3664542ce3a0391f49657d2174b78e99667",
+  "4B-R6-B09_run.json": "11af61f579d4e11ca93600d1956d0afcb313ee3c17ca64fc056144dc185b2d31"
+ },
+ "checks": {
+  "nine files, all of this run": true,
+  "saved body hash": true,
+  "saved prompt is the approved one": true,
+  "messages and format": true,
+  "saved evidence is the approved one": true,
+  "model, context, options, no think field": true,
+  "context reported by Ollama": true,
+  "identity as approved": true,
+  "authorisation named in the run record": true,
+  "prompt tokens declared = counted = processed": true,
+  "run record holds the same response": true,
+  "every stage names this response": true,
+  "stages made again are the same": true,
+  "raw text kept in proposed": true,
+  "output fits the sent schema (own check)": true,
+  "one check row for each text of the model": true,
+  "monitor has every phase": true,
+  "power on mains in every reading": true
+ },
+ "verdict": "pass: every record exists, belongs to this run and agrees with the others",
+ "withheld_text": {
+  "in_this_run": "the model wrote no claim, so nothing was rejected. This run does not show how the runner treats a rejected claim of a real output",
+  "tried_offline": "five wrong claims written by hand (replacement stated, the same text also in limits and not_answered, reversed direction, superseded, no replacement exists) on this evidence with the frozen code: all rejected, none of the text in the final answer. A cut output gives output_failed. This is no proof for other wordings; the checker is known to miss some"
+ },
+ "origin_of_the_final_answer": {
+  "from_the_model": 1,
+  "sentence": "The relationship between RBI/2004-05/69 and another circular is not established with certainty due to missing or uncertain records.",
+  "everything_else": "the program, from the records",
+  "an_empty_output_gives": "the same answer without that sentence, and the same status"
+ },
+ "guard": {
+  "requests_that_left": [
+   "three reads of the model description",
+   "one load",
+   "one chat",
+   "one unload",
+   "reads of version, models and loaded models"
+  ],
+  "blocked_during_the_run": "only Python's own question for the Windows version ('ver')"
+ }
+}

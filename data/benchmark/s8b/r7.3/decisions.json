@@ -1,0 +1,15 @@
+{
+ "record_id": "s8b-r73-decisions-1",
+ "recorded": "2026-12-28",
+ "source": "brief 'S8-B - Final r7.3 numerical parsing correction' of the architecture review",
+ "r7.2_review": "accepted",
+ "r7.2_offline_replay": {
+  "full_acceptance_would_be": "6 of 8", "accepted_status_would_be": "7 of 8",
+  "changes_to_displayed_claims_records_extracts_or_genuine_gaps": "none",
+  "kind": "offline replay results, not new generation results", "human_validation": "none"
+ },
+ "accepted_policy": "uncertain completeness as built in r7.2: 'could not be determined' keeps an answer partial, and is not redesigned",
+ "approved": ["C106, within the component that reads numbers", "a versioned freeze r7.3", "the minimum runner compatibility", "specification 4 with updated version references"],
+ "not_approved": ["any generation", "writing or commissioning the four fresh cases", "C91 and C92", "other defects", "an unrestricted audit of number parsing", "S8-C, S9, Phase 6"],
+ "historical_results_changed": []
+}

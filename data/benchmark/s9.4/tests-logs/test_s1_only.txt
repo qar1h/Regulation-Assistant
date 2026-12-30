@@ -1,0 +1,59 @@
+the freeze
+ok   without one nothing starts
+ok   it names the implementation, the question, the parser, the configuration, the path, what is forbidden, the stop and the open overlap
+ok   the question and the points for a reader are those of both earlier freezes, to the letter
+ok   the implementation is pipeline4
+ok   the stop is the genuine one
+ok   the overlap is told as not assessed, in the words of the review
+ok   it holds, and a second one is refused
+who may start what
+ok   no approval
+ok   the approval of the review is no confirmation of the owner
+ok   a confirmation without words is refused
+ok   a confirmation given by somebody else is refused
+ok   a confirmation for another question is refused
+ok   a confirmation old is refused
+ok   a confirmation without physically_present is refused
+ok   a confirmation without mains_power is refused
+ok   a confirmation without ventilation_unobstructed is refused
+ok   a confirmation without unnecessary_applications_closed is refused
+ok   a confirmation without permission_for_s1_only is refused
+ok   an approval with more questions is refused
+ok   an approval with another freeze is refused
+ok   an approval with other words on the overlap is refused
+ok   with everything S1 may start
+ok   'S2' may not
+ok   'S3' may not
+ok   'S4' may not
+ok   'S5' may not
+ok   's1' may not
+ok   '' may not
+ok   None may not
+ok   'What holding period applied from 1 July to 30 September 2021?' may not
+ok   'Which limit applied from 1 May to 30 June 2015?' may not
+ok   a stop that has gone, or another one, is a reason to refuse
+ok   a change of the code is a reason to refuse
+the run, with an invented question in the place of S1
+ok   it hands over the frozen question
+ok   every check passes
+ok   whether the answer is right is left to a reader, with the frozen points
+ok   it is asked once
+ok   another outcome is found
+ok   a day put in its place is found
+ok   another route is found
+ok   a loaded index is found
+ok   words about the circulars is found
+ok   a trace that was not saved is found
+ok   a changed stop is found
+ok   a model library is found
+ok   an opened index file is found
+ok   an open lock is found
+ok   heat is found
+ok   a new file beside the stop is found
+ok   a failure is written down and is not tried again
+what the process may not do during S1
+ok   index, graph, evaluation files, store, models, Ollama
+ok   no store and no model library is in this process
+ok   the earlier freezes and the stop are unchanged
+ok   the real folder has no result, and no confirmation written by this test
+PASS

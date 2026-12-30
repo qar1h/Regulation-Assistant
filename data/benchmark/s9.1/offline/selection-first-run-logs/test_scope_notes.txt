@@ -1,0 +1,13 @@
+ok   every quotation stands in the parsed text and on the page
+ok   the saved file is what the builder makes
+ok   no note establishes a scope
+ok   the same words in two notifications are told apart
+ok   9658: paragraph 23 of the small and of the large companies
+ok   a passage outside every notification has no note
+ok   refused: a changed quotation
+ok   refused: another document
+ok   refused: an address from the body
+ok   refused: passages of another notification
+ok   no scope statement of the frozen reader is changed
+ok   and no verdict
+PASS

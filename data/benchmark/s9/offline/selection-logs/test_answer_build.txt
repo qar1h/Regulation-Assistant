@@ -1,0 +1,48 @@
+claims
+  ok   a claim without a finding is shown as the model wrote it
+  ok   its source, clause and period come from the evidence
+  ok   it is never called verified
+  ok   a wrong group is withheld, not shown with a warning
+  ok   the trace keeps the text and the reason
+  ok   nothing is corrected into another claim
+  ok   an independent right claim stays
+  ok   the asked group that no source covers is named as not answered
+  ok   a repeat is shown once
+  ok   an unresolved claim is shown only with its condition
+limits added from the evidence
+  ok   an assumed start date is disclosed though the model says nothing
+  ok   an unanswered part is kept
+  ok   an established start date gets no such note
+  ok   a source defect is disclosed and the rule is not settled
+  ok   two texts that disagree: both are shown, neither as the rule
+  ok   a wrong note is withheld like a wrong claim
+  ok   the collection note is always there
+comparisons
+  ok   both periods have their own claim
+  ok   one period is not a complete comparison
+  ok   one sentence over two periods is not settled
+  ok   the asked group is tested in each period
+  ok   a period without rule text is said to have none
+relationships are told from the records
+  ok   a stated replacement is told although the model wrote nothing
+  ok   its direction
+  ok   a consolidation is not told as a replacement
+  ok   missing evidence is not told as absence
+  ok   B09: the false replacement is withheld and the question stays open
+failed outputs
+  ok   cut: nothing of it is shown
+  ok   malformed: nothing of it is shown
+  ok   the records are still told after a failed output
+completeness
+  ok   no evidence: not answered, with a reason
+  ok   eight claims are never complete
+what reaches the reader
+  ok   A05: no program words
+  ok   A08: no program words
+  ok   B09: no program words
+  ok   B04: no program words
+  ok   B08: no program words
+  ok   B01: no program words
+  ok   B01: the HFC rule stays usable, and the NBFC question stays open
+
+all passed

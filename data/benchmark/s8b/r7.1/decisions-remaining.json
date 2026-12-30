@@ -1,0 +1,32 @@
+{
+ "record_id": "s8b-r71-decisions-2",
+ "recorded": "2026-12-28",
+ "source": "the same brief",
+ "b09": {
+  "watchdog": "operated as intended",
+  "cause": "Fortnite and other GPU work are plausible contributors; causation is not conclusively established",
+  "assessment": "stays valid as a development observation",
+  "performance": "unsuitable for comparisons of normal runtime; kept as a historical record",
+  "claims": "five correct ones withheld without need, one incorrect one withheld through the same parsing defect",
+  "final_answer": "correct, from deterministic construction",
+  "C102": "not fixed"
+ },
+ "approved": [
+  "N01",
+  "N02",
+  "N03",
+  "N04",
+  "N05",
+  "N06",
+  "N07",
+  "N08",
+  "B01"
+ ],
+ "each": "once, in this order, on the unchanged r7.1 freeze",
+ "not_approved": [
+  "B09 again",
+  "any correction of C91, C92 or C102",
+  "cases P01 to P04",
+  "another model"
+ ]
+}

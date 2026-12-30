@@ -1,0 +1,78 @@
+{
+ "run_id": "4B-R6-N02",
+ "stage": "checks",
+ "stages_version": "s8b-run-stages-1",
+ "response_sha256": "85fe6eeb57d1a6a8260884e0c101a180ec2dcfa85a3be84884ba343dfd6954f5",
+ "note": "Simple checks compared each text with the cited evidence. 'retained' means that no check found anything against the claim, not that it is right. 'conditionally_retained' means that something about it is open and it is shown with that condition; the claim may still be wrong.",
+ "claim_check": "s8-claim-check-1",
+ "counts": {
+  "claims": {
+   "retained": 1
+  },
+  "limits": {
+   "rejected": 1
+  },
+  "not_answered": {
+   "retained": 1
+  }
+ },
+ "items": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "The retention period for key destruction certificates held by core investment companies was 27 months from the date of the entry closing that batch in the key destruction register.",
+   "cites": [
+    "E1.1"
+   ],
+   "outcome": "consistent",
+   "fate": "retained",
+   "findings": [],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [
+    "as_of[0]"
+   ],
+   "groups": [
+    "cic"
+   ],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "limits",
+   "n": 1,
+   "text": "The start date of the retention period is not established by the circulars themselves; it is assumed to be the date of the entry closing the",
+   "cites": [],
+   "outcome": "violation",
+   "fate": "rejected",
+   "findings": [
+    {
+     "check": "cut",
+     "outcome": "violation",
+     "why": "the text ends at its bound without an end mark: it was cut"
+    }
+   ],
+   "shown": false,
+   "why_not_shown": "a check found a violation",
+   "repeats": null,
+   "periods": [],
+   "groups": [],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "When the retention period started for each batch",
+   "cites": [],
+   "outcome": "consistent",
+   "fate": "retained",
+   "findings": [],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [],
+   "groups": [],
+   "semantic_support": "not_assessed"
+  }
+ ]
+}

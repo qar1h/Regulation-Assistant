@@ -1,0 +1,4197 @@
+{
+ "evidence_version": "s8-evidence-1",
+ "config": {
+  "ordinary_budget": 5,
+  "extended_budget": 8,
+  "context_budget": 8,
+  "s5_selection": "fused_rank_order",
+  "expansion_status": "proposed",
+  "expansion_max_requests_per_segment": 1,
+  "expansion_max_groups_per_request": 3,
+  "source": "config.yaml:retrieve.evidence",
+  "fingerprint": "5e110d63253680018fc3f2fdd8b5fe543869b15508a10c9715b4d878f5744a98"
+ },
+ "scope_rules": {
+  "version": "s8-scope-1",
+  "fingerprint": "a3a1caded65d46bab7b620e5b85e39266debc0ef6faa028b111b820ec702606c",
+  "documents_with_statement": 21,
+  "explicit_applicable": 13,
+  "ambiguous_or_mixed": 8,
+  "passages_with_heading_exclusion": 1,
+  "source": "explicit applicability statements under an Applicability heading, and 'not applicable to' clause headings; never titles, mentions or evaluation data"
+ },
+ "scope_load": {
+  "seconds": 0.8780378999945242,
+  "peak_traced_memory_mib": 65.51327133178711
+ },
+ "not_accuracy": "counts, sizes and costs of what S8-A hands on; nothing here says whether any evidence answers its question. S7 uses fixed fake logits: list shapes only",
+ "phrasings": 44,
+ "status_counts": {
+  "s5|clarification_required": 8,
+  "s5|invalid_input": 1,
+  "s5|no_structural_evidence": 1,
+  "s5|partially_available": 4,
+  "s5|ready_for_generation_assessment": 26,
+  "s5|relationship_only_undated": 2,
+  "s5|unsupported_request": 2,
+  "s7|no_structural_evidence": 1,
+  "s7|partially_available": 4,
+  "s7|ready_for_generation_assessment": 26,
+  "s7|relationship_only_undated": 2,
+  "s7|unsupported_request": 2
+ },
+ "s5": {
+  "bundles": 44,
+  "retrieved_bundles": 31,
+  "cards_per_retrieved_bundle": {
+   "n": 31,
+   "min": 8,
+   "median": 8,
+   "max": 104,
+   "total": 633
+  },
+  "segments_per_retrieved_bundle": {
+   "n": 31,
+   "min": 1,
+   "median": 1,
+   "max": 13,
+   "total": 79
+  },
+  "bands_total": {
+   "context": 24,
+   "extended": 228,
+   "mandatory": 1,
+   "ordinary": 380
+  },
+  "roles_total": {
+   "applicable_rule_evidence": 609,
+   "historical_context": 24
+  },
+  "mandatory_per_bundle": {
+   "n": 31,
+   "min": 0,
+   "median": 0,
+   "max": 1,
+   "total": 1
+  },
+  "citations_total": 657,
+  "multi_member_cards_total": 23,
+  "combined_entry_citations_total": 2,
+  "distinct_documents_per_bundle": {
+   "n": 31,
+   "min": 2,
+   "median": 7,
+   "max": 18,
+   "total": 237
+  },
+  "card_chars_per_bundle": {
+   "n": 31,
+   "min": 695,
+   "median": 13438,
+   "max": 118416,
+   "total": 748000
+  },
+  "distinct_text_chars_per_bundle": {
+   "n": 31,
+   "min": 695,
+   "median": 11418,
+   "max": 34392,
+   "total": 410294
+  },
+  "repeated_chars_share_per_bundle": {
+   "n": 31,
+   "min": 0.0,
+   "median": 0.0,
+   "max": 0.7951,
+   "total": 5.7322999999999995
+  },
+  "bundles_with_text_in_several_segments": 9,
+  "generation_input_evidence_chars": {
+   "n": 31,
+   "min": 695,
+   "median": 13438,
+   "max": 118416,
+   "total": 748000
+  },
+  "generation_input_json_bytes": {
+   "n": 44,
+   "min": 1428,
+   "median": 23367.5,
+   "max": 260393,
+   "total": 1891571
+  },
+  "bundle_json_bytes": {
+   "n": 44,
+   "min": 4141,
+   "median": 265095.0,
+   "max": 1370884,
+   "total": 16296363
+  },
+  "finding_frequency": {
+   "clarification_required": 8,
+   "coexisting_editions_order_not_established": 21,
+   "expansion_available": 31,
+   "institution_contrast_or_exclusion_in_question": 2,
+   "institution_scope_mismatch": 4,
+   "institution_scope_not_established_for_any_card": 6,
+   "invalid_input": 1,
+   "relationship_identity_unverified": 1,
+   "requested_container_location_unresolved": 1,
+   "requested_document_not_eligible": 2,
+   "requested_provision_excluded_here": 1,
+   "segment_after_snapshot": 1,
+   "segment_future": 1,
+   "snapshot_bound_not_verified": 1,
+   "snapshot_gap_no_general_rule": 3,
+   "start_dates_not_established": 28
+  },
+  "finding_occurrences": {
+   "clarification_required": 8,
+   "coexisting_editions_order_not_established": 67,
+   "expansion_available": 79,
+   "institution_contrast_or_exclusion_in_question": 2,
+   "institution_scope_mismatch": 4,
+   "institution_scope_not_established_for_any_card": 17,
+   "invalid_input": 1,
+   "relationship_identity_unverified": 1,
+   "requested_container_location_unresolved": 1,
+   "requested_document_not_eligible": 2,
+   "requested_provision_excluded_here": 1,
+   "segment_after_snapshot": 1,
+   "segment_future": 1,
+   "snapshot_bound_not_verified": 1,
+   "snapshot_gap_no_general_rule": 3,
+   "start_dates_not_established": 74
+  },
+  "scope_status_of_citations": {
+   "ambiguous_or_mixed": 21,
+   "explicit_applicable": 76,
+   "mixed": 1,
+   "not_established": 559
+  },
+  "scope_outcomes_of_citations": {
+   "match": 8,
+   "mismatch": 12,
+   "overlap_not_established": 18,
+   "scope_not_established": 154
+  },
+  "start_date_states_of_units": {
+   "assumed_issue_date": 215,
+   "established": 306,
+   "multiple_dates_not_resolved": 20,
+   "publication_date_unknown": 15,
+   "restated_from_older_instrument": 101
+  },
+  "citations_with_source_quality_warning": 0,
+  "citations_with_documented_amendment": 0,
+  "citations_with_edition_group": 138,
+  "records_total": {
+   "excluded": 806,
+   "relationship": 6,
+   "withdrawal": 171
+  }
+ },
+ "s7": {
+  "bundles": 35,
+  "retrieved_bundles": 31,
+  "cards_per_retrieved_bundle": {
+   "n": 31,
+   "min": 8,
+   "median": 8,
+   "max": 104,
+   "total": 633
+  },
+  "segments_per_retrieved_bundle": {
+   "n": 31,
+   "min": 1,
+   "median": 1,
+   "max": 13,
+   "total": 79
+  },
+  "bands_total": {
+   "context": 24,
+   "extended": 228,
+   "mandatory": 1,
+   "ordinary": 380
+  },
+  "roles_total": {
+   "applicable_rule_evidence": 609,
+   "historical_context": 24
+  },
+  "mandatory_per_bundle": {
+   "n": 31,
+   "min": 0,
+   "median": 0,
+   "max": 1,
+   "total": 1
+  },
+  "citations_total": 647,
+  "multi_member_cards_total": 13,
+  "combined_entry_citations_total": 0,
+  "distinct_documents_per_bundle": {
+   "n": 31,
+   "min": 4,
+   "median": 7,
+   "max": 18,
+   "total": 253
+  },
+  "card_chars_per_bundle": {
+   "n": 31,
+   "min": 4371,
+   "median": 14152,
+   "max": 116529,
+   "total": 677863
+  },
+  "distinct_text_chars_per_bundle": {
+   "n": 31,
+   "min": 3839,
+   "median": 10452,
+   "max": 32906,
+   "total": 407084
+  },
+  "repeated_chars_share_per_bundle": {
+   "n": 31,
+   "min": 0.0,
+   "median": 0.0,
+   "max": 0.7555,
+   "total": 5.7157
+  },
+  "bundles_with_text_in_several_segments": 9,
+  "generation_input_evidence_chars": {
+   "n": 31,
+   "min": 4371,
+   "median": 14152,
+   "max": 116529,
+   "total": 677863
+  },
+  "generation_input_json_bytes": {
+   "n": 35,
+   "min": 1848,
+   "median": 28459,
+   "max": 285653,
+   "total": 1797037
+  },
+  "bundle_json_bytes": {
+   "n": 35,
+   "min": 5553,
+   "median": 344125,
+   "max": 1413958,
+   "total": 14693599
+  },
+  "finding_frequency": {
+   "coexisting_editions_order_not_established": 21,
+   "documented_amendment_not_located": 1,
+   "expansion_available": 31,
+   "institution_contrast_or_exclusion_in_question": 2,
+   "institution_scope_mismatch": 4,
+   "institution_scope_not_established_for_any_card": 6,
+   "relationship_identity_unverified": 1,
+   "requested_container_location_unresolved": 1,
+   "requested_document_not_eligible": 2,
+   "requested_provision_excluded_here": 1,
+   "segment_after_snapshot": 1,
+   "segment_future": 1,
+   "snapshot_bound_not_verified": 1,
+   "snapshot_gap_no_general_rule": 3,
+   "source_quality_warning": 1,
+   "start_dates_not_established": 29
+  },
+  "finding_occurrences": {
+   "coexisting_editions_order_not_established": 67,
+   "documented_amendment_not_located": 5,
+   "expansion_available": 79,
+   "institution_contrast_or_exclusion_in_question": 2,
+   "institution_scope_mismatch": 4,
+   "institution_scope_not_established_for_any_card": 17,
+   "relationship_identity_unverified": 1,
+   "requested_container_location_unresolved": 1,
+   "requested_document_not_eligible": 2,
+   "requested_provision_excluded_here": 1,
+   "segment_after_snapshot": 1,
+   "segment_future": 1,
+   "snapshot_bound_not_verified": 1,
+   "snapshot_gap_no_general_rule": 3,
+   "source_quality_warning": 1,
+   "start_dates_not_established": 75
+  },
+  "scope_status_of_citations": {
+   "ambiguous_or_mixed": 38,
+   "explicit_applicable": 62,
+   "not_established": 547
+  },
+  "scope_outcomes_of_citations": {
+   "match": 5,
+   "mismatch": 9,
+   "overlap_not_established": 15,
+   "scope_not_established": 171
+  },
+  "start_date_states_of_units": {
+   "assumed_issue_date": 187,
+   "established": 302,
+   "multiple_dates_not_resolved": 26,
+   "publication_date_unknown": 15,
+   "restated_from_older_instrument": 117
+  },
+  "citations_with_source_quality_warning": 1,
+  "citations_with_documented_amendment": 5,
+  "citations_with_edition_group": 138,
+  "records_total": {
+   "excluded": 806,
+   "relationship": 6,
+   "withdrawal": 192
+  }
+ },
+ "time_s": {
+  "s5": {
+   "n": 44,
+   "min": 0.00034410000080242753,
+   "median": 0.0320740500028478,
+   "max": 0.3929702000168618,
+   "total": 2.56643120010267
+  },
+  "s7": {
+   "n": 35,
+   "min": 0.0007498999766539782,
+   "median": 0.03587870000046678,
+   "max": 0.26520850000088103,
+   "total": 2.1085669998719823
+  }
+ },
+ "peak_traced_memory_mib_one_prepare": {
+  "median": 1.9875268936157227,
+  "max": 16.397149085998535
+ },
+ "checker": {
+  "checked": 79,
+  "problems": []
+ },
+ "per_bundle": {
+  "s5": [
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 5,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 15889,
+    "distinct_text_chars": 15889,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "institution_scope_not_established_for_any_card": 1,
+     "institution_scope_mismatch": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "explicit_applicable": 7,
+     "not_established": 1
+    },
+    "scope_outcomes": {
+     "overlap_not_established": 2,
+     "mismatch": 5,
+     "scope_not_established": 1
+    },
+    "start_date_states": {
+     "publication_date_unknown": 2,
+     "established": 5,
+     "multiple_dates_not_resolved": 1
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 179252,
+    "generation_input_json_bytes": 30737,
+    "generation_input_evidence_chars": 15889,
+    "id": "DEV-01",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 6,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 17224,
+    "distinct_text_chars": 17224,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "institution_scope_not_established_for_any_card": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "explicit_applicable": 8
+    },
+    "scope_outcomes": {
+     "overlap_not_established": 8
+    },
+    "start_date_states": {
+     "multiple_dates_not_resolved": 2,
+     "established": 6
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 80589,
+    "generation_input_json_bytes": 31727,
+    "generation_input_evidence_chars": 17224,
+    "id": "DEV-02",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 5,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 18500,
+    "distinct_text_chars": 18500,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "institution_scope_not_established_for_any_card": 1,
+     "institution_scope_mismatch": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "explicit_applicable": 6,
+     "not_established": 2
+    },
+    "scope_outcomes": {
+     "overlap_not_established": 3,
+     "mismatch": 3,
+     "scope_not_established": 2
+    },
+    "start_date_states": {
+     "publication_date_unknown": 3,
+     "established": 3,
+     "multiple_dates_not_resolved": 2
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 106074,
+    "generation_input_json_bytes": 33380,
+    "generation_input_evidence_chars": 18500,
+    "id": "DEV-03",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 7,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 7185,
+    "distinct_text_chars": 7185,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 7
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "institution_scope_not_established_for_any_card": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 8
+    },
+    "scope_outcomes": {
+     "scope_not_established": 8
+    },
+    "start_date_states": {
+     "restated_from_older_instrument": 2,
+     "established": 4,
+     "assumed_issue_date": 2
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 3,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 417284,
+    "generation_input_json_bytes": 22872,
+    "generation_input_evidence_chars": 7185,
+    "id": "DEV-04",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 2,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 3973,
+    "distinct_text_chars": 3973,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 2
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 8
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 5,
+     "assumed_issue_date": 3
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 5,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 381211,
+    "generation_input_json_bytes": 19454,
+    "generation_input_evidence_chars": 3973,
+    "id": "DEV-05",
+    "state": "retrieved"
+   },
+   {
+    "segments": 7,
+    "cards": 56,
+    "bands": {
+     "ordinary": 35,
+     "extended": 21
+    },
+    "roles": {
+     "applicable_rule_evidence": 56
+    },
+    "citations": 56,
+    "pieces": 56,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 10,
+    "distinct_entries": 13,
+    "distinct_texts": 13,
+    "texts_in_several_segments": 9,
+    "card_chars": 71647,
+    "distinct_text_chars": 14678,
+    "repeated_chars_share": 0.7951344787639398,
+    "records": {
+     "excluded": 70,
+     "relationship": 0,
+     "withdrawal": 10
+    },
+    "findings": {
+     "start_dates_not_established": 7,
+     "coexisting_editions_order_not_established": 7,
+     "expansion_available": 7
+    },
+    "scope_status": {
+     "not_established": 55,
+     "ambiguous_or_mixed": 1
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "restated_from_older_instrument": 15,
+     "established": 32,
+     "assumed_issue_date": 9
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 8,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 946691,
+    "generation_input_json_bytes": 163056,
+    "generation_input_evidence_chars": 71647,
+    "id": "DEV-06",
+    "state": "retrieved"
+   },
+   {
+    "segments": 5,
+    "cards": 40,
+    "bands": {
+     "ordinary": 25,
+     "extended": 15
+    },
+    "roles": {
+     "applicable_rule_evidence": 40
+    },
+    "citations": 40,
+    "pieces": 40,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 9,
+    "distinct_entries": 10,
+    "distinct_texts": 10,
+    "texts_in_several_segments": 9,
+    "card_chars": 59935,
+    "distinct_text_chars": 14427,
+    "repeated_chars_share": 0.7592892299991658,
+    "records": {
+     "excluded": 50,
+     "relationship": 0,
+     "withdrawal": 9
+    },
+    "findings": {
+     "start_dates_not_established": 5,
+     "institution_scope_not_established_for_any_card": 5,
+     "coexisting_editions_order_not_established": 5,
+     "expansion_available": 5
+    },
+    "scope_status": {
+     "not_established": 40
+    },
+    "scope_outcomes": {
+     "scope_not_established": 80
+    },
+    "start_date_states": {
+     "assumed_issue_date": 21,
+     "established": 13,
+     "restated_from_older_instrument": 6
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 8,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 902481,
+    "generation_input_json_bytes": 131167,
+    "generation_input_evidence_chars": 59935,
+    "id": "DEV-07",
+    "state": "retrieved"
+   },
+   {
+    "segments": 0,
+    "cards": 0,
+    "bands": {},
+    "roles": {},
+    "citations": 0,
+    "pieces": 0,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 0,
+    "distinct_entries": 0,
+    "distinct_texts": 0,
+    "texts_in_several_segments": 0,
+    "card_chars": 0,
+    "distinct_text_chars": 0,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 0,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "clarification_required": 1
+    },
+    "scope_status": {},
+    "scope_outcomes": {},
+    "start_date_states": {},
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "clarification_required",
+    "bundle_json_bytes": 4321,
+    "generation_input_json_bytes": 1514,
+    "generation_input_evidence_chars": 0,
+    "id": "DEV-08",
+    "state": "needs_clarification"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 9,
+    "pieces": 9,
+    "combined_entries": 0,
+    "multi_member_cards": 1,
+    "distinct_documents": 9,
+    "distinct_entries": 9,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 11887,
+    "distinct_text_chars": 11887,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 9
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 9
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "assumed_issue_date": 2,
+     "established": 3,
+     "restated_from_older_instrument": 4
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 1,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 690224,
+    "generation_input_json_bytes": 28636,
+    "generation_input_evidence_chars": 11887,
+    "id": "DEV-09",
+    "state": "retrieved"
+   },
+   {
+    "segments": 13,
+    "cards": 104,
+    "bands": {
+     "ordinary": 60,
+     "extended": 36,
+     "context": 8
+    },
+    "roles": {
+     "applicable_rule_evidence": 96,
+     "historical_context": 8
+    },
+    "citations": 104,
+    "pieces": 104,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 16,
+    "distinct_entries": 25,
+    "distinct_texts": 25,
+    "texts_in_several_segments": 18,
+    "card_chars": 93389,
+    "distinct_text_chars": 31374,
+    "repeated_chars_share": 0.6640503699579179,
+    "records": {
+     "excluded": 130,
+     "relationship": 0,
+     "withdrawal": 16
+    },
+    "findings": {
+     "start_dates_not_established": 12,
+     "coexisting_editions_order_not_established": 13,
+     "expansion_available": 13,
+     "snapshot_gap_no_general_rule": 1
+    },
+    "scope_status": {
+     "not_established": 92,
+     "ambiguous_or_mixed": 12
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 63,
+     "restated_from_older_instrument": 18,
+     "assumed_issue_date": 23
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 22,
+    "status": "partially_available",
+    "bundle_json_bytes": 1370884,
+    "generation_input_json_bytes": 260393,
+    "generation_input_evidence_chars": 93389,
+    "id": "DEV-10",
+    "state": "retrieved"
+   },
+   {
+    "segments": 2,
+    "cards": 16,
+    "bands": {
+     "ordinary": 10,
+     "extended": 6
+    },
+    "roles": {
+     "applicable_rule_evidence": 16
+    },
+    "citations": 18,
+    "pieces": 18,
+    "combined_entries": 0,
+    "multi_member_cards": 2,
+    "distinct_documents": 5,
+    "distinct_entries": 9,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 8,
+    "card_chars": 12176,
+    "distinct_text_chars": 6088,
+    "repeated_chars_share": 0.5,
+    "records": {
+     "excluded": 20,
+     "relationship": 0,
+     "withdrawal": 5
+    },
+    "findings": {
+     "start_dates_not_established": 2,
+     "coexisting_editions_order_not_established": 2,
+     "expansion_available": 2
+    },
+    "scope_status": {
+     "not_established": 18
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 12,
+     "restated_from_older_instrument": 4,
+     "assumed_issue_date": 2
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 4,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 275290,
+    "generation_input_json_bytes": 43932,
+    "generation_input_evidence_chars": 12176,
+    "id": "DEV-11",
+    "state": "retrieved"
+   },
+   {
+    "segments": 7,
+    "cards": 56,
+    "bands": {
+     "ordinary": 35,
+     "extended": 21
+    },
+    "roles": {
+     "applicable_rule_evidence": 56
+    },
+    "citations": 64,
+    "pieces": 64,
+    "combined_entries": 0,
+    "multi_member_cards": 8,
+    "distinct_documents": 18,
+    "distinct_entries": 21,
+    "distinct_texts": 19,
+    "texts_in_several_segments": 10,
+    "card_chars": 61299,
+    "distinct_text_chars": 31605,
+    "repeated_chars_share": 0.4844124700239808,
+    "records": {
+     "excluded": 70,
+     "relationship": 0,
+     "withdrawal": 12
+    },
+    "findings": {
+     "start_dates_not_established": 7,
+     "coexisting_editions_order_not_established": 6,
+     "expansion_available": 7
+    },
+    "scope_status": {
+     "not_established": 59,
+     "explicit_applicable": 5
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 23,
+     "assumed_issue_date": 31,
+     "restated_from_older_instrument": 4,
+     "publication_date_unknown": 1,
+     "multiple_dates_not_resolved": 5
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 12,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 638162,
+    "generation_input_json_bytes": 163848,
+    "generation_input_evidence_chars": 61299,
+    "id": "DEV-12",
+    "state": "retrieved"
+   },
+   {
+    "segments": 8,
+    "cards": 64,
+    "bands": {
+     "ordinary": 40,
+     "extended": 24
+    },
+    "roles": {
+     "applicable_rule_evidence": 64
+    },
+    "citations": 64,
+    "pieces": 64,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 13,
+    "distinct_entries": 18,
+    "distinct_texts": 18,
+    "texts_in_several_segments": 10,
+    "card_chars": 118416,
+    "distinct_text_chars": 34392,
+    "repeated_chars_share": 0.709566274827726,
+    "records": {
+     "excluded": 80,
+     "relationship": 0,
+     "withdrawal": 9
+    },
+    "findings": {
+     "start_dates_not_established": 8,
+     "institution_scope_not_established_for_any_card": 8,
+     "coexisting_editions_order_not_established": 7,
+     "expansion_available": 8
+    },
+    "scope_status": {
+     "not_established": 58,
+     "explicit_applicable": 3,
+     "ambiguous_or_mixed": 3
+    },
+    "scope_outcomes": {
+     "scope_not_established": 61,
+     "overlap_not_established": 3
+    },
+    "start_date_states": {
+     "established": 22,
+     "assumed_issue_date": 29,
+     "restated_from_older_instrument": 9,
+     "publication_date_unknown": 3,
+     "multiple_dates_not_resolved": 1
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 1330047,
+    "generation_input_json_bytes": 229329,
+    "generation_input_evidence_chars": 118416,
+    "id": "DEV-13",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 6,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 8510,
+    "distinct_text_chars": 8510,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 6
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 8
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "assumed_issue_date": 3,
+     "established": 5
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 635985,
+    "generation_input_json_bytes": 23972,
+    "generation_input_evidence_chars": 8510,
+    "id": "DEV-14",
+    "state": "retrieved"
+   },
+   {
+    "segments": 0,
+    "cards": 0,
+    "bands": {},
+    "roles": {},
+    "citations": 0,
+    "pieces": 0,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 0,
+    "distinct_entries": 0,
+    "distinct_texts": 0,
+    "texts_in_several_segments": 0,
+    "card_chars": 0,
+    "distinct_text_chars": 0,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 0,
+     "relationship": 1,
+     "withdrawal": 1
+    },
+    "findings": {},
+    "scope_status": {},
+    "scope_outcomes": {},
+    "start_date_states": {},
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "relationship_only_undated",
+    "bundle_json_bytes": 24565,
+    "generation_input_json_bytes": 1869,
+    "generation_input_evidence_chars": 0,
+    "id": "DEV-15",
+    "state": "undated"
+   },
+   {
+    "segments": 0,
+    "cards": 0,
+    "bands": {},
+    "roles": {},
+    "citations": 0,
+    "pieces": 0,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 0,
+    "distinct_entries": 0,
+    "distinct_texts": 0,
+    "texts_in_several_segments": 0,
+    "card_chars": 0,
+    "distinct_text_chars": 0,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 0,
+     "relationship": 1,
+     "withdrawal": 1
+    },
+    "findings": {},
+    "scope_status": {},
+    "scope_outcomes": {},
+    "start_date_states": {},
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "relationship_only_undated",
+    "bundle_json_bytes": 96571,
+    "generation_input_json_bytes": 1869,
+    "generation_input_evidence_chars": 0,
+    "id": "DEV-16",
+    "state": "undated"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 5,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 2987,
+    "distinct_text_chars": 2987,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 5
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 8
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 3,
+     "assumed_issue_date": 5
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 5,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 450727,
+    "generation_input_json_bytes": 17920,
+    "generation_input_evidence_chars": 2987,
+    "id": "DEV-17",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 8,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 695,
+    "distinct_text_chars": 695,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 15,
+     "relationship": 1,
+     "withdrawal": 1
+    },
+    "findings": {
+     "requested_document_not_eligible": 1,
+     "start_dates_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "explicit_applicable": 6,
+     "ambiguous_or_mixed": 1,
+     "not_established": 1
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 7,
+     "assumed_issue_date": 1
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 196599,
+    "generation_input_json_bytes": 15628,
+    "generation_input_evidence_chars": 695,
+    "id": "DEV-18",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 7,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 8933,
+    "distinct_text_chars": 8933,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 7
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 8
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "restated_from_older_instrument": 2,
+     "established": 3,
+     "assumed_issue_date": 3
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 1,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 641356,
+    "generation_input_json_bytes": 24458,
+    "generation_input_evidence_chars": 8933,
+    "id": "DEV-19",
+    "state": "retrieved"
+   },
+   {
+    "segments": 5,
+    "cards": 40,
+    "bands": {
+     "ordinary": 25,
+     "extended": 15
+    },
+    "roles": {
+     "applicable_rule_evidence": 40
+    },
+    "citations": 45,
+    "pieces": 46,
+    "combined_entries": 1,
+    "multi_member_cards": 5,
+    "distinct_documents": 10,
+    "distinct_entries": 13,
+    "distinct_texts": 12,
+    "texts_in_several_segments": 9,
+    "card_chars": 31902,
+    "distinct_text_chars": 11418,
+    "repeated_chars_share": 0.6420914049275908,
+    "records": {
+     "excluded": 50,
+     "relationship": 0,
+     "withdrawal": 10
+    },
+    "findings": {
+     "start_dates_not_established": 5,
+     "coexisting_editions_order_not_established": 5,
+     "expansion_available": 5
+    },
+    "scope_status": {
+     "not_established": 45
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "assumed_issue_date": 17,
+     "established": 18,
+     "restated_from_older_instrument": 10
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 21,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 1273466,
+    "generation_input_json_bytes": 104139,
+    "generation_input_evidence_chars": 31902,
+    "id": "DEV-20",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 8,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 25155,
+    "distinct_text_chars": 25155,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 16,
+     "relationship": 3,
+     "withdrawal": 1
+    },
+    "findings": {
+     "requested_provision_excluded_here": 1,
+     "requested_document_not_eligible": 1,
+     "start_dates_not_established": 1,
+     "expansion_available": 1,
+     "relationship_identity_unverified": 1
+    },
+    "scope_status": {
+     "explicit_applicable": 7,
+     "not_established": 1
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 6,
+     "assumed_issue_date": 1,
+     "multiple_dates_not_resolved": 1
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "partially_available",
+    "bundle_json_bytes": 134350,
+    "generation_input_json_bytes": 42077,
+    "generation_input_evidence_chars": 25155,
+    "id": "DEV-21",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 9,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3,
+     "mandatory": 1
+    },
+    "roles": {
+     "applicable_rule_evidence": 9
+    },
+    "citations": 9,
+    "pieces": 9,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 4,
+    "distinct_entries": 9,
+    "distinct_texts": 9,
+    "texts_in_several_segments": 0,
+    "card_chars": 16872,
+    "distinct_text_chars": 16872,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 15,
+     "relationship": 0,
+     "withdrawal": 4
+    },
+    "findings": {
+     "requested_container_location_unresolved": 1,
+     "start_dates_not_established": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 9
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 8,
+     "assumed_issue_date": 1
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 7,
+    "status": "partially_available",
+    "bundle_json_bytes": 353587,
+    "generation_input_json_bytes": 35026,
+    "generation_input_evidence_chars": 16872,
+    "id": "DEV-22",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 8,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 25348,
+    "distinct_text_chars": 25348,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "ambiguous_or_mixed": 1,
+     "explicit_applicable": 7
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 7,
+     "publication_date_unknown": 1
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 286617,
+    "generation_input_json_bytes": 39154,
+    "generation_input_evidence_chars": 25348,
+    "id": "DEV-23",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 5,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 7313,
+    "distinct_text_chars": 7313,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "institution_scope_mismatch": 1,
+     "expansion_available": 1,
+     "institution_contrast_or_exclusion_in_question": 1
+    },
+    "scope_status": {
+     "explicit_applicable": 6,
+     "mixed": 1,
+     "not_established": 1
+    },
+    "scope_outcomes": {
+     "mismatch": 3,
+     "overlap_not_established": 1,
+     "scope_not_established": 1,
+     "match": 3
+    },
+    "start_date_states": {
+     "established": 3,
+     "publication_date_unknown": 4,
+     "multiple_dates_not_resolved": 1
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 412454,
+    "generation_input_json_bytes": 22233,
+    "generation_input_evidence_chars": 7313,
+    "id": "DEV-24",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 4,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 13438,
+    "distinct_text_chars": 13438,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "institution_scope_mismatch": 1,
+     "expansion_available": 1,
+     "institution_contrast_or_exclusion_in_question": 1
+    },
+    "scope_status": {
+     "explicit_applicable": 7,
+     "not_established": 1
+    },
+    "scope_outcomes": {
+     "match": 5,
+     "overlap_not_established": 1,
+     "scope_not_established": 1,
+     "mismatch": 1
+    },
+    "start_date_states": {
+     "established": 6,
+     "multiple_dates_not_resolved": 1,
+     "publication_date_unknown": 1
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 163653,
+    "generation_input_json_bytes": 28156,
+    "generation_input_evidence_chars": 13438,
+    "id": "DEV-25",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 7,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 6879,
+    "distinct_text_chars": 6879,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 7
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 8
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "assumed_issue_date": 2,
+     "established": 5,
+     "restated_from_older_instrument": 1
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 2,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 556343,
+    "generation_input_json_bytes": 21879,
+    "generation_input_evidence_chars": 6879,
+    "id": "DEV-26",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 9,
+    "pieces": 9,
+    "combined_entries": 0,
+    "multi_member_cards": 1,
+    "distinct_documents": 5,
+    "distinct_entries": 9,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 6088,
+    "distinct_text_chars": 6088,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 5
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 9
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 6,
+     "restated_from_older_instrument": 2,
+     "assumed_issue_date": 1
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 2,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 262886,
+    "generation_input_json_bytes": 22341,
+    "generation_input_evidence_chars": 6088,
+    "id": "DEV-27",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 9,
+    "pieces": 9,
+    "combined_entries": 0,
+    "multi_member_cards": 1,
+    "distinct_documents": 5,
+    "distinct_entries": 9,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 9448,
+    "distinct_text_chars": 9448,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "explicit_applicable": 9
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 9
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 103976,
+    "generation_input_json_bytes": 23863,
+    "generation_input_evidence_chars": 9448,
+    "id": "DEV-28",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 5,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 2150,
+    "distinct_text_chars": 2150,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 5
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 8
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "assumed_issue_date": 6,
+     "established": 1,
+     "restated_from_older_instrument": 1
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 4,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 447774,
+    "generation_input_json_bytes": 16787,
+    "generation_input_evidence_chars": 2150,
+    "id": "DEV-29",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 0,
+    "bands": {},
+    "roles": {},
+    "citations": 0,
+    "pieces": 0,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 0,
+    "distinct_entries": 0,
+    "distinct_texts": 0,
+    "texts_in_several_segments": 0,
+    "card_chars": 0,
+    "distinct_text_chars": 0,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 0,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "segment_after_snapshot": 1
+    },
+    "scope_status": {},
+    "scope_outcomes": {},
+    "start_date_states": {},
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "unsupported_request",
+    "bundle_json_bytes": 5642,
+    "generation_input_json_bytes": 2233,
+    "generation_input_evidence_chars": 0,
+    "id": "DEV-30",
+    "state": "unsupported_only"
+   },
+   {
+    "segments": 1,
+    "cards": 0,
+    "bands": {},
+    "roles": {},
+    "citations": 0,
+    "pieces": 0,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 0,
+    "distinct_entries": 0,
+    "distinct_texts": 0,
+    "texts_in_several_segments": 0,
+    "card_chars": 0,
+    "distinct_text_chars": 0,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 0,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "segment_future": 1
+    },
+    "scope_status": {},
+    "scope_outcomes": {},
+    "start_date_states": {},
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "unsupported_request",
+    "bundle_json_bytes": 5610,
+    "generation_input_json_bytes": 2213,
+    "generation_input_evidence_chars": 0,
+    "id": "DEV-31",
+    "state": "unsupported_only"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "context": 8
+    },
+    "roles": {
+     "historical_context": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 7,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 10398,
+    "distinct_text_chars": 10398,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 7
+    },
+    "findings": {
+     "snapshot_gap_no_general_rule": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 8
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 6,
+     "assumed_issue_date": 2
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 1,
+    "status": "no_structural_evidence",
+    "bundle_json_bytes": 266792,
+    "generation_input_json_bytes": 25568,
+    "generation_input_evidence_chars": 10398,
+    "id": "DEV-32",
+    "state": "retrieved"
+   },
+   {
+    "segments": 0,
+    "cards": 0,
+    "bands": {},
+    "roles": {},
+    "citations": 0,
+    "pieces": 0,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 0,
+    "distinct_entries": 0,
+    "distinct_texts": 0,
+    "texts_in_several_segments": 0,
+    "card_chars": 0,
+    "distinct_text_chars": 0,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 0,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "clarification_required": 1
+    },
+    "scope_status": {},
+    "scope_outcomes": {},
+    "start_date_states": {},
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "clarification_required",
+    "bundle_json_bytes": 4296,
+    "generation_input_json_bytes": 1490,
+    "generation_input_evidence_chars": 0,
+    "id": "DEV-33",
+    "state": "needs_clarification"
+   },
+   {
+    "segments": 0,
+    "cards": 0,
+    "bands": {},
+    "roles": {},
+    "citations": 0,
+    "pieces": 0,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 0,
+    "distinct_entries": 0,
+    "distinct_texts": 0,
+    "texts_in_several_segments": 0,
+    "card_chars": 0,
+    "distinct_text_chars": 0,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 0,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "clarification_required": 1
+    },
+    "scope_status": {},
+    "scope_outcomes": {},
+    "start_date_states": {},
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "clarification_required",
+    "bundle_json_bytes": 4286,
+    "generation_input_json_bytes": 1496,
+    "generation_input_evidence_chars": 0,
+    "id": "DEV-34",
+    "state": "needs_clarification"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 9,
+    "pieces": 10,
+    "combined_entries": 1,
+    "multi_member_cards": 1,
+    "distinct_documents": 9,
+    "distinct_entries": 9,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 4375,
+    "distinct_text_chars": 4375,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 9
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 9
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "assumed_issue_date": 6,
+     "established": 2,
+     "restated_from_older_instrument": 1
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 2,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 563777,
+    "generation_input_json_bytes": 20465,
+    "generation_input_evidence_chars": 4375,
+    "id": "DEV-35",
+    "state": "retrieved"
+   },
+   {
+    "segments": 0,
+    "cards": 0,
+    "bands": {},
+    "roles": {},
+    "citations": 0,
+    "pieces": 0,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 0,
+    "distinct_entries": 0,
+    "distinct_texts": 0,
+    "texts_in_several_segments": 0,
+    "card_chars": 0,
+    "distinct_text_chars": 0,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 0,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "clarification_required": 1
+    },
+    "scope_status": {},
+    "scope_outcomes": {},
+    "start_date_states": {},
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "clarification_required",
+    "bundle_json_bytes": 4309,
+    "generation_input_json_bytes": 1498,
+    "generation_input_evidence_chars": 0,
+    "id": "DEV-36",
+    "state": "needs_clarification"
+   },
+   {
+    "segments": 0,
+    "cards": 0,
+    "bands": {},
+    "roles": {},
+    "citations": 0,
+    "pieces": 0,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 0,
+    "distinct_entries": 0,
+    "distinct_texts": 0,
+    "texts_in_several_segments": 0,
+    "card_chars": 0,
+    "distinct_text_chars": 0,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 0,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "clarification_required": 1
+    },
+    "scope_status": {},
+    "scope_outcomes": {},
+    "start_date_states": {},
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "clarification_required",
+    "bundle_json_bytes": 4277,
+    "generation_input_json_bytes": 1489,
+    "generation_input_evidence_chars": 0,
+    "id": "DEV-37",
+    "state": "needs_clarification"
+   },
+   {
+    "segments": 0,
+    "cards": 0,
+    "bands": {},
+    "roles": {},
+    "citations": 0,
+    "pieces": 0,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 0,
+    "distinct_entries": 0,
+    "distinct_texts": 0,
+    "texts_in_several_segments": 0,
+    "card_chars": 0,
+    "distinct_text_chars": 0,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 0,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "clarification_required": 1
+    },
+    "scope_status": {},
+    "scope_outcomes": {},
+    "start_date_states": {},
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "clarification_required",
+    "bundle_json_bytes": 4287,
+    "generation_input_json_bytes": 1496,
+    "generation_input_evidence_chars": 0,
+    "id": "DEV-38",
+    "state": "needs_clarification"
+   },
+   {
+    "segments": 0,
+    "cards": 0,
+    "bands": {},
+    "roles": {},
+    "citations": 0,
+    "pieces": 0,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 0,
+    "distinct_entries": 0,
+    "distinct_texts": 0,
+    "texts_in_several_segments": 0,
+    "card_chars": 0,
+    "distinct_text_chars": 0,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 0,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "clarification_required": 1
+    },
+    "scope_status": {},
+    "scope_outcomes": {},
+    "start_date_states": {},
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "clarification_required",
+    "bundle_json_bytes": 4474,
+    "generation_input_json_bytes": 1497,
+    "generation_input_evidence_chars": 0,
+    "id": "DEV-39",
+    "state": "needs_clarification"
+   },
+   {
+    "segments": 0,
+    "cards": 0,
+    "bands": {},
+    "roles": {},
+    "citations": 0,
+    "pieces": 0,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 0,
+    "distinct_entries": 0,
+    "distinct_texts": 0,
+    "texts_in_several_segments": 0,
+    "card_chars": 0,
+    "distinct_text_chars": 0,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 0,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "clarification_required": 1
+    },
+    "scope_status": {},
+    "scope_outcomes": {},
+    "start_date_states": {},
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "clarification_required",
+    "bundle_json_bytes": 4388,
+    "generation_input_json_bytes": 1534,
+    "generation_input_evidence_chars": 0,
+    "id": "DEV-40",
+    "state": "needs_clarification"
+   },
+   {
+    "segments": 0,
+    "cards": 0,
+    "bands": {},
+    "roles": {},
+    "citations": 0,
+    "pieces": 0,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 0,
+    "distinct_entries": 0,
+    "distinct_texts": 0,
+    "texts_in_several_segments": 0,
+    "card_chars": 0,
+    "distinct_text_chars": 0,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 0,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "invalid_input": 1
+    },
+    "scope_status": {},
+    "scope_outcomes": {},
+    "start_date_states": {},
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "invalid_input",
+    "bundle_json_bytes": 4141,
+    "generation_input_json_bytes": 1428,
+    "generation_input_evidence_chars": 0,
+    "id": "DEV-41",
+    "state": "invalid_input"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 6,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 19834,
+    "distinct_text_chars": 19834,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "snapshot_bound_not_verified": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "explicit_applicable": 5,
+     "ambiguous_or_mixed": 3
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 8
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 263398,
+    "generation_input_json_bytes": 33824,
+    "generation_input_evidence_chars": 19834,
+    "id": "DEV-42",
+    "state": "retrieved"
+   },
+   {
+    "segments": 3,
+    "cards": 24,
+    "bands": {
+     "ordinary": 15,
+     "extended": 9
+    },
+    "roles": {
+     "applicable_rule_evidence": 24
+    },
+    "citations": 27,
+    "pieces": 27,
+    "combined_entries": 0,
+    "multi_member_cards": 3,
+    "distinct_documents": 10,
+    "distinct_entries": 11,
+    "distinct_texts": 10,
+    "texts_in_several_segments": 8,
+    "card_chars": 17245,
+    "distinct_text_chars": 6977,
+    "repeated_chars_share": 0.5954189620179762,
+    "records": {
+     "excluded": 30,
+     "relationship": 0,
+     "withdrawal": 10
+    },
+    "findings": {
+     "start_dates_not_established": 3,
+     "coexisting_editions_order_not_established": 3,
+     "expansion_available": 3
+    },
+    "scope_status": {
+     "not_established": 27
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 4,
+     "multiple_dates_not_resolved": 6,
+     "restated_from_older_instrument": 10,
+     "assumed_issue_date": 7
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 10,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 699918,
+    "generation_input_json_bytes": 60519,
+    "generation_input_evidence_chars": 17245,
+    "id": "DEV-43",
+    "state": "retrieved"
+   },
+   {
+    "segments": 7,
+    "cards": 56,
+    "bands": {
+     "ordinary": 30,
+     "extended": 18,
+     "context": 8
+    },
+    "roles": {
+     "applicable_rule_evidence": 48,
+     "historical_context": 8
+    },
+    "citations": 58,
+    "pieces": 58,
+    "combined_entries": 0,
+    "multi_member_cards": 1,
+    "distinct_documents": 13,
+    "distinct_entries": 19,
+    "distinct_texts": 17,
+    "texts_in_several_segments": 9,
+    "card_chars": 38910,
+    "distinct_text_chars": 16254,
+    "repeated_chars_share": 0.582266769468003,
+    "records": {
+     "excluded": 70,
+     "relationship": 0,
+     "withdrawal": 13
+    },
+    "findings": {
+     "start_dates_not_established": 6,
+     "coexisting_editions_order_not_established": 7,
+     "expansion_available": 7,
+     "snapshot_gap_no_general_rule": 1
+    },
+    "scope_status": {
+     "not_established": 58
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "assumed_issue_date": 38,
+     "established": 8,
+     "restated_from_older_instrument": 12
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 20,
+    "status": "partially_available",
+    "bundle_json_bytes": 1093349,
+    "generation_input_json_bytes": 133405,
+    "generation_input_evidence_chars": 38910,
+    "id": "DEV-44",
+    "state": "retrieved"
+   }
+  ],
+  "s7": [
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 5,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 22704,
+    "distinct_text_chars": 22704,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "institution_scope_not_established_for_any_card": 1,
+     "institution_scope_mismatch": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 3,
+     "explicit_applicable": 3,
+     "ambiguous_or_mixed": 2
+    },
+    "scope_outcomes": {
+     "scope_not_established": 5,
+     "overlap_not_established": 1,
+     "mismatch": 2
+    },
+    "start_date_states": {
+     "multiple_dates_not_resolved": 3,
+     "publication_date_unknown": 1,
+     "established": 4
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 184357,
+    "generation_input_json_bytes": 37529,
+    "generation_input_evidence_chars": 22704,
+    "id": "DEV-01",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 6,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 20165,
+    "distinct_text_chars": 20165,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "institution_scope_not_established_for_any_card": 1,
+     "institution_scope_mismatch": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "explicit_applicable": 8
+    },
+    "scope_outcomes": {
+     "overlap_not_established": 7,
+     "mismatch": 1
+    },
+    "start_date_states": {
+     "established": 7,
+     "publication_date_unknown": 1
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 79963,
+    "generation_input_json_bytes": 34792,
+    "generation_input_evidence_chars": 20165,
+    "id": "DEV-02",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 5,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 16797,
+    "distinct_text_chars": 16797,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "institution_scope_not_established_for_any_card": 1,
+     "institution_scope_mismatch": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "explicit_applicable": 5,
+     "not_established": 1,
+     "ambiguous_or_mixed": 2
+    },
+    "scope_outcomes": {
+     "overlap_not_established": 2,
+     "scope_not_established": 3,
+     "mismatch": 3
+    },
+    "start_date_states": {
+     "publication_date_unknown": 2,
+     "multiple_dates_not_resolved": 1,
+     "established": 5
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 102485,
+    "generation_input_json_bytes": 31645,
+    "generation_input_evidence_chars": 16797,
+    "id": "DEV-03",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 7,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 4388,
+    "distinct_text_chars": 4388,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 7
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "institution_scope_not_established_for_any_card": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 8
+    },
+    "scope_outcomes": {
+     "scope_not_established": 8
+    },
+    "start_date_states": {
+     "restated_from_older_instrument": 3,
+     "multiple_dates_not_resolved": 1,
+     "assumed_issue_date": 1,
+     "established": 3
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 2,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 351316,
+    "generation_input_json_bytes": 19856,
+    "generation_input_evidence_chars": 4388,
+    "id": "DEV-04",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 5,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 4540,
+    "distinct_text_chars": 4540,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 5
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 8
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "assumed_issue_date": 5,
+     "established": 2,
+     "restated_from_older_instrument": 1
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 3,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 362187,
+    "generation_input_json_bytes": 20023,
+    "generation_input_evidence_chars": 4540,
+    "id": "DEV-05",
+    "state": "retrieved"
+   },
+   {
+    "segments": 7,
+    "cards": 56,
+    "bands": {
+     "ordinary": 35,
+     "extended": 21
+    },
+    "roles": {
+     "applicable_rule_evidence": 56
+    },
+    "citations": 56,
+    "pieces": 56,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 15,
+    "distinct_entries": 16,
+    "distinct_texts": 16,
+    "texts_in_several_segments": 11,
+    "card_chars": 44901,
+    "distinct_text_chars": 14682,
+    "repeated_chars_share": 0.6730139640542527,
+    "records": {
+     "excluded": 70,
+     "relationship": 0,
+     "withdrawal": 15
+    },
+    "findings": {
+     "start_dates_not_established": 7,
+     "coexisting_editions_order_not_established": 7,
+     "expansion_available": 7
+    },
+    "scope_status": {
+     "not_established": 54,
+     "ambiguous_or_mixed": 2
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 35,
+     "assumed_issue_date": 10,
+     "restated_from_older_instrument": 11
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 2,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 742417,
+    "generation_input_json_bytes": 135286,
+    "generation_input_evidence_chars": 44901,
+    "id": "DEV-06",
+    "state": "retrieved"
+   },
+   {
+    "segments": 5,
+    "cards": 40,
+    "bands": {
+     "ordinary": 25,
+     "extended": 15
+    },
+    "roles": {
+     "applicable_rule_evidence": 40
+    },
+    "citations": 44,
+    "pieces": 44,
+    "combined_entries": 0,
+    "multi_member_cards": 4,
+    "distinct_documents": 10,
+    "distinct_entries": 10,
+    "distinct_texts": 9,
+    "texts_in_several_segments": 8,
+    "card_chars": 36398,
+    "distinct_text_chars": 8899,
+    "repeated_chars_share": 0.7555085444255178,
+    "records": {
+     "excluded": 50,
+     "relationship": 0,
+     "withdrawal": 10
+    },
+    "findings": {
+     "start_dates_not_established": 5,
+     "institution_scope_not_established_for_any_card": 5,
+     "documented_amendment_not_located": 5,
+     "coexisting_editions_order_not_established": 5,
+     "expansion_available": 5
+    },
+    "scope_status": {
+     "not_established": 44
+    },
+    "scope_outcomes": {
+     "scope_not_established": 88
+    },
+    "start_date_states": {
+     "assumed_issue_date": 21,
+     "established": 15,
+     "restated_from_older_instrument": 8
+    },
+    "with_warning": 0,
+    "with_amendment": 5,
+    "with_edition_group": 14,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 936341,
+    "generation_input_json_bytes": 115671,
+    "generation_input_evidence_chars": 36398,
+    "id": "DEV-07",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 9,
+    "pieces": 9,
+    "combined_entries": 0,
+    "multi_member_cards": 1,
+    "distinct_documents": 9,
+    "distinct_entries": 9,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 8878,
+    "distinct_text_chars": 8878,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 9
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 9
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 6,
+     "restated_from_older_instrument": 2,
+     "assumed_issue_date": 1
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 2,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 549764,
+    "generation_input_json_bytes": 25662,
+    "generation_input_evidence_chars": 8878,
+    "id": "DEV-09",
+    "state": "retrieved"
+   },
+   {
+    "segments": 13,
+    "cards": 104,
+    "bands": {
+     "ordinary": 60,
+     "extended": 36,
+     "context": 8
+    },
+    "roles": {
+     "applicable_rule_evidence": 96,
+     "historical_context": 8
+    },
+    "citations": 104,
+    "pieces": 104,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 18,
+    "distinct_entries": 23,
+    "distinct_texts": 23,
+    "texts_in_several_segments": 14,
+    "card_chars": 116529,
+    "distinct_text_chars": 32029,
+    "repeated_chars_share": 0.7251413811154305,
+    "records": {
+     "excluded": 130,
+     "relationship": 0,
+     "withdrawal": 18
+    },
+    "findings": {
+     "start_dates_not_established": 12,
+     "coexisting_editions_order_not_established": 13,
+     "expansion_available": 13,
+     "snapshot_gap_no_general_rule": 1
+    },
+    "scope_status": {
+     "not_established": 98,
+     "ambiguous_or_mixed": 6
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "assumed_issue_date": 35,
+     "restated_from_older_instrument": 20,
+     "established": 49
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 25,
+    "status": "partially_available",
+    "bundle_json_bytes": 1413958,
+    "generation_input_json_bytes": 285653,
+    "generation_input_evidence_chars": 116529,
+    "id": "DEV-10",
+    "state": "retrieved"
+   },
+   {
+    "segments": 2,
+    "cards": 16,
+    "bands": {
+     "ordinary": 10,
+     "extended": 6
+    },
+    "roles": {
+     "applicable_rule_evidence": 16
+    },
+    "citations": 16,
+    "pieces": 16,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 5,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 8,
+    "card_chars": 14152,
+    "distinct_text_chars": 7076,
+    "repeated_chars_share": 0.5,
+    "records": {
+     "excluded": 20,
+     "relationship": 0,
+     "withdrawal": 5
+    },
+    "findings": {
+     "start_dates_not_established": 2,
+     "coexisting_editions_order_not_established": 2,
+     "expansion_available": 2
+    },
+    "scope_status": {
+     "not_established": 16
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 8,
+     "restated_from_older_instrument": 4,
+     "assumed_issue_date": 4
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 270424,
+    "generation_input_json_bytes": 43100,
+    "generation_input_evidence_chars": 14152,
+    "id": "DEV-11",
+    "state": "retrieved"
+   },
+   {
+    "segments": 7,
+    "cards": 56,
+    "bands": {
+     "ordinary": 35,
+     "extended": 21
+    },
+    "roles": {
+     "applicable_rule_evidence": 56
+    },
+    "citations": 62,
+    "pieces": 62,
+    "combined_entries": 0,
+    "multi_member_cards": 6,
+    "distinct_documents": 17,
+    "distinct_entries": 18,
+    "distinct_texts": 17,
+    "texts_in_several_segments": 9,
+    "card_chars": 58779,
+    "distinct_text_chars": 23982,
+    "repeated_chars_share": 0.5919971418363701,
+    "records": {
+     "excluded": 70,
+     "relationship": 0,
+     "withdrawal": 10
+    },
+    "findings": {
+     "start_dates_not_established": 7,
+     "coexisting_editions_order_not_established": 6,
+     "expansion_available": 7
+    },
+    "scope_status": {
+     "not_established": 49,
+     "ambiguous_or_mixed": 8,
+     "explicit_applicable": 5
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "restated_from_older_instrument": 18,
+     "established": 22,
+     "multiple_dates_not_resolved": 9,
+     "assumed_issue_date": 12,
+     "publication_date_unknown": 1
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 12,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 584592,
+    "generation_input_json_bytes": 156378,
+    "generation_input_evidence_chars": 58779,
+    "id": "DEV-12",
+    "state": "retrieved"
+   },
+   {
+    "segments": 8,
+    "cards": 64,
+    "bands": {
+     "ordinary": 40,
+     "extended": 24
+    },
+    "roles": {
+     "applicable_rule_evidence": 64
+    },
+    "citations": 64,
+    "pieces": 64,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 16,
+    "distinct_entries": 23,
+    "distinct_texts": 23,
+    "texts_in_several_segments": 11,
+    "card_chars": 63811,
+    "distinct_text_chars": 32906,
+    "repeated_chars_share": 0.48432088511385185,
+    "records": {
+     "excluded": 80,
+     "relationship": 0,
+     "withdrawal": 13
+    },
+    "findings": {
+     "start_dates_not_established": 8,
+     "institution_scope_not_established_for_any_card": 8,
+     "coexisting_editions_order_not_established": 7,
+     "expansion_available": 8
+    },
+    "scope_status": {
+     "not_established": 56,
+     "ambiguous_or_mixed": 6,
+     "explicit_applicable": 2
+    },
+    "scope_outcomes": {
+     "scope_not_established": 62,
+     "overlap_not_established": 2
+    },
+    "start_date_states": {
+     "assumed_issue_date": 18,
+     "established": 40,
+     "restated_from_older_instrument": 2,
+     "publication_date_unknown": 2,
+     "multiple_dates_not_resolved": 2
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 11,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 1127919,
+    "generation_input_json_bytes": 174345,
+    "generation_input_evidence_chars": 63811,
+    "id": "DEV-13",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 8,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 6972,
+    "distinct_text_chars": 6972,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 8
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 8
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "assumed_issue_date": 2,
+     "restated_from_older_instrument": 4,
+     "established": 2
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 2,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 603673,
+    "generation_input_json_bytes": 22014,
+    "generation_input_evidence_chars": 6972,
+    "id": "DEV-14",
+    "state": "retrieved"
+   },
+   {
+    "segments": 0,
+    "cards": 0,
+    "bands": {},
+    "roles": {},
+    "citations": 0,
+    "pieces": 0,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 0,
+    "distinct_entries": 0,
+    "distinct_texts": 0,
+    "texts_in_several_segments": 0,
+    "card_chars": 0,
+    "distinct_text_chars": 0,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 0,
+     "relationship": 1,
+     "withdrawal": 1
+    },
+    "findings": {},
+    "scope_status": {},
+    "scope_outcomes": {},
+    "start_date_states": {},
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "relationship_only_undated",
+    "bundle_json_bytes": 24507,
+    "generation_input_json_bytes": 1848,
+    "generation_input_evidence_chars": 0,
+    "id": "DEV-15",
+    "state": "undated"
+   },
+   {
+    "segments": 0,
+    "cards": 0,
+    "bands": {},
+    "roles": {},
+    "citations": 0,
+    "pieces": 0,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 0,
+    "distinct_entries": 0,
+    "distinct_texts": 0,
+    "texts_in_several_segments": 0,
+    "card_chars": 0,
+    "distinct_text_chars": 0,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 0,
+     "relationship": 1,
+     "withdrawal": 1
+    },
+    "findings": {},
+    "scope_status": {},
+    "scope_outcomes": {},
+    "start_date_states": {},
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "relationship_only_undated",
+    "bundle_json_bytes": 96514,
+    "generation_input_json_bytes": 1848,
+    "generation_input_evidence_chars": 0,
+    "id": "DEV-16",
+    "state": "undated"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 7,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 6232,
+    "distinct_text_chars": 6232,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 7
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 8
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 3,
+     "assumed_issue_date": 5
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 3,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 404676,
+    "generation_input_json_bytes": 20999,
+    "generation_input_evidence_chars": 6232,
+    "id": "DEV-17",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 6,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 16988,
+    "distinct_text_chars": 16988,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 15,
+     "relationship": 1,
+     "withdrawal": 1
+    },
+    "findings": {
+     "requested_document_not_eligible": 1,
+     "start_dates_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 3,
+     "explicit_applicable": 4,
+     "ambiguous_or_mixed": 1
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "assumed_issue_date": 1,
+     "established": 4,
+     "multiple_dates_not_resolved": 3
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 204228,
+    "generation_input_json_bytes": 32085,
+    "generation_input_evidence_chars": 16988,
+    "id": "DEV-18",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 7,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 12831,
+    "distinct_text_chars": 12831,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 7
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 8
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 2,
+     "restated_from_older_instrument": 1,
+     "assumed_issue_date": 5
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 3,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 518516,
+    "generation_input_json_bytes": 28459,
+    "generation_input_evidence_chars": 12831,
+    "id": "DEV-19",
+    "state": "retrieved"
+   },
+   {
+    "segments": 5,
+    "cards": 40,
+    "bands": {
+     "ordinary": 25,
+     "extended": 15
+    },
+    "roles": {
+     "applicable_rule_evidence": 40
+    },
+    "citations": 41,
+    "pieces": 41,
+    "combined_entries": 0,
+    "multi_member_cards": 1,
+    "distinct_documents": 10,
+    "distinct_entries": 13,
+    "distinct_texts": 12,
+    "texts_in_several_segments": 8,
+    "card_chars": 32748,
+    "distinct_text_chars": 8613,
+    "repeated_chars_share": 0.7369915720043971,
+    "records": {
+     "excluded": 50,
+     "relationship": 0,
+     "withdrawal": 10
+    },
+    "findings": {
+     "start_dates_not_established": 5,
+     "coexisting_editions_order_not_established": 5,
+     "expansion_available": 5
+    },
+    "scope_status": {
+     "not_established": 41
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "restated_from_older_instrument": 13,
+     "assumed_issue_date": 17,
+     "established": 11
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 16,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 1073554,
+    "generation_input_json_bytes": 100107,
+    "generation_input_evidence_chars": 32748,
+    "id": "DEV-20",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 6,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 23185,
+    "distinct_text_chars": 23185,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 16,
+     "relationship": 3,
+     "withdrawal": 1
+    },
+    "findings": {
+     "requested_provision_excluded_here": 1,
+     "requested_document_not_eligible": 1,
+     "start_dates_not_established": 1,
+     "expansion_available": 1,
+     "relationship_identity_unverified": 1
+    },
+    "scope_status": {
+     "ambiguous_or_mixed": 4,
+     "explicit_applicable": 4
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 7,
+     "publication_date_unknown": 1
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "partially_available",
+    "bundle_json_bytes": 125692,
+    "generation_input_json_bytes": 39988,
+    "generation_input_evidence_chars": 23185,
+    "id": "DEV-21",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 9,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3,
+     "mandatory": 1
+    },
+    "roles": {
+     "applicable_rule_evidence": 9
+    },
+    "citations": 9,
+    "pieces": 9,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 7,
+    "distinct_entries": 9,
+    "distinct_texts": 9,
+    "texts_in_several_segments": 0,
+    "card_chars": 7031,
+    "distinct_text_chars": 7031,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 15,
+     "relationship": 0,
+     "withdrawal": 7
+    },
+    "findings": {
+     "requested_container_location_unresolved": 1,
+     "start_dates_not_established": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 9
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 6,
+     "assumed_issue_date": 3
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 5,
+    "status": "partially_available",
+    "bundle_json_bytes": 309280,
+    "generation_input_json_bytes": 24988,
+    "generation_input_evidence_chars": 7031,
+    "id": "DEV-22",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 4,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 21333,
+    "distinct_text_chars": 21333,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "explicit_applicable": 6,
+     "ambiguous_or_mixed": 2
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "publication_date_unknown": 4,
+     "established": 4
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 275332,
+    "generation_input_json_bytes": 35167,
+    "generation_input_evidence_chars": 21333,
+    "id": "DEV-23",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 6,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 10452,
+    "distinct_text_chars": 10452,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "institution_scope_mismatch": 1,
+     "expansion_available": 1,
+     "institution_contrast_or_exclusion_in_question": 1
+    },
+    "scope_status": {
+     "not_established": 1,
+     "explicit_applicable": 5,
+     "ambiguous_or_mixed": 2
+    },
+    "scope_outcomes": {
+     "scope_not_established": 3,
+     "mismatch": 3,
+     "match": 2
+    },
+    "start_date_states": {
+     "multiple_dates_not_resolved": 1,
+     "established": 5,
+     "publication_date_unknown": 2
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 412587,
+    "generation_input_json_bytes": 25372,
+    "generation_input_evidence_chars": 10452,
+    "id": "DEV-24",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 5,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 16993,
+    "distinct_text_chars": 16993,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "expansion_available": 1,
+     "institution_contrast_or_exclusion_in_question": 1
+    },
+    "scope_status": {
+     "not_established": 1,
+     "ambiguous_or_mixed": 1,
+     "explicit_applicable": 6
+    },
+    "scope_outcomes": {
+     "scope_not_established": 2,
+     "match": 3,
+     "overlap_not_established": 3
+    },
+    "start_date_states": {
+     "multiple_dates_not_resolved": 3,
+     "established": 5
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 164289,
+    "generation_input_json_bytes": 31622,
+    "generation_input_evidence_chars": 16993,
+    "id": "DEV-25",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 7,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 6255,
+    "distinct_text_chars": 6255,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 7
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "source_quality_warning": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 8
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "assumed_issue_date": 3,
+     "established": 3,
+     "restated_from_older_instrument": 2
+    },
+    "with_warning": 1,
+    "with_amendment": 0,
+    "with_edition_group": 2,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 473517,
+    "generation_input_json_bytes": 21264,
+    "generation_input_evidence_chars": 6255,
+    "id": "DEV-26",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 6,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 6974,
+    "distinct_text_chars": 6974,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 6
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 8
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 4,
+     "restated_from_older_instrument": 2,
+     "assumed_issue_date": 2
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 1,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 206831,
+    "generation_input_json_bytes": 22157,
+    "generation_input_evidence_chars": 6974,
+    "id": "DEV-27",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 5,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 11706,
+    "distinct_text_chars": 11706,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "explicit_applicable": 8
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 8
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 101123,
+    "generation_input_json_bytes": 25229,
+    "generation_input_evidence_chars": 11706,
+    "id": "DEV-28",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 7,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 4371,
+    "distinct_text_chars": 4371,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 7
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 8
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "restated_from_older_instrument": 1,
+     "established": 3,
+     "assumed_issue_date": 4
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 4,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 344125,
+    "generation_input_json_bytes": 20017,
+    "generation_input_evidence_chars": 4371,
+    "id": "DEV-29",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 0,
+    "bands": {},
+    "roles": {},
+    "citations": 0,
+    "pieces": 0,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 0,
+    "distinct_entries": 0,
+    "distinct_texts": 0,
+    "texts_in_several_segments": 0,
+    "card_chars": 0,
+    "distinct_text_chars": 0,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 0,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "segment_after_snapshot": 1
+    },
+    "scope_status": {},
+    "scope_outcomes": {},
+    "start_date_states": {},
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "unsupported_request",
+    "bundle_json_bytes": 5585,
+    "generation_input_json_bytes": 2212,
+    "generation_input_evidence_chars": 0,
+    "id": "DEV-30",
+    "state": "unsupported_only"
+   },
+   {
+    "segments": 1,
+    "cards": 0,
+    "bands": {},
+    "roles": {},
+    "citations": 0,
+    "pieces": 0,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 0,
+    "distinct_entries": 0,
+    "distinct_texts": 0,
+    "texts_in_several_segments": 0,
+    "card_chars": 0,
+    "distinct_text_chars": 0,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 0,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "segment_future": 1
+    },
+    "scope_status": {},
+    "scope_outcomes": {},
+    "start_date_states": {},
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "unsupported_request",
+    "bundle_json_bytes": 5553,
+    "generation_input_json_bytes": 2192,
+    "generation_input_evidence_chars": 0,
+    "id": "DEV-31",
+    "state": "unsupported_only"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "context": 8
+    },
+    "roles": {
+     "historical_context": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 7,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 10398,
+    "distinct_text_chars": 10398,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 7
+    },
+    "findings": {
+     "snapshot_gap_no_general_rule": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 8
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 6,
+     "assumed_issue_date": 2
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 1,
+    "status": "no_structural_evidence",
+    "bundle_json_bytes": 240251,
+    "generation_input_json_bytes": 25547,
+    "generation_input_evidence_chars": 10398,
+    "id": "DEV-32",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 8,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 4761,
+    "distinct_text_chars": 4761,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 8
+    },
+    "findings": {
+     "start_dates_not_established": 1,
+     "coexisting_editions_order_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "not_established": 8
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "assumed_issue_date": 5,
+     "established": 3
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 2,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 527268,
+    "generation_input_json_bytes": 20142,
+    "generation_input_evidence_chars": 4761,
+    "id": "DEV-35",
+    "state": "retrieved"
+   },
+   {
+    "segments": 1,
+    "cards": 8,
+    "bands": {
+     "ordinary": 5,
+     "extended": 3
+    },
+    "roles": {
+     "applicable_rule_evidence": 8
+    },
+    "citations": 8,
+    "pieces": 8,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 7,
+    "distinct_entries": 8,
+    "distinct_texts": 8,
+    "texts_in_several_segments": 0,
+    "card_chars": 15418,
+    "distinct_text_chars": 15418,
+    "repeated_chars_share": 0.0,
+    "records": {
+     "excluded": 10,
+     "relationship": 0,
+     "withdrawal": 0
+    },
+    "findings": {
+     "snapshot_bound_not_verified": 1,
+     "start_dates_not_established": 1,
+     "expansion_available": 1
+    },
+    "scope_status": {
+     "explicit_applicable": 6,
+     "ambiguous_or_mixed": 2
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 7,
+     "publication_date_unknown": 1
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 0,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 256108,
+    "generation_input_json_bytes": 29474,
+    "generation_input_evidence_chars": 15418,
+    "id": "DEV-42",
+    "state": "retrieved"
+   },
+   {
+    "segments": 3,
+    "cards": 24,
+    "bands": {
+     "ordinary": 15,
+     "extended": 9
+    },
+    "roles": {
+     "applicable_rule_evidence": 24
+    },
+    "citations": 24,
+    "pieces": 24,
+    "combined_entries": 0,
+    "multi_member_cards": 0,
+    "distinct_documents": 9,
+    "distinct_entries": 9,
+    "distinct_texts": 9,
+    "texts_in_several_segments": 8,
+    "card_chars": 10502,
+    "distinct_text_chars": 3839,
+    "repeated_chars_share": 0.6344505808417444,
+    "records": {
+     "excluded": 30,
+     "relationship": 0,
+     "withdrawal": 9
+    },
+    "findings": {
+     "start_dates_not_established": 3,
+     "coexisting_editions_order_not_established": 3,
+     "expansion_available": 3
+    },
+    "scope_status": {
+     "not_established": 24
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "established": 9,
+     "restated_from_older_instrument": 7,
+     "assumed_issue_date": 5,
+     "multiple_dates_not_resolved": 3
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 8,
+    "status": "ready_for_generation_assessment",
+    "bundle_json_bytes": 635130,
+    "generation_input_json_bytes": 50690,
+    "generation_input_evidence_chars": 10502,
+    "id": "DEV-43",
+    "state": "retrieved"
+   },
+   {
+    "segments": 7,
+    "cards": 56,
+    "bands": {
+     "ordinary": 30,
+     "extended": 18,
+     "context": 8
+    },
+    "roles": {
+     "applicable_rule_evidence": 48,
+     "historical_context": 8
+    },
+    "citations": 58,
+    "pieces": 58,
+    "combined_entries": 0,
+    "multi_member_cards": 1,
+    "distinct_documents": 13,
+    "distinct_entries": 18,
+    "distinct_texts": 16,
+    "texts_in_several_segments": 8,
+    "card_chars": 40671,
+    "distinct_text_chars": 15686,
+    "repeated_chars_share": 0.6143197855966167,
+    "records": {
+     "excluded": 70,
+     "relationship": 0,
+     "withdrawal": 13
+    },
+    "findings": {
+     "start_dates_not_established": 6,
+     "coexisting_editions_order_not_established": 7,
+     "expansion_available": 7,
+     "snapshot_gap_no_general_rule": 1
+    },
+    "scope_status": {
+     "not_established": 58
+    },
+    "scope_outcomes": {},
+    "start_date_states": {
+     "assumed_issue_date": 26,
+     "established": 14,
+     "restated_from_older_instrument": 18
+    },
+    "with_warning": 0,
+    "with_amendment": 0,
+    "with_edition_group": 20,
+    "status": "partially_available",
+    "bundle_json_bytes": 979537,
+    "generation_input_json_bytes": 133676,
+    "generation_input_evidence_chars": 40671,
+    "id": "DEV-44",
+    "state": "retrieved"
+   }
+  ]
+ }
+}

@@ -1,0 +1,32 @@
+the outcomes
+ok   there are eight, and they are those of S8-C
+ok   a wrong statement: no usable statement, a technical result, and nothing is said about the circulars
+ok   the quotations stay, as quotations, and do not raise the status
+ok   an empty but well-formed output is the same outcome
+a skipped question
+ok   the old case still has a record that may be cited, or it is skipped with a reason
+ok   no text, and only records of circulars that were not yet valid: skipped, with the reason and what was counted
+ok   it is an evidence outcome, no model was called, and it counts
+ok   a generation for a skipped question is refused
+ok   no generation for a question that must be asked is refused
+records are evidence
+ok   a relationship question without any text is asked
+what is no reason to skip
+ok   a circular whose time is not settled
+ok   a question with one part far from the texts
+ok   a text that has nothing to do with the question
+ok   a group that no text covers, and a defective source
+ok   the rule reads no score, no rank and no label
+ok   every reason that must not be used is written down
+questions that are not searched
+ok   'What was the liquidity rule for NBFCs?'
+ok   ''
+ok   'What is the liquidity rule for NBFCs on 1 January 2027?'
+ok   'How has the holding period for NBFCs evolved?'
+ok   a searched question is not one of them
+ok   runtime_failure: nothing about the circulars, no skip reason
+ok   safety_interruption: nothing about the circulars, no skip reason
+the frozen component
+ok   S8-C is what it was
+ok   a question without any of the new facts gives the same request to the letter
+PASS

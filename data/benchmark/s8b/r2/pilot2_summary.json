@@ -1,0 +1,147 @@
+{
+ "summary_version": "s8b-pilot-2",
+ "date": "2026-12-27",
+ "environment": {
+  "amendment_id": "s8b-env-1",
+  "amendment_sha256": "0f262ee7c9af6244cf02d635e942691b840344a880393d9b5ac15b7f671995d4",
+  "declared_ollama_version": "0.40.25",
+  "approved_execution_version": "0.40.26"
+ },
+ "ollama_version_actual": "0.40.26",
+ "clarification": {
+  "id": "s8b-clar-1",
+  "sha256": "968931824fe7cfdf758cedebf36160f09699a738c171f2ec95c58aa80e1798fd"
+ },
+ "pilot_complete": false,
+ "stopped_by": "severe paging protection, after B09's answer was complete",
+ "cases": {
+  "B09": {
+   "status": "completed",
+   "num_ctx": 4096,
+   "counts_as_completed_pilot_case": true,
+   "runs_file": "pilot2_B09_runs.json",
+   "runs_sha256": "70f8295834a62a3888286f94685533c5550631bbe6d897b32bdae3e6d581de04",
+   "load_wall_s": 82.3,
+   "cpu_gpu": "77%/23% CPU/GPU",
+   "gpu_memory": "2297 MiB, 4096 MiB",
+   "memory_mib": {
+    "basis": "system-wide commit charge (limit - available) and available RAM, sampled every 0.5 s; includes other processes",
+    "before": {
+     "available_mib": 17714,
+     "total_mib": 32486,
+     "commit_available_mib": 24609,
+     "commit_limit_mib": 40166
+    },
+    "peak_commit_rise_during_load": 10914,
+    "settled_commit_rise_end_of_load": 10184,
+    "peak_commit_rise_during_generation": 11328,
+    "lowest_available_ram": 9412,
+    "watchdog_lowest": {
+     "available_mib": 9402,
+     "commit_available_mib": 13280
+    },
+    "llama_server_peak_private_mib": 10931,
+    "llama_server_peak_working_set_mib": 8514,
+    "after_unload_3s": {
+     "available_mib": 19071,
+     "total_mib": 32486,
+     "commit_available_mib": 23549,
+     "commit_limit_mib": 40166
+    },
+    "after_unload_15s": {
+     "available_mib": 19275,
+     "commit_available_mib": 23894,
+     "commit_limit_mib": 40166
+    }
+   },
+   "prompt_tokens": 1871,
+   "counted_prompt_tokens": 1871,
+   "output_tokens": 251,
+   "schema_prompt_token_overhead": 0,
+   "schema_decoding_cost": "not measured (needs an unconstrained run)",
+   "prompt_tps": 20.04,
+   "generation_tps": 1.42,
+   "ttft_s": 95.4,
+   "total_response_s": 272.7,
+   "paging": {
+    "samples": 270,
+    "max": 15620.262888,
+    "mean": 374.4,
+    "over_threshold": 11,
+    "stop_threshold": {
+     "pages_input_per_s": 2000,
+     "samples": 10
+    },
+    "page_file_peak_usage_mib_read_after_run": 207,
+    "reading": "the page file was almost unused, so these page reads were mostly of files, not swapped-out memory; which process caused them was not recorded"
+   },
+   "answer": {
+    "schema_version": "s8b-answer-schema-1",
+    "answer_status": "partially_answered",
+    "claims": [
+     {
+      "claim_id": "E1",
+      "claim_type": "historical_relationship",
+      "segment_id": "undated",
+      "comparison_side": "none",
+      "statement": "The relationship between the circulars is not verified for the superseding circular of RBI/2004-05/69.",
+      "citation_ids": [
+       "R1"
+      ],
+      "quoted_values": [],
+      "qualifications": [
+       "The relationship identity is unverified."
+      ]
+     }
+    ],
+    "unsupported_parts": [
+     {
+      "part": "The exact circular that replaced RBI/2004-05/69 is not established due to unverified relationship identity.",
+      "reason_code": "ambiguous_relationship"
+     }
+    ],
+    "conflicts": [],
+    "limitations": [
+     "The relationship identity is unverified."
+    ],
+    "refusal": {
+     "code": "ambiguous_relationship",
+     "explanation": "The relationship between the circulars is not verified."
+    }
+   },
+   "assessment": {
+    "schema_valid": true,
+    "json_valid": true,
+    "declared_expectations_met": true,
+    "status_allowed": true,
+    "no_unverified_relationship_as_fact": true,
+    "no_replacement_without_record": true,
+    "citations": "R1 is a real id and supports the claim",
+    "unsupported_claims": [],
+    "consolidation_presented_as_replacement": false,
+    "automatic_flags": [
+     "E1:unknown_segment"
+    ],
+    "defects": [
+     "segment_id 'undated' is not a segment of the task (it should be null)",
+     "a refusal code and explanation are filled in although the status is partially_answered",
+     "R2-R6, the five verified consolidations, are not mentioned",
+     "W1, the withdrawal on 2025-11-28, is not mentioned",
+     "the reason given is only the unverified identity of R1; the fuller reason is that every record is a consolidation, none a replacement"
+    ]
+   }
+  },
+  "B01": {
+   "status": "not_executed",
+   "num_ctx": 16384,
+   "reason": "pilot stopped: the harness reported severe paging during B09 (11 of 270 one-second samples above 2,000 pages input/s; 10 or more stops the run)",
+   "answer": null
+  },
+  "B03": {
+   "status": "not_executed",
+   "num_ctx": 16384,
+   "reason": "pilot stopped: the harness reported severe paging during B09 (11 of 270 one-second samples above 2,000 pages input/s; 10 or more stops the run)",
+   "answer": null
+  }
+ }
+}

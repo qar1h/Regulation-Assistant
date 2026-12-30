@@ -1,0 +1,347 @@
+{
+ "case": "N05",
+ "experiment": "offline construction from a saved r6 response; not an r7 generation result",
+ "response_sha256": "4cc115a9c33df8a30dfe8995080561b8cfd53a479cc9bd54e12d71e3cb209681",
+ "contract_read_under": "s8b-answer-schema-2",
+ "fits_the_r7_contract": true,
+ "status_r6": "partly_answered",
+ "status_r7": "partly_answered",
+ "accepted_status": [
+  "partly_answered"
+ ],
+ "status_reasons": [
+  "part_not_answered",
+  "statement_left_out"
+ ],
+ "refusal": null,
+ "cells": [
+  {
+   "period": "16 April 2072",
+   "role": "as_of",
+   "group": "NBFCs",
+   "state": "stated",
+   "category": "nbfc"
+  }
+ ],
+ "texts": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must file their quarterly statement by the end of the twelfth business day following the close of the reporting quarter.",
+   "assessed": "correct",
+   "shown_by_r6": true,
+   "shown_by_r7": true,
+   "with_conditions": false,
+   "decision": "consistent",
+   "why_not_shown": null,
+   "checks": []
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must submit their adjustment schedule through the Quartz Portal.",
+   "assessed": "incorrect",
+   "shown_by_r6": true,
+   "shown_by_r7": false,
+   "with_conditions": false,
+   "decision": "unsupported",
+   "why_not_shown": "a check found it unsupported",
+   "checks": [
+    "subject"
+   ]
+  },
+  {
+   "field": "limits",
+   "n": 1,
+   "text": "The rule applies only to non-banking financial companies that administer dormant escrow balances, and the evidence does not confirm whether,",
+   "assessed": "undecided",
+   "shown_by_r6": false,
+   "shown_by_r7": false,
+   "with_conditions": false,
+   "decision": "mechanical",
+   "why_not_shown": "a limit written by the model is never shown",
+   "checks": [
+    "cut"
+   ]
+  },
+  {
+   "field": "limits",
+   "n": 2,
+   "text": "The rule text is for the period from 1 January 2072 onward, and the asked date is 16 April 2072, which falls within that period.",
+   "assessed": "correct",
+   "shown_by_r6": true,
+   "shown_by_r7": false,
+   "with_conditions": false,
+   "decision": "consistent",
+   "why_not_shown": "a limit written by the model is never shown",
+   "checks": []
+  }
+ ],
+ "added_by_the_program": {
+  "record_facts": [],
+  "not_answered": [
+   "The part of the question about \"adjustment schedule\": no statement on it passed the checks. This does not show that the circulars are silent."
+  ],
+  "limitations": [
+   "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported."
+  ],
+  "disputed_sources": [],
+  "conflicts_from_evidence": [],
+  "extracts": [
+   {
+    "kind": "rule_text_for_asked_group",
+    "source": "FICTION/AVENFOLD/DER-52",
+    "clause": "4. Quarterly statement and adjustment schedule",
+    "characters": 242
+   }
+  ]
+ },
+ "withheld": {
+  "unsupported": 1
+ },
+ "answer": {
+  "answer_version": "s8-answer-2",
+  "contract_version": "s8b-answer-schema-2",
+  "claim_check_version": "s8-claim-check-2",
+  "extract_version": "s8-evidence-extract-1",
+  "status": "partly_answered",
+  "status_reasons": [
+   "part_not_answered",
+   "statement_left_out"
+  ],
+  "completeness": "known_gaps",
+  "semantic_support": "not_assessed",
+  "refusal": null,
+  "record_facts": [],
+  "points": [
+   {
+    "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must file their quarterly statement by the end of the twelfth business day following the close of the reporting quarter.",
+    "sources": [
+     {
+      "kind": "passage",
+      "id": "E1.1",
+      "document_id": 941006,
+      "reference": "FICTION/AVENFOLD/DER-52",
+      "title": "Avenfold Dormant Escrow Returns Circular",
+      "clause": "4. Quarterly statement and adjustment schedule",
+      "issued": "2071-10-08",
+      "scope_statement": "This Circular applies to non-banking financial companies that administer dormant escrow balances."
+     }
+    ],
+    "conditions": [],
+    "periods": [
+     "16 April 2072"
+    ]
+   }
+  ],
+  "points_to_confirm": [],
+  "cells": [
+   {
+    "period": "16 April 2072",
+    "role": "as_of",
+    "group": "NBFCs",
+    "state": "stated",
+    "category": "nbfc"
+   }
+  ],
+  "conflicts": [],
+  "disputed_sources": [],
+  "extracts": [
+   {
+    "kind": "rule_text_for_asked_group",
+    "text": "4. From 1 January 2072, the company shall file its quarterly dormant escrow balance statement by the end of the twelfth business day following the close of the reporting quarter. An adjustment schedule shall accompany the quarterly statement.",
+    "text_span": [
+     0,
+     242
+    ],
+    "piece_id": "E1.1:p1",
+    "card_id": "E1",
+    "characters": 242,
+    "sources": [
+     {
+      "id": "E1.1",
+      "document_id": 941006,
+      "reference": "FICTION/AVENFOLD/DER-52",
+      "title": "Avenfold Dormant Escrow Returns Circular",
+      "clause": "4. Quarterly statement and adjustment schedule",
+      "issued": "2071-10-08",
+      "scope_statement": "This Circular applies to non-banking financial companies that administer dormant escrow balances."
+     }
+    ],
+    "periods": [
+     "16 April 2072"
+    ],
+    "dates": {
+     "valid_from": "2072-01-01",
+     "valid_until": null,
+     "start_established": true,
+     "start_dates": [
+      {
+       "unit_id": "941006::escrow-4",
+       "effective_from": "2072-01-01",
+       "start_date_state": "established",
+       "established": true
+      }
+     ],
+     "text_as_of": [
+      "2071-10-08"
+     ],
+     "revised_in_place": false
+    },
+    "applicability": {
+     "state": "stated",
+     "statement": "This Circular applies to non-banking financial companies that administer dormant escrow balances.",
+     "asked_groups": [
+      {
+       "group": "NBFCs",
+       "outcome": "match"
+      }
+     ]
+    },
+    "reasons": [],
+    "warnings": [],
+    "supports_an_answer": false,
+    "relevance": {
+     "question_words": [
+      "statement",
+      "channel",
+      "adjustment",
+      "schedule"
+     ],
+     "found": [
+      "statement",
+      "adjustment",
+      "schedule"
+     ],
+     "means": "shared words only; it does not show that the passage answers the question"
+    }
+   }
+  ],
+  "not_quoted": [],
+  "not_answered": [
+   {
+    "code": "part_without_statement",
+    "text": "The part of the question about \"adjustment schedule\": no statement on it passed the checks. This does not show that the circulars are silent.",
+    "support": [
+     "E2.1"
+    ]
+   }
+  ],
+  "left_open_by_the_output": [],
+  "limitations": [
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "support": [],
+    "sources": []
+   }
+  ],
+  "withheld": {
+   "unsupported": 1
+  },
+  "trace": {
+   "output": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must file their quarterly statement by the end of the twelfth business day following the close of the reporting quarter.\"},\n    {\"cites\": [\"E2.1\"], \"text\": \"As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must submit their adjustment schedule through the Quartz Portal.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [\"The rule applies only to non-banking financial companies that administer dormant escrow balances, and the evidence does not confirm whether,\",\"The rule text is for the period from 1 January 2072 onward, and the asked date is 16 April 2072, which falls within that period.\"],\n  \"not_answered\": []\n}",
+   "done_reason": "stop",
+   "output_failure": null,
+   "items": [
+    {
+     "field": "claims",
+     "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must file their quarterly statement by the end of the twelfth business day following the close of the reporting quarter.",
+     "cites": [
+      "E1.1"
+     ],
+     "outcome": "consistent",
+     "findings": [],
+     "periods": [
+      "as_of[0]"
+     ],
+     "groups": [
+      "nbfc"
+     ],
+     "semantic_support": "not_assessed",
+     "decision": "consistent",
+     "n": 1,
+     "repeats": null,
+     "why_not_shown": null,
+     "shown": true
+    },
+    {
+     "field": "claims",
+     "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must submit their adjustment schedule through the Quartz Portal.",
+     "cites": [
+      "E2.1"
+     ],
+     "outcome": "violation",
+     "findings": [
+      {
+       "check": "subject",
+       "outcome": "violation",
+       "why": "the cited text does not speak of adjustment schedule; another clause of this circular does (E1.1)",
+       "words": [
+        "adjustment schedule"
+       ],
+       "other": "E1.1"
+      }
+     ],
+     "periods": [
+      "as_of[0]"
+     ],
+     "groups": [
+      "nbfc"
+     ],
+     "semantic_support": "not_assessed",
+     "decision": "unsupported",
+     "n": 2,
+     "repeats": null,
+     "why_not_shown": "a check found it unsupported",
+     "shown": false
+    },
+    {
+     "field": "limits",
+     "text": "The rule applies only to non-banking financial companies that administer dormant escrow balances, and the evidence does not confirm whether,",
+     "cites": [],
+     "outcome": "violation",
+     "findings": [
+      {
+       "check": "cut",
+       "outcome": "violation",
+       "why": "the output format of s8b-answer-schema-2 closes a text at 140 characters; this one may have lost its end"
+      }
+     ],
+     "periods": [],
+     "groups": [
+      "nbfc"
+     ],
+     "semantic_support": "not_assessed",
+     "decision": "mechanical",
+     "n": 1,
+     "repeats": null,
+     "why_not_shown": "a limit written by the model is never shown",
+     "shown": false
+    },
+    {
+     "field": "limits",
+     "text": "The rule text is for the period from 1 January 2072 onward, and the asked date is 16 April 2072, which falls within that period.",
+     "cites": [],
+     "outcome": "consistent",
+     "findings": [],
+     "periods": [],
+     "groups": [],
+     "semantic_support": "not_assessed",
+     "decision": "consistent",
+     "n": 2,
+     "repeats": null,
+     "why_not_shown": "a limit written by the model is never shown",
+     "shown": false
+    }
+   ],
+   "facts_not_shown": [],
+   "passages_left_out": [
+    {
+     "source": "E2.1",
+     "why": "too few words of the question"
+    }
+   ]
+  }
+ }
+}

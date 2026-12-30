@@ -1,0 +1,27 @@
+{
+ "review_id": "s8b-8b-pilot-check",
+ "reviewed_on": "2026-12-27",
+ "reviewed_by": "agent-reviewed, not human-reviewed",
+ "written": "after A01 and before A02",
+ "run_sha256": "5a73e6070e5b0017d3c5119e7a70a69ecabd99b89d6034747d8bd7258e6a87e6",
+ "checks": {
+  "model, runtime and template": "the approved ones; Ollama's log also says selected=go_template",
+  "prompt_tokens": "1,637, exactly as counted",
+  "thinking": "think: false sent; no thinking text",
+  "context": "1,637 + 1,024 of 4,096 used",
+  "peak_rise_mib": {
+   "available_mib": 4452,
+   "commit_available_mib": 7226
+  },
+  "assumed_peak_rise_mib": {
+   "available_mib": 5900,
+   "commit_available_mib": 8564
+  },
+  "paging": "3 samples over 2,000 pages/s after the prompt was sent; the rule stops at 10",
+  "thermal": "GPU 75.5 C, firmware zone 93.9 C (critical point 127.9 C)",
+  "memory_recovered": true,
+  "safety_or_integrity_interruption": null
+ },
+ "answer": "cut at 1,024 tokens in a repetition loop: a failed result, assessed later. It does not stop the series",
+ "decision": "A02 to A10 may follow under the brief; nothing changed"
+}

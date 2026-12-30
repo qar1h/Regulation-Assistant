@@ -1,0 +1,25 @@
+{
+ "run_id": "4B-R71-N01",
+ "stage": "status",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "bdb2e39d4fa94dbacda3e4b0e721dd63c9294493859df5e40fd20698980e437b",
+ "status": "partly_answered",
+ "status_reasons": [
+  "open_part_named_by_the_output"
+ ],
+ "completeness": "known_gaps",
+ "semantic_support": "not_assessed",
+ "cells": [
+  {
+   "period": "18 September 2064",
+   "role": "as_of",
+   "group": "banks",
+   "state": "stated",
+   "category": "bank"
+  }
+ ],
+ "temporal_certainty": {
+  "start_dates_established": true,
+  "sources": []
+ }
+}

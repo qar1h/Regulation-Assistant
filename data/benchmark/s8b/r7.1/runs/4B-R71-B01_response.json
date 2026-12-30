@@ -1,0 +1,56 @@
+{
+ "text": "{\n  \"claims\": [],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": [\n    \"current minimum Net Owned Fund requirement\",\n    \"for NBFCs\"\n  ]\n}",
+ "thinking_text": "",
+ "done_reason": "stop",
+ "interrupted": null,
+ "streamed_pieces": 43,
+ "request_sent_at": 1798413409.8920407,
+ "stopped_at_time_limit": false,
+ "reached_output_limit": false,
+ "wall_total_s": 100.27681429999939,
+ "ttft_s": 81.77356669999426,
+ "load_s": 0.0113543,
+ "prompt_eval_count": 8524,
+ "prompt_eval_s": 81.717928,
+ "prompt_tps": 104.31003585896109,
+ "eval_count": 44,
+ "eval_s": 18.502501,
+ "gen_tps": 2.3780568907954662,
+ "total_s": 100.2719373,
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024,
+  "num_ctx": 16384
+ },
+ "request_fields": {
+  "model": "qwen3:4b-instruct",
+  "stream": true,
+  "keep_alive": "30m",
+  "options": {
+   "temperature": 0,
+   "seed": 20261223,
+   "num_predict": 1024,
+   "num_ctx": 16384
+  },
+  "format_sha256": "4dc23cda91b0ce0c24931b2703a3651eada4148ec79f3497ba68f870793bb191",
+  "body_sha256": "b754815f2c370b7dcf1a2fe750fcd539dd09c993bd51c1eec837e1b93dc42b9c"
+ },
+ "final_chunk": {
+  "model": "qwen3:4b-instruct",
+  "created_at": "2026-12-27T23:18:30.1687088Z",
+  "message": {
+   "role": "assistant",
+   "content": ""
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 100271937300,
+  "load_duration": 11354300,
+  "prompt_eval_count": 8524,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 81717928000,
+  "eval_count": 44,
+  "eval_duration": 18502501000
+ }
+}

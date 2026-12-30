@@ -1,0 +1,139 @@
+{
+ "record_id": "s8b-r73-acceptance-validation-2",
+ "freeze_sha256": "d4cadebc7902004cbb6f378032a6014f8a7f777192e0d00477676cf0e2317b47",
+ "input_folder": "execution-input, eight byte-identical copies",
+ "cases": {
+  "P01": {
+   "same_request_as_validated_before": true,
+   "prompt_tokens": 1021,
+   "num_ctx": 4096
+  },
+  "P02": {
+   "same_request_as_validated_before": true,
+   "prompt_tokens": 1438,
+   "num_ctx": 4096
+  },
+  "P04": {
+   "same_request_as_validated_before": true,
+   "prompt_tokens": 984,
+   "num_ctx": 4096
+  },
+  "P03 version 2": {
+   "internal_case_id": "P03",
+   "loads": true,
+   "changed_fields_of_the_case": [
+    "/question/first_period/last",
+    "/question/second_period/last",
+    "/question/text"
+   ],
+   "changed_fields_of_the_expected_file": [
+    "/must/1/text",
+    "/must/2/text",
+    "/must/3/text",
+    "/must/5/text"
+   ],
+   "task_as_loaded": {
+    "question": {
+     "content_type": "user_question",
+     "text": "For non-banking financial companies that use agents to collect cash instalments from borrowers, how did the minimum cash collection guarantee and the lead time for lodging a renewal with the Merevale Financial Authority compare between July 2063 and April 2064?"
+    },
+    "intent": "what_changed",
+    "intent_candidates": [
+     "what_changed"
+    ],
+    "date_source": "explicit_text",
+    "date_limits": [],
+    "endpoints": [
+     {
+      "role": "compare_from",
+      "absent": null,
+      "requested": {
+       "start": "2063-07-01",
+       "end": "2063-07-31",
+       "granularity": "month"
+      },
+      "provenance": {
+       "date_source": "explicit_text"
+      },
+      "snapshot_bound": false,
+      "detail": null
+     },
+     {
+      "role": "compare_to",
+      "absent": null,
+      "requested": {
+       "start": "2064-04-01",
+       "end": "2064-04-30",
+       "granularity": "month"
+      },
+      "provenance": {
+       "date_source": "explicit_text"
+      },
+      "snapshot_bound": false,
+      "detail": null
+     }
+    ],
+    "segments": [
+     {
+      "segment_id": "compare_from[0]",
+      "first": "2063-07-01",
+      "last": "2063-07-31",
+      "status": "supported",
+      "applicable_rule_support": "all",
+      "verified_for_requested_date": null
+     },
+     {
+      "segment_id": "compare_to[0]",
+      "first": "2064-04-01",
+      "last": "2064-04-30",
+      "status": "supported",
+      "applicable_rule_support": "all",
+      "verified_for_requested_date": null
+     }
+    ],
+    "compare": {
+     "anchor": "dates",
+     "from_date": null,
+     "to_date": null,
+     "from_period": {
+      "start": "2063-07-01",
+      "end": "2063-07-31",
+      "granularity": "month"
+     },
+     "to_period": {
+      "start": "2064-04-01",
+      "end": "2064-04-30",
+      "granularity": "month"
+     },
+     "open_ended": false,
+     "to_implied_present": false,
+     "to_snapshot_bound": false,
+     "to_requested_date": null
+    },
+    "named_documents": [],
+    "named_paragraphs": [],
+    "wants_official_link": false,
+    "institutions": [
+     {
+      "category": "nbfc",
+      "detail": null,
+      "polarity": "positive"
+     }
+    ]
+   },
+   "both_months_inside_the_use_of_their_passages": true,
+   "evidence_not_in_the_input": [],
+   "prompt_tokens": 1885,
+   "num_ctx": 4096,
+   "room_left_after_output": 1187,
+   "request_bytes": 8102,
+   "request_bytes_sha256": "db1210b1b98e0b0efadc5b55f4cfd39f98fe4a30ed2f7d21ec6667b5bd30a1c0",
+   "same_request_when_expected_file_is": {
+    "changed": true,
+    "removed": true,
+    "corrupt": true
+   },
+   "version_1_evidence_gives_the_same_evidence_object": true
+  }
+ }
+}

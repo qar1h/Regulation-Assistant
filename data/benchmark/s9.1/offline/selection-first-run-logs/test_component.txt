@@ -1,0 +1,77 @@
+the real component, up to the first question that needs a model
+ok   it loads on index revision 3 and refuses a range that it cannot read, with no model
+an answer
+ok   one request to the model named by the architecture, with the frozen options
+ok   a checked statement leads to an answer; an assumed start keeps it partial
+ok   the statement is the model's, the extension of the temporary rule the program's
+ok   raw output, decisions, hashes and versions are kept
+ok   no outcome claims a full verification
+ok   a wrong figure is withheld, the outcome is no usable statement and no gap in the circulars
+ok   an answer without a known gap
+ok   the same input gives the same result
+ok   a group named twice gives each gap once
+the date chosen in the interface
+ok   it reaches the search: the relaxation is evidence in 2019 and not in 2023
+evidence that is not enough
+ok   nothing can be cited: the model is not asked
+ok   no_text_for_asked_group
+ok   no_rule_text_supplied
+ok   source_defect
+questions that are not supported
+ok   'What changed in the holding period between July to September of 2021 a'
+ok   'What holding period applied from 1 July to 30 September 2021?'
+ok   'What was the liquidity rule for NBFCs?'
+ok   ''
+ok   'What is the liquidity rule for NBFCs on 1 January 2027?'
+ok   'How has the holding period for NBFCs evolved?'
+ok   the reader learns how to ask
+technical failures
+ok   cut at the length limit: told as that, not as a gap
+ok   ... evidence is quoted, the raw output is kept, nothing was asked again
+ok   not JSON: told as that, not as a gap
+ok   ... evidence is quoted, the raw output is kept, nothing was asked again
+ok   another form: told as that, not as a gap
+ok   ... evidence is quoted, the raw output is kept, nothing was asked again
+ok   the runtime failed: told as that, not as a gap
+ok   ... evidence is quoted, the raw output is kept, nothing was asked again
+ok   the runtime raised an error: told as that, not as a gap
+ok   ... evidence is quoted, the raw output is kept, nothing was asked again
+ok   too long for the model: told as that, not as a gap
+ok   ... evidence is quoted, the raw output is kept, nothing was asked again
+ok   a safety stop: told as that, not as a gap
+ok   ... evidence is quoted, the raw output is kept, nothing was asked again
+ok   after a safety stop the component stays stopped
+ok   a whole answer followed by a safety event stays an answer, and then the component stops
+ok   a failure in retrieval names its step and asks no model
+ok   a failure in annotation names its step and asks no model
+ok   evidence that does not pass its check is not used
+drafts and ended provisions, through to the reader
+ok   the draft is told as no rule and is in no quotation and no citation
+ok   the ended relaxation is told with its last day and is not quoted
+ok   the standing paragraph of 11442 is quoted without the lapsed ones, as two unbroken pieces and never joined
+ok   ... with whom the circular addresses
+the local runtime
+ok   it is switched off by default
+ok   switched on without the safety functions it refuses
+FAIL no product code fetches them
+     got  ['runtime_guarded.py']
+     want []
+ok   the harness still has every function that the runtime uses
+ok   more than one request is refused while there is no rule for heat
+ok   one request, then the model is unloaded
+ok   battery: nothing is loaded
+ok   too little memory: nothing is loaded
+ok   another model in memory: nothing is loaded
+ok   too long an input: nothing is loaded
+ok   other options: nothing is loaded
+ok   no safety readings: nothing is loaded, and it is a safety stop
+ok   the watchdog stops it: a safety stop with what had arrived
+ok   the time limit: a failure, no safety event
+ok   severe paging beside a whole answer: the answer, and a halt
+ok   a prompt that was not read whole is a failure
+ok   memory that does not come back halts what follows
+ok   an error in the load still unloads; the component tells it as a runtime failure
+the frozen parts
+ok   the answer builder of r7.3 is still what it was
+ok   copies: the request that a runtime gets is not the one that is kept
+FAIL (1)

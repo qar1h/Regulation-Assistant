@@ -1,0 +1,61 @@
+a year with punctuation
+  ok   It changed in 2057, but not later.
+  ok   It changed in 2057.
+  ok   It changed in 2057; nothing followed.
+  ok   It changed in 2057: twice.
+  ok   It changed (in 2057), then ended.
+  ok   Did it change in 2057?
+  ok   In "2057", it changed.
+  ok   It changed in 2057 - and ended.
+  ok   It changed in 2057,and ended.
+  ok   The mid-2057, text.
+  ok   a list of years
+  ok   a whole date inside a sentence
+  ok   a financial year is no single year, as before
+amounts stay amounts
+  ok   a fee of ₹2,057, payable once
+  ok   a fee of Rs. 2057, payable once
+  ok   a fee of ₹2057 payable once
+  ok   a loan of ₹20,57,000, repaid
+  ok   a loan of 2057 crore, repaid
+  ok   kept for 2000 days, then burnt
+  ok   a rate of 20.57, not more
+  ok   12,057, not less
+  ok   dates and amounts in one sentence
+  ok   the same figures through the wider reading
+references and labels stay references
+  ok   circular 2057, which followed
+  ok   paragraph 2057, which followed
+  ok   TST/KL/2057, which followed
+  ok   TST.KL/12/2057-58, which followed
+  ok   RBI/2057-58/12, which followed
+  ok   Notification No. 2057, which followed
+  ok   a year beside a reference
+the frozen checks are as they were
+  ok   r7.1 still reads it in its own way
+  ok   the version
+a wrong year is still wrong
+  ok   the right claim
+  ok   another year before a comma is found, as a date
+  ok   the right year before a comma is not
+  ok   a wrong amount that looks like a year is found
+a relationship whose circulars are not identified
+  ok   identified: nothing found
+  ok   given as a fact: TST/KL/3 consolidated TST/KL/0-A.
+  ok   given as a fact: The circular was consolidated with another circular in 2054,
+  ok   given as a fact: It was consolidated in 2054; a replacement is not identified
+  ok   given as a fact: The circular was consolidated by a later circular, and which
+  ok   given as a fact: TST/KL/3 consolidated TST/KL/0-A; the date of the consolidat
+  ok   given as a fact: TST/KL/3 consolidated TST/KL/0-A, and the penalty is not cer
+  ok   the reader is told that it is unsupported
+  ok   another circular than the record's: contradicted, as before
+  ok   one identified record beside it does not help
+  ok   told as uncertain: TST/KL/3 may have consolidated TST/KL/0-A.
+  ok   told as uncertain: A record links TST/KL/3 to an older circular that is not ide
+  ok   told as uncertain: It is uncertain whether TST/KL/3 consolidated TST/KL/0-A.
+  ok   a claim on a passage is not concerned
+the saved response of B09
+  ok   claim 1: withheld, because the circular is not identified, not because of its year
+  ok   claims 2 to 6: nothing found
+
+all passed

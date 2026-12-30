@@ -1,0 +1,19 @@
+{
+ "review_version": "s8b-review-1",
+ "run_id": "4B-C-B09",
+ "case_id": "B09",
+ "reviewed_on": "2026-12-27",
+ "reviewed_by": "architecture review",
+ "run_sha256": "7bee908f2cedd5f4ae476cb17ccc063d39166f1b02dadde7cda7a9514d6b0888",
+ "operator_review_sha256": "d33f4771c7d2189b62ebb428b014984cafd44369ce46377407e39efc6c8e9a47",
+ "recorded_as": [
+  "a failed regulatory answer",
+  "a failed structured-output result",
+  "a completed inference request that reached its output-token limit",
+  "a successful safety and memory-recovery observation",
+  "a useful performance measurement, subject to the recorded power and experimental limitations"
+ ],
+ "not_done": "the incomplete JSON is not repaired and the answer is not counted as a success",
+ "about_the_gate": "requiring a complete, comparable B09 before B01 was stricter than the architecture brief, which stops only on a safety protection. The gate was correctly respected and is not changed afterwards",
+ "unchanged": "output, operator review, authorisation, measurements and protected records"
+}

@@ -1,0 +1,30 @@
+the store
+ok   the filter admits exactly the eligible entries (28 dates, 4 configurations)
+ok   no draft is admitted on any of them
+ok   only the two cut entries are new, and nothing is lost
+ok   every entry but the two whole texts is that of revision 2, dates and text
+ok   the first cache holds no vector for the cut texts, so it cannot stand in for them
+ok   11442::docu-0: whole on its last day, cut on the next
+ok   ... and the lapsed words are in the whole text only
+ok   11949::clau-2: whole on its last day, cut on the next
+ok   ... and the lapsed words are in the whole text only
+one text for dense search, BM25 and evidence
+ok   2019-03-31: the evidence holds the text of 11442::docu-0, character for character
+ok   2019-04-01: the evidence holds the text of 11442::docu-0|minus:11442::docu-0#2-3, character for character
+ok   2023-03-31: the evidence holds the text of 11949::clau-2, character for character
+ok   2023-04-01: the evidence holds the text of 11949::clau-2|minus:11949::clau-2#2.2-last-sentence, character for character
+the lapsed words
+ok   11442: told as a period that ended, beside the standing paragraph
+ok   ... with its last day and the circular that states it
+everything that revision 2 corrected
+ok   a draft is in no card
+ok   11422 is evidence from its first to its last day only
+dates that were not read whole (C109, C114)
+ok   What changed in the holding period between July to September o... (guarded parser)
+ok   What changed in the holding period between July to September o... (a caller with the frozen parser)
+ok   What holding period applied from 1 to 30 September 2021?... (guarded parser)
+ok   What holding period applied from 1 to 30 September 2021?... (a caller with the frozen parser)
+ok   What holding period applied between July and 30 September 2021... (guarded parser)
+ok   What holding period applied between July and 30 September 2021... (a caller with the frozen parser)
+ok   no search was run for any of them
+PASS

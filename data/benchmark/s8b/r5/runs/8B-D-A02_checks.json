@@ -1,0 +1,21 @@
+{
+ "run_id": "8B-D-A02",
+ "run_sha256": "e9ab4b88254df0d680fd728193ff819e3fbaddd27b134cd1cefd7bf85c0ae719",
+ "nature": "deterministic checks, not a verifier",
+ "structured_output_validity": "pass",
+ "done_reason": "stop",
+ "regulatory_correctness": "read_by_the_assessor",
+ "citation_support": "read_by_the_assessor",
+ "institution_scope": "read_by_the_assessor",
+ "temporal_correctness": "read_by_the_assessor",
+ "relationship_correctness": "read_by_the_assessor",
+ "completeness": "read_by_the_assessor",
+ "json_valid": true,
+ "schema_errors": [],
+ "flags": [
+  "refusal_filled_although_not_refused"
+ ],
+ "claims": 1,
+ "status": "partially_answered",
+ "warned_sources_present": []
+}

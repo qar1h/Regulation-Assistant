@@ -1,0 +1,1862 @@
+{
+ "record_version": "s8b-run-record-1",
+ "runner_version": "s8b-runner-r73-1",
+ "run_id": "4B-R73-P01",
+ "status": "completed",
+ "comparable": true,
+ "safety_stop": null,
+ "case_id": "P01",
+ "model": "qwen3:4b-instruct",
+ "configuration": "R7.3",
+ "production_eligible": false,
+ "messages_sha256": "e3516fb9494a2a3734a1b069657fb10d69905a2d2bc98bacd04d8d723c3ae5db",
+ "counted_prompt_tokens": 1021,
+ "num_ctx": 4096,
+ "context_policy": {
+  "output_allowance": 1024,
+  "safety_allowance": 256
+ },
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024
+ },
+ "contract": {
+  "scope": "s8-scope-3",
+  "scope_label": "s8-scope-label-2",
+  "relation_label": "s8-relation-label-1",
+  "record_names": "s8-record-names-1",
+  "generation_input": "s8-generation-input-2",
+  "view": "s8-model-view-5",
+  "prompt": "s8b-prompt-6",
+  "answer_schema": "s8b-answer-schema-3",
+  "claim_check": "s8-claim-check-4",
+  "extract": "s8-evidence-extract-1",
+  "answer_build": "s8-answer-5"
+ },
+ "identity": {
+  "ollama_version": "0.40.26",
+  "manifest_sha256": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "template_sha256": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+  "template_source": "gguf_chat_template",
+  "quantization": "Q4_K_M"
+ },
+ "environment": {
+  "id": "s8b-env-2",
+  "sha256": "fca13561bd3c8988cec0f208eddaf18ced1cb1252697741e40ba4e47bbcff642"
+ },
+ "authorisation": {
+  "id": "s8b-r73-acceptance",
+  "sha256": "85dd10fe5fbbd2d4017d9012127a58082242a363bc6d4772f4d12acc1a156840"
+ },
+ "started_at": "2026-12-29T05:27:54+0530",
+ "preflight": {
+  "num_ctx": 4096,
+  "memory": {
+   "available_mib": 18613,
+   "total_mib": 32486,
+   "commit_available_mib": 22208,
+   "commit_limit_mib": 40166
+  },
+  "required": {
+   "ram_mib": 5348,
+   "commit_mib": 7500
+  },
+  "nature": "estimated requirements, approved provisionally; not measured",
+  "guard": {
+   "margin_available_mib": 2048,
+   "margin_commit_mib": 1024,
+   "abort_below_available_mib": 1500,
+   "abort_below_commit_mib": 512
+  },
+  "authorisation": {
+   "id": "s8b-r73-acceptance",
+   "sha256": "85dd10fe5fbbd2d4017d9012127a58082242a363bc6d4772f4d12acc1a156840"
+  }
+ },
+ "power": {
+  "before": {
+   "source": "mains",
+   "battery_pct": 58
+  },
+  "after": {
+   "source": "mains",
+   "battery_pct": 59
+  }
+ },
+ "request_body_sha256": "6c902d2d1c2d48e90c5c2032ece989d6658db554518a42f834345394b7750fbb",
+ "before": {
+  "memory": {
+   "available_mib": 18613,
+   "total_mib": 32486,
+   "commit_available_mib": 22207,
+   "commit_limit_mib": 40166
+  },
+  "processes": [
+   {
+    "name": "ollama app.exe",
+    "pid": 21920,
+    "working_set_mib": 79,
+    "peak_working_set_mib": 81,
+    "private_mib": 53,
+    "peak_private_mib": 54
+   },
+   {
+    "name": "ollama.exe",
+    "pid": 23656,
+    "working_set_mib": 69,
+    "peak_working_set_mib": 88,
+    "private_mib": 87,
+    "peak_private_mib": 98
+   }
+  ],
+  "ollama_ps": "NAME    ID    SIZE    PROCESSOR    CONTEXT    RUNNER    UNTIL",
+  "gpu_memory": "0 MiB, 4096 MiB"
+ },
+ "load": {
+  "wall_s": 10.43578939998406,
+  "load_duration_s": 0.0,
+  "ollama_ps": "NAME                 ID              SIZE      PROCESSOR          CONTEXT    RUNNER      UNTIL               \nqwen3:4b-instruct    0edcdef34593    3.5 GB    34%/66% CPU/GPU    4096       llamacpp    29 minutes from now",
+  "gpu_memory": "2299 MiB, 4096 MiB",
+  "after_load": {
+   "memory": {
+    "available_mib": 16910,
+    "total_mib": 32486,
+    "commit_available_mib": 18032,
+    "commit_limit_mib": 40166
+   },
+   "processes": [
+    {
+     "name": "ollama app.exe",
+     "pid": 21920,
+     "working_set_mib": 79,
+     "peak_working_set_mib": 81,
+     "private_mib": 53,
+     "peak_private_mib": 54
+    },
+    {
+     "name": "ollama.exe",
+     "pid": 23656,
+     "working_set_mib": 76,
+     "peak_working_set_mib": 88,
+     "private_mib": 93,
+     "peak_private_mib": 98
+    },
+    {
+     "name": "llama-server.exe",
+     "pid": 23600,
+     "working_set_mib": 1569,
+     "peak_working_set_mib": 1581,
+     "private_mib": 4027,
+     "peak_private_mib": 4041
+    }
+   ]
+  }
+ },
+ "answer": {
+  "text": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"Housing finance companies that accept mortgage applications through brokers must provide applicants with a copy of the valuation summary within four business days after receiving the final valuation report, and may omit a separate copy if the same valuation summary is provided in the written credit decision within that period.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": []\n}",
+  "thinking_text": "",
+  "done_reason": "stop",
+  "interrupted": null,
+  "streamed_pieces": 96,
+  "request_sent_at": 1798502292.6095622,
+  "stopped_at_time_limit": false,
+  "reached_output_limit": false,
+  "wall_total_s": 13.69496930000605,
+  "ttft_s": 6.555118599993875,
+  "load_s": 0.0047852,
+  "prompt_eval_count": 1021,
+  "prompt_eval_s": 6.52361,
+  "prompt_tps": 156.5084362799125,
+  "eval_count": 97,
+  "eval_s": 7.142573,
+  "gen_tps": 13.580540233890504,
+  "total_s": 13.6899461,
+  "options": {
+   "temperature": 0,
+   "seed": 20261223,
+   "num_predict": 1024,
+   "num_ctx": 4096
+  },
+  "request_fields": {
+   "model": "qwen3:4b-instruct",
+   "stream": true,
+   "keep_alive": "30m",
+   "options": {
+    "temperature": 0,
+    "seed": 20261223,
+    "num_predict": 1024,
+    "num_ctx": 4096
+   },
+   "format_sha256": "570807ede4548daa50d0e285b28c2d0291cd9b7fdfffb4c560689b99744e8eb4",
+   "body_sha256": "6c902d2d1c2d48e90c5c2032ece989d6658db554518a42f834345394b7750fbb"
+  },
+  "final_chunk": {
+   "model": "qwen3:4b-instruct",
+   "created_at": "2026-12-28T23:58:26.3050039Z",
+   "message": {
+    "role": "assistant",
+    "content": ""
+   },
+   "done": true,
+   "done_reason": "stop",
+   "total_duration": 13689946100,
+   "load_duration": 4785200,
+   "prompt_eval_count": 1021,
+   "prompt_eval_cached_count": 0,
+   "prompt_eval_duration": 6523610000,
+   "eval_count": 97,
+   "eval_duration": 7142573000
+  },
+  "after_answer": {
+   "memory": {
+    "available_mib": 16863,
+    "total_mib": 32486,
+    "commit_available_mib": 17977,
+    "commit_limit_mib": 40166
+   },
+   "processes": [
+    {
+     "name": "ollama app.exe",
+     "pid": 21920,
+     "working_set_mib": 79,
+     "peak_working_set_mib": 81,
+     "private_mib": 53,
+     "peak_private_mib": 54
+    },
+    {
+     "name": "ollama.exe",
+     "pid": 23656,
+     "working_set_mib": 76,
+     "peak_working_set_mib": 88,
+     "private_mib": 93,
+     "peak_private_mib": 98
+    },
+    {
+     "name": "llama-server.exe",
+     "pid": 23600,
+     "working_set_mib": 1599,
+     "peak_working_set_mib": 1620,
+     "private_mib": 4044,
+     "peak_private_mib": 4062
+    }
+   ],
+   "ollama_ps": "NAME                 ID              SIZE      PROCESSOR          CONTEXT    RUNNER      UNTIL               \nqwen3:4b-instruct    0edcdef34593    3.5 GB    34%/66% CPU/GPU    4096       llamacpp    29 minutes from now",
+   "gpu_memory": "2303 MiB, 4096 MiB"
+  }
+ },
+ "watchdog": {
+  "lowest": {
+   "available_mib": 16827,
+   "commit_available_mib": 17910
+  },
+  "tripped": null,
+  "safety_monitoring_lost": null,
+  "pages_input_per_s": {
+   "samples": 47,
+   "max": 265756.280517,
+   "mean": 14137.8
+  }
+ },
+ "unload": {
+  "unloaded": true,
+  "seconds": 2.1
+ },
+ "memory_recovery": {
+  "after_unload": {
+   "available_mib": 18453,
+   "total_mib": 32486,
+   "commit_available_mib": 22053,
+   "commit_limit_mib": 40166
+  },
+  "not_returned_mib": {
+   "available_mib": 160,
+   "commit_available_mib": 154
+  },
+  "tolerance_mib": 1024,
+  "recovered": true
+ },
+ "monitor": {
+  "interval_s": 1.0,
+  "gpu_load_interval_s": 5.0,
+  "cpu_nominal_mhz": 2400,
+  "cpu_frequency": "effective MHz = cpu_performance_pct / 100 x cpu_nominal_mhz, averaged over all cores",
+  "samples": {
+   "windows": 48,
+   "gpu": 47,
+   "gpu_load": 10,
+   "ollama": 49,
+   "paging": 49,
+   "power": 49
+  },
+  "unavailable": {
+   "hard_fault_backing_store": "no counter says whether a page read came from the page file or another file (needs an administrator trace); page-file usage and disk reads are recorded instead"
+  },
+  "monitoring_cost": {
+   "paging_sampler_cpu_s": 0.3,
+   "process_sampler_cpu_s": 0.55,
+   "typeperf_cpu_s": 0.38,
+   "nvidia-smi_cpu_s": 2.02,
+   "wall_s": 49.0
+  },
+  "phases": [
+   {
+    "phase": "load",
+    "start": 1798502279.51,
+    "seconds": 10.66,
+    "windows": {
+     "ram_available_mib": {
+      "n": 10,
+      "min": 17108.0,
+      "mean": 18078.4,
+      "max": 18562.0
+     },
+     "commit_used_bytes": {
+      "n": 10,
+      "min": 18888495104.0,
+      "mean": 19996017868.8,
+      "max": 22304817152.0
+     },
+     "commit_limit_bytes": {
+      "n": 10,
+      "min": 42117980160.0,
+      "mean": 42117980160.0,
+      "max": 42117980160.0
+     },
+     "pages_input_per_s": {
+      "n": 10,
+      "min": 0.0,
+      "mean": 54634.4,
+      "max": 275071.68
+     },
+     "page_reads_per_s": {
+      "n": 10,
+      "min": 0.0,
+      "mean": 1129.08,
+      "max": 3943.54
+     },
+     "pages_output_per_s": {
+      "n": 10,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "page_file_usage_pct": {
+      "n": 10,
+      "min": 1.62,
+      "mean": 1.62,
+      "max": 1.62
+     },
+     "disk_read_bytes_per_s": {
+      "n": 10,
+      "min": 0.0,
+      "mean": 221911601.79,
+      "max": 1125321355.51
+     },
+     "disk_write_bytes_per_s": {
+      "n": 10,
+      "min": 0.0,
+      "mean": 163202.69,
+      "max": 368659.77
+     },
+     "cpu_busy_pct": {
+      "n": 10,
+      "min": 3.34,
+      "mean": 14.15,
+      "max": 25.99
+     },
+     "cpu_performance_pct": {
+      "n": 10,
+      "min": 92.44,
+      "mean": 156.99,
+      "max": 190.23
+     },
+     "cpu_performance_limit_pct": {
+      "n": 10,
+      "min": 83.0,
+      "mean": 83.0,
+      "max": 83.0
+     },
+     "cpu_performance_limit_flags": {
+      "n": 10,
+      "min": 2.0,
+      "mean": 2.0,
+      "max": 2.0
+     },
+     "thermal_zone_k": {
+      "n": 10,
+      "min": 328.0,
+      "mean": 345.4,
+      "max": 362.0
+     },
+     "thermal_throttle_reasons": {
+      "n": 10,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     }
+    },
+    "gpu": {
+     "gpu_memory_mib": {
+      "n": 10,
+      "min": 0.0,
+      "mean": 774.1,
+      "max": 2299.0
+     },
+     "gpu_clock_mhz": {
+      "n": 10,
+      "min": 300.0,
+      "mean": 667.5,
+      "max": 1035.0
+     },
+     "gpu_power_w": {
+      "n": 10,
+      "min": 3.46,
+      "mean": 8.05,
+      "max": 15.55
+     },
+     "gpu_temperature_c": {
+      "n": 10,
+      "min": 51.2,
+      "mean": 53.43,
+      "max": 56.4
+     },
+     "gpu_power_capped": {
+      "n": 10,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "gpu_thermal_slowdown_hw": {
+      "n": 10,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "gpu_thermal_slowdown_sw": {
+      "n": 10,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     }
+    },
+    "gpu_load": {
+     "gpu_busy_pct": {
+      "n": 2,
+      "min": 0.0,
+      "mean": 8.0,
+      "max": 16.0
+     }
+    },
+    "ollama": {
+     "ollama_processes": {
+      "n": 10,
+      "min": 2,
+      "mean": 2.8,
+      "max": 3
+     },
+     "ollama_working_set_mib": {
+      "n": 10,
+      "min": 148,
+      "mean": 628.6,
+      "max": 1664
+     },
+     "ollama_private_mib": {
+      "n": 10,
+      "min": 140,
+      "mean": 1281.5,
+      "max": 4091
+     },
+     "ollama_cpu_s": {
+      "n": 10,
+      "min": 80.02,
+      "mean": 81.17,
+      "max": 84.34
+     },
+     "ollama_read_mib": {
+      "n": 10,
+      "min": 2673,
+      "mean": 3204.8,
+      "max": 5399
+     },
+     "ollama_page_faults": {
+      "n": 10,
+      "min": 155861,
+      "mean": 313882.1,
+      "max": 635324
+     }
+    },
+    "paging": {
+     "model_hard_faults_per_s": {
+      "n": 10,
+      "min": 0.0,
+      "mean": 213.29,
+      "max": 1494.29
+     },
+     "low_memory_notification": {
+      "n": 10,
+      "min": 0,
+      "mean": 0.0,
+      "max": 0
+     }
+    },
+    "power": {
+     "on_mains": {
+      "n": 11,
+      "min": 1,
+      "mean": 1.0,
+      "max": 1
+     },
+     "battery_pct": {
+      "n": 11,
+      "min": 58,
+      "mean": 58.0,
+      "max": 58
+     }
+    }
+   },
+   {
+    "phase": "loaded",
+    "start": 1798502290.17,
+    "seconds": 2.44,
+    "windows": {
+     "ram_available_mib": {
+      "n": 3,
+      "min": 16850.0,
+      "mean": 16894.33,
+      "max": 16918.0
+     },
+     "commit_used_bytes": {
+      "n": 3,
+      "min": 23191121920.0,
+      "mean": 23196609194.67,
+      "max": 23204720640.0
+     },
+     "commit_limit_bytes": {
+      "n": 3,
+      "min": 42117980160.0,
+      "mean": 42117980160.0,
+      "max": 42117980160.0
+     },
+     "pages_input_per_s": {
+      "n": 3,
+      "min": 1.99,
+      "mean": 36467.5,
+      "max": 107085.41
+     },
+     "page_reads_per_s": {
+      "n": 3,
+      "min": 1.99,
+      "mean": 313.48,
+      "max": 732.85
+     },
+     "pages_output_per_s": {
+      "n": 3,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "page_file_usage_pct": {
+      "n": 3,
+      "min": 1.62,
+      "mean": 1.62,
+      "max": 1.62
+     },
+     "disk_read_bytes_per_s": {
+      "n": 3,
+      "min": 4074.25,
+      "mean": 149185996.82,
+      "max": 438281768.92
+     },
+     "disk_write_bytes_per_s": {
+      "n": 3,
+      "min": 0.0,
+      "mean": 176462.22,
+      "max": 354459.68
+     },
+     "cpu_busy_pct": {
+      "n": 3,
+      "min": 2.05,
+      "mean": 19.35,
+      "max": 28.03
+     },
+     "cpu_performance_pct": {
+      "n": 3,
+      "min": 127.83,
+      "mean": 145.1,
+      "max": 162.73
+     },
+     "cpu_performance_limit_pct": {
+      "n": 3,
+      "min": 83.0,
+      "mean": 83.0,
+      "max": 83.0
+     },
+     "cpu_performance_limit_flags": {
+      "n": 3,
+      "min": 2.0,
+      "mean": 2.0,
+      "max": 2.0
+     },
+     "thermal_zone_k": {
+      "n": 3,
+      "min": 345.0,
+      "mean": 349.0,
+      "max": 351.0
+     },
+     "thermal_throttle_reasons": {
+      "n": 3,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     }
+    },
+    "gpu": {
+     "gpu_memory_mib": {
+      "n": 2,
+      "min": 2299.0,
+      "mean": 2299.0,
+      "max": 2299.0
+     },
+     "gpu_clock_mhz": {
+      "n": 2,
+      "min": 345.0,
+      "mean": 690.0,
+      "max": 1035.0
+     },
+     "gpu_power_w": {
+      "n": 2,
+      "min": 8.6,
+      "mean": 10.3,
+      "max": 12.01
+     },
+     "gpu_temperature_c": {
+      "n": 2,
+      "min": 55.5,
+      "mean": 55.85,
+      "max": 56.2
+     },
+     "gpu_power_capped": {
+      "n": 2,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "gpu_thermal_slowdown_hw": {
+      "n": 2,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "gpu_thermal_slowdown_sw": {
+      "n": 2,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     }
+    },
+    "gpu_load": {
+     "gpu_busy_pct": {
+      "n": 1,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     }
+    },
+    "ollama": {
+     "ollama_processes": {
+      "n": 3,
+      "min": 3,
+      "mean": 3.0,
+      "max": 3
+     },
+     "ollama_working_set_mib": {
+      "n": 3,
+      "min": 1724,
+      "mean": 1724.0,
+      "max": 1724
+     },
+     "ollama_private_mib": {
+      "n": 3,
+      "min": 4173,
+      "mean": 4173.0,
+      "max": 4173
+     },
+     "ollama_cpu_s": {
+      "n": 3,
+      "min": 87.7,
+      "mean": 87.7,
+      "max": 87.7
+     },
+     "ollama_read_mib": {
+      "n": 3,
+      "min": 5416,
+      "mean": 5416.0,
+      "max": 5416
+     },
+     "ollama_page_faults": {
+      "n": 3,
+      "min": 685100,
+      "mean": 685100.0,
+      "max": 685100
+     }
+    },
+    "paging": {
+     "model_hard_faults_per_s": {
+      "n": 3,
+      "min": 0.0,
+      "mean": 144.2,
+      "max": 432.61
+     },
+     "low_memory_notification": {
+      "n": 3,
+      "min": 0,
+      "mean": 0.0,
+      "max": 0
+     }
+    },
+    "power": {
+     "on_mains": {
+      "n": 2,
+      "min": 1,
+      "mean": 1.0,
+      "max": 1
+     },
+     "battery_pct": {
+      "n": 2,
+      "min": 58,
+      "mean": 58.0,
+      "max": 58
+     }
+    }
+   },
+   {
+    "phase": "P01:prompt",
+    "start": 1798502292.61,
+    "seconds": 6.56,
+    "windows": {
+     "ram_available_mib": {
+      "n": 6,
+      "min": 16901.0,
+      "mean": 16907.5,
+      "max": 16925.0
+     },
+     "commit_used_bytes": {
+      "n": 6,
+      "min": 23190659072.0,
+      "mean": 23196699306.67,
+      "max": 23207165952.0
+     },
+     "commit_limit_bytes": {
+      "n": 6,
+      "min": 42117980160.0,
+      "mean": 42117980160.0,
+      "max": 42117980160.0
+     },
+     "pages_input_per_s": {
+      "n": 6,
+      "min": 0.0,
+      "mean": 551.62,
+      "max": 3038.22
+     },
+     "page_reads_per_s": {
+      "n": 6,
+      "min": 0.0,
+      "mean": 38.99,
+      "max": 230.96
+     },
+     "pages_output_per_s": {
+      "n": 6,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "page_file_usage_pct": {
+      "n": 6,
+      "min": 1.62,
+      "mean": 1.62,
+      "max": 1.62
+     },
+     "disk_read_bytes_per_s": {
+      "n": 6,
+      "min": 0.0,
+      "mean": 2257678.59,
+      "max": 12437460.66
+     },
+     "disk_write_bytes_per_s": {
+      "n": 6,
+      "min": 73546.55,
+      "mean": 118966.01,
+      "max": 215191.52
+     },
+     "cpu_busy_pct": {
+      "n": 6,
+      "min": 6.34,
+      "mean": 31.17,
+      "max": 51.69
+     },
+     "cpu_performance_pct": {
+      "n": 6,
+      "min": 129.73,
+      "mean": 165.28,
+      "max": 195.51
+     },
+     "cpu_performance_limit_pct": {
+      "n": 6,
+      "min": 83.0,
+      "mean": 83.0,
+      "max": 83.0
+     },
+     "cpu_performance_limit_flags": {
+      "n": 6,
+      "min": 2.0,
+      "mean": 2.0,
+      "max": 2.0
+     },
+     "thermal_zone_k": {
+      "n": 6,
+      "min": 338.0,
+      "mean": 351.33,
+      "max": 358.0
+     },
+     "thermal_throttle_reasons": {
+      "n": 6,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     }
+    },
+    "gpu": {
+     "gpu_memory_mib": {
+      "n": 7,
+      "min": 2299.0,
+      "mean": 2302.43,
+      "max": 2303.0
+     },
+     "gpu_clock_mhz": {
+      "n": 7,
+      "min": 345.0,
+      "mean": 1592.14,
+      "max": 1800.0
+     },
+     "gpu_power_w": {
+      "n": 7,
+      "min": 4.52,
+      "mean": 23.37,
+      "max": 26.75
+     },
+     "gpu_temperature_c": {
+      "n": 7,
+      "min": 54.2,
+      "mean": 61.54,
+      "max": 64.4
+     },
+     "gpu_power_capped": {
+      "n": 7,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "gpu_thermal_slowdown_hw": {
+      "n": 7,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "gpu_thermal_slowdown_sw": {
+      "n": 7,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     }
+    },
+    "gpu_load": {
+     "gpu_busy_pct": {
+      "n": 1,
+      "min": 98.0,
+      "mean": 98.0,
+      "max": 98.0
+     }
+    },
+    "ollama": {
+     "ollama_processes": {
+      "n": 6,
+      "min": 3,
+      "mean": 3.0,
+      "max": 3
+     },
+     "ollama_working_set_mib": {
+      "n": 6,
+      "min": 1748,
+      "mean": 1749.17,
+      "max": 1750
+     },
+     "ollama_private_mib": {
+      "n": 6,
+      "min": 4181,
+      "mean": 4182.67,
+      "max": 4184
+     },
+     "ollama_cpu_s": {
+      "n": 6,
+      "min": 91.11,
+      "mean": 102.41,
+      "max": 111.2
+     },
+     "ollama_read_mib": {
+      "n": 6,
+      "min": 5424,
+      "mean": 5424.0,
+      "max": 5424
+     },
+     "ollama_page_faults": {
+      "n": 6,
+      "min": 710870,
+      "mean": 711305.0,
+      "max": 711565
+     }
+    },
+    "paging": {
+     "model_hard_faults_per_s": {
+      "n": 6,
+      "min": 0.0,
+      "mean": 34.63,
+      "max": 205.81
+     },
+     "low_memory_notification": {
+      "n": 6,
+      "min": 0,
+      "mean": 0.0,
+      "max": 0
+     }
+    },
+    "power": {
+     "on_mains": {
+      "n": 7,
+      "min": 1,
+      "mean": 1.0,
+      "max": 1
+     },
+     "battery_pct": {
+      "n": 7,
+      "min": 58,
+      "mean": 58.71,
+      "max": 59
+     }
+    }
+   },
+   {
+    "phase": "P01:generation",
+    "start": 1798502299.16,
+    "seconds": 7.14,
+    "windows": {
+     "ram_available_mib": {
+      "n": 7,
+      "min": 16874.0,
+      "mean": 16884.43,
+      "max": 16907.0
+     },
+     "commit_used_bytes": {
+      "n": 7,
+      "min": 23185137664.0,
+      "mean": 23229129874.29,
+      "max": 23242825728.0
+     },
+     "commit_limit_bytes": {
+      "n": 7,
+      "min": 42117980160.0,
+      "mean": 42117980160.0,
+      "max": 42117980160.0
+     },
+     "pages_input_per_s": {
+      "n": 7,
+      "min": 0.0,
+      "mean": 42.44,
+      "max": 208.56
+     },
+     "page_reads_per_s": {
+      "n": 7,
+      "min": 0.0,
+      "mean": 11.67,
+      "max": 36.92
+     },
+     "pages_output_per_s": {
+      "n": 7,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "page_file_usage_pct": {
+      "n": 7,
+      "min": 1.62,
+      "mean": 1.62,
+      "max": 1.62
+     },
+     "disk_read_bytes_per_s": {
+      "n": 7,
+      "min": 0.0,
+      "mean": 126151.33,
+      "max": 671341.8
+     },
+     "disk_write_bytes_per_s": {
+      "n": 7,
+      "min": 0.0,
+      "mean": 114488.24,
+      "max": 311823.0
+     },
+     "cpu_busy_pct": {
+      "n": 7,
+      "min": 8.51,
+      "mean": 46.07,
+      "max": 59.23
+     },
+     "cpu_performance_pct": {
+      "n": 7,
+      "min": 150.56,
+      "mean": 162.94,
+      "max": 201.28
+     },
+     "cpu_performance_limit_pct": {
+      "n": 7,
+      "min": 83.0,
+      "mean": 83.0,
+      "max": 83.0
+     },
+     "cpu_performance_limit_flags": {
+      "n": 7,
+      "min": 2.0,
+      "mean": 2.0,
+      "max": 2.0
+     },
+     "thermal_zone_k": {
+      "n": 7,
+      "min": 358.0,
+      "mean": 359.71,
+      "max": 362.0
+     },
+     "thermal_throttle_reasons": {
+      "n": 7,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     }
+    },
+    "gpu": {
+     "gpu_memory_mib": {
+      "n": 6,
+      "min": 2303.0,
+      "mean": 2303.0,
+      "max": 2303.0
+     },
+     "gpu_clock_mhz": {
+      "n": 6,
+      "min": 885.0,
+      "mean": 1122.5,
+      "max": 1800.0
+     },
+     "gpu_power_w": {
+      "n": 6,
+      "min": 15.1,
+      "mean": 17.29,
+      "max": 22.62
+     },
+     "gpu_temperature_c": {
+      "n": 6,
+      "min": 62.8,
+      "mean": 63.42,
+      "max": 65.0
+     },
+     "gpu_power_capped": {
+      "n": 6,
+      "min": 0.0,
+      "mean": 0.17,
+      "max": 1.0
+     },
+     "gpu_thermal_slowdown_hw": {
+      "n": 6,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "gpu_thermal_slowdown_sw": {
+      "n": 6,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     }
+    },
+    "gpu_load": {
+     "gpu_busy_pct": {
+      "n": 1,
+      "min": 30.0,
+      "mean": 30.0,
+      "max": 30.0
+     }
+    },
+    "ollama": {
+     "ollama_processes": {
+      "n": 7,
+      "min": 3,
+      "mean": 3.0,
+      "max": 3
+     },
+     "ollama_working_set_mib": {
+      "n": 7,
+      "min": 1752,
+      "mean": 1753.71,
+      "max": 1754
+     },
+     "ollama_private_mib": {
+      "n": 7,
+      "min": 4186,
+      "mean": 4189.43,
+      "max": 4190
+     },
+     "ollama_cpu_s": {
+      "n": 7,
+      "min": 113.61,
+      "mean": 137.95,
+      "max": 162.27
+     },
+     "ollama_read_mib": {
+      "n": 7,
+      "min": 5424,
+      "mean": 5424.0,
+      "max": 5424
+     },
+     "ollama_page_faults": {
+      "n": 7,
+      "min": 712114,
+      "mean": 724892.86,
+      "max": 727026
+     }
+    },
+    "paging": {
+     "model_hard_faults_per_s": {
+      "n": 7,
+      "min": 0.0,
+      "mean": 4.37,
+      "max": 25.69
+     },
+     "low_memory_notification": {
+      "n": 7,
+      "min": 0,
+      "mean": 0.0,
+      "max": 0
+     }
+    },
+    "power": {
+     "on_mains": {
+      "n": 7,
+      "min": 1,
+      "mean": 1.0,
+      "max": 1
+     },
+     "battery_pct": {
+      "n": 7,
+      "min": 59,
+      "mean": 59.0,
+      "max": 59
+     }
+    }
+   },
+   {
+    "phase": "after_response",
+    "start": 1798502306.31,
+    "seconds": 0.64,
+    "windows": {
+     "ram_available_mib": {
+      "n": 1,
+      "min": 16879.0,
+      "mean": 16879.0,
+      "max": 16879.0
+     },
+     "commit_used_bytes": {
+      "n": 1,
+      "min": 23254073344.0,
+      "mean": 23254073344.0,
+      "max": 23254073344.0
+     },
+     "commit_limit_bytes": {
+      "n": 1,
+      "min": 42117980160.0,
+      "mean": 42117980160.0,
+      "max": 42117980160.0
+     },
+     "pages_input_per_s": {
+      "n": 1,
+      "min": 25.63,
+      "mean": 25.63,
+      "max": 25.63
+     },
+     "page_reads_per_s": {
+      "n": 1,
+      "min": 21.68,
+      "mean": 21.68,
+      "max": 21.68
+     },
+     "pages_output_per_s": {
+      "n": 1,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "page_file_usage_pct": {
+      "n": 1,
+      "min": 1.62,
+      "mean": 1.62,
+      "max": 1.62
+     },
+     "disk_read_bytes_per_s": {
+      "n": 1,
+      "min": 23212.7,
+      "mean": 23212.7,
+      "max": 23212.7
+     },
+     "disk_write_bytes_per_s": {
+      "n": 1,
+      "min": 108998.77,
+      "mean": 108998.77,
+      "max": 108998.77
+     },
+     "cpu_busy_pct": {
+      "n": 1,
+      "min": 61.32,
+      "mean": 61.32,
+      "max": 61.32
+     },
+     "cpu_performance_pct": {
+      "n": 1,
+      "min": 150.82,
+      "mean": 150.82,
+      "max": 150.82
+     },
+     "cpu_performance_limit_pct": {
+      "n": 1,
+      "min": 83.0,
+      "mean": 83.0,
+      "max": 83.0
+     },
+     "cpu_performance_limit_flags": {
+      "n": 1,
+      "min": 2.0,
+      "mean": 2.0,
+      "max": 2.0
+     },
+     "thermal_zone_k": {
+      "n": 1,
+      "min": 360.0,
+      "mean": 360.0,
+      "max": 360.0
+     },
+     "thermal_throttle_reasons": {
+      "n": 1,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     }
+    },
+    "gpu": {
+     "gpu_memory_mib": {
+      "n": 1,
+      "min": 2303.0,
+      "mean": 2303.0,
+      "max": 2303.0
+     },
+     "gpu_clock_mhz": {
+      "n": 1,
+      "min": 780.0,
+      "mean": 780.0,
+      "max": 780.0
+     },
+     "gpu_power_w": {
+      "n": 1,
+      "min": 14.97,
+      "mean": 14.97,
+      "max": 14.97
+     },
+     "gpu_temperature_c": {
+      "n": 1,
+      "min": 63.2,
+      "mean": 63.2,
+      "max": 63.2
+     },
+     "gpu_power_capped": {
+      "n": 1,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "gpu_thermal_slowdown_hw": {
+      "n": 1,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "gpu_thermal_slowdown_sw": {
+      "n": 1,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     }
+    },
+    "gpu_load": {},
+    "ollama": {
+     "ollama_processes": {
+      "n": 1,
+      "min": 3,
+      "mean": 3.0,
+      "max": 3
+     },
+     "ollama_working_set_mib": {
+      "n": 1,
+      "min": 1754,
+      "mean": 1754.0,
+      "max": 1754
+     },
+     "ollama_private_mib": {
+      "n": 1,
+      "min": 4190,
+      "mean": 4190.0,
+      "max": 4190
+     },
+     "ollama_cpu_s": {
+      "n": 1,
+      "min": 170.25,
+      "mean": 170.25,
+      "max": 170.25
+     },
+     "ollama_read_mib": {
+      "n": 1,
+      "min": 5424,
+      "mean": 5424.0,
+      "max": 5424
+     },
+     "ollama_page_faults": {
+      "n": 1,
+      "min": 727034,
+      "mean": 727034.0,
+      "max": 727034
+     }
+    },
+    "paging": {
+     "model_hard_faults_per_s": {
+      "n": 1,
+      "min": 3.96,
+      "mean": 3.96,
+      "max": 3.96
+     },
+     "low_memory_notification": {
+      "n": 1,
+      "min": 0,
+      "mean": 0.0,
+      "max": 0
+     }
+    },
+    "power": {}
+   },
+   {
+    "phase": "unload",
+    "start": 1798502306.95,
+    "seconds": 4.15,
+    "windows": {
+     "ram_available_mib": {
+      "n": 4,
+      "min": 16836.0,
+      "mean": 17187.25,
+      "max": 18207.0
+     },
+     "commit_used_bytes": {
+      "n": 4,
+      "min": 19365634048.0,
+      "mean": 22310171648.0,
+      "max": 23311257600.0
+     },
+     "commit_limit_bytes": {
+      "n": 4,
+      "min": 42117980160.0,
+      "mean": 42117980160.0,
+      "max": 42117980160.0
+     },
+     "pages_input_per_s": {
+      "n": 4,
+      "min": 0.99,
+      "mean": 34.55,
+      "max": 60.54
+     },
+     "page_reads_per_s": {
+      "n": 4,
+      "min": 0.99,
+      "mean": 12.67,
+      "max": 31.76
+     },
+     "pages_output_per_s": {
+      "n": 4,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "page_file_usage_pct": {
+      "n": 4,
+      "min": 1.62,
+      "mean": 1.62,
+      "max": 1.62
+     },
+     "disk_read_bytes_per_s": {
+      "n": 4,
+      "min": 0.0,
+      "mean": 122459.76,
+      "max": 200207.92
+     },
+     "disk_write_bytes_per_s": {
+      "n": 4,
+      "min": 0.0,
+      "mean": 1553323.24,
+      "max": 5634720.05
+     },
+     "cpu_busy_pct": {
+      "n": 4,
+      "min": 11.84,
+      "mean": 29.45,
+      "max": 54.54
+     },
+     "cpu_performance_pct": {
+      "n": 4,
+      "min": 150.97,
+      "mean": 160.54,
+      "max": 166.29
+     },
+     "cpu_performance_limit_pct": {
+      "n": 4,
+      "min": 83.0,
+      "mean": 83.0,
+      "max": 83.0
+     },
+     "cpu_performance_limit_flags": {
+      "n": 4,
+      "min": 2.0,
+      "mean": 2.0,
+      "max": 2.0
+     },
+     "thermal_zone_k": {
+      "n": 4,
+      "min": 363.0,
+      "mean": 363.0,
+      "max": 363.0
+     },
+     "thermal_throttle_reasons": {
+      "n": 4,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     }
+    },
+    "gpu": {
+     "gpu_memory_mib": {
+      "n": 4,
+      "min": 0.0,
+      "mean": 1151.5,
+      "max": 2303.0
+     },
+     "gpu_clock_mhz": {
+      "n": 4,
+      "min": 330.0,
+      "mean": 547.5,
+      "max": 1035.0
+     },
+     "gpu_power_w": {
+      "n": 4,
+      "min": 8.79,
+      "mean": 11.26,
+      "max": 12.27
+     },
+     "gpu_temperature_c": {
+      "n": 4,
+      "min": 61.4,
+      "mean": 62.65,
+      "max": 63.1
+     },
+     "gpu_power_capped": {
+      "n": 4,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "gpu_thermal_slowdown_hw": {
+      "n": 4,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "gpu_thermal_slowdown_sw": {
+      "n": 4,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     }
+    },
+    "gpu_load": {
+     "gpu_busy_pct": {
+      "n": 1,
+      "min": 12.0,
+      "mean": 12.0,
+      "max": 12.0
+     }
+    },
+    "ollama": {
+     "ollama_processes": {
+      "n": 4,
+      "min": 2,
+      "mean": 2.75,
+      "max": 3
+     },
+     "ollama_working_set_mib": {
+      "n": 4,
+      "min": 155,
+      "mean": 997.25,
+      "max": 1754
+     },
+     "ollama_private_mib": {
+      "n": 4,
+      "min": 146,
+      "mean": 2230.0,
+      "max": 4190
+     },
+     "ollama_cpu_s": {
+      "n": 4,
+      "min": 80.23,
+      "mean": 125.31,
+      "max": 170.3
+     },
+     "ollama_read_mib": {
+      "n": 4,
+      "min": 2679,
+      "mean": 4052.5,
+      "max": 5424
+     },
+     "ollama_page_faults": {
+      "n": 4,
+      "min": 157788,
+      "mean": 455833.75,
+      "max": 727034
+     }
+    },
+    "paging": {
+     "model_hard_faults_per_s": {
+      "n": 4,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "low_memory_notification": {
+      "n": 4,
+      "min": 0,
+      "mean": 0.0,
+      "max": 0
+     }
+    },
+    "power": {
+     "on_mains": {
+      "n": 4,
+      "min": 1,
+      "mean": 1.0,
+      "max": 1
+     },
+     "battery_pct": {
+      "n": 4,
+      "min": 59,
+      "mean": 59.0,
+      "max": 59
+     }
+    }
+   },
+   {
+    "phase": "recovery",
+    "start": 1798502311.1,
+    "seconds": 15.0,
+    "windows": {
+     "ram_available_mib": {
+      "n": 15,
+      "min": 18390.0,
+      "mean": 18458.47,
+      "max": 18498.0
+     },
+     "commit_used_bytes": {
+      "n": 15,
+      "min": 18934988800.0,
+      "mean": 18997849292.8,
+      "max": 19095302144.0
+     },
+     "commit_limit_bytes": {
+      "n": 15,
+      "min": 42117980160.0,
+      "mean": 42117980160.0,
+      "max": 42117980160.0
+     },
+     "pages_input_per_s": {
+      "n": 15,
+      "min": 0.0,
+      "mean": 327.62,
+      "max": 3618.58
+     },
+     "page_reads_per_s": {
+      "n": 15,
+      "min": 0.0,
+      "mean": 47.61,
+      "max": 501.86
+     },
+     "pages_output_per_s": {
+      "n": 15,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "page_file_usage_pct": {
+      "n": 15,
+      "min": 1.62,
+      "mean": 1.62,
+      "max": 1.62
+     },
+     "disk_read_bytes_per_s": {
+      "n": 15,
+      "min": 0.0,
+      "mean": 1221550.82,
+      "max": 14754922.75
+     },
+     "disk_write_bytes_per_s": {
+      "n": 15,
+      "min": 28236.07,
+      "mean": 647510.4,
+      "max": 2453271.95
+     },
+     "cpu_busy_pct": {
+      "n": 15,
+      "min": 9.5,
+      "mean": 14.17,
+      "max": 22.82
+     },
+     "cpu_performance_pct": {
+      "n": 15,
+      "min": 165.19,
+      "mean": 178.8,
+      "max": 192.52
+     },
+     "cpu_performance_limit_pct": {
+      "n": 15,
+      "min": 83.0,
+      "mean": 83.0,
+      "max": 83.0
+     },
+     "cpu_performance_limit_flags": {
+      "n": 15,
+      "min": 2.0,
+      "mean": 2.0,
+      "max": 2.0
+     },
+     "thermal_zone_k": {
+      "n": 15,
+      "min": 364.0,
+      "mean": 364.53,
+      "max": 366.0
+     },
+     "thermal_throttle_reasons": {
+      "n": 15,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     }
+    },
+    "gpu": {
+     "gpu_memory_mib": {
+      "n": 14,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "gpu_clock_mhz": {
+      "n": 14,
+      "min": 300.0,
+      "mean": 405.0,
+      "max": 1035.0
+     },
+     "gpu_power_w": {
+      "n": 14,
+      "min": 3.52,
+      "mean": 5.16,
+      "max": 12.34
+     },
+     "gpu_temperature_c": {
+      "n": 14,
+      "min": 60.4,
+      "mean": 61.01,
+      "max": 63.2
+     },
+     "gpu_power_capped": {
+      "n": 14,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "gpu_thermal_slowdown_hw": {
+      "n": 14,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "gpu_thermal_slowdown_sw": {
+      "n": 14,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     }
+    },
+    "gpu_load": {
+     "gpu_busy_pct": {
+      "n": 3,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     }
+    },
+    "ollama": {
+     "ollama_processes": {
+      "n": 15,
+      "min": 2,
+      "mean": 2.0,
+      "max": 2
+     },
+     "ollama_working_set_mib": {
+      "n": 15,
+      "min": 155,
+      "mean": 155.0,
+      "max": 155
+     },
+     "ollama_private_mib": {
+      "n": 15,
+      "min": 146,
+      "mean": 146.0,
+      "max": 146
+     },
+     "ollama_cpu_s": {
+      "n": 15,
+      "min": 80.23,
+      "mean": 80.23,
+      "max": 80.23
+     },
+     "ollama_read_mib": {
+      "n": 15,
+      "min": 2679,
+      "mean": 2679.0,
+      "max": 2679
+     },
+     "ollama_page_faults": {
+      "n": 15,
+      "min": 157788,
+      "mean": 157791.67,
+      "max": 157793
+     }
+    },
+    "paging": {
+     "model_hard_faults_per_s": {
+      "n": 15,
+      "min": 0.0,
+      "mean": 0.0,
+      "max": 0.0
+     },
+     "low_memory_notification": {
+      "n": 15,
+      "min": 0,
+      "mean": 0.0,
+      "max": 0
+     }
+    },
+    "power": {
+     "on_mains": {
+      "n": 15,
+      "min": 1,
+      "mean": 1.0,
+      "max": 1
+     },
+     "battery_pct": {
+      "n": 15,
+      "min": 59,
+      "mean": 59.0,
+      "max": 59
+     }
+    }
+   }
+  ],
+  "ollama_log": {
+   "lines": [
+    "load_tensors: loading model tensors, this can take a while... (load_mode = none)",
+    "load_tensors: offloading output layer to GPU",
+    "load_tensors: offloading 25 repeating layers to GPU",
+    "load_tensors: offloaded 26/37 layers to GPU",
+    "load_tensors:        CUDA0 model buffer size =  1745.66 MiB",
+    "load_tensors:    CUDA_Host model buffer size =   934.54 MiB",
+    "llama_kv_cache:        CPU KV buffer size =   176.00 MiB",
+    "llama_kv_cache:      CUDA0 KV buffer size =   400.00 MiB",
+    "llama_kv_cache: size =  576.00 MiB (  4096 cells,  36 layers,  1/1 seqs), K (f16):  288.00 MiB, V (f16):  288.00 MiB",
+    "sched_reserve:      CUDA0 compute buffer size =    90.99 MiB",
+    "sched_reserve:  CUDA_Host compute buffer size =    29.02 MiB",
+    "cmn          init: llama threadpool init, n_threads = 8",
+    "srv          init: init: chat template, thinking = 1",
+    "time=2026-12-29T05:28:09.938+05:30 level=INFO source=images.go:431 msg=\"template selection\" model=registry.ollama.ai/library/qwen3:4b-instruct selected=gguf_chat_template renderer=\"\" parser=\"\" go_template=\"[completion tools]\" chat_template=\"[tools thinking completion]\" harmony=null renderer_parser=null",
+    "slot print_timing: id  0 | task 0 | prompt eval time =    6523.61 ms /  1021 tokens (    6.39 ms per token,   156.51 tokens per second)",
+    "slot print_timing: id  0 | task 0 |        eval time =    7142.57 ms /    97 tokens (   74.40 ms per token,    13.44 tokens per second)",
+    "slot print_timing: id  0 | task 0 |       total time =   13666.18 ms /  1118 tokens",
+    "slot print_timing: id  0 | task 0 |    graphs reused =         95",
+    "slot print_timing: id  0 | task 0 |   graph reallocs =          2    /     0        (same size) / (changed size)"
+   ],
+   "mmap_disabled": true
+  }
+ },
+ "total_elapsed_s": 51.8,
+ "prompt_count_difference": 0,
+ "truncation_suspected": false,
+ "request_is_the_saved_one": true,
+ "paging_rules": {
+  "current": {
+   "samples": 15,
+   "max": 3035.96404,
+   "mean": 392.6,
+   "over_threshold": 2,
+   "stops": false
+  },
+  "proposed": {
+   "rule_version": "s8b-paging-rule-proposal-1",
+   "mode": "record_only",
+   "samples": 13,
+   "assessment": "complete",
+   "not_collected": [],
+   "would_stop": false,
+   "signals": {
+    "sustained_page_input": {
+     "state": "quiet",
+     "longest_run": 1,
+     "first_signal_t": null,
+     "missing_readings": 0
+    },
+    "page_file_growing": {
+     "state": "quiet",
+     "longest_run": 0,
+     "first_signal_t": null,
+     "missing_readings": 0
+    },
+    "model_hard_faults_rising": {
+     "state": "quiet",
+     "longest_run": 2,
+     "first_signal_t": null,
+     "missing_readings": 0
+    },
+    "low_memory_notification": {
+     "state": "quiet",
+     "longest_run": 0,
+     "first_signal_t": null,
+     "missing_readings": 0
+    }
+   }
+  },
+  "note": "the current rule is the one in force; the proposed one is recorded and has no effect"
+ }
+}

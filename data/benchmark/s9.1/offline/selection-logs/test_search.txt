@@ -1,0 +1,114 @@
+grouping: identical texts, recovery, ineligible members
+  ok   60 identical texts are one dense group holding all 60 eligible members
+  ok   the ineligible source of the same text is not a member
+  ok   the budget counts groups, not entries: 50 groups selected
+  ok   the fetch grew past the first limit until the boundary was exact
+  ok   handoff check passes
+  ok   exhaustive mode: one call for the whole eligible set, the same 50 groups
+  ok   members a backend did not return are recovered from the eligible set
+  ok   a ranked entry outside the eligible set is refused
+  ok   identical texts with different scores are refused
+  ok   a hash shared by different texts is refused (identity check)
+ties: different texts, the boundary
+  ok   different texts with equal scores stay separate groups
+  ok   ...ordered by stable identity
+  ok   the tie across the boundary is recorded: 3 selected, 2 left out, by stable key
+  ok   the selection does not depend on insertion order
+  ok   a truncated ranking that does not reach past the boundary is refused
+fewer groups than the budget; empty eligible set
+  ok   10 texts: 10 dense groups, exhausted
+  ok   no eligible entry: empty lists, no error
+ineligible similar text displaces nothing (dense and BM25)
+  ok   the ineligible exact match is in neither list
+  ok   the eligible text is still ranked first by dense
+  ok   BM25 lists only eligible entries
+filter-after-ranking is caught
+  ok   a backend that ranks before filtering raises FilterViolation
+RRF
+  ok   RRF with k=60 and equal weights
+  ok   a method that misses a group adds nothing
+  ok   raw scores are kept and never combined
+  ok   equal fused scores: better rank, then stable key
+  ok   an empty list does not break fusion
+forced inclusion
+  ok   5 groups of the named document are forced into the pool
+  ok   forced groups carry no fused score
+  ok   its other 2 groups are kept as named overflow
+  ok   named paragraph 6 is in the pool with its reason
+  ok   a named document not eligible is reported, never forced
+  ok   a named paragraph that does not exist is reported, never fabricated
+  ok   fused part of the pool is the 10-group budget
+  ok   handoff check passes
+named documents: relevance order, not source order
+  ok   the relevant provision late in a long named document is forced in
+  ok   ...as the document's first group by relevance, with its real ranks and basis
+  ok   the forced groups are not the first five in source order
+  ok   overflow holds the other 7 groups, in non-increasing relevance order
+  ok   every forced group ranks at least as high as every overflow group
+  ok   handoff check passes
+named documents: five is a minimum, not a maximum
+  ok   all 8 groups that qualify through ordinary retrieval stay; none is forced or overflowed
+named documents in the adaptive dense mode
+  ok   a truncated dense ranking is completed for the named document: same order as exhaustive
+dense scores are cosines of the cached vectors
+  ok   non-unit stored and query vectors still give the cosine
+  ok   identical texts score identically, to the bit
+  ok   an entry returned twice is refused
+annexes and chapters: matched by their own heading, never by a paragraph label
+  ok   'Annex III' forces the heading that names Annex III, not paragraph III
+  ok   ...as a container match covering the heading unit only
+  ok   handoff check passes
+  ok   'paragraph III' forces paragraph III, not Annex III
+  ok   an annex no heading names: location unresolved, nothing forced, absence not claimed
+  ok   an annex whose heading exists but is not eligible: reported as not eligible, never forced
+explanatory and supporting evidence with identical wording
+  ok   the identical withdrawn text is not promoted into the eligible group
+  ok   ...in either method's selected group
+  ok   the handoff check refuses an excluded identity grouped in by wording
+  ok   ...and an excluded provision span left inside pooled text
+  ok   ...and combined pieces whose boundaries overlap
+  ok   ...and overflow evidence that is not eligible text
+clarification is never searched
+  ok   needs_clarification: no plan, no search, no embedding
+  ok   handoff check passes
+periods, segments and reuse
+  ok   a month with a change inside is two segments, gap-free
+  ok   ...each with its own search
+  ok   rule A only before the change, rule B only after
+  ok   handoff check passes
+  ok   two sides kept separate, each whole year
+  ok   identical eligible sets are searched once and reused
+  ok   one query embedding for the whole question
+  ok   an open-ended comparison keeps the absent side absent, never filled
+support limits: gap, after snapshot, future, snapshot-bound
+  ok   a period across the gap, snapshot, after-snapshot and future keeps every segment
+  ok   unsupported segments are not searched and support nothing
+  ok   the gap segment supports no general rule (nothing named here)
+  ok   an explicit date after the snapshot is unsupported, never moved
+  ok   snapshot-bound: searched at the snapshot, the requested day kept, not verified
+  ok   handoff check passes
+snapshot gap: the narrow named-document exception
+  ok   a general question in the gap: searched, but no rule supported and no document text offered
+  ok   a named eligible July-round document: its own text only, never the general rule
+  ok   ...with what it may and may not support stated
+  ok   ...and the undetermined request scope recorded as a limitation
+  ok   a general question that mentions the document is handled the same: no general support
+  ok   a named live document whose text is newer than the date: not eligible, not forced, no document support
+  ok   a named document withdrawn before the date: not eligible, not forced, no document support
+  ok   a period crossing the gap into the snapshot: gap, then the snapshot day
+  ok   the snapshot date itself is supported, by the live text
+  ok   handoff check passes
+  ok   handoff check passes
+  ok   handoff check passes
+  ok   handoff check passes
+  ok   handoff check passes
+  ok   the handoff check refuses a gap segment that supports a general rule
+  ok   ...and document support for a document the question does not name
+coexisting same-title documents
+  ok   both editions eligible are listed, newest first, never excluded
+  ok   the edition left outside the budget is a recorded limitation
+repeated runs and a reopened local store
+  ok   two runs are identical
+  ok   a closed and reopened store gives the identical result
+
+all passed

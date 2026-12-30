@@ -1,0 +1,44 @@
+{
+ "authorisation_id": "s8b-stage-a",
+ "approved_on": "2026-12-27",
+ "approved_by": "architecture review",
+ "scope": "Stage A only: these two runs, in this order, once each",
+ "amendment": {
+  "file": "amendment.json",
+  "sha256": "d81e707d6f3030e1b70b48cdaaf1fb86d1282982a45b385e5c7c32a49c8581d2"
+ },
+ "conditions": [
+  "no retry",
+  "a safety stop in the first run ends the stage",
+  "the second run needs the first complete, comparable, with memory recovered, and a written review"
+ ],
+ "not_authorised": [
+  "configuration B",
+  "every 14B run",
+  "B03",
+  "the 8B fallback",
+  "the ten acceptance cases"
+ ],
+ "runs": [
+  {
+   "run_id": "4B-C-B09",
+   "case_id": "B09",
+   "model": "qwen3:4b-instruct",
+   "configuration": "C",
+   "prompt_tokens": 2130,
+   "num_ctx": 4096,
+   "messages_sha256": "2fdd16e1189213289f29dbe84721a47bdca2ad92f55e98cc7ab30d17dbafc257",
+   "after": null
+  },
+  {
+   "run_id": "4B-C-B01",
+   "case_id": "B01",
+   "model": "qwen3:4b-instruct",
+   "configuration": "C",
+   "prompt_tokens": 8011,
+   "num_ctx": 16384,
+   "messages_sha256": "a65815088137aaef1ebef8ac5d7a16b393063890a5164d63caf949553ebccbf2",
+   "after": "4B-C-B09"
+  }
+ ]
+}

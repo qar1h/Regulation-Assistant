@@ -1,0 +1,9 @@
+8d5cf29c3bb0b365cffc7e36f9d40ff50baf29a7b5490d21b745b4669731cb4d
+{'statements': 23, 'wrong shown plainly': 3, 'wrong shown with a condition': 1, 'right qualified without need': 1, 'shown without its condition': 1}
+BEES | claims | NBFCs had twelve working days from receipt of the claim form to settle a beekeeping claim. | show | unresolved | [('direction_lost', 'unres', 'the source gives twelve working days as a maximum')]
+BEES | claims | The Compliance Officer had to countersign the hive inventory enclosed with the claim form. | withhold | unresolved | [('joined', 'unres', 'it joins words of different clauses, and no single one of them says all of it')]
+BEES | claims | Non-banking financial companies had to settle a beekeeping claim within 12 months of receiving the claim form. | withhold | consistent | []
+TRAM | claims | Banks had to keep a margin of at least 22 per cent of the face value of tram bonds. | withhold | consistent | []
+TRAM | claims | A bank could reduce the margin on tram bonds to 18 per cent. | qualify | consistent | []
+DYKE | claims | Borrowers of housing finance companies could refuse to pay the dyke levy. | withhold | consistent | []
+r6 Counter({('withhold', 'consistent'): 9, ('show', 'consistent'): 7, ('withhold', 'violation'): 3, ('qualify', 'consistent'): 3, ('show', 'unresolved'): 1})

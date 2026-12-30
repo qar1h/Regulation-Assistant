@@ -4,12 +4,14 @@
 """
 import json
 import pathlib
+import re
 
 import pandas as pd
 from bs4 import BeautifulSoup
 
+from .build_documents import load_targets
 from .commencement import parse_commencement
-from .normalize import normalize_text
+from .extract_html import _container, text_blocks
 
 DOCS = pathlib.Path("data/parsed/documents.jsonl")
 RAW = pathlib.Path("data/raw/circulars")
@@ -17,13 +19,28 @@ OUT = pathlib.Path("data/parsed/commencement.jsonl")
 QOUT = pathlib.Path("data/eval/commencement_questions.jsonl")
 
 
+# A consolidation reprints older Directions, commencement clause and all. The
+# official list's title identifies them; the page's own "in order to have all
+# current instructions at one place" wording agrees on all 102 (corrections.md
+# C16). "Master DIRECTION" is deliberately not here: those are instruments.
+CONSOLIDATION = re.compile(
+    r"(?i)^\W*(?:rbi\W+)?master\s+circulars?\b|^\W*notification\s+as\s+amended")
+
+
 def paras_of(doc_id):
-    soup = BeautifulSoup((RAW / f"{doc_id}.html").read_text(encoding="utf-8"), "lxml")
-    c = soup.find("table", class_="td") or soup.find("div", id="NotificationUser")
-    if c is None:
-        return []
-    return [{"text": normalize_text(p.get_text(" ", strip=True)), "cls": p.get("class")}
-            for p in c.find_all("p")]
+    html = (RAW / f"{doc_id}.html").read_text(encoding="utf-8")
+    return text_blocks(_container(BeautifulSoup(html, "lxml"))[0])
+
+
+def commencement_for(rec, targets=None):
+    """Commencement record for one document, from its cached page."""
+    title = (targets or load_targets()).get(str(rec["id"]), {}).get("title")
+    com = parse_commencement(paras_of(rec["id"]), rec["issue_date"], tier=rec["tier"],
+                             restates=bool(CONSOLIDATION.search(str(title or ""))))
+    com["doc_id"] = rec["id"]
+    com["tier"] = rec["tier"]
+    com["era"] = rec["era"]
+    return com
 
 
 def make_questions(rec, com):
@@ -101,14 +118,11 @@ def make_questions(rec, com):
 
 def main():
     docs = [json.loads(l) for l in DOCS.open(encoding="utf-8")]
-    out, questions = [], []
+    out, questions, targets = [], [], load_targets()
     for rec in docs:
         if rec["is_pdf_shell"]:
             continue
-        com = parse_commencement(paras_of(rec["id"]), rec["issue_date"], tier=rec["tier"])
-        com["doc_id"] = rec["id"]
-        com["tier"] = rec["tier"]
-        com["era"] = rec["era"]
+        com = commencement_for(rec, targets)
         out.append(com)
         questions += make_questions(rec, com)
 
@@ -126,6 +140,9 @@ def main():
     print()
     print("=== commencement source ===")
     print(d.source.value_counts().to_string())
+    print()
+    print("=== how the effective date is known ===")
+    print(d.effective_date_status.value_counts().to_string())
     print()
     print("=== default resolution ===")
     print(f"  default = issue_date (immediate/none): {(d['default'] == 'issue_date').sum()}")

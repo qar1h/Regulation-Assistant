@@ -1,0 +1,22 @@
+Not answered
+The printed text on this point has a known defect, so no single rule is given.
+
+A supplied text has a known defect:
+- The number written in words differs from the parenthetical numeral in the printed deadline. This is not settled, and nothing here corrects it. [1]
+  Disputed words, not a rule: "fifteen (21) business days"
+
+Text with a known defect, word for word. Do not read the disputed words as the rule. It was not turned into an answer here:
+- FICTION/AVENFOLD/VCC-74, "12. Notice of credential cancellation". [1] Supplied for 9 February 2075. Start date 1 January 2075, established.
+  Text: "12. From 1 January 2075, a bank shall notify the vault custodian of a vault access credential cancellation within fifteen (21) business days after recording the cancellation in the central access register."
+
+Not answered:
+- 9 February 2075: rule text that covers banks is supplied, but no usable statement was obtained from it.
+
+Limits:
+- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.
+- 1 generated statement was left out because it did not pass the comparison with the cited text.
+- Other parts of the question may be open too. That was not checked.
+- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.
+
+Sources:
+[1] FICTION/AVENFOLD/VCC-74, "12. Notice of credential cancellation", issued 21 September 2074. Whom it covers, in its own words: "This Circular applies to banks."

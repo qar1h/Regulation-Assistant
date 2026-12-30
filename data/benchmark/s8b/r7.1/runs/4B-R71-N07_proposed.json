@@ -1,0 +1,21 @@
+{
+ "run_id": "4B-R71-N07",
+ "stage": "proposed",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "06688ec402e4d312603fd9c35c5a8d46feb9feabc079b1c355e05631e6d39a88",
+ "note": "the model's own fields, before any check. null: the output is not readable JSON",
+ "fields": {
+  "claims": [
+   {
+    "cites": [
+     "E1.1"
+    ],
+    "text": "On 9 February 2075, banks had to notify the vault custodian of a vault access credential cancellation within fifteen (21) business days after recording the cancellation in the central access register, as per the Avenfold Vault Credential Cancellation Circular issued on 2074-09-21 and effective from 1 January 2075."
+   }
+  ],
+  "conflicts": [],
+  "limits": [],
+  "not_answered": []
+ },
+ "raw_text": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"On 9 February 2075, banks had to notify the vault custodian of a vault access credential cancellation within fifteen (21) business days after recording the cancellation in the central access register, as per the Avenfold Vault Credential Cancellation Circular issued on 2074-09-21 and effective from 1 January 2075.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": []\n}"
+}

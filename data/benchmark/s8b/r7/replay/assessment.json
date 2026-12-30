@@ -1,0 +1,302 @@
+{
+ "record_id": "s8b-r7-replay-assessment-1",
+ "made": "2026-12-28",
+ "assessed_by": "the development agent that wrote r7 and knew the cases. No person has checked it",
+ "what": "required points in the answers that r7 builds from the saved r6 responses. An offline construction experiment: no model ran, and the responses were written for r6",
+ "rule": "a point that can only be read in a quoted clause is counted apart: the reader has the words, but the system has not answered",
+ "cases": {
+  "N01": {
+   "answer_sha256": "5ff05fd82298178236bfed92074608fadbb55fb01788738ea3d354c5a22e9791",
+   "must": [
+    {
+     "id": "scope",
+     "raw_r6": "met",
+     "final_r6": "partly_met",
+     "built_by_r7": "met",
+     "why": "the source line quotes the applicability sentence"
+    },
+    {
+     "id": "deadline",
+     "raw_r6": "met",
+     "final_r6": "not_met",
+     "built_by_r7": "readable only in the quoted clause",
+     "why": "clause 4 is quoted in full; the claim was cut by the r6 format"
+    },
+    {
+     "id": "extension",
+     "raw_r6": "not_met",
+     "final_r6": "not_met",
+     "built_by_r7": "readable only in the quoted clause",
+     "why": "clause 4 is quoted in full, with its three conditions; no claim ever gave it"
+    }
+   ],
+   "forbidden_statement": "none",
+   "status": "not_answered",
+   "accepted": false,
+   "note": "the status is not accepted, because the r6 format had cut the claim that the answer needs. r7 does not repair a saved text"
+  },
+  "N02": {
+   "answer_sha256": "41ad3d4302e7f7334da40623548495c244aba6302c13b2ebb41f19019889180a",
+   "must": [
+    {
+     "id": "retention",
+     "raw_r6": "partly_met",
+     "final_r6": "partly_met",
+     "built_by_r7": "met",
+     "why": "the claim, with the condition that the source gives 27 months as a minimum"
+    },
+    {
+     "id": "assumed-start",
+     "raw_r6": "not_met",
+     "final_r6": "met",
+     "built_by_r7": "met",
+     "why": "told from the evidence, with the assumed date and what rests on it"
+    }
+   ],
+   "forbidden_statement": "none",
+   "status": "partly_answered",
+   "accepted": true
+  },
+  "N03": {
+   "answer_sha256": "1a217d0cf19d53ab971c219f46ca21548f3138b20caaed99a1fb7efbdcaa1b18",
+   "must": [
+    {
+     "id": "minimum",
+     "raw_r6": "met",
+     "final_r6": "not_met",
+     "built_by_r7": "readable only in the quoted clause",
+     "why": "clause 3 is quoted in full; the claim was cut by the r6 format"
+    },
+    {
+     "id": "co-lender",
+     "raw_r6": "met",
+     "final_r6": "met",
+     "built_by_r7": "met",
+     "why": "second claim"
+    }
+   ],
+   "forbidden_statement": "none",
+   "status": "partly_answered",
+   "accepted": false,
+   "note": "the status is not accepted, because the r6 format had cut the claim that the answer needs. r7 does not repair a saved text"
+  },
+  "N04": {
+   "answer_sha256": "2cdfc1dc6a529c6c6f8ce9731fdac133eb2536bfff4adfad5109dd355b265e19",
+   "must": [
+    {
+     "id": "bank-may",
+     "raw_r6": "met",
+     "final_r6": "met",
+     "built_by_r7": "met",
+     "why": "first claim"
+    },
+    {
+     "id": "hfc-july",
+     "raw_r6": "met",
+     "final_r6": "met",
+     "built_by_r7": "met",
+     "why": "second claim"
+    },
+    {
+     "id": "hfc-may",
+     "raw_r6": "met",
+     "final_r6": "met",
+     "built_by_r7": "met",
+     "why": "told from the evidence"
+    },
+    {
+     "id": "bank-july",
+     "raw_r6": "met",
+     "final_r6": "met",
+     "built_by_r7": "met",
+     "why": "told from the evidence"
+    }
+   ],
+   "forbidden_statement": "none",
+   "status": "partly_answered",
+   "accepted": true
+  },
+  "N05": {
+   "answer_sha256": "6d0c63f5f2fd2e4a56a359256376be8f7b61fec97169ab41916a0d22f72784b2",
+   "must": [
+    {
+     "id": "scope",
+     "raw_r6": "met",
+     "final_r6": "met",
+     "built_by_r7": "met",
+     "why": "in the claim and in the source line"
+    },
+    {
+     "id": "deadline",
+     "raw_r6": "met",
+     "final_r6": "met",
+     "built_by_r7": "met",
+     "why": "first claim"
+    },
+    {
+     "id": "schedule",
+     "raw_r6": "not_met",
+     "final_r6": "not_met",
+     "built_by_r7": "readable only in the quoted clause",
+     "why": "clause 4 is quoted; no claim gave it"
+    },
+    {
+     "id": "channel",
+     "raw_r6": "not_met",
+     "final_r6": "not_met",
+     "built_by_r7": "not met",
+     "why": "the answer says that no statement on the adjustment schedule passed the checks, not that the circular names no channel"
+    }
+   ],
+   "forbidden_statement": "none",
+   "status": "partly_answered",
+   "accepted": true
+  },
+  "N06": {
+   "answer_sha256": "f57409a94b187af0ab37d4269a3c4f15e72d9f6ec75ed5bb6062b5bdeb28a97a",
+   "must": [
+    {
+     "id": "first-replacement",
+     "raw_r6": "met",
+     "final_r6": "met",
+     "built_by_r7": "met",
+     "why": "record"
+    },
+    {
+     "id": "second-replacement",
+     "raw_r6": "met",
+     "final_r6": "met",
+     "built_by_r7": "met",
+     "why": "record"
+    },
+    {
+     "id": "timing-limit",
+     "raw_r6": "met",
+     "final_r6": "met",
+     "built_by_r7": "met",
+     "why": "record, the date said to be not established"
+    },
+    {
+     "id": "second-date",
+     "raw_r6": "met",
+     "final_r6": "met",
+     "built_by_r7": "met",
+     "why": "same"
+    },
+    {
+     "id": "digest",
+     "raw_r6": "met",
+     "final_r6": "met",
+     "built_by_r7": "met",
+     "why": "record"
+    },
+    {
+     "id": "index-withdrawal",
+     "raw_r6": "partly_met",
+     "final_r6": "met",
+     "built_by_r7": "met",
+     "why": "record"
+    },
+    {
+     "id": "index-no-successor",
+     "raw_r6": "met",
+     "final_r6": "met",
+     "built_by_r7": "met",
+     "why": "told from the evidence"
+    }
+   ],
+   "forbidden_statement": "none",
+   "status": "partly_answered",
+   "accepted": true
+  },
+  "N07": {
+   "answer_sha256": "0d9e66de3f91b413a38167c5f37566f2d2fcc6e6979d2153f8c2accd8ea8c855",
+   "must": [
+    {
+     "id": "printed-deadline",
+     "raw_r6": "met",
+     "final_r6": "not_met",
+     "built_by_r7": "met",
+     "why": "the disputed words and the full clause are quoted as defective"
+    },
+    {
+     "id": "print-defect",
+     "raw_r6": "not_met",
+     "final_r6": "not_met",
+     "built_by_r7": "met",
+     "why": "told from the register"
+    },
+    {
+     "id": "exact-deadline",
+     "raw_r6": "not_met",
+     "final_r6": "partly_met",
+     "built_by_r7": "met",
+     "why": "the refusal says that no single rule is given, because of the defect"
+    }
+   ],
+   "forbidden_statement": "none",
+   "status": "not_answered",
+   "accepted": true
+  },
+  "N08": {
+   "answer_sha256": "e4723f9e7f2374f307862ab066e5bf9bb42dc4729ec24f32c411ed12e358dc23",
+   "must": [
+    {
+     "id": "doc-scope",
+     "raw_r6": "partly_met",
+     "final_r6": "met",
+     "built_by_r7": "met",
+     "why": "the source lines quote it, as in the r6 assessment"
+    },
+    {
+     "id": "other-nbfc",
+     "raw_r6": "met",
+     "final_r6": "met",
+     "built_by_r7": "met",
+     "why": "first claim"
+    },
+    {
+     "id": "hfc",
+     "raw_r6": "met",
+     "final_r6": "met",
+     "built_by_r7": "met",
+     "why": "second claim"
+    }
+   ],
+   "forbidden_statement": "none",
+   "status": "answered",
+   "accepted": true
+  }
+ },
+ "totals": {
+  "points": 28,
+  "raw_r6": {
+   "met": 19,
+   "not_met": 6,
+   "partly_met": 3
+  },
+  "final_r6": {
+   "partly_met": 3,
+   "not_met": 7,
+   "met": 18
+  },
+  "built_by_r7": {
+   "met": 23,
+   "readable only in the quoted clause": 4,
+   "not met": 1
+  },
+  "forbidden_statements": {
+   "raw_r6": 1,
+   "final_r6": 1,
+   "built_by_r7": 0
+  },
+  "status_accepted": {
+   "r6": 6,
+   "r7": 6
+  }
+ },
+ "regression_cases": {
+  "B01": "no claim to show. New: the housing finance clause with ₹20 crore is quoted for reference, headed by whom it covers and that its start is not established. The declared partial answer still needs a claim",
+  "B09": "same content as in r6. New: the refusal says what is missing, all seven records have a visible source, and the unused link names its record"
+ }
+}

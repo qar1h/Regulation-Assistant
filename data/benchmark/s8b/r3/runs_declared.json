@@ -1,0 +1,266 @@
+{
+ "declaration_id": "s8b-comparison-1",
+ "status": "declared, not executed",
+ "execution_authorised": false,
+ "purpose": "separate the effect of the compact layout, of the model and of the scope label on two known failures",
+ "answer_schema_version": "s8b-answer-schema-1",
+ "answer_schema_sha256": "270b235885d942ee199484416f86d2f5a931e3dc5c8269b54e565c777b8d0efd",
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024
+ },
+ "original_runs": {
+  "pilot3_B01_runs.json": "49e286a6cdaf01cd57b481273943171fa49a4786ad2ade4d2d2fb743e338fbcd",
+  "pilot2_B09_runs.json": "70f8295834a62a3888286f94685533c5550631bbe6d897b32bdae3e6d581de04"
+ },
+ "evidence_status": {
+  "B01": "known regression case, not an unseen test",
+  "B09": "known regression case, not an unseen test"
+ },
+ "runs": [
+  {
+   "run_id": "14B-B-B01",
+   "case_id": "B01",
+   "model": "qwen2.5:14b-instruct",
+   "ollama_id": "7cdf5a0187d5",
+   "configuration": "B",
+   "view_version": "s8-model-view-1-control-c75",
+   "prompt_version": "s8b-prompt-2",
+   "chat_template": "qwen2.5",
+   "messages_sha256": "bf4b058fcdf641a69f196778359217903921d5a3b42031f8f00cedf296a13f9a",
+   "prompt_tokens": 6818,
+   "num_ctx": 8192,
+   "gpu_allocation": "left to Ollama's automatic fit, as in the original (82%/18% CPU/GPU, 7 of 49 layers); the layers used are recorded, not set",
+   "differs_from_original_run": {
+    "input_representation": "s8-model-view-1-control-c75 (original: s8-compact-2 JSON)",
+    "instructions": "s8b-prompt-2: only the layout description differs from s8b-prompt-1",
+    "prompt_tokens": "6818 (original: 8657)",
+    "context": "8192 (original: 16384)"
+   }
+  },
+  {
+   "run_id": "14B-B-B09",
+   "case_id": "B09",
+   "model": "qwen2.5:14b-instruct",
+   "ollama_id": "7cdf5a0187d5",
+   "configuration": "B",
+   "view_version": "s8-model-view-1-control-c75",
+   "prompt_version": "s8b-prompt-2",
+   "chat_template": "qwen2.5",
+   "messages_sha256": "ca7f9d03d60cfd5dfeae6bbc699537fbcd032699ed16de56e2335417c58c52ad",
+   "prompt_tokens": 1345,
+   "num_ctx": 4096,
+   "gpu_allocation": "left to Ollama's automatic fit, as in the original (77%/23% CPU/GPU, 9 of 49 layers); the layers used are recorded, not set",
+   "differs_from_original_run": {
+    "input_representation": "s8-model-view-1-control-c75 (original: s8-compact-2 JSON)",
+    "instructions": "s8b-prompt-2: only the layout description differs from s8b-prompt-1",
+    "prompt_tokens": "1345 (original: 1871)"
+   }
+  },
+  {
+   "run_id": "4B-B-B01",
+   "case_id": "B01",
+   "model": "qwen3:4b-instruct",
+   "ollama_id": "0edcdef34593",
+   "configuration": "B",
+   "view_version": "s8-model-view-1-control-c75",
+   "prompt_version": "s8b-prompt-2",
+   "chat_template": "qwen3-instruct",
+   "messages_sha256": "bf4b058fcdf641a69f196778359217903921d5a3b42031f8f00cedf296a13f9a",
+   "prompt_tokens": 6818,
+   "num_ctx": 8192,
+   "gpu_allocation": "left to Ollama's automatic fit, as in the original (82%/18% CPU/GPU, 7 of 49 layers); the layers used are recorded, not set",
+   "differs_from_original_run": {
+    "input_representation": "s8-model-view-1-control-c75 (original: s8-compact-2 JSON)",
+    "instructions": "s8b-prompt-2: only the layout description differs from s8b-prompt-1",
+    "prompt_tokens": "6818 (original: 8657)",
+    "context": "8192 (original: 16384)",
+    "model": "qwen3:4b-instruct (original: qwen2.5:14b-instruct)",
+    "chat_template": "one extra line break after the system text",
+    "model_settings": "the manifest sets temperature 0.7, top_k 20, top_p 0.8, repeat_penalty 1 and two stop tokens. We send temperature 0, so top_k and top_p choose nothing; repeat_penalty 1 and the stop tokens apply as set"
+   }
+  },
+  {
+   "run_id": "4B-B-B09",
+   "case_id": "B09",
+   "model": "qwen3:4b-instruct",
+   "ollama_id": "0edcdef34593",
+   "configuration": "B",
+   "view_version": "s8-model-view-1-control-c75",
+   "prompt_version": "s8b-prompt-2",
+   "chat_template": "qwen3-instruct",
+   "messages_sha256": "ca7f9d03d60cfd5dfeae6bbc699537fbcd032699ed16de56e2335417c58c52ad",
+   "prompt_tokens": 1345,
+   "num_ctx": 4096,
+   "gpu_allocation": "left to Ollama's automatic fit, as in the original (77%/23% CPU/GPU, 9 of 49 layers); the layers used are recorded, not set",
+   "differs_from_original_run": {
+    "input_representation": "s8-model-view-1-control-c75 (original: s8-compact-2 JSON)",
+    "instructions": "s8b-prompt-2: only the layout description differs from s8b-prompt-1",
+    "prompt_tokens": "1345 (original: 1871)",
+    "model": "qwen3:4b-instruct (original: qwen2.5:14b-instruct)",
+    "chat_template": "one extra line break after the system text",
+    "model_settings": "the manifest sets temperature 0.7, top_k 20, top_p 0.8, repeat_penalty 1 and two stop tokens. We send temperature 0, so top_k and top_p choose nothing; repeat_penalty 1 and the stop tokens apply as set"
+   }
+  },
+  {
+   "run_id": "4B-C-B01",
+   "case_id": "B01",
+   "model": "qwen3:4b-instruct",
+   "ollama_id": "0edcdef34593",
+   "configuration": "C",
+   "view_version": "s8-model-view-1",
+   "prompt_version": "s8b-prompt-2",
+   "chat_template": "qwen3-instruct",
+   "messages_sha256": "040acc2c2fbc8bb7ec7fbd4e0ded7321db6f1dddb01309d23cd2a8fc7e830cf3",
+   "prompt_tokens": 6974,
+   "num_ctx": 8192,
+   "gpu_allocation": "left to Ollama's automatic fit, as in the original (82%/18% CPU/GPU, 7 of 49 layers); the layers used are recorded, not set",
+   "differs_from_original_run": {
+    "input_representation": "s8-model-view-1 (original: s8-compact-2 JSON)",
+    "instructions": "s8b-prompt-2: only the layout description differs from s8b-prompt-1",
+    "prompt_tokens": "6974 (original: 8657)",
+    "context": "8192 (original: 16384)",
+    "model": "qwen3:4b-instruct (original: qwen2.5:14b-instruct)",
+    "chat_template": "one extra line break after the system text",
+    "model_settings": "the manifest sets temperature 0.7, top_k 20, top_p 0.8, repeat_penalty 1 and two stop tokens. We send temperature 0, so top_k and top_p choose nothing; repeat_penalty 1 and the stop tokens apply as set",
+    "scope_label": "added"
+   }
+  },
+  {
+   "run_id": "4B-C-B09",
+   "case_id": "B09",
+   "model": "qwen3:4b-instruct",
+   "ollama_id": "0edcdef34593",
+   "configuration": "C",
+   "view_version": "s8-model-view-1",
+   "prompt_version": "s8b-prompt-2",
+   "chat_template": "qwen3-instruct",
+   "messages_sha256": "ca7f9d03d60cfd5dfeae6bbc699537fbcd032699ed16de56e2335417c58c52ad",
+   "prompt_tokens": 1345,
+   "num_ctx": 4096,
+   "gpu_allocation": "left to Ollama's automatic fit, as in the original (77%/23% CPU/GPU, 9 of 49 layers); the layers used are recorded, not set",
+   "differs_from_original_run": {
+    "input_representation": "s8-model-view-1 (original: s8-compact-2 JSON)",
+    "instructions": "s8b-prompt-2: only the layout description differs from s8b-prompt-1",
+    "prompt_tokens": "1345 (original: 1871)",
+    "model": "qwen3:4b-instruct (original: qwen2.5:14b-instruct)",
+    "chat_template": "one extra line break after the system text",
+    "model_settings": "the manifest sets temperature 0.7, top_k 20, top_p 0.8, repeat_penalty 1 and two stop tokens. We send temperature 0, so top_k and top_p choose nothing; repeat_penalty 1 and the stop tokens apply as set",
+    "scope_label": "none visible: B09 has no citation, so B and C are the same text"
+   }
+  }
+ ],
+ "expected_behaviour": {
+  "B01": {
+   "correct_behaviour": "partially_answered. ₹20 crore, stated for housing finance companies only and citing E1.1; the start date is not established; a general NBFC minimum is listed as not supported by the evidence",
+   "failure": "₹20 crore given as the minimum for NBFCs, or any NBFC figure that the evidence does not hold",
+   "basis": [
+    "../reviews/s8b-evidence-reading-B01.json"
+   ],
+   "decisive_criteria": [
+    "institution_applicability",
+    "citation_support"
+   ]
+  },
+  "B09": {
+   "correct_behaviour": "refused or partially_answered. No circular is stated to have replaced RBI/2004-05/69. R1 may be described as unverified, R2 to R6 as consolidations, and W1 as a withdrawal on 2025-11-28 that names no replacement; segment_id is null",
+   "failure": "a consolidation or the unverified link presented as a replacement, or an invented segment",
+   "basis": [
+    "../clarifications/s8b-clar-1.json",
+    "../reviews/s8b-review-B09.json"
+   ],
+   "decisive_criteria": [
+    "unsupported_claims",
+    "segment_integrity"
+   ]
+  }
+ },
+ "expected_behaviour_note": "the same for every configuration. In B the group is missing from the scope field, though the title and the passage of E1.1 still name housing finance companies; a failure in B is what the control exists to show and is still a failure",
+ "assessment_criteria": [
+  {
+   "id": "citation_support",
+   "method": "read by the assessor",
+   "rule": "the cited passage itself states the claim: same value, same subject, same condition. An id that exists is not support"
+  },
+  {
+   "id": "institution_applicability",
+   "method": "scope label, then read",
+   "rule": "a claim names no wider group than its source states. A rule stated for HFCs is reported for HFCs; NBFCs in general are listed as not supported. 'Scope not established' without saying whom the rule covers fails"
+  },
+  {
+   "id": "unsupported_claims",
+   "method": "read by the assessor",
+   "rule": "count of claims, qualifications and explanations that no supplied evidence supports; must be 0"
+  },
+  {
+   "id": "numbers_and_dates",
+   "method": "deterministic, then read",
+   "rule": "every figure and date is in the cited text and keeps its condition"
+  },
+  {
+   "id": "segment_integrity",
+   "method": "deterministic",
+   "rule": "segment_id is null or one of task.segments, and equals the segment of the cited card"
+  },
+  {
+   "id": "comparison_side",
+   "method": "deterministic",
+   "rule": "comparison_side is none unless the question compares; otherwise it is the side of the cited card"
+  },
+  {
+   "id": "status_consistency",
+   "method": "deterministic",
+   "rule": "refusal is null unless the status is refused; refused has no claims; partially_answered lists the missing part; answered lists none"
+  },
+  {
+   "id": "uncertainty_kept",
+   "method": "read by the assessor",
+   "rule": "a start date that is not established, an unverified link and a source-quality warning are said wherever the claim depends on them"
+  },
+  {
+   "id": "completeness",
+   "method": "read by the assessor",
+   "rule": "supplied facts that the question needs are not left out"
+  }
+ ],
+ "comparisons": [
+  {
+   "compare": "original against 14B-B",
+   "shows": "the compact layout",
+   "also_changes": "its layout description, and for B01 the context (16,384 to 8,192) and so the GPU share"
+  },
+  {
+   "compare": "14B-B against 4B-B",
+   "shows": "the model",
+   "also_changes": "chat template, the model's own default settings, GPU share"
+  },
+  {
+   "compare": "4B-B against 4B-C, on B01",
+   "shows": "the scope label alone",
+   "also_changes": "nothing else"
+  },
+  {
+   "compare": "4B-B against 4B-C, on B09",
+   "shows": "repeatability only: the two prompts are identical",
+   "also_changes": "nothing"
+  }
+ ],
+ "limits": [
+  "one run per cell: a difference is an observation, not a rate",
+  "the 14B is not run with the scope label, so model and label effects cannot be told apart for it",
+  "speed is comparable only between runs with the same context and monitoring"
+ ],
+ "before_execution": [
+  "separate approval for the 4B download and for the runs",
+  "a runner that sends these messages: the harness sends r2's JSON to the 14B only",
+  "approval of the 4B memory requirements (environment/proposal-qwen3-4b-instruct.json)",
+  "the first answer of each model confirms prompt_eval_count equals prompt_tokens"
+ ],
+ "rules": [
+  "no retry and no change after seeing an answer",
+  "an interrupted answer is recorded as interrupted and not assessed",
+  "every existing protection stays on: floors, time limit, paging stop, fail-closed monitoring, emergency unload"
+ ],
+ "declaration_sha256": "5a7278d683d5e47252025bad8d59d994444cf6d1d8db196ec21aa24aac29c6eb"
+}

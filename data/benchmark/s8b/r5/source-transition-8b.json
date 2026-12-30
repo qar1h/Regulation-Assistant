@@ -1,0 +1,31 @@
+{
+ "record_id": "s8b-8b-source-transition",
+ "created": "2026-12-27",
+ "authorised_by": "brief 'Controlled Qwen3-8B acceptance comparison', section 6",
+ "protected_files_changed": [],
+ "generation_contract": "unchanged: messages, schema, options and allowances are the 4B's, by hash",
+ "no_gate_removed": true,
+ "changed": [
+  {
+   "file": "src/generate/benchmark_generation.py",
+   "sha256_before": "66b61883a3e19ac88efdec7e9fd4cc6bd3c18f7293ce4708c1ec268fc0e4c44a",
+   "sha256_after": "2c7c18c4e7155b8c54e2b8a6eb15c53ff17d87f616943bc286bf43dca8999b4c",
+   "authorised_change": "`chat` can send `think` (left out unless asked for) and records the request fields. Constants and digest unchanged"
+  },
+  {
+   "file": "src/generate/benchmark_runner.py",
+   "sha256_before": "b321773011f26be579aac07c17963a0d2121bf97de9671c33070dc0279c29c67",
+   "sha256_after": "5cc3d796348d61e384310075e0aabc4bf9209aa5ef71977897dd595312bfbe9d",
+   "authorised_change": "the 8B's approval, request and authorisation pins; template source checked; two more stop conditions for the next case"
+  },
+  {
+   "file": "tests/test_benchmark_runner.py",
+   "sha256_before": "f031d807785fcde21cdee6b254f5426a1cfb2da853a6154bb11afe674a3dbef7",
+   "sha256_after": "5f9925c313e05d49f9334395aa1097d82d85e89f70091e876ff423cc2b76fbe9",
+   "authorised_change": "one check expected the 8B to be unapproved; it now uses another unapproved tag"
+  }
+ ],
+ "new": {
+  "tests/test_benchmark_8b.py": "127b06d4019b5e35579489dabaa310fd2de10c6cd5c88930271414aad12e68c1"
+ }
+}

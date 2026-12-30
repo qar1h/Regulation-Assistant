@@ -1,0 +1,69 @@
+{
+ "record_id": "s8b-run-guard-3-validation",
+ "made": "2026-12-28T03:58:42+0530",
+ "version": "s8b-run-guard-3",
+ "files": {
+  "guarded.sh": "157750a758368e15236153104be1f32aebd0688999cc8d4ee9c052812528c197",
+  "offline_guard.py": "de3c263f00780b06898da315c02dbf54b2c04e592951b20aeccc4dd258f4e87e",
+  "rehearsal-output.txt": "1c0a2a05c94aad366124049b24e3e1aa9c5a3b01a72af76c7a03c6ef50ac02aa",
+  "rehearsal.py": "c17827396a877036023eecec56216ef3aedd6feea70e4fa8c8c73d045387d3f6",
+  "rehearse.sh": "3ba523d363dcec9e597a90020fccbbb742042f040a350e32d2030298762ed144",
+  "sitecustomize.py": "98fa2060e1ed27a0b33dc684981d5553f488688680c964e9677f558d888aaf1d"
+ },
+ "other_guards_unchanged": {
+  "data/benchmark/s8b/r7/run_guard/sitecustomize.py": "de3c263f00780b06898da315c02dbf54b2c04e592951b20aeccc4dd258f4e87e",
+  "data/benchmark/s8b/r6-infra/approval-b/run_guard/sitecustomize.py": "96e39b7d5ee62a6c8f34c28b48ce932909d0116d377492e3df85a8ace9225ab3",
+  "data/benchmark/s8b/r6-infra/pilot-b09/run_guard/sitecustomize.py": "d7c1d2ad9c4d5237759d1b75be067bb9417cafb73c39e0552a8e586f1ca9150c"
+ },
+ "permitted_requests": {
+  "4B-R71-B09": {
+   "num_ctx": 4096,
+   "bytes_sha256": "f19d6c3aa05bff57eafcb7142d238c586d4b2dd857d08da650b09402ab62a614"
+  },
+  "4B-R71-N01": {
+   "num_ctx": 4096,
+   "bytes_sha256": "6156071b43a4fa4f0cd4313d5a23d471124ec462f382e7d1ef93b27d84e0a6f2"
+  },
+  "4B-R71-N02": {
+   "num_ctx": 4096,
+   "bytes_sha256": "d28fcdac6455c265c4d611061a688e565b4f67d882ed454ba33fec99d37e93ca"
+  },
+  "4B-R71-N03": {
+   "num_ctx": 4096,
+   "bytes_sha256": "448e9781f40b011e259dcbe205681137c8e653a1a40c9a539e7f712e211c1336"
+  },
+  "4B-R71-N04": {
+   "num_ctx": 4096,
+   "bytes_sha256": "2eb5cdc4fa52aad6c31c1130191043aa96e8430a70237142071d1b201b62ea5c"
+  },
+  "4B-R71-N05": {
+   "num_ctx": 4096,
+   "bytes_sha256": "5a43d6ebda3b4a96a366cedd487e7a4100ddf67c6d7761c773ffd3f668c36880"
+  },
+  "4B-R71-N06": {
+   "num_ctx": 4096,
+   "bytes_sha256": "3d6c784985b62ab9d48370e95f593bc7f470375ea5a00deaa8291f7fa5bf70bc"
+  },
+  "4B-R71-N07": {
+   "num_ctx": 4096,
+   "bytes_sha256": "be9f74176044475a90a4220a3e1b9e0c77007eed116a67efe93036d529529a35"
+  },
+  "4B-R71-N08": {
+   "num_ctx": 4096,
+   "bytes_sha256": "7e4effdffcc2f10be6f380aa4a713133c9bd0ce2795c04402fa6e59194f94428"
+  },
+  "4B-R71-B01": {
+   "num_ctx": 16384,
+   "bytes_sha256": "bb72e54ebfdb13f44e806b5a0414035332abd8a12c28793def4f52d6339cbc3a"
+  }
+ },
+ "tests": {
+  "model": "none; a fake server on another port, with the real Ollama port blocked",
+  "refused_before_anything_was_sent": "547 of 547 attempts: the other nine requests, the ten r6 requests, changed text, schema, schema order, options, model and think field, wrong context, other loads, downloads and other paths, other programs, encoder, reranker, outside addresses, out of turn, a second time, after STOP",
+  "sent": "the ten requests, once each, in order, byte for byte",
+  "whole_runner": "B09: complete, all records written, one check not true (settings), rightly, because no real model was loaded. N01 and N02 were then refused by the runner for that reason: the chain holds. That a verified run opens the next one is shown by tests/test_benchmark_runner_r71.py, not here",
+  "wrapper": "did not start for P01, for an r6 run, for an unknown run and with a changed guard file",
+  "unload": "always allowed"
+ },
+ "output": "run_guard/rehearsal-output.txt"
+}

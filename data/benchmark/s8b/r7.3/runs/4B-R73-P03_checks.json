@@ -1,0 +1,183 @@
+{
+ "run_id": "4B-R73-P03",
+ "stage": "checks",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "202c40ff9a3f298ef327892d16315d88732c7451e3489a90ca6c70b91413f913",
+ "note": "'retained' means that no check found anything against the text, not that it is right",
+ "claim_check": "s8-claim-check-4",
+ "counts": {
+  "claims": {
+   "withheld": 4
+  },
+  "not_answered": {
+   "withheld": 2
+  }
+ },
+ "withheld_by_decision": {
+  "unsupported": 4
+ },
+ "items": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "For non-banking financial companies that use agents to collect cash instalments from borrowers, the minimum cash collection guarantee was 6 per cent of the total cash collected from borrowers by its agents in the immediately preceding calendar month during July 2063 to September 2063.",
+   "cites": [
+    "E1.1"
+   ],
+   "outcome": "violation",
+   "decision": "unsupported",
+   "fate": "withheld",
+   "findings": [
+    {
+     "check": "period",
+     "outcome": "violation",
+     "why": "September 2063 is neither an asked date nor in the cited text"
+    }
+   ],
+   "shown": false,
+   "why_not_shown": "a check found it unsupported",
+   "repeats": null,
+   "periods": [
+    "compare_from[0]"
+   ],
+   "groups": [
+    "nbfc"
+   ],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "For non-banking financial companies that use agents to collect cash instalments from borrowers, the minimum cash collection guarantee was 9 per cent of the largest of the monthly totals of cash collected from borrowers by its agents in the three immediately preceding calendar months during April 2064 to June 2064.",
+   "cites": [
+    "E4.1"
+   ],
+   "outcome": "violation",
+   "decision": "unsupported",
+   "fate": "withheld",
+   "findings": [
+    {
+     "check": "period",
+     "outcome": "violation",
+     "why": "June 2064 is neither an asked date nor in the cited text"
+    }
+   ],
+   "shown": false,
+   "why_not_shown": "a check found it unsupported",
+   "repeats": null,
+   "periods": [
+    "compare_to[0]"
+   ],
+   "groups": [
+    "nbfc"
+   ],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "claims",
+   "n": 3,
+   "text": "For non-banking financial companies that use agents to collect cash instalments from borrowers, the lead time for lodging a renewal guarantee with the Merevale Financial Authority was at least eight business days before the existing guarantee expired during July 2063 to September 2063.",
+   "cites": [
+    "E2.1"
+   ],
+   "outcome": "violation",
+   "decision": "unsupported",
+   "fate": "withheld",
+   "findings": [
+    {
+     "check": "period",
+     "outcome": "violation",
+     "why": "September 2063 is neither an asked date nor in the cited text"
+    },
+    {
+     "check": "subject",
+     "outcome": "unresolved",
+     "why": "the cited text does not use these words of the question: lead",
+     "words": [
+      "lead"
+     ]
+    }
+   ],
+   "shown": false,
+   "why_not_shown": "a check found it unsupported",
+   "repeats": null,
+   "periods": [
+    "compare_from[0]"
+   ],
+   "groups": [
+    "nbfc"
+   ],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "claims",
+   "n": 4,
+   "text": "For non-banking financial companies that use agents to collect cash instalments from borrowers, the lead time for lodging a renewal guarantee with the Merevale Financial Authority was within the time prescribed in the Collections Guarantee Filing Schedule during April 2064 to June 2064.",
+   "cites": [
+    "E5.1"
+   ],
+   "outcome": "violation",
+   "decision": "unsupported",
+   "fate": "withheld",
+   "findings": [
+    {
+     "check": "period",
+     "outcome": "violation",
+     "why": "June 2064 is neither an asked date nor in the cited text"
+    },
+    {
+     "check": "subject",
+     "outcome": "unresolved",
+     "why": "the cited text does not use these words of the question: lead",
+     "words": [
+      "lead"
+     ]
+    }
+   ],
+   "shown": false,
+   "why_not_shown": "a check found it unsupported",
+   "repeats": null,
+   "periods": [
+    "compare_to[0]"
+   ],
+   "groups": [
+    "nbfc"
+   ],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "how the minimum cash collection guarantee and the lead time for lodging a renewal guarantee compared between July 2063 and April 2064",
+   "cites": [],
+   "outcome": "consistent",
+   "decision": "consistent",
+   "fate": "withheld",
+   "findings": [],
+   "shown": false,
+   "why_not_shown": "it is the whole question",
+   "repeats": null,
+   "periods": [],
+   "groups": [],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "not_answered",
+   "n": 2,
+   "text": "whether the rule applied to non-banking financial companies that use agents to collect cash instalments from borrowers",
+   "cites": [],
+   "outcome": "consistent",
+   "decision": "consistent",
+   "fate": "withheld",
+   "findings": [],
+   "shown": false,
+   "why_not_shown": "it is the whole question",
+   "repeats": null,
+   "periods": [],
+   "groups": [
+    "nbfc"
+   ],
+   "semantic_support": "not_assessed"
+  }
+ ]
+}

@@ -1,0 +1,280 @@
+{
+ "note": "Made offline: saved vectors instead of the question encoder, a stand-in reranker, a prepared output instead of the language model.",
+ "trace_version": "s9-trace-1",
+ "trace_id": "bc67880e-f0d4-423a-8f0b-3cfa5f4e1b93",
+ "started_at": "2026-12-29T20:07:18+05:30",
+ "state": "finished",
+ "question": "What holding period applied from 1 July to 30 September 2021?",
+ "reference_date": "2026-09-12",
+ "ui_date": null,
+ "components": {
+  "pipeline": "s9-pipeline-1",
+  "retrieval": "s5-retrieval-4",
+  "component": "s9-generation-2",
+  "answer_build": "s9-answer-7",
+  "extract": "s8-evidence-extract-2",
+  "view": "s9-model-view-7",
+  "status_layer": "s9-status-layer-2",
+  "claim_check": "s9-claim-check-5",
+  "answer_contract": "s8b-answer-schema-3",
+  "prompt": "s8b-prompt-6",
+  "evidence_layer": "s9-evidence-status-2"
+ },
+ "artifacts": {
+  "config.yaml": "9576df51c1f5be975eb3862a4ca032fd307b5501bd9de9078d6b25a9fb36db9d",
+  "pipeline.yaml": "29996fab0323d2d1f3b2ce6922f581fcfe3f506bad7026b05fdbdd0a2ac75620",
+  "data/index/v4/search_entries.jsonl": "ad033e0ff2dc4a7a759687423f559595baf56888055709d7ccc537a0f1a45421",
+  "data/index/v4/units.jsonl": "ea1ab9eb4a5fd0b68dfc5d592bfd0b18b0c8a094b24b49be431b0d0d029ff28f",
+  "data/index/v4/transition.json": "46248887e6ba1c2236c51f3a586637ff82c92e63b24edfbff2853fddc04efab2",
+  "data/parsed/temporary_validity_v2.jsonl": "c3d12eb03147d783797da3fd78ac87929a86da0949ae40212c71092b8ab741ab",
+  "data/parsed/validity_sources.jsonl": "6ec56ce3d72ce1172f57272591fdafa9bced076543027102ee9b485f49f03b8f",
+  "data/parsed/scope_notes.jsonl": "e417a24fa84d6c0fa3032229e168bdefced773b32830d304b34ab79f12ab4eea",
+  "data/graph/regulatory_status.jsonl": "5a0c37dd785bb2696120204c9f6930b128a06c6edb24477591dfe13dec862aa8",
+  "data/graph/source_quality.jsonl": "eb3b297cac97bf0529831056ff39216f560b81886a087172700f96ca5b00169f",
+  "data/graph/relationships.jsonl": "cfeb67d142e04a907765ea539344200a01330cbd18bdef64036d16eb12b0150b",
+  "data/graph/supersession.json": "94ba2c53004e8dce33eb9778d4b29f33a19c97ff60dabf9f056480e81fef8cd3"
+ },
+ "models": {
+  "embedding": {
+   "model_id": "BAAI/bge-m3",
+   "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+   "max_seq_length": 1536,
+   "pooling": "cls",
+   "normalize": true,
+   "dtype": "float32",
+   "dimension": 1024,
+   "fingerprint": "8eb32caa8a187f34f1bc611eb6aa2279cab844631c52f5cfc7885cd9c8174ea5"
+  },
+  "reranker": {
+   "model": "BAAI/bge-reranker-v2-m3",
+   "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+   "weights_file": "model.safetensors",
+   "weights_sha256": "d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286",
+   "tokenizer_sha256": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15",
+   "device": "cpu",
+   "dtype": "float32",
+   "threads": 8,
+   "batch_size": 1,
+   "max_length": 2048,
+   "truncation": false,
+   "input": "question_and_searchentry_text",
+   "score": "raw_logit",
+   "ordinary_budget": 5,
+   "extended_budget": 8,
+   "score_reuse": "query_scoped",
+   "over_length": "pieces_then_unscored",
+   "source": "config.yaml:retrieve.rerank",
+   "fingerprint": "a12f382769a14297f88cdfe08ed4b754bda5781eb4f7662d37b01f33eb977d90"
+  },
+  "generator": {
+   "model": "qwen3:4b-instruct",
+   "options": {
+    "temperature": 0,
+    "seed": 20261223,
+    "num_predict": 1024
+   },
+   "runtime": {
+    "runtime": "simulated",
+    "version": "s8c-runtime-1"
+   }
+  }
+ },
+ "configuration": {
+  "name": "final",
+  "row": "6",
+  "run_kind": "headline",
+  "eligibility": "dates_and_graph",
+  "date_reading": "question",
+  "reranker": true,
+  "registry": true,
+  "stops_after": "answer",
+  "what": "and the checked answer",
+  "index": "search-index-4",
+  "rerank_strategy": "sequential",
+  "model": "qwen3:4b-instruct",
+  "headline": true,
+  "source": "pipeline.yaml",
+  "fingerprint": "cbb7b03de209f9c31e27cfc8c7fb6501d4c7ec76fb31730eb244a32a9ae2f60c"
+ },
+ "stages": [
+  {
+   "stage": "query_understanding",
+   "status": "ran",
+   "seconds": 0.0009720000089146197,
+   "status_of_the_question": "needs_clarification",
+   "intent": "point_in_time",
+   "intent_candidates": [
+    "point_in_time"
+   ],
+   "references": [],
+   "provisions": [],
+   "institutions": []
+  },
+  {
+   "stage": "period_resolution",
+   "status": "ran",
+   "seconds": null,
+   "timed_within": "query_understanding",
+   "read_by": "question",
+   "precedence": [
+    "a date written in the question",
+    "the date of the interface, unless the question asks for the current rule in words",
+    "the snapshot, 2026-09-12, for a question in the present tense",
+    "none: a question in the past tense without a date is sent back"
+   ],
+   "date_source": "none",
+   "date_basis": "none: a boundary of the asked interval could not be read; see ambiguities",
+   "endpoints": [],
+   "date_limits": [],
+   "ui_conflict": false,
+   "given_by_the_caller": [],
+   "mentions": [
+    {
+     "text": "30 September 2021",
+     "span": [
+      43,
+      60
+     ],
+     "role": "unresolved",
+     "period": null,
+     "bound": null,
+     "is_current": false,
+     "cue": null,
+     "problem": "unsupported_date_expression",
+     "limits": []
+    }
+   ]
+  },
+  {
+   "stage": "clarification",
+   "status": "ran",
+   "seconds": 0.00010430000838823617,
+   "needed": true,
+   "issues": [
+    {
+     "issue": "unsupported_date_expression",
+     "detail": "one boundary of an interval could not be read: '1 July to 30 September 2021'. No date was taken from the question. An interval can be asked as two full dates (from 1 July 2021 to 30 September 2021), as two months, or as one month or year",
+     "span": [
+      33,
+      60
+     ],
+     "candidates": []
+    },
+    {
+     "issue": "unsupported_date_expression",
+     "detail": "an interval ends here, and its start is no date: 'period applied from 1 July to 30 September 2021'. No date was taken from the question. An interval can be asked as two full dates (from 1 July 2021 to 30 September 2021), as two months, or as one month or year",
+     "span": [
+      13,
+      60
+     ],
+     "candidates": []
+    }
+   ]
+  },
+  {
+   "stage": "eligibility",
+   "status": "skipped",
+   "seconds": null,
+   "reason": "the question needs clarification"
+  },
+  {
+   "stage": "retrieval",
+   "status": "skipped",
+   "seconds": null,
+   "reason": "the question needs clarification"
+  },
+  {
+   "stage": "reranking",
+   "status": "skipped",
+   "seconds": null,
+   "reason": "the question needs clarification"
+  },
+  {
+   "stage": "annotation",
+   "status": "skipped",
+   "seconds": null,
+   "reason": "the question needs clarification"
+  },
+  {
+   "stage": "evidence_preparation",
+   "status": "skipped",
+   "seconds": null,
+   "reason": "the question needs clarification"
+  },
+  {
+   "stage": "sufficiency_and_skipping",
+   "status": "skipped",
+   "seconds": null,
+   "reason": "the question needs clarification"
+  },
+  {
+   "stage": "generation",
+   "status": "skipped",
+   "seconds": null,
+   "reason": "the question needs clarification"
+  },
+  {
+   "stage": "claim_checking",
+   "status": "skipped",
+   "seconds": null,
+   "reason": "the question needs clarification"
+  },
+  {
+   "stage": "final_answer",
+   "status": "ran",
+   "seconds": null,
+   "timed_within": "clarification",
+   "outcome": "unsupported_question",
+   "code": "needs_clarification",
+   "written": {
+    "model": [],
+    "program": [
+     {
+      "part": "clarification",
+      "text": "The question could not be read with certainty, so nothing was searched.",
+      "sources": [],
+      "support": [
+       "needs_clarification"
+      ]
+     },
+     {
+      "part": "clarification",
+      "text": "One boundary of an interval could not be read: '1 July to 30 September 2021'. No date was taken from the question. An interval can be asked as two full dates (from 1 July 2021 to 30 September 2021), as two months, or as one month or year. Write each date or period in full, for example \"from 1 July 2021 to 30 September 2021\".",
+      "sources": [],
+      "support": [
+       "needs_clarification"
+      ]
+     },
+     {
+      "part": "clarification",
+      "text": "An interval ends here, and its start is no date: 'period applied from 1 July to 30 September 2021'. No date was taken from the question. An interval can be asked as two full dates (from 1 July 2021 to 30 September 2021), as two months, or as one month or year. Write each date or period in full, for example \"from 1 July 2021 to 30 September 2021\".",
+      "sources": [],
+      "support": [
+       "needs_clarification"
+      ]
+     }
+    ],
+    "source": []
+   }
+  }
+ ],
+ "result": {
+  "outcome": "unsupported_question",
+  "kind": "question",
+  "code": "needs_clarification",
+  "says_something_about_the_circulars": false,
+  "text": "The question could not be read with certainty, so nothing was searched.\n- One boundary of an interval could not be read: '1 July to 30 September 2021'. No date was taken from the question. An interval can be asked as two full dates (from 1 July 2021 to 30 September 2021), as two months, or as one month or year. Write each date or period in full, for example \"from 1 July 2021 to 30 September 2021\".\n- An interval ends here, and its start is no date: 'period applied from 1 July to 30 September 2021'. No date was taken from the question. An interval can be asked as two full dates (from 1 July 2021 to 30 September 2021), as two months, or as one month or year. Write each date or period in full, for example \"from 1 July 2021 to 30 September 2021\".\nThis says nothing about the circulars.",
+  "stopped_after": null,
+  "skipped": {
+   "code": "clarification_required",
+   "text": "The question could not be read with certainty, so nothing was searched and nobody was asked.",
+   "checked": {
+    "retrieval_state": "needs_clarification"
+   },
+   "counts_in_the_denominators": true
+  },
+  "run_kind": "headline",
+  "headline": true
+ },
+ "seconds": 0.0011830999865196645
+}

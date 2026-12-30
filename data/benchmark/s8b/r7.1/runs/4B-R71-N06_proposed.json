@@ -1,0 +1,39 @@
+{
+ "run_id": "4B-R71-N06",
+ "stage": "proposed",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "de2f5282abf77f688292f0b2cda4caa62b7150ce6a2968605db37c35f25a2f8d",
+ "note": "the model's own fields, before any check. null: the output is not readable JSON",
+ "fields": {
+  "claims": [
+   {
+    "cites": [
+     "R1"
+    ],
+    "text": "The circular FICTION/AVENFOLD/TAR-10 was directly replaced by FICTION/AVENFOLD/TAR-22, and this replacement took effect on 2070-06-01."
+   },
+   {
+    "cites": [
+     "R3"
+    ],
+    "text": "The circular FICTION/AVENFOLD/TAR-22 was directly replaced by FICTION/AVENFOLD/TAR-49, and this replacement is stated to have taken effect, though the exact date is not established."
+   },
+   {
+    "cites": [
+     "R2"
+    ],
+    "text": "The circular FICTION/AVENFOLD/TOC-38 is a consolidation of FICTION/AVENFOLD/TAR-22, effective from 2071-07-01, and does not directly replace it."
+   },
+   {
+    "cites": [
+     "W1"
+    ],
+    "text": "The circular FICTION/AVENFOLD/CSI-16 is not shown to have been replaced in the records, and the circular 941011 indicates no direct replacement for it."
+   }
+  ],
+  "conflicts": [],
+  "limits": [],
+  "not_answered": []
+ },
+ "raw_text": "{\n  \"claims\": [\n    {\"cites\": [\"R1\"], \"text\": \"The circular FICTION/AVENFOLD/TAR-10 was directly replaced by FICTION/AVENFOLD/TAR-22, and this replacement took effect on 2070-06-01.\"},\n    {\"cites\": [\"R3\"], \"text\": \"The circular FICTION/AVENFOLD/TAR-22 was directly replaced by FICTION/AVENFOLD/TAR-49, and this replacement is stated to have taken effect, though the exact date is not established.\"},\n    {\"cites\": [\"R2\"], \"text\": \"The circular FICTION/AVENFOLD/TOC-38 is a consolidation of FICTION/AVENFOLD/TAR-22, effective from 2071-07-01, and does not directly replace it.\"},\n    {\"cites\": [\"W1\"], \"text\": \"The circular FICTION/AVENFOLD/CSI-16 is not shown to have been replaced in the records, and the circular 941011 indicates no direct replacement for it.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": []\n}"
+}

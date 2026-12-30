@@ -1,0 +1,169 @@
+{
+ "run_id": "4B-R6-N01",
+ "stage": "checks",
+ "stages_version": "s8b-run-stages-1",
+ "response_sha256": "a6631ce3b19752b09ccced46e292ffe8e99acbf1fac29d57d2332007886efdd5",
+ "note": "Simple checks compared each text with the cited evidence. 'retained' means that no check found anything against the claim, not that it is right. 'conditionally_retained' means that something about it is open and it is shown with that condition; the claim may still be wrong.",
+ "claim_check": "s8-claim-check-1",
+ "counts": {
+  "claims": {
+   "rejected": 2
+  },
+  "limits": {
+   "retained": 1,
+   "rejected": 1
+  },
+  "not_answered": {
+   "retained": 2
+  }
+ },
+ "items": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "As of 18 September 2064, the current deadline for banks that operate shared cash-counting centres to reconcile cassette logs is the end of the third business day following receipt, with a possible exception for cassettes dispatched from a 1",
+   "cites": [
+    "E1.1"
+   ],
+   "outcome": "violation",
+   "fate": "rejected",
+   "findings": [
+    {
+     "check": "cut",
+     "outcome": "violation",
+     "why": "the text ends at its bound without an end mark: it was cut"
+    },
+    {
+     "check": "number",
+     "outcome": "violation",
+     "why": "1 is not in the cited evidence"
+    }
+   ],
+   "shown": false,
+   "why_not_shown": "a check found a violation",
+   "repeats": null,
+   "periods": [
+    "as_of[0]"
+   ],
+   "groups": [
+    "bank"
+   ],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "As of 18 September 2064, a later deadline of the end of the fifth business day following receipt applies only to cassettes dispatched through a legacy log feed, and only until 31 January 2064.",
+   "cites": [
+    "E2.1"
+   ],
+   "outcome": "violation",
+   "fate": "rejected",
+   "findings": [
+    {
+     "check": "role",
+     "outcome": "unresolved",
+     "why": "E2.1 is background text, not shown to be the rule on the asked date",
+     "source": "E2.1"
+    },
+    {
+     "check": "institution",
+     "outcome": "unresolved",
+     "why": "E2.1: the sentence names no group, and the statement covers only part of this category: that operate shared cash-counting centres",
+     "source": "E2.1"
+    },
+    {
+     "check": "role",
+     "outcome": "violation",
+     "why": "E2.1 is background; it is not shown to be the rule on 18 September 2064",
+     "source": "E2.1"
+    }
+   ],
+   "shown": false,
+   "why_not_shown": "a check found a violation",
+   "repeats": null,
+   "periods": [
+    "as_of[0]"
+   ],
+   "groups": [],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "limits",
+   "n": 1,
+   "text": "The rule applies only to banks that operate shared cash-counting centres; the asked group is not covered in general as per the note.",
+   "cites": [],
+   "outcome": "consistent",
+   "fate": "retained",
+   "findings": [],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [],
+   "groups": [
+    "bank"
+   ],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "limits",
+   "n": 2,
+   "text": "The transitional arrangement in E2.1 ended on 31 January 2064, so it does not apply as of 18 September 2064.",
+   "cites": [],
+   "outcome": "violation",
+   "fate": "rejected",
+   "findings": [
+    {
+     "check": "wording",
+     "outcome": "violation",
+     "why": "wording of this program: 'E2.1'"
+    },
+    {
+     "check": "number",
+     "outcome": "violation",
+     "why": "1 is not in the cited evidence"
+    }
+   ],
+   "shown": false,
+   "why_not_shown": "a check found a violation",
+   "repeats": null,
+   "periods": [],
+   "groups": [],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "When banks can use a later deadline after 31 January 2064.",
+   "cites": [],
+   "outcome": "consistent",
+   "fate": "retained",
+   "findings": [],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [],
+   "groups": [
+    "bank"
+   ],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "not_answered",
+   "n": 2,
+   "text": "Whether the rule applies to all banks or only specific ones.",
+   "cites": [],
+   "outcome": "consistent",
+   "fate": "retained",
+   "findings": [],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [],
+   "groups": [
+    "bank"
+   ],
+   "semantic_support": "not_assessed"
+  }
+ ]
+}

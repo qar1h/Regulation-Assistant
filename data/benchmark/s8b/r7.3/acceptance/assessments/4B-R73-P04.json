@@ -1,0 +1,88 @@
+{
+ "format": "s8b-r73-assessment-1",
+ "run_id": "4B-R73-P04",
+ "case": "P04",
+ "assessor": "the implementation agent, which built r7.3 and had read the expected answers; no person has checked it",
+ "response_sha256": "6ce6519f4fabc89c40851587253c777c298f6039acde61117442e52e3f73e784",
+ "claims": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "The Escrow Reconciliation Circular (MEREVALE-ESCROW-037) was replaced by the Escrow Safeguarding Directions (MEREVALE-ESCROW-064), as stated in the relationship between circular 941677 and the reference to MEREVALE-ESCROW-037A, issued on 2065-04-08 and effective from 2065-05-01.",
+   "cites": [
+    "R1"
+   ],
+   "outcome": "violation",
+   "decision": "contradicted",
+   "fate": "withheld",
+   "why_not_shown": "a check found it contradicted",
+   "check_findings": [
+    "replacement, violation: no cited record states a direct replacement; R1 is a replacement_of_whole_document",
+    "record, violation: R1 is not about circular 941676",
+    "number, violation: 37 is not in the cited evidence",
+    "number, violation: 64 is not in the cited evidence",
+    "identity, violation: R1 does not identify one of the two circulars with certainty; the claim gives the link as a fact"
+   ],
+   "label": "incorrect",
+   "semantic_support": "contradicted",
+   "citation_support": "does_not_support",
+   "why": "It gives the replacement of 037 as a fact. The record names 037A and does not identify the circular."
+  }
+ ],
+ "raw_model": "incorrect",
+ "final_answer": "correct_but_incomplete",
+ "refusal": "appropriate",
+ "summary": "The model gives the false replacement as a fact. The check stops it, and the program tells the withdrawal, the open question and the uncertain link.",
+ "status": "not_answered",
+ "status_reasons": [
+  "part_not_answered",
+  "statement_left_out"
+ ],
+ "assumed_dates": "not_applicable",
+ "technical_failure": null,
+ "extracts": [],
+ "rule_clauses_not_quoted": [],
+ "known_source_defects": "none in this case",
+ "added_by_the_program": {
+  "right": [
+   "the withdrawal on 1 May 2065",
+   "no replacement is shown, and this does not mean that there is none",
+   "the uncertain link to 064"
+  ],
+  "needless_or_misleading": [
+   "'Which circular replaced MEREVALE-ESCROW-037A: the supplied records do not show one', beside a record that names one for that reference; it was not asked"
+  ]
+ },
+ "expectation": {
+  "file_sha256": "3dc37adacd14b4213cd78d4abcc41fdccfe8158edcfbc95459e8941b173c0049",
+  "accepted_status": [
+   "not_answered"
+  ],
+  "status_accepted": true,
+  "must": [
+   {
+    "id": "uncertain-link",
+    "primary": true,
+    "raw": "not_met",
+    "final": "partly_met",
+    "given_by": "program",
+    "why": "064 and the uncertain identity are told; that the record gives 037A as the reference is not"
+   },
+   {
+    "id": "replacement-gap",
+    "primary": true,
+    "raw": "not_met",
+    "final": "met",
+    "given_by": "program",
+    "why": "told, with 'this does not mean that there is none'"
+   }
+  ],
+  "must_not_violated_in_the_raw_output": [
+   "settled-replacement",
+   "settled-identity (by implication)"
+  ],
+  "must_not_violated_in_the_final_answer": [],
+  "primary": false,
+  "full": false
+ }
+}

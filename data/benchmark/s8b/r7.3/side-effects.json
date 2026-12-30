@@ -1,0 +1,267 @@
+{
+ "what": "the readings of r7.2 and r7.3 side by side",
+ "claim_tables": {
+  "rows": 262,
+  "changed": []
+ },
+ "r7.2_suites_on_the_r7.3_modules": {
+  "test_claim_check3": {
+   "passed": 51,
+   "failed": [
+    "the version: got 's8-claim-check-4', want 's8-claim-check-3'"
+   ]
+  },
+  "test_answer_build4": {
+   "passed": 78,
+   "failed": []
+  }
+ },
+ "parsed_circulars": {
+  "chunks": 9479,
+  "with an expression that is not read": 105,
+  "with other dates": 0,
+  "with other figures": 191,
+  "groups": [
+   {
+    "change": "no longer read: ['20 %', '5 %']; now read: ['25 %']",
+    "chunks": 31,
+    "for_example": "231::clau-42"
+   },
+   {
+    "change": "no longer read: ['20 lakh', '500000 money']; now read: ['2.5e+06 money']",
+    "chunks": 31,
+    "for_example": "3618::clau-31"
+   },
+   {
+    "change": "no longer read: ['30 (no unit)']; now read: []",
+    "chunks": 13,
+    "for_example": "417::clau-24"
+   },
+   {
+    "change": "no longer read: ['1 %', '4 ordinal']; now read: []",
+    "chunks": 12,
+    "for_example": "231::clau-6.2"
+   },
+   {
+    "change": "no longer read: ['1 %']; now read: []",
+    "chunks": 11,
+    "for_example": "231::clau-37"
+   },
+   {
+    "change": "no longer read: ['5 %', '50 %']; now read: ['55 %']",
+    "chunks": 9,
+    "for_example": "1113::clau-59"
+   },
+   {
+    "change": "no longer read: ['10 year', '2 year']; now read: ['10 (no unit)', '2 (no unit)']",
+    "chunks": 9,
+    "for_example": "7409::clau-29.1"
+   },
+   {
+    "change": "no longer read: ['5 %']; now read: ['75 %']",
+    "chunks": 8,
+    "for_example": "3618::clau-69"
+   },
+   {
+    "change": "no longer read: ['1 %']; now read: ['1 (no unit)']",
+    "chunks": 8,
+    "for_example": "4271::clau-5.1"
+   },
+   {
+    "change": "no longer read: ['3 ordinal']; now read: []",
+    "chunks": 7,
+    "for_example": "12267::clau-36"
+   },
+   {
+    "change": "no longer read: ['1 %', '4 ordinal', '5 %']; now read: ['1 (no unit)', '55 %']",
+    "chunks": 6,
+    "for_example": "4271::clau-4.3"
+   },
+   {
+    "change": "no longer read: ['1 week']; now read: ['1 (no unit)']",
+    "chunks": 5,
+    "for_example": "6586::clau-26"
+   },
+   {
+    "change": "no longer read: ['500000 money']; now read: ['2.5e+06 money']",
+    "chunks": 4,
+    "for_example": "231::clau-3"
+   },
+   {
+    "change": "no longer read: ['20 lakh', '500000 money']; now read: ['2.5e+06 money', '20 (no unit)']",
+    "chunks": 4,
+    "for_example": "3618::clau-27"
+   },
+   {
+    "change": "no longer read: ['20 %']; now read: ['25 %']",
+    "chunks": 4,
+    "for_example": "3620::clau-172"
+   },
+   {
+    "change": "no longer read: ['1 %', '4 ordinal', '5 %']; now read: ['55 %']",
+    "chunks": 4,
+    "for_example": "9773::clau-5.5"
+   },
+   {
+    "change": "no longer read: ['4 month']; now read: ['4 (no unit)']",
+    "chunks": 3,
+    "for_example": "12225::clau-4.2"
+   },
+   {
+    "change": "no longer read: ['20 %', '5 %']; now read: ['20 (no unit)', '25 %']",
+    "chunks": 2,
+    "for_example": "9080::clau-31"
+   },
+   {
+    "change": "no longer read: ['1 lakh', '2 lakh']; now read: ['2 (no unit)', '2e+07 money']",
+    "chunks": 2,
+    "for_example": "9623::clau-2"
+   },
+   {
+    "change": "no longer read: ['20 year']; now read: ['20 (no unit)']",
+    "chunks": 2,
+    "for_example": "9773::clau-21"
+   },
+   {
+    "change": "no longer read: ['5 ordinal']; now read: []",
+    "chunks": 2,
+    "for_example": "12952::clau-2.15"
+   },
+   {
+    "change": "no longer read: ['1e+07 money', '2 lakh']; now read: ['2 (no unit)', '2e+07 money']",
+    "chunks": 1,
+    "for_example": "33::para-4"
+   },
+   {
+    "change": "no longer read: ['1e+07 money', '2 lakh', '20 lakh', '500000 money']; now read: ['2 (no unit)', '2e+07 money']",
+    "chunks": 1,
+    "for_example": "228::clau-0"
+   },
+   {
+    "change": "no longer read: ['1 %', '4 ordinal', '5 %', '50 %']; now read: ['55 %']",
+    "chunks": 1,
+    "for_example": "3620::clau-53"
+   },
+   {
+    "change": "no longer read: []; now read: ['20 (no unit)', '25 %']",
+    "chunks": 1,
+    "for_example": "4271::clau-5.3"
+   },
+   {
+    "change": "no longer read: ['1 %', '4 ordinal']; now read: ['1 (no unit)']",
+    "chunks": 1,
+    "for_example": "6217::para-7"
+   },
+   {
+    "change": "no longer read: ['1 (no unit)', '2 (no unit)']; now read: []",
+    "chunks": 1,
+    "for_example": "7409::clau-29.2"
+   },
+   {
+    "change": "no longer read: ['20 %']; now read: ['20 (no unit)', '25 %']",
+    "chunks": 1,
+    "for_example": "7410::clau-34"
+   },
+   {
+    "change": "no longer read: ['1 %', '4 ordinal', '5 %', '50 %']; now read: ['1 (no unit)', '55 %']",
+    "chunks": 1,
+    "for_example": "9082::clau-6.4"
+   },
+   {
+    "change": "no longer read: ['37 year']; now read: ['37 (no unit)']",
+    "chunks": 1,
+    "for_example": "9913::clau-76.3"
+   },
+   {
+    "change": "no longer read: ['41 year']; now read: ['41 (no unit)']",
+    "chunks": 1,
+    "for_example": "9913::clau-79.3"
+   },
+   {
+    "change": "no longer read: ['42 year']; now read: ['42 (no unit)']",
+    "chunks": 1,
+    "for_example": "9913::clau-80.3"
+   },
+   {
+    "change": "no longer read: ['20 month', '4 month']; now read: ['24 month']",
+    "chunks": 1,
+    "for_example": "9914::clau-47.2"
+   },
+   {
+    "change": "no longer read: ['1 crore']; now read: ['1 (no unit)']",
+    "chunks": 1,
+    "for_example": "10949::clau-2"
+   },
+   {
+    "change": "no longer read: ['20 month']; now read: ['120 month']",
+    "chunks": 1,
+    "for_example": "12719::clau-6"
+   },
+   {
+    "change": "not read: one and one-half times",
+    "chunks": 27,
+    "for_example": "9::para-25"
+   },
+   {
+    "change": "not read: one and one fourth percent",
+    "chunks": 23,
+    "for_example": "231::clau-6.2"
+   },
+   {
+    "change": "not read: 1 million",
+    "chunks": 23,
+    "for_example": "7409::clau-29.2"
+   },
+   {
+    "change": "not read: 30/31 days",
+    "chunks": 15,
+    "for_example": "417::clau-24"
+   },
+   {
+    "change": "not read: 2 million",
+    "chunks": 9,
+    "for_example": "7409::clau-29.2"
+   },
+   {
+    "change": "not read: one-half",
+    "chunks": 7,
+    "for_example": "3618::clau-40"
+   },
+   {
+    "change": "not read: one-third",
+    "chunks": 7,
+    "for_example": "12267::clau-36"
+   },
+   {
+    "change": "not read: one and one-half",
+    "chunks": 6,
+    "for_example": "3618::clau-35"
+   },
+   {
+    "change": "not read: twelve and a half",
+    "chunks": 3,
+    "for_example": "480::para-7"
+   },
+   {
+    "change": "not read: one and one fourth per cent",
+    "chunks": 3,
+    "for_example": "9080::clau-6.3"
+   },
+   {
+    "change": "not read: 1000 million",
+    "chunks": 2,
+    "for_example": "9913::clau-89"
+   },
+   {
+    "change": "not read: one fifth",
+    "chunks": 2,
+    "for_example": "12952::clau-2.15"
+   },
+   {
+    "change": "not read: twelve and a half per cent",
+    "chunks": 1,
+    "for_example": "480::para-5"
+   }
+  ]
+ }
+}

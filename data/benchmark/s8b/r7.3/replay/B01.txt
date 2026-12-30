@@ -1,0 +1,28 @@
+Not answered
+Whether the supplied rule text covers the kind of institution asked about is not settled.
+
+For reference only, word for word. It was not turned into an answer here, and something about it is open:
+- RBI/DOR/2025-26/365, "B. Net Owned Fund (NOF) Requirement". [1] Supplied for 12 September 2026. The text is that of 12 September 2026.
+  Open: The circular is stated for housing finance companies (HFCs). It is not shown to cover NBFCs as asked.
+  Open: Its start date is not established: it starts on publication, and that date is not given.
+  Text: "B. Net Owned Fund (NOF) Requirement 16. In exercise of the powers conferred by clause (b) of sub-section (1) of Section 29A of the National Housing Bank Act, 1987, and all powers enabling it in that behalf, the Reserve Bank hereby specifies ₹20 crore as the minimum net owned funds required for a company to commence housing finance as its principal business or carry on the business of housing finance as its principal business. Provided that an HFC holding a Certificate of Registration (CoR) and having net owned fund of less than ₹20 crore, may continue to carry on the business of housing finance, if such company achieves net owned fund of ₹15 crore by March 31, 2022 and ₹20 crore by March 31, 2023. It will be incumbent upon such HFCs whose NOF currently stands below ₹20 crore, to submit a statutory auditor's certificate to Reserve Bank within a period of one month evidencing compliance with the prescribed levels as at the end of the period indicated above. HFCs failing to achieve the prescribed level within the stipulated period shall not be eligible to hold the Certificate of Registration (CoR) as HFCs and registration for such HFCs shall be liable to be cancelled. 17. An HFC unable to fulfil the above criteria shall be treated as NBFC – Investment and Credit Companies (NBFC-ICC) and it will be required to approach the Reserve Bank for conversion of their Certificate of Registration from HFC to NBFC-ICC. Application for such conversion should be submitted with all supporting documents meant for new registration together with an auditor’s certificate on principal business criteria and necessary Board resolution approving the conversion."
+
+Also supplied, not quoted:
+- RBI/DOR/2025-26/365, "E. Definitions" (3,730 characters): a passage whose heading has the words of the question is quoted instead. [2]
+- RBI/DOR/2025-26/352, "Introduction" (3,787 characters): a passage whose heading has the words of the question is quoted instead. [3]
+- RBI/DOR/2025-26/352, "Introduction" (3,620 characters): a passage whose heading has the words of the question is quoted instead. [3]
+
+Not answered:
+- 12 September 2026: whether the supplied rule text covers NBFCs as asked is not settled. Its circulars say whom they cover.
+
+Limits:
+- 8 related circulars are not used: their text ended before the period asked about (circulars 3543, 4243, 7409, 9080, 9082, 9820, 12179, 12256).
+- 1 related circular is not used: its start date is not known (circular 225).
+- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.
+- Other parts of the question may be open too. That was not checked.
+- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.
+
+Sources:
+[1] RBI/DOR/2025-26/365, "B. Net Owned Fund (NOF) Requirement", issued 28 November 2025. Whom it covers, in its own words: "These Directions, except directions contained in Chapter IX, shall be applicable to Housing Finance Companies (hereinafter collectively referred to as ‘HFCs’ and individually as an ‘HFC’) registered under Section 29A of the NHB Act, 1987. 4. The Directions contained in Chapter IX shall be applicable to auditors of HFCs."
+[2] RBI/DOR/2025-26/365, "E. Definitions", issued 28 November 2025
+[3] RBI/DOR/2025-26/352, "Introduction", issued 28 November 2025

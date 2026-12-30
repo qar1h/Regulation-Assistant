@@ -1,0 +1,56 @@
+{
+ "text": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"For non-banking financial companies that use agents to collect cash instalments from borrowers, the minimum cash collection guarantee was 6 per cent of the total cash collected from borrowers by its agents in the immediately preceding calendar month during July 2063 to September 2063.\"},\n    {\"cites\": [\"E4.1\"], \"text\": \"For non-banking financial companies that use agents to collect cash instalments from borrowers, the minimum cash collection guarantee was 9 per cent of the largest of the monthly totals of cash collected from borrowers by its agents in the three immediately preceding calendar months during April 2064 to June 2064.\"},\n    {\"cites\": [\"E2.1\"], \"text\": \"For non-banking financial companies that use agents to collect cash instalments from borrowers, the lead time for lodging a renewal guarantee with the Merevale Financial Authority was at least eight business days before the existing guarantee expired during July 2063 to September 2063.\"},\n    {\"cites\": [\"E5.1\"], \"text\": \"For non-banking financial companies that use agents to collect cash instalments from borrowers, the lead time for lodging a renewal guarantee with the Merevale Financial Authority was within the time prescribed in the Collections Guarantee Filing Schedule during April 2064 to June 2064.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": [\n    \"how the minimum cash collection guarantee and the lead time for lodging a renewal guarantee compared between July 2063 and April 2064\",\n    \"whether the rule applied to non-banking financial companies that use agents to collect cash instalments from borrowers\"\n  ]\n}",
+ "thinking_text": "",
+ "done_reason": "stop",
+ "interrupted": null,
+ "streamed_pieces": 385,
+ "request_sent_at": 1798502475.2907503,
+ "stopped_at_time_limit": false,
+ "reached_output_limit": false,
+ "wall_total_s": 50.666623700002674,
+ "ttft_s": 12.151102700008778,
+ "load_s": 0.0089535,
+ "prompt_eval_count": 1885,
+ "prompt_eval_s": 12.126338,
+ "prompt_tps": 155.44676389525014,
+ "eval_count": 386,
+ "eval_s": 38.51544,
+ "gen_tps": 10.021954831620773,
+ "total_s": 50.663748,
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024,
+  "num_ctx": 4096
+ },
+ "request_fields": {
+  "model": "qwen3:4b-instruct",
+  "stream": true,
+  "keep_alive": "30m",
+  "options": {
+   "temperature": 0,
+   "seed": 20261223,
+   "num_predict": 1024,
+   "num_ctx": 4096
+  },
+  "format_sha256": "eff755847dfa9d0f4fbbc9046de1de11b14d2a4e564b0832cd087840c7ac17fb",
+  "body_sha256": "aec138da8b76052fa1890db1afa67dace7368569754bf9074f6efaa83b91d239"
+ },
+ "final_chunk": {
+  "model": "qwen3:4b-instruct",
+  "created_at": "2026-12-29T00:02:05.9574068Z",
+  "message": {
+   "role": "assistant",
+   "content": ""
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 50663748000,
+  "load_duration": 8953500,
+  "prompt_eval_count": 1885,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 12126338000,
+  "eval_count": 386,
+  "eval_duration": 38515440000
+ }
+}

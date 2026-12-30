@@ -1,0 +1,24 @@
+{
+ "run_id": "4B-R71-N02",
+ "stage": "proposed",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "c46dc469474782fb13876c90bb2609402280ba6609a6956bd0025b12c69ba6ba",
+ "note": "the model's own fields, before any check. null: the output is not readable JSON",
+ "fields": {
+  "claims": [
+   {
+    "cites": [
+     "E1.1"
+    ],
+    "text": "The retention period for key destruction certificates held by core investment companies was at least 27 months from the date of the entry closing that batch in the key destruction register."
+   }
+  ],
+  "conflicts": [],
+  "limits": [],
+  "not_answered": [
+   "start date of retention period for each batch",
+   "retention period start date for each batch"
+  ]
+ },
+ "raw_text": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"The retention period for key destruction certificates held by core investment companies was at least 27 months from the date of the entry closing that batch in the key destruction register.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": [\n    \"start date of retention period for each batch\",\n    \"retention period start date for each batch\"\n  ]\n}"
+}

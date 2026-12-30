@@ -1,0 +1,56 @@
+ok   stopped as either side, in every frame: July to September 2021
+ok   stopped as either side, in every frame: July 2021 to September 2021
+ok   stopped as either side, in every frame: July-September 2021
+ok   stopped as either side, in every frame: July through September 2021
+ok   stopped as either side, in every frame: July to September of 2021
+ok   stopped as either side, in every frame: 1 July to 30 September 2021
+ok   stopped as either side, in every frame: July 1 to September 30, 2021
+ok   stopped as either side, in every frame: 1 July 2021 to 30 September 2021
+ok   stopped as either side, in every frame: 2021-07 to 2021-09
+ok   stopped as either side, in every frame: 07/2021 to 09/2021
+ok   stopped as either side, in every frame: July, August and September 2021
+ok   stopped as either side, in every frame: July/August/September 2021
+ok   stopped as either side, in every frame: July/September 2021
+ok   stopped as either side, in every frame: July...September 2021
+ok   stopped as either side, in every frame: July up to and including September 2021
+ok   stopped as either side, in every frame: the quarter from July to September 2021
+ok   stopped as either side, in every frame: the three months from July 2021
+ok   stopped as either side, in every frame: the three months ended September 2021
+ok   stopped as either side, in every frame: the quarter ended September 2021
+ok   stopped as either side, in every frame: the July-September quarter of 2021
+ok   stopped as either side, in every frame: July 2021 plus the two following months
+ok   stopped as either side, in every frame: the summer of 2021
+ok   stopped as either side, in every frame: March to May 2021
+ok   the frozen parser took 30 September for the range
+ok   the clarification quotes the words and says what can be asked
+ok   no date is taken from: Compare the limit between July 2021 and September 2021 and July 2023 and September 2023.
+ok   no date is taken from: Compare July - September 2021 - July - September 2023 for the limit.
+ok   no date is taken from: What changed in the limit: July/September 2021 to July/September 2023?
+ok   no date is taken from: Compare the limit for July 2021, August 2021 and September 2021.
+ok   days, months, years and financial years are untouched
+ok   ... and most of them can be retrieved
+ok   two single months stay a comparison of two months
+ok   untouched: How do the norms for the quarter ended March 2021 compare between 2021 and 2023?
+ok   untouched: How did the limit for returns filed by 30 June differ between 2021 and 2023?
+ok   untouched: How did the minimum holding period of six months change between 2018 and 2021?
+ok   untouched: What changed from April 2021 to June 2021?
+ok   untouched: May an NBFC compare the rule of 2019 with the rule of 2021?
+ok   untouched: How has the provisioning norm for loans overdue by three months changed between March 2015 and March 2018?
+ok   untouched: Compare paragraph 5/2019 limits of 2019 with those of 2022.
+ok   untouched: How did the rules for small banks in March differ between 2019 and 2021?
+ok   untouched: Compare the limit now with the limit in May 2019.
+ok   untouched: How has the limit changed since 2019?
+ok   untouched: How did circular No. 7/2021 change the limit between 2020 and 2022?
+ok   untouched: Compare the 15 per cent limit of 2019 with the 20 per cent limit of 2021.
+ok   not a comparison, untouched: What was the rule between July 2021 and September 2021?
+ok   not a comparison, untouched: What was the limit in March 2021 under the circular dated September 2, 2019?
+ok   not a comparison, untouched: Which circular of 29 November 2018 was extended on 29 May 2019?
+ok   not a comparison, untouched: What was the limit on 1 July 2021 for the quarter ended June 30, 2021?
+ok   not a comparison, untouched: Is a return for July, August and September due by 15 October 2021?
+ok   empty: untouched
+ok   two intents: untouched
+ok   all 44 development questions are read as before
+ok   a UI date does not fill the gap
+ok   no segments are left
+ok   the result survives a round trip
+PASS

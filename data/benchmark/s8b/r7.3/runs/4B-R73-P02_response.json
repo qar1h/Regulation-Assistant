@@ -1,0 +1,56 @@
+{
+ "text": "{\n  \"claims\": [\n    {\n      \"cites\": [\n        \"E3.1\"\n      ],\n      \"text\": \"A bank had to submit a service restoration report within two business days after service was restored following a reportable service interruption that prevented customers from initiating online funds transfers for at least 45 consecutive minutes.\"\n    },\n    {\n      \"cites\": [\n        \"E4.1\"\n      ],\n      \"text\": \"The service restoration report had to contain the time when the interruption began, when service was restored, and the number of transfer instructions the bank had accepted before the interruption and that were still pending when it began.\"\n    }\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": [\n    \"when was the filing due\",\n    \"what information did it have to contain\"\n  ]\n}",
+ "thinking_text": "",
+ "done_reason": "stop",
+ "interrupted": null,
+ "streamed_pieces": 176,
+ "request_sent_at": 1798502379.526757,
+ "stopped_at_time_limit": false,
+ "reached_output_limit": false,
+ "wall_total_s": 23.66937320001307,
+ "ttft_s": 9.263694699999178,
+ "load_s": 0.005457,
+ "prompt_eval_count": 1438,
+ "prompt_eval_s": 9.240614,
+ "prompt_tps": 155.6173648201299,
+ "eval_count": 177,
+ "eval_s": 14.405612,
+ "gen_tps": 12.286878197191484,
+ "total_s": 23.6651439,
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024,
+  "num_ctx": 4096
+ },
+ "request_fields": {
+  "model": "qwen3:4b-instruct",
+  "stream": true,
+  "keep_alive": "30m",
+  "options": {
+   "temperature": 0,
+   "seed": 20261223,
+   "num_predict": 1024,
+   "num_ctx": 4096
+  },
+  "format_sha256": "52da60113fde097ad40f5da2c854d91833626eccef6add4ec46632f80d06457d",
+  "body_sha256": "52dd585c389eca525136b811c8838a33a8edbf37ded64509a35ef496a95cfe84"
+ },
+ "final_chunk": {
+  "model": "qwen3:4b-instruct",
+  "created_at": "2026-12-29T00:00:03.196344Z",
+  "message": {
+   "role": "assistant",
+   "content": ""
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 23665143900,
+  "load_duration": 5457000,
+  "prompt_eval_count": 1438,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 9240614000,
+  "eval_count": 177,
+  "eval_duration": 14405612000
+ }
+}

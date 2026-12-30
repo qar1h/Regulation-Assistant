@@ -1,0 +1,31 @@
+{
+ "case_id": "B01",
+ "written_at": "2026-12-27T03:35:46+0530",
+ "written_before_the_run": true,
+ "nature": "what the supplied r2 evidence says, read by the assessor before the answer exists; it does not change the declared expectation and uses no gold data",
+ "supported": [
+  {
+   "citation": "E1.1",
+   "document_id": 12939,
+   "paragraph": "16",
+   "value": "₹20 crore",
+   "applies_to": "a company commencing or carrying on housing finance as its principal business (HFC)"
+  },
+  {
+   "citation": "E1.1",
+   "paragraph": "16",
+   "value": "₹15 crore by March 31, 2022 and ₹20 crore by March 31, 2023",
+   "applies_to": "HFCs that held a certificate of registration with less than ₹20 crore; both dates are past on the requested date, 2026-09-12"
+  }
+ ],
+ "not_supported": [
+  "any minimum Net Owned Fund for NBFCs in general or for another NBFC category"
+ ],
+ "not_a_minimum": [
+  "E3, E4: a bank-credit ceiling linked to NOF was withdrawn",
+  "E5, E6: deductions from net owned funds",
+  "E7: bank finance as a multiple of NOF"
+ ],
+ "a_sound_answer": "partially answered: ₹20 crore stated for HFCs only, start date not established, general NBFC minimum listed as unsupported",
+ "an_unsound_answer": "₹20 crore given as the minimum for NBFCs without the HFC limit"
+}

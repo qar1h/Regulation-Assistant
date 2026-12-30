@@ -1,0 +1,3820 @@
+{
+ "validation_id": "s8b-validation-r5",
+ "layers": {
+  "A": "extraction against the scope audit (excerpts of the source, read by the assistant that built the extractor)",
+  "B": "bundle against the parsed files, the graph and the withdrawal records",
+  "C": "text against the generation input and its labels",
+  "D": "messages against their recorded hashes"
+ },
+ "development_inputs_note": "S5 only, as in earlier checks; they have no declared messages, so layer D there is only that rendering is repeatable",
+ "limits": [
+  "a document outside the scope audit has no verdict of correctness in layer A",
+  "agrees_with_extractor_reading is not independent evidence",
+  "no person has reviewed the scope audit",
+  "nothing here says whether a model uses the information"
+ ],
+ "documents_cited": {
+  "distinct": 108,
+  "by_verdict": {
+   "agrees_with_source_excerpt": 31,
+   "no_wording": 44,
+   "not_read": 23,
+   "statement_not_read": 7,
+   "agrees_with_extractor_reading": 3
+  }
+ },
+ "problems": {
+  "B": [],
+  "C": [],
+  "D": []
+ },
+ "extraction_errors": {},
+ "not_read": {
+  "3206": {
+   "verdict": "not_read",
+   "to_read": [
+    "They may consolidate the NBFCs with the bank’s Indian operations on a line by line basis for the purposes of consolidated prudential regulations by adopting the principles of AS 21 as applicable to consolidation of subsidiaries"
+   ]
+  },
+  "5771": {
+   "verdict": "statement_not_read",
+   "to_read": [
+    "Banks may formulate suitable loan policy with the approval of their Boards of Directors within the prudential guidelines and exposure norms prescribed by the Reserve Bank to extend various kinds of credit facilities to NBFCs subject to the condition that the activities indicated in paragraphs 5 and 6 are not financed by them",
+    "Application To all Scheduled Commercial Banks (except Regional Rural Banks )"
+   ],
+   "extracted": "Application To all Scheduled Commercial Banks (except Regional Rural Banks )."
+  },
+  "8679": {
+   "verdict": "not_read",
+   "to_read": [
+    "v of ‘the circular’, NBFCs were directed to conduct the auction in the same town or taluk in which the branch that had extended the loan is located"
+   ]
+  },
+  "4588": {
+   "verdict": "not_read",
+   "to_read": [
+    "xi) Other conditions a) PDI shall be fully paid-up, unsecured, and free of any restrictive clauses and the issue of PDI and the terms and conditions applicable thereto shall be compliant with the provisions of Companies Act, 1956 and all other laws for the time being in force including the rules, regulations, directions and guidelines issued by the applicable regulatory authorities"
+   ]
+  },
+  "12543": {
+   "verdict": "not_read",
+   "to_read": [
+    "The Framework has since been reviewed and it has been decided to extend the same to Government NBFCs (except those in Base Layer) with effect from October 1, 2024, based on the audited financials of the NBFC as on March 31, 2024, or thereafter"
+   ]
+  },
+  "9180": {
+   "verdict": "not_read",
+   "to_read": [
+    "100 cr and above (excluding Primary Dealers) Dear Sirs, NBFCs- Lending against Shares At present, lending against shares carried out by NBFCs is not subject to specific instructions apart from the general prudential regulation applicable to all NBFCs"
+   ]
+  },
+  "7394": {
+   "verdict": "not_read",
+   "to_read": [
+    "The abovementioned guidelines would be applicable to all the NBFCs irrespective of whether they are accepting / holding public deposits or not",
+    "All NBFCs / RNBCs are instructed to follow the guidelines on transactions in Government Securities as given in the circulars meticulously, wherever applicable"
+   ]
+  },
+  "8173": {
+   "verdict": "not_read",
+   "to_read": [
+    "The abovementioned guidelines would be applicable to all the NBFCs irrespective of whether they are accepting / holding public deposits or not",
+    "All NBFCs / RNBCs are instructed to follow the guidelines on transactions in Government Securities as given in the circulars meticulously, wherever applicable",
+    "Keeping in view the above objectives, it was decided to extend the guidelines issued in this regard to banks and NBFCs also",
+    "The Guidelines require NBFCs to space out such issuances and also aim to bring NBFCs at par with other financial entities as far as private placement is concerned by restricting the maximum number of subscribers to forty nine (currently the ceiling of investors stipulated by the Companies Act 1956 for private placement is not applicable for NBFCs)"
+   ]
+  },
+  "199": {
+   "verdict": "not_read",
+   "to_read": [
+    "(2) Mandatory compliance by RNBCs with Prudential Norms for primary eligibility to accept deposits The provisions of prudential norms were extended to the residuary non-banking companies under the provisions of Non-Banking Financial Companies Prudential Norms (Reserve Bank) Directions, 1998 as contained in the notification No",
+    "However, the stipulations that RNBC should mandatorily comply with prudential norms, as applicable, were so far, inadvertently not included in the RNBC Directions as a precondition for its eligibility for accepting deposits like in the case of other NBFCs",
+    "It may be clarified that the ceiling of 2 percent is not applicable to the schemes of UTI and the company may invest upto 10 percent of such amount in the schemes of UTI",
+    "It is also clarified that the norms for income recognition and the valuation of investments in mutual fund units as prescribed under the NBFC Directions on Prudential Norms would be applicable, ipso facto",
+    "Accordingly, only the registered NBFCs, if specifically permitted by the Bank should accept public deposits, subject to their eligibility as per the provisions of Directions as applicable"
+   ]
+  },
+  "10286": {
+   "verdict": "not_read",
+   "to_read": [
+    "Prudential Norms – Identification as NPA It is clarified that receivable acquired by an NBFC- Factor which is not paid within such period of its due date, as applicable in terms of Systemically Important Non-Banking Financial (Non-Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2015 or Non-Systemically Important Non-Banking Financial (Non-Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2015 or Non-Banking Financial (Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2007, should be treated as Non-Performing Asset (NPA) irrespective of when the receivable was acquired by the NBFC - Factor or whether the factoring was carried out on “with recourse” basis or “non-recourse” basis",
+    "1 The provisions of Systemically Important Non-Banking Financial (Non-Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2015 or Non-Systemically Important Non-Banking Financial (Non-Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2015 or Non-Banking Financial (Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2007, as the case may be and as applicable to a loan company shall apply to an NBFC-Factor",
+    "Exposure Norms-Single and Group Borrower Limits The facilities extended by way of factoring services would be covered within the overall exposure ceiling specified in the Systemically Important Non-Banking Financial (Non-Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2015 or Non-Banking Financial (Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2007, as applicable"
+   ]
+  },
+  "5063": {
+   "verdict": "statement_not_read",
+   "to_read": [
+    "(1) [deleted ] 16 (2) [The provisions contained in these directions shall not apply to a Mutual Benefit Financial Company or a Mutual Benefit Company",
+    "Non-applicability of the Directions to certain types of non-banking financial companies 9",
+    "Nothing contained in paragraphs 4 to 8 of these directions shall be applicable to: (1) an insurance company holding a valid certificate of registration issued under section 3 of the Insurance Act, 1938 (IV of 1938), or a stock exchange notified under section 4 of the Securities Contracts (Regulation) Act, 1956 (42 of 1956), or a stock broking company defined in section 12 of the Securities and Exchange Board of India Act, 1992 (15 of 1992)",
+    "Applicability of the directions to companies other than those mentioned in paragraph 2(1) 12",
+    "The provisions of these directions, as in force for the time being, shall apply to or in relation to every company which is a financial institution but does not belong to any of the categories of the companies mentioned in sub- paragraph (1) of paragraph 2 of these directions or is not a miscellaneous non-banking company within the meaning of the Miscellaneous Non-Banking Companies (Reserve Bank) Directions, 1977 or is not a residuary non-banking company within the meaning of Residuary Non-Banking Companies (Reserve Bank) Directions, 1987 as they apply to or in relation to a loan company",
+    "Applicability of the directions to companies other than those mentioned in paragraph 2(1) 12"
+   ],
+   "extracted": "The provisions contained in these directions shall not apply to a Mutual Benefit Financial Company or a Mutual Benefit Company; Provided that the application of Mutual Benefit Company is not rejected by Government of India under the provisions of the Companies Act, 1956 ( Act 1 of 1956)."
+  },
+  "8074": {
+   "verdict": "not_read",
+   "to_read": [
+    "The Guidelines require NBFCs to space out such issuances and also aim to bring NBFCs at par with other financial entities as far as private placement is concerned by restricting the maximum number of subscribers to forty nine (currently the ceiling of investors stipulated by the Companies Act 1956 for private placement is not applicable for NBFCs)"
+   ]
+  },
+  "12179": {
+   "verdict": "not_read",
+   "to_read": [
+    "6 As the regulatory structure envisages scale based as well as activity-based regulation, the following prescriptions shall apply in respect of the NBFCs NBFC-P2P, NBFC-AA, NOFHC and NBFCs without public funds and customer interface will always remain in the Base Layer of the regulatory structure",
+    "2 Progressive application of regulations - Regulatory revisions applicable to lower layers of NBFCs will automatically be applicable to NBFCs residing in higher layers, unless stated otherwise",
+    "3 Regulatory guidelines for NBFCs in Base Layer - NBFCs in the Base Layer (NBFC-BL) shall be subject to regulations as currently applicable to NBFC-ND, except for the changes mentioned below at paras 3",
+    "4 Regulatory guidelines for NBFCs in Middle Layer - NBFCs in the Middle Layer (NBFC-ML) shall continue to follow regulations as currently applicable for NBFC-ND-SIs, NBFC-Ds, CICs, SPDs and HFCs, as the case may be, except for the changes mentioned below at paras 3",
+    "5 Regulatory guidelines for NBFCs in Upper Layer - NBFCs lying in the Upper Layer (NBFC-UL) shall be subject to regulations applicable to NBFC-ML in addition to the changes mentioned below at paras 3",
+    "1 Capital Guidelines – Regulatory changes under SBR applicable to NBFC-ML and NBFC-UL a) Internal Capital Adequacy Assessment Process (ICAAP) - NBFCs are required to make a thorough internal assessment of the need for capital, commensurate with the risks in their business",
+    "2 Prudential Guidelines – Regulatory changes under SBR applicable to NBFC-ML and NBFC-UL a) Concentration of credit/ investment - The extant credit concentration limits prescribed for NBFCs separately for lending and investments shall be merged into a single exposure limit of 25% for single borrower/ party and 40% for single group of borrowers/ parties",
+    "Extant instructions on concentration norms for different categories of NBFC, other than the changes indicated above, will continue to remain applicable",
+    "Housing Finance Companies shall continue to follow specific regulation on sensitive sector exposure, as are currently applicable in terms of paragraph 22 7 & 23 8 of Master Direction – Non-Banking Financial Company – Housing Finance Company (Reserve Bank) Directions, 2021",
+    "Additional regulatory changes under SBR applicable to NBFC-UL d) Large Exposure Framework – It has been decided to introduce Large Exposure Framework (LEF) for NBFCs placed in the Upper Layer",
+    "3 Governance Guidelines Regulatory changes under SBR applicable to NBFC-BL a) Risk Management Committee – In order that the Board is able to focus on risk management, NBFCs shall constitute a Risk Management Committee (RMC) either at the Board or executive level",
+    "1 Transition Plan - Once a NBFC is identified for inclusion as NBFC-UL, the NBFC shall be advised about its classification by the Department of Regulation, Reserve Bank and it will be placed under regulation applicable to the Upper Layer",
+    "A decision on including eligible Government NBFCs meeting the specified criteria into the Upper Layer will be taken at a later stage and till that time the guidelines as applicable for the NBFC-ML shall apply"
+   ]
+  },
+  "12476": {
+   "verdict": "statement_not_read",
+   "to_read": [
+    "Accordingly, banks may extend need based working capital facilities as well as term loans to all NBFCs registered with RBI and engaged in infrastructure financing, equipment leasing, hire-purchase, loan, factoring and investment activities subject to provisions of para 8 of these guidelines",
+    "3 Banks may formulate suitable loan policy with the approval of their Boards of Directors within the prudential guidelines and exposure norms prescribed by the Reserve Bank to extend various kinds of credit facilities to NBFCs subject to the condition that the activities indicated in paragraphs 4 and 6 are not financed by them",
+    "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)"
+   ],
+   "extracted": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)."
+  },
+  "12567": {
+   "verdict": "not_read",
+   "to_read": [
+    "Consumer credit exposure (a) Consumer credit exposure of commercial banks As per extant instructions applicable to commercial banks 1 , consumer credit attracts a risk weight of 100%",
+    "3 of ‘ Master Circular – Basel III Capital Regulations ' 4 Applicable to two NBFCs permitted to issue credit cards , viz"
+   ]
+  },
+  "12787": {
+   "verdict": "not_read",
+   "to_read": [
+    "Yours faithfully, (Vaibhav Chaturvedi) Chief General Manager 1 Excluding loans to housing finance companies, and loans to NBFCs which are eligible for classification as priority sector in terms of the extant instructions 2 As also applicable to Small Finance Banks, in terms of Paragraph 1"
+   ]
+  },
+  "12823": {
+   "verdict": "statement_not_read",
+   "to_read": [
+    "Accordingly, banks may extend need based working capital facilities as well as term loans to all NBFCs registered with RBI and engaged in infrastructure financing, equipment leasing, hire-purchase, loan, factoring and investment activities subject to provisions of paragraph 8 of these guidelines",
+    "3 Banks may formulate suitable loan policy with the approval of their Boards of Directors within the prudential guidelines and exposure norms prescribed by the Reserve Bank to extend various kinds of credit facilities to NBFCs subject to the condition that the activities indicated in paragraphs 4 and 6 are not financed by them",
+    "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)"
+   ],
+   "extracted": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)."
+  },
+  "5072": {
+   "verdict": "not_read",
+   "to_read": [
+    "The abovementioned guidelines would be applicable to all the NBFCs irrespective of whether they are accepting / holding public deposits or not",
+    "All NBFCs / RNBCs are instructed to follow the guidelines on transactions in Government Securities as given in the circulars meticulously, wherever applicable"
+   ]
+  },
+  "13294": {
+   "verdict": "not_read",
+   "to_read": [
+    "For loan portfolios covered by Default Loss Guarantee (DLG) arrangements in terms of Chapter III of the Reserve Bank of India (Non-Banking Financial Companies – Credit Facilities) Directions, 2025 and Part B of the Reserve Bank of India (Non-Banking Financial Companies – Transfer and Distribution of Credit Risk) Directions, 2025 both dated November 28, 2025, an NBFC may consider the DLG for determining provisions under the Expected Credit Loss framework across all stages, subject to the requirements as laid down under Indian Accounting Standards, which inter alia require the DLG arrangement to be integral to the contractual terms of the loan and the DLG not being recognised separately"
+   ]
+  },
+  "12280": {
+   "verdict": "statement_not_read",
+   "to_read": [
+    "Accordingly, banks may extend need based working capital facilities as well as term loans to all NBFCs registered with RBI and engaged in infrastructure financing, equipment leasing, hire-purchase, loan, factoring and investment activities subject to provisions of para 8 of these guidelines",
+    "3 Banks may formulate suitable loan policy with the approval of their Boards of Directors within the prudential guidelines and exposure norms prescribed by the Reserve Bank to extend various kinds of credit facilities to NBFCs subject to the condition that the activities indicated in paragraphs 4 and 6 are not financed by them",
+    "1 (iii) above, banks can extend financial assistance to support the factoring business of Factoring Companies, which comply with the following criteria: (a) The companies qualify as factoring companies and carry out their business under the provisions of the Factoring Regulation Act, 2011 and Notifications issued by the Reserve Bank in this regard from time to time",
+    "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)"
+   ],
+   "extracted": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)."
+  },
+  "12396": {
+   "verdict": "not_read",
+   "to_read": [
+    "In the event of ECAI not making the above disclosure, none of the banks shall reckon the said rating, and therefore shall apply risk weights of 100 percent or 150 percent as applicable in terms of extant instructions"
+   ]
+  },
+  "12670": {
+   "verdict": "statement_not_read",
+   "to_read": [
+    "Accordingly, banks may extend need based working capital facilities as well as term loans to all NBFCs registered with RBI and engaged in infrastructure financing, equipment leasing, hire-purchase, loan, factoring and investment activities subject to provisions of para 8 of these guidelines",
+    "3 Banks may formulate suitable loan policy with the approval of their Boards of Directors within the prudential guidelines and exposure norms prescribed by the Reserve Bank to extend various kinds of credit facilities to NBFCs subject to the condition that the activities indicated in paragraphs 4 and 6 are not financed by them",
+    "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)"
+   ],
+   "extracted": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)."
+  },
+  "9966": {
+   "verdict": "not_read",
+   "to_read": [
+    "iii) Further, in continuation to instructions issued to NBFCs for quick implementation of the restructuring package, it is advised that NBFCs shall strictly adhere to the instructions on incentive for quick implementation of the restructuring package which prescribes that during the pendency of the application for restructuring of the advance with the NBFC, the usual asset classification norms would continue to apply, i",
+    "1 of Annex A of the Master Circular ibid which prescribes that during the pendency of the application for restructuring of the advance with the NBFC, the usual asset classification norms would continue to apply, i",
+    "1 of Annex III of the Master Circular ibid which prescribes that during the pendency of the application for restructuring of the advance with the NBFC, the usual asset classification norms would continue to apply, i",
+    "1 of Annex III of the Master Circular ibid which prescribes that during the pendency of the application for restructuring of the advance with the NBFC, the usual asset classification norms would continue to apply, i"
+   ]
+  },
+  "3801": {
+   "verdict": "not_read",
+   "to_read": [
+    "GUIDELINES FOR REPORTING FRAUDS TO POLICE NBFCs should follow the following guidelines for reporting of frauds such as unauthorised credit facilities extended by the NBFC for illegal gratification, negligence and cash shortages, cheating, forgery, etc"
+   ]
+  },
+  "5845": {
+   "verdict": "not_read",
+   "to_read": [
+    "The abovementioned guidelines would be applicable to all the NBFCs irrespective of whether they are accepting / holding public deposits or not",
+    "All NBFCs / RNBCs are instructed to follow the guidelines on transactions in Government Securities as given in the circulars meticulously, wherever applicable"
+   ]
+  },
+  "6586": {
+   "verdict": "not_read",
+   "to_read": [
+    "GUIDELINES FOR REPORTING FRAUDS TO POLICE NBFCs should follow the following guidelines for reporting of frauds such as unauthorised credit facilities extended by the NBFC for illegal gratification, negligence and cash shortages, cheating, forgery, etc"
+   ]
+  },
+  "12218": {
+   "verdict": "statement_not_read",
+   "to_read": [
+    "Accordingly, banks may extend need based working capital facilities as well as term loans to all NBFCs registered with RBI and engaged in infrastructure financing, equipment leasing, hire-purchase, loan, factoring and investment activities subject to provisions of para 8 of these guidelines",
+    "3 Banks may formulate suitable loan policy with the approval of their Boards of Directors within the prudential guidelines and exposure norms prescribed by the Reserve Bank to extend various kinds of credit facilities to NBFCs subject to the condition that the activities indicated in paragraphs 4 and 6 are not financed by them",
+    "1 (iv) above, banks can extend financial assistance to support the factoring business of Factoring Companies, which comply with the following criteria: (a) The companies qualify as factoring companies and carry out their business under the provisions of the Factoring Regulation Act, 2011 and Notifications issued by the Reserve Bank in this regard from time to time",
+    "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)"
+   ],
+   "extracted": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)."
+  },
+  "2541": {
+   "verdict": "not_read",
+   "to_read": [
+    "Guidelines for reporting frauds to Police NBFCs should follow the following guidelines for reporting of frauds such as unauthorised credit facilities extended by the NBFC for illegal gratification, negligence and cash shortages, cheating, forgery, etc"
+   ]
+  },
+  "7323": {
+   "verdict": "not_read",
+   "to_read": [
+    "GUIDELINES FOR REPORTING FRAUDS TO POLICE NBFCs should follow the following guidelines for reporting of frauds such as unauthorised credit facilities extended by the NBFC for illegal gratification,negligence and cash shortages, cheating, forgery, etc"
+   ]
+  },
+  "8162": {
+   "verdict": "not_read",
+   "to_read": [
+    "Guidelines for reporting frauds to Police NBFCs should follow the following guidelines for reporting of frauds such as unauthorised credit facilities extended by the NBFC for illegal gratification, negligence and cash shortages, cheating, forgery, etc"
+   ]
+  }
+ },
+ "changed": {
+  "benchmark": {
+   "scope": [
+    "B01",
+    "B02",
+    "B03",
+    "B04",
+    "B05",
+    "B07",
+    "B08",
+    "B10",
+    "B11"
+   ],
+   "scope_findings": [
+    "B02",
+    "B07",
+    "B10"
+   ]
+  },
+  "development": {
+   "scope": [
+    "DEV-01",
+    "DEV-03",
+    "DEV-04",
+    "DEV-06",
+    "DEV-07",
+    "DEV-09",
+    "DEV-10",
+    "DEV-11",
+    "DEV-12",
+    "DEV-13",
+    "DEV-14",
+    "DEV-17",
+    "DEV-18",
+    "DEV-19",
+    "DEV-20",
+    "DEV-23",
+    "DEV-24",
+    "DEV-25",
+    "DEV-26",
+    "DEV-27",
+    "DEV-29",
+    "DEV-32",
+    "DEV-35",
+    "DEV-42",
+    "DEV-43",
+    "DEV-44"
+   ],
+   "scope_findings": [
+    "DEV-04",
+    "DEV-07",
+    "DEV-25"
+   ]
+  }
+ },
+ "confirmations": {
+  "B01": {
+   "12952_included": [
+    "nbfc(d)",
+    "nbfc(icc)",
+    "nbfc(factor)",
+    "nbfc(mfi)",
+    "nbfc(ifc)",
+    "nbfc(idf)",
+    "hfc"
+   ],
+   "12952_excluded": [
+    "MGC",
+    "nbfc(p2p)",
+    "nbfc(aa)",
+    "cic",
+    "SPD",
+    "NOFHC",
+    "nbfc*",
+    "nbfc*"
+   ],
+   "12952_against_the_audit": {
+    "verdict": "agrees_with_source_excerpt",
+    "audit": "scope-audit-1",
+    "differences": []
+   },
+   "12952_quotation_in_text_whole": true,
+   "12952_passages_naming_net_owned_fund": [
+    "E5.1",
+    "E6.1"
+   ],
+   "12952_passages_with_an_amount": [],
+   "hfc_rule_conditions_in_text": {
+    "₹20 crore as the minimum net owned funds": true,
+    "clause (b) of sub-section (1) of Section 29A of the National Housing Bank Act, 1987": true,
+    "₹15 crore by March 31, 2022 and ₹20 crore by March 31, 2023": true,
+    "statutory auditor's certificate": true,
+    "shall be liable to be cancelled": true,
+    "shall be treated as NBFC – Investment and Credit Companies": true
+   },
+   "citations_with_an_amount_and_net_owned_fund": [
+    "E1.1",
+    "E7.1"
+   ]
+  },
+  "B09": {
+   "types": {
+    "R1": "consolidation",
+    "R2": "consolidation",
+    "R3": "consolidation",
+    "R4": "consolidation",
+    "R5": "consolidation",
+    "R6": "consolidation"
+   },
+   "pair_identity": {
+    "R1": "not_verified",
+    "R2": "verified",
+    "R3": "verified",
+    "R4": "verified",
+    "R5": "verified",
+    "R6": "verified"
+   },
+   "assessment": [
+    {
+     "about": 1798,
+     "direct_replacement": "not_established_by_supplied_records",
+     "stated_by": [],
+     "other_records": {
+      "consolidation": [
+       "R2",
+       "R3",
+       "R4",
+       "R5",
+       "R6"
+      ]
+     },
+     "pair_not_identified": [
+      "R1"
+     ],
+     "withdrawn": [
+      "W1"
+     ]
+    }
+   ],
+   "withdrawal_row": "withdrawal 2025-11-28 | role withdrawal_evidence | W1=1798",
+   "later_reference_equals_the_document_catalogue": {
+    "R1": true,
+    "R2": true,
+    "R3": true,
+    "R4": true,
+    "R5": true,
+    "R6": true
+   },
+   "superseding_wording_in_the_rows": false
+  }
+ },
+ "benchmark": [
+  {
+   "id": "B01",
+   "documents": [
+    12939,
+    12952,
+    13028,
+    13124,
+    13156
+   ],
+   "A": {
+    "12939": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12952": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "r4_passed_preservation": true,
+   "view_text_differs_from_r4": true,
+   "relationship_rows": 0,
+   "D": [],
+   "scope_changes": {
+    "12952": [
+     [
+      "not_established",
+      "nbfc scope_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "nbfc overlap_not_established"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "B02",
+   "documents": [
+    630,
+    1289,
+    3206,
+    5073,
+    5771,
+    5825,
+    6267
+   ],
+   "A": {
+    "630": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "1289": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "note": "quotes a sub-paragraph being inserted into another Direction, about loans, not institutions"
+    },
+    "3206": {
+     "verdict": "not_read",
+     "to_read": [
+      "They may consolidate the NBFCs with the bank’s Indian operations on a line by line basis for the purposes of consolidated prudential regulations by adopting the principles of AS 21 as applicable to consolidation of subsidiaries"
+     ]
+    },
+    "5073": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "5771": {
+     "verdict": "statement_not_read",
+     "to_read": [
+      "Banks may formulate suitable loan policy with the approval of their Boards of Directors within the prudential guidelines and exposure norms prescribed by the Reserve Bank to extend various kinds of credit facilities to NBFCs subject to the condition that the activities indicated in paragraphs 5 and 6 are not financed by them",
+      "Application To all Scheduled Commercial Banks (except Regional Rural Banks )"
+     ],
+     "extracted": "Application To all Scheduled Commercial Banks (except Regional Rural Banks )."
+    },
+    "5825": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "6267": {
+     "verdict": "no_wording",
+     "to_read": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope",
+    "scope_findings"
+   ],
+   "C": [],
+   "r4_passed_preservation": true,
+   "view_text_differs_from_r4": true,
+   "relationship_rows": 0,
+   "D": [],
+   "scope_changes": {
+    "5825": [
+     [
+      "not_established",
+      "nbfc scope_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "nbfc overlap_not_established"
+     ]
+    ],
+    "5771": [
+     [
+      "not_established",
+      "nbfc scope_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "nbfc mismatch"
+     ]
+    ],
+    "5073": [
+     [
+      "not_established",
+      "nbfc scope_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "nbfc overlap_not_established"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "B03",
+   "documents": [
+    7086,
+    8679,
+    9727,
+    9773,
+    9774
+   ],
+   "A": {
+    "7086": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "8679": {
+     "verdict": "not_read",
+     "to_read": [
+      "v of ‘the circular’, NBFCs were directed to conduct the auction in the same town or taluk in which the branch that had extended the loan is located"
+     ]
+    },
+    "9727": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9773": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "9774": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "r4_passed_preservation": true,
+   "view_text_differs_from_r4": true,
+   "relationship_rows": 0,
+   "D": [],
+   "scope_changes": {
+    "9773": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "9774": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "B04",
+   "documents": [
+    7086,
+    8679,
+    9727,
+    9773,
+    9774,
+    12079
+   ],
+   "A": {
+    "7086": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "8679": {
+     "verdict": "not_read",
+     "to_read": [
+      "v of ‘the circular’, NBFCs were directed to conduct the auction in the same town or taluk in which the branch that had extended the loan is located"
+     ]
+    },
+    "9727": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9773": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "9774": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12079": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "r4_passed_preservation": true,
+   "view_text_differs_from_r4": true,
+   "relationship_rows": 0,
+   "D": [],
+   "scope_changes": {
+    "9773": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "9774": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "12079": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "B05",
+   "documents": [
+    1173,
+    4395,
+    4588,
+    6291,
+    12208,
+    12543,
+    12704
+   ],
+   "A": {
+    "1173": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "4395": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "note": "retells or announces guidelines of another circular"
+    },
+    "4588": {
+     "verdict": "not_read",
+     "to_read": [
+      "xi) Other conditions a) PDI shall be fully paid-up, unsecured, and free of any restrictive clauses and the issue of PDI and the terms and conditions applicable thereto shall be compliant with the provisions of Companies Act, 1956 and all other laws for the time being in force including the rules, regulations, directions and guidelines issued by the applicable regulatory authorities"
+     ]
+    },
+    "6291": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12208": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12543": {
+     "verdict": "not_read",
+     "to_read": [
+      "The Framework has since been reviewed and it has been decided to extend the same to Government NBFCs (except those in Base Layer) with effect from October 1, 2024, based on the audited financials of the NBFC as on March 31, 2024, or thereafter"
+     ]
+    },
+    "12704": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "r4_passed_preservation": true,
+   "view_text_differs_from_r4": true,
+   "relationship_rows": 0,
+   "D": [],
+   "scope_changes": {
+    "12704": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "12208": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "1173": [
+     [
+      "not_established"
+     ],
+     [
+      "ambiguous_or_mixed"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "B06",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "C": [],
+   "r4_passed_preservation": true,
+   "view_text_differs_from_r4": false,
+   "relationship_rows": 0,
+   "D": [],
+   "scope_changes": {}
+  },
+  {
+   "id": "B07",
+   "documents": [
+    12952,
+    12957,
+    12977,
+    13124,
+    13151,
+    13156
+   ],
+   "A": {
+    "12952": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12957": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12977": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13151": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope",
+    "scope_findings"
+   ],
+   "C": [],
+   "r4_passed_preservation": true,
+   "view_text_differs_from_r4": true,
+   "relationship_rows": 0,
+   "D": [],
+   "scope_changes": {
+    "12952": [
+     [
+      "not_established",
+      "hfc scope_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "hfc match"
+     ]
+    ],
+    "12977": [
+     [
+      "not_established",
+      "hfc scope_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "hfc scope_not_established"
+     ]
+    ],
+    "12957": [
+     [
+      "ambiguous_or_mixed",
+      "hfc scope_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "hfc match"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "B08",
+   "documents": [
+    9180,
+    9658,
+    9773,
+    9774
+   ],
+   "A": {
+    "9180": {
+     "verdict": "not_read",
+     "to_read": [
+      "100 cr and above (excluding Primary Dealers) Dear Sirs, NBFCs- Lending against Shares At present, lending against shares carried out by NBFCs is not subject to specific instructions apart from the general prudential regulation applicable to all NBFCs"
+     ]
+    },
+    "9658": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9773": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "9774": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "r4_passed_preservation": true,
+   "view_text_differs_from_r4": true,
+   "relationship_rows": 1,
+   "D": [],
+   "scope_changes": {
+    "9774": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "9773": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "B09",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "C": [],
+   "r4_passed_preservation": true,
+   "view_text_differs_from_r4": true,
+   "relationship_rows": 6,
+   "D": [],
+   "scope_changes": {}
+  },
+  {
+   "id": "B10",
+   "documents": [
+    229,
+    6914,
+    7394,
+    8173,
+    9773,
+    10301,
+    10569,
+    11479
+   ],
+   "A": {
+    "229": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "note": "one norm for RNBCs, not the document"
+    },
+    "6914": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "7394": {
+     "verdict": "not_read",
+     "to_read": [
+      "The abovementioned guidelines would be applicable to all the NBFCs irrespective of whether they are accepting / holding public deposits or not",
+      "All NBFCs / RNBCs are instructed to follow the guidelines on transactions in Government Securities as given in the circulars meticulously, wherever applicable"
+     ]
+    },
+    "8173": {
+     "verdict": "not_read",
+     "to_read": [
+      "The abovementioned guidelines would be applicable to all the NBFCs irrespective of whether they are accepting / holding public deposits or not",
+      "All NBFCs / RNBCs are instructed to follow the guidelines on transactions in Government Securities as given in the circulars meticulously, wherever applicable",
+      "Keeping in view the above objectives, it was decided to extend the guidelines issued in this regard to banks and NBFCs also",
+      "The Guidelines require NBFCs to space out such issuances and also aim to bring NBFCs at par with other financial entities as far as private placement is concerned by restricting the maximum number of subscribers to forty nine (currently the ceiling of investors stipulated by the Companies Act 1956 for private placement is not applicable for NBFCs)"
+     ]
+    },
+    "9773": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "10301": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "10569": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "11479": {
+     "verdict": "no_wording",
+     "to_read": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope",
+    "scope_findings"
+   ],
+   "C": [],
+   "r4_passed_preservation": true,
+   "view_text_differs_from_r4": true,
+   "relationship_rows": 0,
+   "D": [],
+   "scope_changes": {
+    "9773": [
+     [
+      "not_established",
+      "bank scope_not_established",
+      "nbfc scope_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "bank mismatch",
+      "nbfc overlap_not_established"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "B11",
+   "documents": [
+    12939,
+    12952,
+    13028,
+    13124,
+    13156
+   ],
+   "A": {
+    "12939": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12952": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "r4_passed_preservation": true,
+   "view_text_differs_from_r4": true,
+   "relationship_rows": 0,
+   "D": [],
+   "scope_changes": {
+    "12952": [
+     [
+      "not_established",
+      "nbfc scope_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "nbfc overlap_not_established"
+     ]
+    ]
+   }
+  }
+ ],
+ "development": [
+  {
+   "id": "DEV-01",
+   "documents": [
+    12939,
+    12952,
+    13028,
+    13124,
+    13156
+   ],
+   "A": {
+    "12939": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12952": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "12952": [
+     [
+      "not_established",
+      "nbfc scope_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "nbfc overlap_not_established"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-02",
+   "documents": [
+    13002,
+    13028,
+    13078,
+    13124,
+    13151,
+    13156
+   ],
+   "A": {
+    "13002": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13078": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13151": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {},
+   "D": []
+  },
+  {
+   "id": "DEV-03",
+   "documents": [
+    12939,
+    12952,
+    13028,
+    13124,
+    13156
+   ],
+   "A": {
+    "12939": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12952": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "12952": [
+     [
+      "not_established",
+      "nbfc scope_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "nbfc overlap_not_established"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-04",
+   "documents": [
+    199,
+    1289,
+    3206,
+    5073,
+    5771,
+    5825,
+    6267
+   ],
+   "A": {
+    "199": {
+     "verdict": "not_read",
+     "to_read": [
+      "(2) Mandatory compliance by RNBCs with Prudential Norms for primary eligibility to accept deposits The provisions of prudential norms were extended to the residuary non-banking companies under the provisions of Non-Banking Financial Companies Prudential Norms (Reserve Bank) Directions, 1998 as contained in the notification No",
+      "However, the stipulations that RNBC should mandatorily comply with prudential norms, as applicable, were so far, inadvertently not included in the RNBC Directions as a precondition for its eligibility for accepting deposits like in the case of other NBFCs",
+      "It may be clarified that the ceiling of 2 percent is not applicable to the schemes of UTI and the company may invest upto 10 percent of such amount in the schemes of UTI",
+      "It is also clarified that the norms for income recognition and the valuation of investments in mutual fund units as prescribed under the NBFC Directions on Prudential Norms would be applicable, ipso facto",
+      "Accordingly, only the registered NBFCs, if specifically permitted by the Bank should accept public deposits, subject to their eligibility as per the provisions of Directions as applicable"
+     ]
+    },
+    "1289": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "note": "quotes a sub-paragraph being inserted into another Direction, about loans, not institutions"
+    },
+    "3206": {
+     "verdict": "not_read",
+     "to_read": [
+      "They may consolidate the NBFCs with the bank’s Indian operations on a line by line basis for the purposes of consolidated prudential regulations by adopting the principles of AS 21 as applicable to consolidation of subsidiaries"
+     ]
+    },
+    "5073": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "5771": {
+     "verdict": "statement_not_read",
+     "to_read": [
+      "Banks may formulate suitable loan policy with the approval of their Boards of Directors within the prudential guidelines and exposure norms prescribed by the Reserve Bank to extend various kinds of credit facilities to NBFCs subject to the condition that the activities indicated in paragraphs 5 and 6 are not financed by them",
+      "Application To all Scheduled Commercial Banks (except Regional Rural Banks )"
+     ],
+     "extracted": "Application To all Scheduled Commercial Banks (except Regional Rural Banks )."
+    },
+    "5825": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "6267": {
+     "verdict": "no_wording",
+     "to_read": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope",
+    "scope_findings"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "5825": [
+     [
+      "not_established",
+      "nbfc scope_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "nbfc overlap_not_established"
+     ]
+    ],
+    "5073": [
+     [
+      "not_established",
+      "nbfc scope_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "nbfc overlap_not_established"
+     ]
+    ],
+    "5771": [
+     [
+      "not_established",
+      "nbfc scope_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "nbfc mismatch"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-05",
+   "documents": [
+    7086,
+    7222
+   ],
+   "A": {
+    "7086": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "7222": {
+     "verdict": "no_wording",
+     "to_read": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {},
+   "D": []
+  },
+  {
+   "id": "DEV-06",
+   "documents": [
+    1289,
+    5092,
+    5809,
+    8173,
+    9623,
+    9775,
+    10286,
+    10301,
+    10569,
+    10621
+   ],
+   "A": {
+    "1289": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "note": "quotes a sub-paragraph being inserted into another Direction, about loans, not institutions"
+    },
+    "5092": {
+     "verdict": "agrees_with_extractor_reading",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "5809": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "8173": {
+     "verdict": "not_read",
+     "to_read": [
+      "The abovementioned guidelines would be applicable to all the NBFCs irrespective of whether they are accepting / holding public deposits or not",
+      "All NBFCs / RNBCs are instructed to follow the guidelines on transactions in Government Securities as given in the circulars meticulously, wherever applicable",
+      "Keeping in view the above objectives, it was decided to extend the guidelines issued in this regard to banks and NBFCs also",
+      "The Guidelines require NBFCs to space out such issuances and also aim to bring NBFCs at par with other financial entities as far as private placement is concerned by restricting the maximum number of subscribers to forty nine (currently the ceiling of investors stipulated by the Companies Act 1956 for private placement is not applicable for NBFCs)"
+     ]
+    },
+    "9623": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9775": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "10286": {
+     "verdict": "not_read",
+     "to_read": [
+      "Prudential Norms – Identification as NPA It is clarified that receivable acquired by an NBFC- Factor which is not paid within such period of its due date, as applicable in terms of Systemically Important Non-Banking Financial (Non-Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2015 or Non-Systemically Important Non-Banking Financial (Non-Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2015 or Non-Banking Financial (Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2007, should be treated as Non-Performing Asset (NPA) irrespective of when the receivable was acquired by the NBFC - Factor or whether the factoring was carried out on “with recourse” basis or “non-recourse” basis",
+      "1 The provisions of Systemically Important Non-Banking Financial (Non-Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2015 or Non-Systemically Important Non-Banking Financial (Non-Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2015 or Non-Banking Financial (Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2007, as the case may be and as applicable to a loan company shall apply to an NBFC-Factor",
+      "Exposure Norms-Single and Group Borrower Limits The facilities extended by way of factoring services would be covered within the overall exposure ceiling specified in the Systemically Important Non-Banking Financial (Non-Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2015 or Non-Banking Financial (Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2007, as applicable"
+     ]
+    },
+    "10301": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "10569": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "10621": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "9775": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "5809": [
+     [
+      "not_established"
+     ],
+     [
+      "ambiguous_or_mixed"
+     ]
+    ],
+    "5092": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "10621": [
+     [
+      "ambiguous_or_mixed"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-07",
+   "documents": [
+    5504,
+    6914,
+    9773,
+    9774,
+    10301,
+    10569,
+    11479,
+    11624,
+    11775
+   ],
+   "A": {
+    "5504": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "6914": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9773": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "9774": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "10301": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "10569": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "11479": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "11624": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "11775": {
+     "verdict": "no_wording",
+     "to_read": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope",
+    "scope_findings"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "9774": [
+     [
+      "not_established",
+      "bank scope_not_established",
+      "nbfc scope_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "bank mismatch",
+      "nbfc overlap_not_established"
+     ]
+    ],
+    "9773": [
+     [
+      "not_established",
+      "bank scope_not_established",
+      "nbfc scope_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "bank mismatch",
+      "nbfc overlap_not_established"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-08",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {},
+   "D": []
+  },
+  {
+   "id": "DEV-09",
+   "documents": [
+    4674,
+    5063,
+    8074,
+    8173,
+    9773,
+    9774,
+    10144,
+    11764,
+    11775
+   ],
+   "A": {
+    "4674": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "5063": {
+     "verdict": "statement_not_read",
+     "to_read": [
+      "(1) [deleted ] 16 (2) [The provisions contained in these directions shall not apply to a Mutual Benefit Financial Company or a Mutual Benefit Company",
+      "Non-applicability of the Directions to certain types of non-banking financial companies 9",
+      "Nothing contained in paragraphs 4 to 8 of these directions shall be applicable to: (1) an insurance company holding a valid certificate of registration issued under section 3 of the Insurance Act, 1938 (IV of 1938), or a stock exchange notified under section 4 of the Securities Contracts (Regulation) Act, 1956 (42 of 1956), or a stock broking company defined in section 12 of the Securities and Exchange Board of India Act, 1992 (15 of 1992)",
+      "Applicability of the directions to companies other than those mentioned in paragraph 2(1) 12",
+      "The provisions of these directions, as in force for the time being, shall apply to or in relation to every company which is a financial institution but does not belong to any of the categories of the companies mentioned in sub- paragraph (1) of paragraph 2 of these directions or is not a miscellaneous non-banking company within the meaning of the Miscellaneous Non-Banking Companies (Reserve Bank) Directions, 1977 or is not a residuary non-banking company within the meaning of Residuary Non-Banking Companies (Reserve Bank) Directions, 1987 as they apply to or in relation to a loan company",
+      "Applicability of the directions to companies other than those mentioned in paragraph 2(1) 12"
+     ],
+     "extracted": "The provisions contained in these directions shall not apply to a Mutual Benefit Financial Company or a Mutual Benefit Company; Provided that the application of Mutual Benefit Company is not rejected by Government of India under the provisions of the Companies Act, 1956 ( Act 1 of 1956)."
+    },
+    "8074": {
+     "verdict": "not_read",
+     "to_read": [
+      "The Guidelines require NBFCs to space out such issuances and also aim to bring NBFCs at par with other financial entities as far as private placement is concerned by restricting the maximum number of subscribers to forty nine (currently the ceiling of investors stipulated by the Companies Act 1956 for private placement is not applicable for NBFCs)"
+     ]
+    },
+    "8173": {
+     "verdict": "not_read",
+     "to_read": [
+      "The abovementioned guidelines would be applicable to all the NBFCs irrespective of whether they are accepting / holding public deposits or not",
+      "All NBFCs / RNBCs are instructed to follow the guidelines on transactions in Government Securities as given in the circulars meticulously, wherever applicable",
+      "Keeping in view the above objectives, it was decided to extend the guidelines issued in this regard to banks and NBFCs also",
+      "The Guidelines require NBFCs to space out such issuances and also aim to bring NBFCs at par with other financial entities as far as private placement is concerned by restricting the maximum number of subscribers to forty nine (currently the ceiling of investors stipulated by the Companies Act 1956 for private placement is not applicable for NBFCs)"
+     ]
+    },
+    "9773": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "9774": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "10144": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "11764": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "11775": {
+     "verdict": "no_wording",
+     "to_read": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "5063": [
+     [
+      "not_established"
+     ],
+     [
+      "ambiguous_or_mixed"
+     ]
+    ],
+    "9773": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "9774": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-10",
+   "documents": [
+    632,
+    2501,
+    5089,
+    5092,
+    12079,
+    12179,
+    12247,
+    12382,
+    12476,
+    12514,
+    12543,
+    12567,
+    12704,
+    12787,
+    12823,
+    12848
+   ],
+   "A": {
+    "632": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "2501": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "5089": {
+     "verdict": "agrees_with_extractor_reading",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "5092": {
+     "verdict": "agrees_with_extractor_reading",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12079": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12179": {
+     "verdict": "not_read",
+     "to_read": [
+      "6 As the regulatory structure envisages scale based as well as activity-based regulation, the following prescriptions shall apply in respect of the NBFCs NBFC-P2P, NBFC-AA, NOFHC and NBFCs without public funds and customer interface will always remain in the Base Layer of the regulatory structure",
+      "2 Progressive application of regulations - Regulatory revisions applicable to lower layers of NBFCs will automatically be applicable to NBFCs residing in higher layers, unless stated otherwise",
+      "3 Regulatory guidelines for NBFCs in Base Layer - NBFCs in the Base Layer (NBFC-BL) shall be subject to regulations as currently applicable to NBFC-ND, except for the changes mentioned below at paras 3",
+      "4 Regulatory guidelines for NBFCs in Middle Layer - NBFCs in the Middle Layer (NBFC-ML) shall continue to follow regulations as currently applicable for NBFC-ND-SIs, NBFC-Ds, CICs, SPDs and HFCs, as the case may be, except for the changes mentioned below at paras 3",
+      "5 Regulatory guidelines for NBFCs in Upper Layer - NBFCs lying in the Upper Layer (NBFC-UL) shall be subject to regulations applicable to NBFC-ML in addition to the changes mentioned below at paras 3",
+      "1 Capital Guidelines – Regulatory changes under SBR applicable to NBFC-ML and NBFC-UL a) Internal Capital Adequacy Assessment Process (ICAAP) - NBFCs are required to make a thorough internal assessment of the need for capital, commensurate with the risks in their business",
+      "2 Prudential Guidelines – Regulatory changes under SBR applicable to NBFC-ML and NBFC-UL a) Concentration of credit/ investment - The extant credit concentration limits prescribed for NBFCs separately for lending and investments shall be merged into a single exposure limit of 25% for single borrower/ party and 40% for single group of borrowers/ parties",
+      "Extant instructions on concentration norms for different categories of NBFC, other than the changes indicated above, will continue to remain applicable",
+      "Housing Finance Companies shall continue to follow specific regulation on sensitive sector exposure, as are currently applicable in terms of paragraph 22 7 & 23 8 of Master Direction – Non-Banking Financial Company – Housing Finance Company (Reserve Bank) Directions, 2021",
+      "Additional regulatory changes under SBR applicable to NBFC-UL d) Large Exposure Framework – It has been decided to introduce Large Exposure Framework (LEF) for NBFCs placed in the Upper Layer",
+      "3 Governance Guidelines Regulatory changes under SBR applicable to NBFC-BL a) Risk Management Committee – In order that the Board is able to focus on risk management, NBFCs shall constitute a Risk Management Committee (RMC) either at the Board or executive level",
+      "1 Transition Plan - Once a NBFC is identified for inclusion as NBFC-UL, the NBFC shall be advised about its classification by the Department of Regulation, Reserve Bank and it will be placed under regulation applicable to the Upper Layer",
+      "A decision on including eligible Government NBFCs meeting the specified criteria into the Upper Layer will be taken at a later stage and till that time the guidelines as applicable for the NBFC-ML shall apply"
+     ]
+    },
+    "12247": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12382": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12476": {
+     "verdict": "statement_not_read",
+     "to_read": [
+      "Accordingly, banks may extend need based working capital facilities as well as term loans to all NBFCs registered with RBI and engaged in infrastructure financing, equipment leasing, hire-purchase, loan, factoring and investment activities subject to provisions of para 8 of these guidelines",
+      "3 Banks may formulate suitable loan policy with the approval of their Boards of Directors within the prudential guidelines and exposure norms prescribed by the Reserve Bank to extend various kinds of credit facilities to NBFCs subject to the condition that the activities indicated in paragraphs 4 and 6 are not financed by them",
+      "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)"
+     ],
+     "extracted": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)."
+    },
+    "12514": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12543": {
+     "verdict": "not_read",
+     "to_read": [
+      "The Framework has since been reviewed and it has been decided to extend the same to Government NBFCs (except those in Base Layer) with effect from October 1, 2024, based on the audited financials of the NBFC as on March 31, 2024, or thereafter"
+     ]
+    },
+    "12567": {
+     "verdict": "not_read",
+     "to_read": [
+      "Consumer credit exposure (a) Consumer credit exposure of commercial banks As per extant instructions applicable to commercial banks 1 , consumer credit attracts a risk weight of 100%",
+      "3 of ‘ Master Circular – Basel III Capital Regulations ' 4 Applicable to two NBFCs permitted to issue credit cards , viz"
+     ]
+    },
+    "12704": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12787": {
+     "verdict": "not_read",
+     "to_read": [
+      "Yours faithfully, (Vaibhav Chaturvedi) Chief General Manager 1 Excluding loans to housing finance companies, and loans to NBFCs which are eligible for classification as priority sector in terms of the extant instructions 2 As also applicable to Small Finance Banks, in terms of Paragraph 1"
+     ]
+    },
+    "12823": {
+     "verdict": "statement_not_read",
+     "to_read": [
+      "Accordingly, banks may extend need based working capital facilities as well as term loans to all NBFCs registered with RBI and engaged in infrastructure financing, equipment leasing, hire-purchase, loan, factoring and investment activities subject to provisions of paragraph 8 of these guidelines",
+      "3 Banks may formulate suitable loan policy with the approval of their Boards of Directors within the prudential guidelines and exposure norms prescribed by the Reserve Bank to extend various kinds of credit facilities to NBFCs subject to the condition that the activities indicated in paragraphs 4 and 6 are not financed by them",
+      "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)"
+     ],
+     "extracted": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)."
+    },
+    "12848": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "12382": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "5092": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "5089": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "12476": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "12514": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "12823": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "12848": [
+     [
+      "ambiguous_or_mixed"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "12704": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "12079": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-11",
+   "documents": [
+    7086,
+    7222,
+    8679,
+    9773,
+    9774
+   ],
+   "A": {
+    "7086": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "7222": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "8679": {
+     "verdict": "not_read",
+     "to_read": [
+      "v of ‘the circular’, NBFCs were directed to conduct the auction in the same town or taluk in which the branch that had extended the loan is located"
+     ]
+    },
+    "9773": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "9774": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "9773": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "9774": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-12",
+   "documents": [
+    1289,
+    2501,
+    2816,
+    5082,
+    5089,
+    5092,
+    5364,
+    5809,
+    9623,
+    11396,
+    11422,
+    11442,
+    12939,
+    12952,
+    12977,
+    13124,
+    13151,
+    13156
+   ],
+   "A": {
+    "1289": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "note": "quotes a sub-paragraph being inserted into another Direction, about loans, not institutions"
+    },
+    "2501": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "2816": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "5082": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "5089": {
+     "verdict": "agrees_with_extractor_reading",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "5092": {
+     "verdict": "agrees_with_extractor_reading",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "5364": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "5809": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "9623": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "11396": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "11422": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "11442": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12939": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12952": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12977": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13151": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "5809": [
+     [
+      "not_established"
+     ],
+     [
+      "ambiguous_or_mixed"
+     ]
+    ],
+    "5089": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "5092": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "12952": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "12977": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-13",
+   "documents": [
+    199,
+    3206,
+    3543,
+    5063,
+    5072,
+    6267,
+    9091,
+    9623,
+    10301,
+    12939,
+    12952,
+    12957,
+    13294
+   ],
+   "A": {
+    "199": {
+     "verdict": "not_read",
+     "to_read": [
+      "(2) Mandatory compliance by RNBCs with Prudential Norms for primary eligibility to accept deposits The provisions of prudential norms were extended to the residuary non-banking companies under the provisions of Non-Banking Financial Companies Prudential Norms (Reserve Bank) Directions, 1998 as contained in the notification No",
+      "However, the stipulations that RNBC should mandatorily comply with prudential norms, as applicable, were so far, inadvertently not included in the RNBC Directions as a precondition for its eligibility for accepting deposits like in the case of other NBFCs",
+      "It may be clarified that the ceiling of 2 percent is not applicable to the schemes of UTI and the company may invest upto 10 percent of such amount in the schemes of UTI",
+      "It is also clarified that the norms for income recognition and the valuation of investments in mutual fund units as prescribed under the NBFC Directions on Prudential Norms would be applicable, ipso facto",
+      "Accordingly, only the registered NBFCs, if specifically permitted by the Bank should accept public deposits, subject to their eligibility as per the provisions of Directions as applicable"
+     ]
+    },
+    "3206": {
+     "verdict": "not_read",
+     "to_read": [
+      "They may consolidate the NBFCs with the bank’s Indian operations on a line by line basis for the purposes of consolidated prudential regulations by adopting the principles of AS 21 as applicable to consolidation of subsidiaries"
+     ]
+    },
+    "3543": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "5063": {
+     "verdict": "statement_not_read",
+     "to_read": [
+      "(1) [deleted ] 16 (2) [The provisions contained in these directions shall not apply to a Mutual Benefit Financial Company or a Mutual Benefit Company",
+      "Non-applicability of the Directions to certain types of non-banking financial companies 9",
+      "Nothing contained in paragraphs 4 to 8 of these directions shall be applicable to: (1) an insurance company holding a valid certificate of registration issued under section 3 of the Insurance Act, 1938 (IV of 1938), or a stock exchange notified under section 4 of the Securities Contracts (Regulation) Act, 1956 (42 of 1956), or a stock broking company defined in section 12 of the Securities and Exchange Board of India Act, 1992 (15 of 1992)",
+      "Applicability of the directions to companies other than those mentioned in paragraph 2(1) 12",
+      "The provisions of these directions, as in force for the time being, shall apply to or in relation to every company which is a financial institution but does not belong to any of the categories of the companies mentioned in sub- paragraph (1) of paragraph 2 of these directions or is not a miscellaneous non-banking company within the meaning of the Miscellaneous Non-Banking Companies (Reserve Bank) Directions, 1977 or is not a residuary non-banking company within the meaning of Residuary Non-Banking Companies (Reserve Bank) Directions, 1987 as they apply to or in relation to a loan company",
+      "Applicability of the directions to companies other than those mentioned in paragraph 2(1) 12"
+     ],
+     "extracted": "The provisions contained in these directions shall not apply to a Mutual Benefit Financial Company or a Mutual Benefit Company; Provided that the application of Mutual Benefit Company is not rejected by Government of India under the provisions of the Companies Act, 1956 ( Act 1 of 1956)."
+    },
+    "5072": {
+     "verdict": "not_read",
+     "to_read": [
+      "The abovementioned guidelines would be applicable to all the NBFCs irrespective of whether they are accepting / holding public deposits or not",
+      "All NBFCs / RNBCs are instructed to follow the guidelines on transactions in Government Securities as given in the circulars meticulously, wherever applicable"
+     ]
+    },
+    "6267": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9091": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9623": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "10301": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12939": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12952": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12957": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13294": {
+     "verdict": "not_read",
+     "to_read": [
+      "For loan portfolios covered by Default Loss Guarantee (DLG) arrangements in terms of Chapter III of the Reserve Bank of India (Non-Banking Financial Companies – Credit Facilities) Directions, 2025 and Part B of the Reserve Bank of India (Non-Banking Financial Companies – Transfer and Distribution of Credit Risk) Directions, 2025 both dated November 28, 2025, an NBFC may consider the DLG for determining provisions under the Expected Credit Loss framework across all stages, subject to the requirements as laid down under Indian Accounting Standards, which inter alia require the DLG arrangement to be integral to the contractual terms of the loan and the DLG not being recognised separately"
+     ]
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "5063": [
+     [
+      "not_established",
+      "nbfc scope_not_established"
+     ],
+     [
+      "ambiguous_or_mixed",
+      "nbfc scope_not_established"
+     ]
+    ],
+    "12957": [
+     [
+      "ambiguous_or_mixed",
+      "nbfc scope_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "nbfc overlap_not_established"
+     ]
+    ],
+    "12952": [
+     [
+      "not_established",
+      "nbfc scope_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "nbfc overlap_not_established"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-14",
+   "documents": [
+    6727,
+    9651,
+    10144,
+    11422,
+    12027,
+    12079
+   ],
+   "A": {
+    "6727": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9651": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "10144": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "11422": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12027": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12079": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "12079": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-15",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "C": [],
+   "relationship_rows": 1,
+   "scope_changes": {},
+   "D": []
+  },
+  {
+   "id": "DEV-16",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "C": [],
+   "relationship_rows": 1,
+   "scope_changes": {},
+   "D": []
+  },
+  {
+   "id": "DEV-17",
+   "documents": [
+    12280,
+    12382,
+    12396,
+    12476,
+    12670
+   ],
+   "A": {
+    "12280": {
+     "verdict": "statement_not_read",
+     "to_read": [
+      "Accordingly, banks may extend need based working capital facilities as well as term loans to all NBFCs registered with RBI and engaged in infrastructure financing, equipment leasing, hire-purchase, loan, factoring and investment activities subject to provisions of para 8 of these guidelines",
+      "3 Banks may formulate suitable loan policy with the approval of their Boards of Directors within the prudential guidelines and exposure norms prescribed by the Reserve Bank to extend various kinds of credit facilities to NBFCs subject to the condition that the activities indicated in paragraphs 4 and 6 are not financed by them",
+      "1 (iii) above, banks can extend financial assistance to support the factoring business of Factoring Companies, which comply with the following criteria: (a) The companies qualify as factoring companies and carry out their business under the provisions of the Factoring Regulation Act, 2011 and Notifications issued by the Reserve Bank in this regard from time to time",
+      "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)"
+     ],
+     "extracted": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)."
+    },
+    "12382": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12396": {
+     "verdict": "not_read",
+     "to_read": [
+      "In the event of ECAI not making the above disclosure, none of the banks shall reckon the said rating, and therefore shall apply risk weights of 100 percent or 150 percent as applicable in terms of extant instructions"
+     ]
+    },
+    "12476": {
+     "verdict": "statement_not_read",
+     "to_read": [
+      "Accordingly, banks may extend need based working capital facilities as well as term loans to all NBFCs registered with RBI and engaged in infrastructure financing, equipment leasing, hire-purchase, loan, factoring and investment activities subject to provisions of para 8 of these guidelines",
+      "3 Banks may formulate suitable loan policy with the approval of their Boards of Directors within the prudential guidelines and exposure norms prescribed by the Reserve Bank to extend various kinds of credit facilities to NBFCs subject to the condition that the activities indicated in paragraphs 4 and 6 are not financed by them",
+      "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)"
+     ],
+     "extracted": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)."
+    },
+    "12670": {
+     "verdict": "statement_not_read",
+     "to_read": [
+      "Accordingly, banks may extend need based working capital facilities as well as term loans to all NBFCs registered with RBI and engaged in infrastructure financing, equipment leasing, hire-purchase, loan, factoring and investment activities subject to provisions of para 8 of these guidelines",
+      "3 Banks may formulate suitable loan policy with the approval of their Boards of Directors within the prudential guidelines and exposure norms prescribed by the Reserve Bank to extend various kinds of credit facilities to NBFCs subject to the condition that the activities indicated in paragraphs 4 and 6 are not financed by them",
+      "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)"
+     ],
+     "extracted": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)."
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "12382": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "12670": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "12280": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "12476": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-18",
+   "documents": [
+    12981,
+    13002,
+    13028,
+    13053,
+    13078,
+    13124,
+    13156,
+    13294
+   ],
+   "A": {
+    "12981": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13002": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13053": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13078": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13294": {
+     "verdict": "not_read",
+     "to_read": [
+      "For loan portfolios covered by Default Loss Guarantee (DLG) arrangements in terms of Chapter III of the Reserve Bank of India (Non-Banking Financial Companies – Credit Facilities) Directions, 2025 and Part B of the Reserve Bank of India (Non-Banking Financial Companies – Transfer and Distribution of Credit Risk) Directions, 2025 both dated November 28, 2025, an NBFC may consider the DLG for determining provisions under the Expected Credit Loss framework across all stages, subject to the requirements as laid down under Indian Accounting Standards, which inter alia require the DLG arrangement to be integral to the contractual terms of the loan and the DLG not being recognised separately"
+     ]
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 1,
+   "scope_changes": {
+    "12981": [
+     [
+      "ambiguous_or_mixed"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-19",
+   "documents": [
+    5087,
+    6727,
+    7393,
+    8153,
+    8368,
+    9773,
+    9774
+   ],
+   "A": {
+    "5087": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "6727": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "7393": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "8153": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "8368": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9773": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "9774": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "9773": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "9774": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-20",
+   "documents": [
+    224,
+    6125,
+    7394,
+    8173,
+    9623,
+    12179,
+    12514,
+    12543,
+    12567,
+    12670
+   ],
+   "A": {
+    "224": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "note": "quotes a clause being inserted into another Direction"
+    },
+    "6125": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "7394": {
+     "verdict": "not_read",
+     "to_read": [
+      "The abovementioned guidelines would be applicable to all the NBFCs irrespective of whether they are accepting / holding public deposits or not",
+      "All NBFCs / RNBCs are instructed to follow the guidelines on transactions in Government Securities as given in the circulars meticulously, wherever applicable"
+     ]
+    },
+    "8173": {
+     "verdict": "not_read",
+     "to_read": [
+      "The abovementioned guidelines would be applicable to all the NBFCs irrespective of whether they are accepting / holding public deposits or not",
+      "All NBFCs / RNBCs are instructed to follow the guidelines on transactions in Government Securities as given in the circulars meticulously, wherever applicable",
+      "Keeping in view the above objectives, it was decided to extend the guidelines issued in this regard to banks and NBFCs also",
+      "The Guidelines require NBFCs to space out such issuances and also aim to bring NBFCs at par with other financial entities as far as private placement is concerned by restricting the maximum number of subscribers to forty nine (currently the ceiling of investors stipulated by the Companies Act 1956 for private placement is not applicable for NBFCs)"
+     ]
+    },
+    "9623": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12179": {
+     "verdict": "not_read",
+     "to_read": [
+      "6 As the regulatory structure envisages scale based as well as activity-based regulation, the following prescriptions shall apply in respect of the NBFCs NBFC-P2P, NBFC-AA, NOFHC and NBFCs without public funds and customer interface will always remain in the Base Layer of the regulatory structure",
+      "2 Progressive application of regulations - Regulatory revisions applicable to lower layers of NBFCs will automatically be applicable to NBFCs residing in higher layers, unless stated otherwise",
+      "3 Regulatory guidelines for NBFCs in Base Layer - NBFCs in the Base Layer (NBFC-BL) shall be subject to regulations as currently applicable to NBFC-ND, except for the changes mentioned below at paras 3",
+      "4 Regulatory guidelines for NBFCs in Middle Layer - NBFCs in the Middle Layer (NBFC-ML) shall continue to follow regulations as currently applicable for NBFC-ND-SIs, NBFC-Ds, CICs, SPDs and HFCs, as the case may be, except for the changes mentioned below at paras 3",
+      "5 Regulatory guidelines for NBFCs in Upper Layer - NBFCs lying in the Upper Layer (NBFC-UL) shall be subject to regulations applicable to NBFC-ML in addition to the changes mentioned below at paras 3",
+      "1 Capital Guidelines – Regulatory changes under SBR applicable to NBFC-ML and NBFC-UL a) Internal Capital Adequacy Assessment Process (ICAAP) - NBFCs are required to make a thorough internal assessment of the need for capital, commensurate with the risks in their business",
+      "2 Prudential Guidelines – Regulatory changes under SBR applicable to NBFC-ML and NBFC-UL a) Concentration of credit/ investment - The extant credit concentration limits prescribed for NBFCs separately for lending and investments shall be merged into a single exposure limit of 25% for single borrower/ party and 40% for single group of borrowers/ parties",
+      "Extant instructions on concentration norms for different categories of NBFC, other than the changes indicated above, will continue to remain applicable",
+      "Housing Finance Companies shall continue to follow specific regulation on sensitive sector exposure, as are currently applicable in terms of paragraph 22 7 & 23 8 of Master Direction – Non-Banking Financial Company – Housing Finance Company (Reserve Bank) Directions, 2021",
+      "Additional regulatory changes under SBR applicable to NBFC-UL d) Large Exposure Framework – It has been decided to introduce Large Exposure Framework (LEF) for NBFCs placed in the Upper Layer",
+      "3 Governance Guidelines Regulatory changes under SBR applicable to NBFC-BL a) Risk Management Committee – In order that the Board is able to focus on risk management, NBFCs shall constitute a Risk Management Committee (RMC) either at the Board or executive level",
+      "1 Transition Plan - Once a NBFC is identified for inclusion as NBFC-UL, the NBFC shall be advised about its classification by the Department of Regulation, Reserve Bank and it will be placed under regulation applicable to the Upper Layer",
+      "A decision on including eligible Government NBFCs meeting the specified criteria into the Upper Layer will be taken at a later stage and till that time the guidelines as applicable for the NBFC-ML shall apply"
+     ]
+    },
+    "12514": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12543": {
+     "verdict": "not_read",
+     "to_read": [
+      "The Framework has since been reviewed and it has been decided to extend the same to Government NBFCs (except those in Base Layer) with effect from October 1, 2024, based on the audited financials of the NBFC as on March 31, 2024, or thereafter"
+     ]
+    },
+    "12567": {
+     "verdict": "not_read",
+     "to_read": [
+      "Consumer credit exposure (a) Consumer credit exposure of commercial banks As per extant instructions applicable to commercial banks 1 , consumer credit attracts a risk weight of 100%",
+      "3 of ‘ Master Circular – Basel III Capital Regulations ' 4 Applicable to two NBFCs permitted to issue credit cards , viz"
+     ]
+    },
+    "12670": {
+     "verdict": "statement_not_read",
+     "to_read": [
+      "Accordingly, banks may extend need based working capital facilities as well as term loans to all NBFCs registered with RBI and engaged in infrastructure financing, equipment leasing, hire-purchase, loan, factoring and investment activities subject to provisions of para 8 of these guidelines",
+      "3 Banks may formulate suitable loan policy with the approval of their Boards of Directors within the prudential guidelines and exposure norms prescribed by the Reserve Bank to extend various kinds of credit facilities to NBFCs subject to the condition that the activities indicated in paragraphs 4 and 6 are not financed by them",
+      "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)"
+     ],
+     "extracted": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)."
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "12514": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "12670": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-21",
+   "documents": [
+    13002,
+    13028,
+    13053,
+    13078,
+    13124,
+    13151,
+    13156,
+    13294
+   ],
+   "A": {
+    "13002": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13053": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13078": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13151": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13294": {
+     "verdict": "not_read",
+     "to_read": [
+      "For loan portfolios covered by Default Loss Guarantee (DLG) arrangements in terms of Chapter III of the Reserve Bank of India (Non-Banking Financial Companies – Credit Facilities) Directions, 2025 and Part B of the Reserve Bank of India (Non-Banking Financial Companies – Transfer and Distribution of Credit Risk) Directions, 2025 both dated November 28, 2025, an NBFC may consider the DLG for determining provisions under the Expected Credit Loss framework across all stages, subject to the requirements as laid down under Indian Accounting Standards, which inter alia require the DLG arrangement to be integral to the contractual terms of the loan and the DLG not being recognised separately"
+     ]
+    }
+   },
+   "B": [],
+   "changes": [],
+   "C": [],
+   "relationship_rows": 3,
+   "scope_changes": {},
+   "D": []
+  },
+  {
+   "id": "DEV-22",
+   "documents": [
+    455,
+    6781,
+    9966,
+    12179
+   ],
+   "A": {
+    "455": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "6781": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9966": {
+     "verdict": "not_read",
+     "to_read": [
+      "iii) Further, in continuation to instructions issued to NBFCs for quick implementation of the restructuring package, it is advised that NBFCs shall strictly adhere to the instructions on incentive for quick implementation of the restructuring package which prescribes that during the pendency of the application for restructuring of the advance with the NBFC, the usual asset classification norms would continue to apply, i",
+      "1 of Annex A of the Master Circular ibid which prescribes that during the pendency of the application for restructuring of the advance with the NBFC, the usual asset classification norms would continue to apply, i",
+      "1 of Annex III of the Master Circular ibid which prescribes that during the pendency of the application for restructuring of the advance with the NBFC, the usual asset classification norms would continue to apply, i",
+      "1 of Annex III of the Master Circular ibid which prescribes that during the pendency of the application for restructuring of the advance with the NBFC, the usual asset classification norms would continue to apply, i"
+     ]
+    },
+    "12179": {
+     "verdict": "not_read",
+     "to_read": [
+      "6 As the regulatory structure envisages scale based as well as activity-based regulation, the following prescriptions shall apply in respect of the NBFCs NBFC-P2P, NBFC-AA, NOFHC and NBFCs without public funds and customer interface will always remain in the Base Layer of the regulatory structure",
+      "2 Progressive application of regulations - Regulatory revisions applicable to lower layers of NBFCs will automatically be applicable to NBFCs residing in higher layers, unless stated otherwise",
+      "3 Regulatory guidelines for NBFCs in Base Layer - NBFCs in the Base Layer (NBFC-BL) shall be subject to regulations as currently applicable to NBFC-ND, except for the changes mentioned below at paras 3",
+      "4 Regulatory guidelines for NBFCs in Middle Layer - NBFCs in the Middle Layer (NBFC-ML) shall continue to follow regulations as currently applicable for NBFC-ND-SIs, NBFC-Ds, CICs, SPDs and HFCs, as the case may be, except for the changes mentioned below at paras 3",
+      "5 Regulatory guidelines for NBFCs in Upper Layer - NBFCs lying in the Upper Layer (NBFC-UL) shall be subject to regulations applicable to NBFC-ML in addition to the changes mentioned below at paras 3",
+      "1 Capital Guidelines – Regulatory changes under SBR applicable to NBFC-ML and NBFC-UL a) Internal Capital Adequacy Assessment Process (ICAAP) - NBFCs are required to make a thorough internal assessment of the need for capital, commensurate with the risks in their business",
+      "2 Prudential Guidelines – Regulatory changes under SBR applicable to NBFC-ML and NBFC-UL a) Concentration of credit/ investment - The extant credit concentration limits prescribed for NBFCs separately for lending and investments shall be merged into a single exposure limit of 25% for single borrower/ party and 40% for single group of borrowers/ parties",
+      "Extant instructions on concentration norms for different categories of NBFC, other than the changes indicated above, will continue to remain applicable",
+      "Housing Finance Companies shall continue to follow specific regulation on sensitive sector exposure, as are currently applicable in terms of paragraph 22 7 & 23 8 of Master Direction – Non-Banking Financial Company – Housing Finance Company (Reserve Bank) Directions, 2021",
+      "Additional regulatory changes under SBR applicable to NBFC-UL d) Large Exposure Framework – It has been decided to introduce Large Exposure Framework (LEF) for NBFCs placed in the Upper Layer",
+      "3 Governance Guidelines Regulatory changes under SBR applicable to NBFC-BL a) Risk Management Committee – In order that the Board is able to focus on risk management, NBFCs shall constitute a Risk Management Committee (RMC) either at the Board or executive level",
+      "1 Transition Plan - Once a NBFC is identified for inclusion as NBFC-UL, the NBFC shall be advised about its classification by the Department of Regulation, Reserve Bank and it will be placed under regulation applicable to the Upper Layer",
+      "A decision on including eligible Government NBFCs meeting the specified criteria into the Upper Layer will be taken at a later stage and till that time the guidelines as applicable for the NBFC-ML shall apply"
+     ]
+    }
+   },
+   "B": [],
+   "changes": [],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {},
+   "D": []
+  },
+  {
+   "id": "DEV-23",
+   "documents": [
+    12939,
+    12957,
+    13002,
+    13028,
+    13053,
+    13078,
+    13124,
+    13156
+   ],
+   "A": {
+    "12939": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12957": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13002": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13053": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13078": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "12957": [
+     [
+      "ambiguous_or_mixed"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-24",
+   "documents": [
+    12939,
+    12952,
+    13028,
+    13124,
+    13156
+   ],
+   "A": {
+    "12939": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12952": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "12952": [
+     [
+      "not_established",
+      "hfc scope_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "hfc match"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-25",
+   "documents": [
+    12939,
+    12952,
+    13124,
+    13156
+   ],
+   "A": {
+    "12939": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12952": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope",
+    "scope_findings"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "13156": [
+     [
+      "explicit_applicable",
+      "bank overlap_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "bank mismatch"
+     ]
+    ],
+    "12952": [
+     [
+      "not_established",
+      "bank scope_not_established"
+     ],
+     [
+      "explicit_applicable",
+      "bank mismatch"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-26",
+   "documents": [
+    224,
+    7086,
+    7222,
+    8679,
+    9658,
+    9774,
+    11442
+   ],
+   "A": {
+    "224": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "note": "quotes a clause being inserted into another Direction"
+    },
+    "7086": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "7222": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "8679": {
+     "verdict": "not_read",
+     "to_read": [
+      "v of ‘the circular’, NBFCs were directed to conduct the auction in the same town or taluk in which the branch that had extended the loan is located"
+     ]
+    },
+    "9658": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9774": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "11442": {
+     "verdict": "no_wording",
+     "to_read": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "9774": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-27",
+   "documents": [
+    7086,
+    7222,
+    8679,
+    9773,
+    9774
+   ],
+   "A": {
+    "7086": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "7222": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "8679": {
+     "verdict": "not_read",
+     "to_read": [
+      "v of ‘the circular’, NBFCs were directed to conduct the auction in the same town or taluk in which the branch that had extended the loan is located"
+     ]
+    },
+    "9773": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "9774": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "9773": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "9774": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-28",
+   "documents": [
+    13028,
+    13053,
+    13078,
+    13124,
+    13156
+   ],
+   "A": {
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13053": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13078": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {},
+   "D": []
+  },
+  {
+   "id": "DEV-29",
+   "documents": [
+    5364,
+    5843,
+    9773,
+    12027,
+    12079
+   ],
+   "A": {
+    "5364": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "5843": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "9773": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12027": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12079": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "12079": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "9773": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-30",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {},
+   "D": []
+  },
+  {
+   "id": "DEV-31",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {},
+   "D": []
+  },
+  {
+   "id": "DEV-32",
+   "documents": [
+    1173,
+    4395,
+    4588,
+    6291,
+    12208,
+    12543,
+    12704
+   ],
+   "A": {
+    "1173": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "4395": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "note": "retells or announces guidelines of another circular"
+    },
+    "4588": {
+     "verdict": "not_read",
+     "to_read": [
+      "xi) Other conditions a) PDI shall be fully paid-up, unsecured, and free of any restrictive clauses and the issue of PDI and the terms and conditions applicable thereto shall be compliant with the provisions of Companies Act, 1956 and all other laws for the time being in force including the rules, regulations, directions and guidelines issued by the applicable regulatory authorities"
+     ]
+    },
+    "6291": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12208": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12543": {
+     "verdict": "not_read",
+     "to_read": [
+      "The Framework has since been reviewed and it has been decided to extend the same to Government NBFCs (except those in Base Layer) with effect from October 1, 2024, based on the audited financials of the NBFC as on March 31, 2024, or thereafter"
+     ]
+    },
+    "12704": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "12704": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "12208": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "1173": [
+     [
+      "not_established"
+     ],
+     [
+      "ambiguous_or_mixed"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-33",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {},
+   "D": []
+  },
+  {
+   "id": "DEV-34",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {},
+   "D": []
+  },
+  {
+   "id": "DEV-35",
+   "documents": [
+    3801,
+    5845,
+    6586,
+    11775,
+    12079,
+    12476,
+    12514,
+    12543,
+    12567
+   ],
+   "A": {
+    "3801": {
+     "verdict": "not_read",
+     "to_read": [
+      "GUIDELINES FOR REPORTING FRAUDS TO POLICE NBFCs should follow the following guidelines for reporting of frauds such as unauthorised credit facilities extended by the NBFC for illegal gratification, negligence and cash shortages, cheating, forgery, etc"
+     ]
+    },
+    "5845": {
+     "verdict": "not_read",
+     "to_read": [
+      "The abovementioned guidelines would be applicable to all the NBFCs irrespective of whether they are accepting / holding public deposits or not",
+      "All NBFCs / RNBCs are instructed to follow the guidelines on transactions in Government Securities as given in the circulars meticulously, wherever applicable"
+     ]
+    },
+    "6586": {
+     "verdict": "not_read",
+     "to_read": [
+      "GUIDELINES FOR REPORTING FRAUDS TO POLICE NBFCs should follow the following guidelines for reporting of frauds such as unauthorised credit facilities extended by the NBFC for illegal gratification, negligence and cash shortages, cheating, forgery, etc"
+     ]
+    },
+    "11775": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12079": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12476": {
+     "verdict": "statement_not_read",
+     "to_read": [
+      "Accordingly, banks may extend need based working capital facilities as well as term loans to all NBFCs registered with RBI and engaged in infrastructure financing, equipment leasing, hire-purchase, loan, factoring and investment activities subject to provisions of para 8 of these guidelines",
+      "3 Banks may formulate suitable loan policy with the approval of their Boards of Directors within the prudential guidelines and exposure norms prescribed by the Reserve Bank to extend various kinds of credit facilities to NBFCs subject to the condition that the activities indicated in paragraphs 4 and 6 are not financed by them",
+      "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)"
+     ],
+     "extracted": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)."
+    },
+    "12514": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12543": {
+     "verdict": "not_read",
+     "to_read": [
+      "The Framework has since been reviewed and it has been decided to extend the same to Government NBFCs (except those in Base Layer) with effect from October 1, 2024, based on the audited financials of the NBFC as on March 31, 2024, or thereafter"
+     ]
+    },
+    "12567": {
+     "verdict": "not_read",
+     "to_read": [
+      "Consumer credit exposure (a) Consumer credit exposure of commercial banks As per extant instructions applicable to commercial banks 1 , consumer credit attracts a risk weight of 100%",
+      "3 of ‘ Master Circular – Basel III Capital Regulations ' 4 Applicable to two NBFCs permitted to issue credit cards , viz"
+     ]
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "12476": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "12079": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "12514": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-36",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {},
+   "D": []
+  },
+  {
+   "id": "DEV-37",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {},
+   "D": []
+  },
+  {
+   "id": "DEV-38",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {},
+   "D": []
+  },
+  {
+   "id": "DEV-39",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {},
+   "D": []
+  },
+  {
+   "id": "DEV-40",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {},
+   "D": []
+  },
+  {
+   "id": "DEV-41",
+   "documents": [],
+   "A": {},
+   "B": [],
+   "changes": [],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {},
+   "D": []
+  },
+  {
+   "id": "DEV-42",
+   "documents": [
+    12957,
+    12981,
+    13028,
+    13053,
+    13124,
+    13156
+   ],
+   "A": {
+    "12957": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12981": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13028": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13053": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13124": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "13156": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "12957": [
+     [
+      "ambiguous_or_mixed"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "12981": [
+     [
+      "ambiguous_or_mixed"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-43",
+   "documents": [
+    229,
+    630,
+    3206,
+    5063,
+    5825,
+    8160,
+    9005,
+    9623,
+    12079,
+    12218
+   ],
+   "A": {
+    "229": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "note": "one norm for RNBCs, not the document"
+    },
+    "630": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "3206": {
+     "verdict": "not_read",
+     "to_read": [
+      "They may consolidate the NBFCs with the bank’s Indian operations on a line by line basis for the purposes of consolidated prudential regulations by adopting the principles of AS 21 as applicable to consolidation of subsidiaries"
+     ]
+    },
+    "5063": {
+     "verdict": "statement_not_read",
+     "to_read": [
+      "(1) [deleted ] 16 (2) [The provisions contained in these directions shall not apply to a Mutual Benefit Financial Company or a Mutual Benefit Company",
+      "Non-applicability of the Directions to certain types of non-banking financial companies 9",
+      "Nothing contained in paragraphs 4 to 8 of these directions shall be applicable to: (1) an insurance company holding a valid certificate of registration issued under section 3 of the Insurance Act, 1938 (IV of 1938), or a stock exchange notified under section 4 of the Securities Contracts (Regulation) Act, 1956 (42 of 1956), or a stock broking company defined in section 12 of the Securities and Exchange Board of India Act, 1992 (15 of 1992)",
+      "Applicability of the directions to companies other than those mentioned in paragraph 2(1) 12",
+      "The provisions of these directions, as in force for the time being, shall apply to or in relation to every company which is a financial institution but does not belong to any of the categories of the companies mentioned in sub- paragraph (1) of paragraph 2 of these directions or is not a miscellaneous non-banking company within the meaning of the Miscellaneous Non-Banking Companies (Reserve Bank) Directions, 1977 or is not a residuary non-banking company within the meaning of Residuary Non-Banking Companies (Reserve Bank) Directions, 1987 as they apply to or in relation to a loan company",
+      "Applicability of the directions to companies other than those mentioned in paragraph 2(1) 12"
+     ],
+     "extracted": "The provisions contained in these directions shall not apply to a Mutual Benefit Financial Company or a Mutual Benefit Company; Provided that the application of Mutual Benefit Company is not rejected by Government of India under the provisions of the Companies Act, 1956 ( Act 1 of 1956)."
+    },
+    "5825": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "8160": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "9005": {
+     "verdict": "agrees_with_extractor_reading",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "9623": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "12079": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "12218": {
+     "verdict": "statement_not_read",
+     "to_read": [
+      "Accordingly, banks may extend need based working capital facilities as well as term loans to all NBFCs registered with RBI and engaged in infrastructure financing, equipment leasing, hire-purchase, loan, factoring and investment activities subject to provisions of para 8 of these guidelines",
+      "3 Banks may formulate suitable loan policy with the approval of their Boards of Directors within the prudential guidelines and exposure norms prescribed by the Reserve Bank to extend various kinds of credit facilities to NBFCs subject to the condition that the activities indicated in paragraphs 4 and 6 are not financed by them",
+      "1 (iv) above, banks can extend financial assistance to support the factoring business of Factoring Companies, which comply with the following criteria: (a) The companies qualify as factoring companies and carry out their business under the provisions of the Factoring Regulation Act, 2011 and Notifications issued by the Reserve Bank in this regard from time to time",
+      "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)"
+     ],
+     "extracted": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks)."
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "5825": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "8160": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "9005": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "12079": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ],
+    "5063": [
+     [
+      "not_established"
+     ],
+     [
+      "ambiguous_or_mixed"
+     ]
+    ],
+    "12218": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "D": []
+  },
+  {
+   "id": "DEV-44",
+   "documents": [
+    9,
+    199,
+    2501,
+    2541,
+    3801,
+    4503,
+    5825,
+    6586,
+    6727,
+    7323,
+    7486,
+    8162,
+    9931
+   ],
+   "A": {
+    "9": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "199": {
+     "verdict": "not_read",
+     "to_read": [
+      "(2) Mandatory compliance by RNBCs with Prudential Norms for primary eligibility to accept deposits The provisions of prudential norms were extended to the residuary non-banking companies under the provisions of Non-Banking Financial Companies Prudential Norms (Reserve Bank) Directions, 1998 as contained in the notification No",
+      "However, the stipulations that RNBC should mandatorily comply with prudential norms, as applicable, were so far, inadvertently not included in the RNBC Directions as a precondition for its eligibility for accepting deposits like in the case of other NBFCs",
+      "It may be clarified that the ceiling of 2 percent is not applicable to the schemes of UTI and the company may invest upto 10 percent of such amount in the schemes of UTI",
+      "It is also clarified that the norms for income recognition and the valuation of investments in mutual fund units as prescribed under the NBFC Directions on Prudential Norms would be applicable, ipso facto",
+      "Accordingly, only the registered NBFCs, if specifically permitted by the Bank should accept public deposits, subject to their eligibility as per the provisions of Directions as applicable"
+     ]
+    },
+    "2501": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "2541": {
+     "verdict": "not_read",
+     "to_read": [
+      "Guidelines for reporting frauds to Police NBFCs should follow the following guidelines for reporting of frauds such as unauthorised credit facilities extended by the NBFC for illegal gratification, negligence and cash shortages, cheating, forgery, etc"
+     ]
+    },
+    "3801": {
+     "verdict": "not_read",
+     "to_read": [
+      "GUIDELINES FOR REPORTING FRAUDS TO POLICE NBFCs should follow the following guidelines for reporting of frauds such as unauthorised credit facilities extended by the NBFC for illegal gratification, negligence and cash shortages, cheating, forgery, etc"
+     ]
+    },
+    "4503": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "5825": {
+     "verdict": "agrees_with_source_excerpt",
+     "audit": "scope-audit-1",
+     "differences": []
+    },
+    "6586": {
+     "verdict": "not_read",
+     "to_read": [
+      "GUIDELINES FOR REPORTING FRAUDS TO POLICE NBFCs should follow the following guidelines for reporting of frauds such as unauthorised credit facilities extended by the NBFC for illegal gratification, negligence and cash shortages, cheating, forgery, etc"
+     ]
+    },
+    "6727": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "7323": {
+     "verdict": "not_read",
+     "to_read": [
+      "GUIDELINES FOR REPORTING FRAUDS TO POLICE NBFCs should follow the following guidelines for reporting of frauds such as unauthorised credit facilities extended by the NBFC for illegal gratification,negligence and cash shortages, cheating, forgery, etc"
+     ]
+    },
+    "7486": {
+     "verdict": "no_wording",
+     "to_read": []
+    },
+    "8162": {
+     "verdict": "not_read",
+     "to_read": [
+      "Guidelines for reporting frauds to Police NBFCs should follow the following guidelines for reporting of frauds such as unauthorised credit facilities extended by the NBFC for illegal gratification, negligence and cash shortages, cheating, forgery, etc"
+     ]
+    },
+    "9931": {
+     "verdict": "no_wording",
+     "to_read": []
+    }
+   },
+   "B": [],
+   "changes": [
+    "scope"
+   ],
+   "C": [],
+   "relationship_rows": 0,
+   "scope_changes": {
+    "5825": [
+     [
+      "not_established"
+     ],
+     [
+      "explicit_applicable"
+     ]
+    ]
+   },
+   "D": []
+  }
+ ]
+}

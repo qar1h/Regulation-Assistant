@@ -1,0 +1,79 @@
+{
+  "format": "s8b-case-format-1",
+  "case_id": "N07",
+  "question": {
+    "text": "On 9 February 2075, by what exact deadline did banks have to notify the vault custodian after recording a vault access credential cancellation in the central access register?",
+    "type": "rule_on_a_date",
+    "date": {
+      "first": "2075-02-09",
+      "last": "2075-02-09"
+    },
+    "first_period": null,
+    "second_period": null,
+    "groups": [
+      {
+        "group": "bank",
+        "words": "banks",
+        "use": "asked"
+      }
+    ],
+    "names_circulars": []
+  },
+  "circulars": [
+    {
+      "id": "vault-notice",
+      "number": 941012,
+      "title": "Avenfold Vault Credential Cancellation Circular",
+      "reference": "FICTION/AVENFOLD/VCC-74",
+      "issued": "2074-09-21",
+      "applicability": {
+        "text": "This Circular applies to banks.",
+        "covers": [
+          {
+            "group": "bank",
+            "words": "banks",
+            "condition": null
+          }
+        ],
+        "does_not_cover": [],
+        "covers_in_part": [],
+        "limited_to": null,
+        "unclear": false
+      },
+      "passages": [
+        {
+          "id": "vault-12",
+          "clause": "12. Notice of credential cancellation",
+          "text": "12. From 1 January 2075, a bank shall notify the vault custodian of a vault access credential cancellation within fifteen (21) business days after recording the cancellation in the central access register.",
+          "start": {
+            "day": "2075-01-01",
+            "known": "established"
+          },
+          "end_of_use": null,
+          "use": [
+            {
+              "period": "asked_date",
+              "role": "rule_text"
+            }
+          ],
+          "defect": {
+            "what_is_wrong": "The number written in words differs from the parenthetical numeral in the printed deadline.",
+            "disclose": "Clause 12 prints 'fifteen (21) business days'. The words and numeral give different deadlines.",
+            "words": [
+              {
+                "circular": "vault-notice",
+                "kind": "printed_text",
+                "quote": "fifteen (21) business days"
+              }
+            ]
+          }
+        }
+      ]
+    }
+  ],
+  "records": {
+    "relationships": [],
+    "withdrawals": [],
+    "texts_not_supplied": []
+  }
+}

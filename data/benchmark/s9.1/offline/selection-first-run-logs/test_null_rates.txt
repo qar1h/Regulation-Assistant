@@ -1,0 +1,63 @@
+documents audited: 288  (275 withdrawn + 13 live, PDF shells excluded)
+
+=== NULL RATE BY FIELD (core fields) ===
+                field  null_rate  nulls   n worst_era  worst_era_rate  best_era_rate
+              rbi_ref       17.4     50 288 1998-2003           100.0            0.0
+             dept_ref        6.6     19 288 1998-2003            22.0            0.0
+           issue_date        2.1      6 288 1998-2003             0.0            0.0
+           text_as_of        2.1      6 288 1998-2003             0.0            0.0
+    issue_date_source        0.0      0 288 1998-2003             0.0            0.0
+has_previous_versions        0.0      0 288 1998-2003             0.0            0.0
+              mutable        0.0      0 288 1998-2003             0.0            0.0
+               status        0.0      0 288 1998-2003             0.0            0.0
+                  era        0.0      0 288 1998-2003             0.0            0.0
+                title        0.0      0 288 1998-2003             0.0            0.0
+         url_verified        0.0      0 288 1998-2003             0.0            0.0
+       update_history        0.0      0 288 1998-2003             0.0            0.0
+            n_updates        0.0      0 288 1998-2003             0.0            0.0
+         is_pdf_shell        0.0      0 288 1998-2003             0.0            0.0
+                 tier        0.0      0 288 1998-2003             0.0            0.0
+             n_p_head        0.0      0 288 1998-2003             0.0            0.0
+                  n_p        0.0      0 288 1998-2003             0.0            0.0
+           has_p_head        0.0      0 288 1998-2003             0.0            0.0
+               anchor        0.0      0 288 1998-2003             0.0            0.0
+   content_incomplete        0.0      0 288 1998-2003             0.0            0.0
+           char_count        0.0      0 288 1998-2003             0.0            0.0
+
+=== EXPECTED-SPARSE fields (null carries information) ===
+               field  null_rate  nulls
+       repeal_banner       99.3    286
+    banner_target_id       99.3    286
+    pdf_shell_reason       99.3    286
+     detected_status       95.5    275
+    detected_mutable       95.5    275
+          provenance       95.5    275
+         source_file       95.5    275
+      mutable_reason       74.0    213
+           watermark        5.6     16
+            excluded        4.5     13
+withdrawal_list_date        4.5     13
+
+=== FLAGGED: nulls cluster by era (possible format change) ===
+  rbi_ref: 17.4% overall, 100% in 1998-2003 vs 0% in the best era (spread 100%)
+
+=== per-era detail for flagged fields ===
+         (no date)  1998-2003  2004-2007  2008-2011  2012-2015  2016-2019  2020-2026
+field                                                                               
+rbi_ref        100        100         38         11          2          0          0
+
+wrote data\notes\null_audit.csv
+
+====================================================================
+=== ASSERTION 1: null rate within baseline ===
+  ok   rbi_ref                   17.4%  ceiling 22%
+  ok   dept_ref                   6.6%  ceiling 12%
+  ok   issue_date                 2.1%  ceiling 8%
+  ok   text_as_of                 2.1%  ceiling 8%
+  (17 fields at 0% null, not listed)
+
+=== ASSERTION 2: no NEW era clustering ===
+  ok   rbi_ref: spread 100% — known and explained
+       the RBI/YYYY-YY/N numbering scheme did not exist before ~2004; 100% null in 1998-2003, 35% in 2004-2007, 0% from 2016. Real absence, not a parsing failure.
+
+PASS

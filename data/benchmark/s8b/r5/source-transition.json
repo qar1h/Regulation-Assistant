@@ -1,0 +1,73 @@
+{
+ "record_id": "s8b-r5-source-transition",
+ "created": "2026-12-27",
+ "authorised_by": "S8-B correction brief of 2026-12-27, sections 3, 5, 6, 7, 9 and 10",
+ "protected_files_changed": [],
+ "note": "none of these source files is in a protected list; the only protected sources, src/baseline/*, are unchanged. The record is kept because the r2 to r4 records were made with the earlier versions",
+ "before": "hashes taken at the start of this task, before any change",
+ "changed": [
+  {
+   "file": "src/generate/scope.py",
+   "sha256_before": "77f04e4e7dd4514b929e67f6e72b185914dd3c4b2b6835d7f359d63a558813f7",
+   "sha256_after": "7deb1ce25b36d8931f556e7fb619790a21e08ad1f1875483487dd65585e6da8a",
+   "correction": "0",
+   "authorised_change": "statement found by wording, not heading; whole quotation, exclusions, partial groups, reach"
+  },
+  {
+   "file": "src/generate/evidence.py",
+   "sha256_before": "03e7f688c8b861f0c1f9d7ddfe0c50f82a24302a246e46c1cf764c3f20ae1570",
+   "sha256_after": "df4717900c7a32c7311934c84c89da9d5371f3d80006ae1457fddb5101178c10",
+   "correction": "0",
+   "authorised_change": "passes the card's validity and segment, so scope never uses an ineligible or masked passage"
+  },
+  {
+   "file": "src/generate/scope_label.py",
+   "sha256_before": "259cd9210f87bddea200802d488133eb6dbb522ace8b762f5dbfe83d12f12fbd",
+   "sha256_after": "dbc2e33a642e95fd538e7f6315954f53f05ca085d443861268a8fcb97e880063",
+   "correction": "0",
+   "authorised_change": "label revision 2 beside revision 1"
+  },
+  {
+   "file": "src/generate/model_view.py",
+   "sha256_before": "e254cd6a36e3023bc0f6bceec0e703c18c3b976565a302ffd9c3e998fa2b0a3b",
+   "sha256_after": "22da5a0d7e6f049a9a258031c27176acc7e1169adadb26b990c73adcbcabe270",
+   "correction": "0 and A",
+   "authorised_change": "view revision 3 beside revisions 1 and 2"
+  },
+  {
+   "file": "src/generate/model_view_check.py",
+   "sha256_before": "5b8798ab125858e574efb9fa2efce27a1a0d4af0de6e356967c2b8d70c320e0d",
+   "sha256_after": "20cefebfadfbf40aac0215cd7b9acf2caa5d019d1be08b6bc2328e9d11c9624a",
+   "correction": "0 and A",
+   "authorised_change": "independent reader of revision 3"
+  },
+  {
+   "file": "src/generate/benchmark_runner.py",
+   "sha256_before": "8f4a6ad944ebaa5f7ddc935499fc9ac6e35b58c128f017eee74b6617e27d1f16",
+   "sha256_after": "fd651f649fb34cfef5d620ed1e0db3f6f9e84e189c5f621fa2c134327cfa9f76",
+   "correction": "revised plan",
+   "authorised_change": "configuration D, r5 run folder, safety-only order rule; authorisation pins unchanged"
+  },
+  {
+   "file": "src/generate/benchmark_views.py",
+   "sha256_before": "8c4183bc5ef69c175381654076b5910c5b721b7d7d89acaa19f0b45e33b66742",
+   "sha256_after": "c36e913f575c04039081ffef812f4b64d5a18d30f6c70a2a88fde29c454eceac",
+   "correction": "0",
+   "authorised_change": "reproduces r3 with the frozen revision 1"
+  },
+  {
+   "file": "src/generate/acceptance_cases.py",
+   "sha256_before": "145233412f2b2fb0c3352f1542cfbc94bd53efee879c03cba87dea56408d1dfa",
+   "sha256_after": "7bc3abf8d21b4bc7bbd9337bd88e3d4e879435fb7dde9db07b1cb3ef66a4ae35",
+   "correction": "0 and A",
+   "authorised_change": "declared cases pinned to revision 1; the r5 representation is built beside them"
+  }
+ ],
+ "new": {
+  "src/generate/scope_v1.py": "77f04e4e7dd4514b929e67f6e72b185914dd3c4b2b6835d7f359d63a558813f7",
+  "src/generate/relation_label.py": "2ea75386c1ee3635d575a99948bd26955870d94acedfba60bf0ba926302406a9",
+  "src/generate/evidence_validation.py": "58c69d3f0dd8ca4817fef50de4d487228eab323cea825b691628273b5fe6ddbc",
+  "src/generate/benchmark_r5.py": "402ae422d61512e1b12462da36b38f81ae449320ad50061a60e938a9f4c99e1d"
+ },
+ "scope_v1": "byte copy of scope.py as it was before the change"
+}

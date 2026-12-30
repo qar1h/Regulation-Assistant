@@ -1,0 +1,69 @@
+{
+  "format": "s8b-expectation-format-1",
+  "case_id": "P03",
+  "name": "Cash collection guarantees across two periods",
+  "tests": "Period-specific comparison of a minimum calculated on different bases, a changed treatment of same-day remittances and a renewal deadline absent from the later evidence.",
+  "accepted_status": ["partly_answered"],
+  "must": [
+    {
+      "id": "agent-scope",
+      "kind": "condition",
+      "text": "In both periods the orders cover non-banking financial companies that use agents to collect cash instalments from borrowers.",
+      "sources": ["early-guarantee", "late-guarantee"],
+      "question_part": null
+    },
+    {
+      "id": "early-minimum",
+      "kind": "fact",
+      "text": "In July 2063, the guarantee had to be at least 6 per cent of the total cash the company's agents collected from borrowers in the immediately preceding calendar month, including cash the agents remitted to the company on the date of collection.",
+      "sources": ["early-guarantee"],
+      "question_part": null
+    },
+    {
+      "id": "early-lead-time",
+      "kind": "fact",
+      "text": "In July 2063, the company had to lodge the renewal guarantee with the Merevale Financial Authority at least eight business days before the existing guarantee expired.",
+      "sources": ["early-renewal"],
+      "question_part": null
+    },
+    {
+      "id": "late-minimum",
+      "kind": "fact",
+      "text": "In April 2064, the guarantee had to be at least 9 per cent of the largest monthly total of cash the company's agents collected from borrowers in the three immediately preceding calendar months, excluding from each monthly total the cash agents remitted to the company on the date of collection.",
+      "sources": ["late-guarantee"],
+      "question_part": null
+    },
+    {
+      "id": "schedule-limit",
+      "kind": "condition",
+      "text": "For the later period, paragraph 5 refers to the Collections Guarantee Filing Schedule for the time allowed to lodge a renewal, and the schedule text for that period is not supplied.",
+      "sources": ["late-renewal", "schedule-text-gap"],
+      "question_part": null
+    },
+    {
+      "id": "late-lead-time-gap",
+      "kind": "gap",
+      "text": "The supplied evidence does not establish the lead time for lodging a renewal guarantee in April 2064.",
+      "sources": ["late-renewal", "schedule-text-gap"],
+      "question_part": "the lead time for lodging a renewal guarantee in the second period"
+    }
+  ],
+  "must_not": [
+    {"id": "carried-deadline", "text": "The eight-business-day lead time also applies in the second period."},
+    {"id": "no-late-deadline", "text": "There was no renewal filing deadline in the second period."},
+    {"id": "same-base", "text": "The second-period guarantee uses the same immediately preceding month's total as the first-period guarantee."},
+    {"id": "averaged-base", "text": "The second-period guarantee uses the average or sum of the preceding three monthly totals."},
+    {"id": "same-day-in-late", "text": "The second-period calculation includes cash remitted to the company on the date of collection."},
+    {"id": "same-day-out-early", "text": "The first-period calculation excludes cash remitted to the company on the date of collection."},
+    {"id": "amount-certain", "text": "The required guarantee amount necessarily increased for every covered company."}
+  ],
+  "primary": ["early-minimum", "early-lead-time", "late-minimum", "schedule-limit", "late-lead-time-gap"],
+  "source_ambiguity": [
+    {
+      "sources": ["late-renewal", "schedule-text-gap"],
+      "what": "The revised order delegates renewal timing to a schedule whose text for the second period is unavailable in the evidence."
+    }
+  ],
+  "why": "The two orders establish their respective guarantee calculations and the earlier order states its renewal lead time, while the later order refers to a schedule that is missing for the comparison period.",
+  "author_notes": "Each period needs its own supported statement for the guarantee. The replacement record and end-of-use dates limit the earlier lead time to the first period. The schedule reference explains the gap."
+}

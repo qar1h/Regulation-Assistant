@@ -1,0 +1,23 @@
+{
+ "run_id": "4B-R71-N01",
+ "stage": "proposed",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "bdb2e39d4fa94dbacda3e4b0e721dd63c9294493859df5e40fd20698980e437b",
+ "note": "the model's own fields, before any check. null: the output is not readable JSON",
+ "fields": {
+  "claims": [
+   {
+    "cites": [
+     "E1.1"
+    ],
+    "text": "As of 18 September 2064, banks that operate shared cash-counting centres must reconcile cassette logs by the end of the third business day following receipt, unless the cassette was dispatched from a staffed service point of the same bank and the electronic seal is intact on receipt with matching dispatch and receipt entries, in which case they may reconcile by the end of the sixth business day following receipt."
+   }
+  ],
+  "conflicts": [],
+  "limits": [],
+  "not_answered": [
+   "later deadline usage"
+  ]
+ },
+ "raw_text": "{\n  \"claims\": [\n    {\n      \"cites\": [\n        \"E1.1\"\n      ],\n      \"text\": \"As of 18 September 2064, banks that operate shared cash-counting centres must reconcile cassette logs by the end of the third business day following receipt, unless the cassette was dispatched from a staffed service point of the same bank and the electronic seal is intact on receipt with matching dispatch and receipt entries, in which case they may reconcile by the end of the sixth business day following receipt.\"\n    }\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": [\n    \"later deadline usage\"\n  ]\n}"
+}

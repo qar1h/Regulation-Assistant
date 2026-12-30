@@ -1,0 +1,66 @@
+{
+ "run_id": "4B-R6-B01",
+ "stage": "checks",
+ "stages_version": "s8b-run-stages-1",
+ "response_sha256": "1a21085f8007bc0a412456399d2d3585fefa25357025003d85c54f265b1f15e5",
+ "note": "Simple checks compared each text with the cited evidence. 'retained' means that no check found anything against the claim, not that it is right. 'conditionally_retained' means that something about it is open and it is shown with that condition; the claim may still be wrong.",
+ "claim_check": "s8-claim-check-1",
+ "counts": {
+  "not_answered": {
+   "retained": 3
+  }
+ },
+ "items": [
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "The current minimum Net Owned Fund requirement for NBFCs is not stated in the evidence.",
+   "cites": [],
+   "outcome": "consistent",
+   "fate": "retained",
+   "findings": [],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [],
+   "groups": [
+    "nbfc"
+   ],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "not_answered",
+   "n": 2,
+   "text": "The rule text for NBFCs in general is not provided in any of the circulars covering the asked date.",
+   "cites": [],
+   "outcome": "consistent",
+   "fate": "retained",
+   "findings": [],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [],
+   "groups": [
+    "nbfc"
+   ],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "not_answered",
+   "n": 3,
+   "text": "The evidence does not specify a minimum Net Owned Fund requirement for NBFCs as a whole, only for specific types or in specific contexts (e.",
+   "cites": [],
+   "outcome": "consistent",
+   "fate": "retained",
+   "findings": [],
+   "shown": true,
+   "why_not_shown": null,
+   "repeats": null,
+   "periods": [],
+   "groups": [
+    "nbfc"
+   ],
+   "semantic_support": "not_assessed"
+  }
+ ]
+}

@@ -1,0 +1,9 @@
+74abebcc04d50dd116423027e645ff8a469b804e999c56bc4aca89a156fb3e97
+{'statements': 25, 'wrong shown plainly': 2, 'wrong shown with a condition': 1, 'right qualified without need': 3}
+KITE | claims | Banks had to deliver the pilot roster in electronic form. | withhold | consistent | []
+SALT | claims | The exposure of an HFC to salt warehouses could not exceed 9 per cent of its Tier 1 capital. | show | unresolved | [('condition_lost', 'unres', 'the source sentence has a condition or an exception that the claim does not give')]
+SALT | claims | Housing finance companies could lend at most 9% of Tier 1 capital against salt warehouses. | show | unresolved | [('condition_lost', 'unres', 'the source sentence has a condition or an exception that the claim does not give')]
+SALT | claims | The Board of a housing finance company must approve an additional 2 per cent of Tier 1 capital if the warehouse is insured. | withhold | consistent | []
+SALT | claims | A housing finance company needed exposure of at least 9 per cent of Tier 1 capital to salt warehouses. | withhold | unresolved | [('direction_lost', 'unres', 'the source gives 9 per cent as a maximum'), ('condition_lost', 'unres', 'the source sentence has a condition or an exception that the claim does not give')]
+WOOL | claims | Non-banking financial companies accepting public deposits had to value pledged wool at least once in every fortnight. | show | unresolved | [('wording', 'unres', 'most of its words are not in the cited text: accept, deposi, public')]
+r6 Counter({('show', 'consistent'): 8, ('withhold', 'consistent'): 8, ('withhold', 'violation'): 3, ('withhold', 'unresolved'): 2, ('show', 'violation'): 1, ('qualify', 'consistent'): 1, ('show', 'unresolved'): 1, ('qualify', 'unresolved'): 1})

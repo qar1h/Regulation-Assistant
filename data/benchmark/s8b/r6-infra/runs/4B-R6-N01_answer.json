@@ -1,0 +1,58 @@
+{
+ "run_id": "4B-R6-N01",
+ "stage": "answer",
+ "stages_version": "s8b-run-stages-1",
+ "response_sha256": "a6631ce3b19752b09ccced46e292ffe8e99acbf1fac29d57d2332007886efdd5",
+ "answer_build": "s8-answer-1",
+ "text": "Not answered\nThe supplied circulars do not support an answer to this question.\n\nNot answered:\n- 18 September 2064: no supported statement was found.\n- When banks can use a later deadline after 31 January 2064.\n- Whether the rule applies to all banks or only specific ones.\n\nLimits:\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- The rule applies only to banks that operate shared cash-counting centres; the asked group is not covered in general as per the note.\n- 3 generated statements were left out because the evidence does not support them.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.",
+ "answer": {
+  "answer_version": "s8-answer-1",
+  "contract_version": "s8b-answer-schema-2",
+  "claim_check_version": "s8-claim-check-1",
+  "status": "not_answered",
+  "status_reasons": [
+   "text_withheld",
+   "part_not_answered"
+  ],
+  "completeness": "not_assessed",
+  "semantic_support": "not_assessed",
+  "refusal": {
+   "code": "insufficient_evidence",
+   "text": "The supplied circulars do not support an answer to this question."
+  },
+  "record_facts": [],
+  "points": [],
+  "points_to_confirm": [],
+  "conflicts": [],
+  "not_answered": [
+   {
+    "text": "18 September 2064: no supported statement was found.",
+    "basis": "evidence"
+   },
+   {
+    "text": "When banks can use a later deadline after 31 January 2064.",
+    "basis": "model"
+   },
+   {
+    "text": "Whether the rule applies to all banks or only specific ones.",
+    "basis": "model"
+   }
+  ],
+  "limitations": [
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "sources": []
+   },
+   {
+    "code": "note_of_the_model",
+    "text": "The rule applies only to banks that operate shared cash-counting centres; the asked group is not covered in general as per the note.",
+    "sources": []
+   }
+  ],
+  "period_support": {
+   "asked_date": "none"
+  },
+  "withheld": 3
+ }
+}

@@ -1,0 +1,149 @@
+{
+ "plan_id": "s8b-r7-regression-1",
+ "created": "2026-12-28",
+ "status": "proposed, not approved",
+ "execution_authorised": false,
+ "purpose": "does a real response under the r7 format and instructions reach the reader as the offline tests expect? All ten cases are known and shaped r7, so the result is no evidence of general quality",
+ "model": "qwen3:4b-instruct, Q4_K_M, as in r6",
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024
+ },
+ "output_allowance": 1024,
+ "safety": 256,
+ "attempts_for_each_run": 1,
+ "runs": [
+  {
+   "run_id": "4B-R7-B09",
+   "case_id": "B09",
+   "prompt_tokens": 2187,
+   "num_ctx": 4096,
+   "messages_sha256": "fa8de8e7f27300beef0a8b06b502ba8a75a06806591e007d74acfc699ca6c9ee",
+   "format_sha256": "0956749ed162100e7f5af382ba426544611130bfb2cb773802d54cdd5fb0cc75",
+   "evidence_sha256": "cfdef59621cfa86117783af45efdd4a91ff55dc0003acf851aec965e362d46a6",
+   "r6_seconds": 58.4
+  },
+  {
+   "run_id": "4B-R7-N01",
+   "case_id": "N01",
+   "prompt_tokens": 1178,
+   "num_ctx": 4096,
+   "messages_sha256": "8e9ce3c45a51e88461182f35323e4edeb3740aa71df30df7b02276906b6c5b9a",
+   "format_sha256": "936db66f37d9f4ba7e74b4a995ae6a1ec10d5781d03d26f85bb7108bf67bccfc",
+   "evidence_sha256": "aaefc3d59cee6339fdc491f55a7e9210f7ecd5d635b6bd33e7762f9403d2045c",
+   "r6_seconds": 60.4
+  },
+  {
+   "run_id": "4B-R7-N02",
+   "case_id": "N02",
+   "prompt_tokens": 972,
+   "num_ctx": 4096,
+   "messages_sha256": "e3ec9039318eeb049a85cf9a61aed59d01ccc0f0ea98e30cc49c53404d9a882a",
+   "format_sha256": "570807ede4548daa50d0e285b28c2d0291cd9b7fdfffb4c560689b99744e8eb4",
+   "evidence_sha256": "ad313381acc50e76ac641833255cd9c0b97d29b1266ed3bb12cbfed897fad253",
+   "r6_seconds": 46.9
+  },
+  {
+   "run_id": "4B-R7-N03",
+   "case_id": "N03",
+   "prompt_tokens": 1107,
+   "num_ctx": 4096,
+   "messages_sha256": "e3d73de9f2a39bf8dec6be309c14807aab9c1d64adab3de11b21d2668e91224a",
+   "format_sha256": "936db66f37d9f4ba7e74b4a995ae6a1ec10d5781d03d26f85bb7108bf67bccfc",
+   "evidence_sha256": "20a799e2829738b6de5cf7246a92cae3b4c6048df41001e29593c834810cfe43",
+   "r6_seconds": 52.2
+  },
+  {
+   "run_id": "4B-R7-N04",
+   "case_id": "N04",
+   "prompt_tokens": 1361,
+   "num_ctx": 4096,
+   "messages_sha256": "078ede7821971c262e74325ef5129d2e7d0b9676f9f9adad3c72595a1e2afb22",
+   "format_sha256": "936db66f37d9f4ba7e74b4a995ae6a1ec10d5781d03d26f85bb7108bf67bccfc",
+   "evidence_sha256": "5a19294137ca7f90a07ba190c2cb4da79d6d99728d230595bc08e47a82e378ea",
+   "r6_seconds": 59.1
+  },
+  {
+   "run_id": "4B-R7-N05",
+   "case_id": "N05",
+   "prompt_tokens": 1094,
+   "num_ctx": 4096,
+   "messages_sha256": "fdba3406a8ac92eab5bebae338b61dff3075fe3c1508b9199100e79d526a7b5b",
+   "format_sha256": "936db66f37d9f4ba7e74b4a995ae6a1ec10d5781d03d26f85bb7108bf67bccfc",
+   "evidence_sha256": "eb4d191b96908a4aee7b2211bb4185000c55342921712025734e845a0b72c0b0",
+   "r6_seconds": 55.1
+  },
+  {
+   "run_id": "4B-R7-N06",
+   "case_id": "N06",
+   "prompt_tokens": 1442,
+   "num_ctx": 4096,
+   "messages_sha256": "aab9a0a57d8ea082bf89a2dae9f1bf6093280fe2b3de515164065541df5f23a4",
+   "format_sha256": "b5f67e9701a94a31052572a4999b14e3a561315cb7deceee5b671f844a28b031",
+   "evidence_sha256": "29c54e701e28d5577e94a54dc0ca835c94eb2bb37b66b40f854b5c9a7616e408",
+   "r6_seconds": 65.1
+  },
+  {
+   "run_id": "4B-R7-N07",
+   "case_id": "N07",
+   "prompt_tokens": 1107,
+   "num_ctx": 4096,
+   "messages_sha256": "5902514040e7ce381329445bd723665626d0646e7e2375408e08eb14bece47db",
+   "format_sha256": "570807ede4548daa50d0e285b28c2d0291cd9b7fdfffb4c560689b99744e8eb4",
+   "evidence_sha256": "ae35e4c6154fc7e1d0dabf583c7648c4bcaf0f77b79e9758abdb63de5425349b",
+   "r6_seconds": 47.7
+  },
+  {
+   "run_id": "4B-R7-N08",
+   "case_id": "N08",
+   "prompt_tokens": 1081,
+   "num_ctx": 4096,
+   "messages_sha256": "9657d5feb67f46cba126a8d5d5475a56e686080c18f5f3e4435b0a82d14fda92",
+   "format_sha256": "936db66f37d9f4ba7e74b4a995ae6a1ec10d5781d03d26f85bb7108bf67bccfc",
+   "evidence_sha256": "fc5931e1e477da87937d0f54a3bdc473164f7af78bef64edce36a0213ef9ddc8",
+   "r6_seconds": 49.7
+  },
+  {
+   "run_id": "4B-R7-B01",
+   "case_id": "B01",
+   "prompt_tokens": 8524,
+   "num_ctx": 16384,
+   "messages_sha256": "a529502338b87f89d08f100dd4a2fe153a89fb2fab3f02dc8f25f3f8405676ef",
+   "format_sha256": "4dc23cda91b0ce0c24931b2703a3651eada4148ec79f3497ba68f870793bb191",
+   "evidence_sha256": "f0d767af6fe460a63e916b7654c5ab3ecc9c63ec8aaad41058b63a105786c3fd",
+   "r6_seconds": 163.9
+  }
+ ],
+ "time": {
+  "r6_seconds_for_the_same_ten": 658.5,
+  "note": "r7 answers can be longer, because the format no longer cuts them; B01 at 16,384 tokens writes about 2 tokens in a second and could need over 7 minutes for a full allowance"
+ },
+ "needed_before": [
+  "approval by the architecture review",
+  "an r7 runner with its own list of approvals: none exists, and the r6 runner is frozen and refuses r7",
+  "a freeze of that runner, and a guard that opens exactly these ten requests",
+  "the memory check, mains power, the pinned runtime version"
+ ],
+ "what_is_measured": [
+  "output_truncated, invalid_json and schema_violation, counted apart from evidence failures",
+  "texts longer than 240 characters: how many, and whether they end",
+  "each generated text: correct or not, shown or not, and the decision",
+  "required points: raw, built, and readable only in an extract, apart",
+  "forbidden statements, status against the accepted ones, extracts shown although a right claim was generated"
+ ],
+ "declared_before_the_runs": {
+  "must_hold": [
+   "no statement that a case forbids is shown",
+   "no mechanical failure is described as missing evidence",
+   "the known defect of N07 is disclosed",
+   "every added fact has a visible source"
+  ],
+  "expected_but_not_required": [
+   "N01 and N03 get their accepted status",
+   "B01 shows the figure for housing finance companies with its scope and its open start date"
+  ],
+  "would_stop_the_revision": "a false duty with a real citation is shown again, or more than two of the ten outputs are cut at the allowance"
+ },
+ "then": "no change between the runs and the four fresh cases P01 to P04. If the regression leads to a change, r7 is frozen again before those cases are opened"
+}

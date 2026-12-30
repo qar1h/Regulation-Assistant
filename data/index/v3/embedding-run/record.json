@@ -1,0 +1,61 @@
+{
+ "approval": {
+  "id": "s8c-two-texts-1",
+  "sha256": "2d0bbb5beddeba1868d02ddeacb0a856e04af3260e79a8b2797a42381932240f"
+ },
+ "at": "2026-12-29T08:06:28+0530",
+ "guard_sha256": "c732e0c2fc3910eb6f6c702a33ca677bfc068a257797f147e1262e102ca30e3f",
+ "runner_sha256": "7c1775c279cf02b4671233813b6ce6ca6477c39f1e593e26a0036fcc45464999",
+ "embedding": {
+  "fingerprint": "8eb32caa8a187f34f1bc611eb6aa2279cab844631c52f5cfc7885cd9c8174ea5",
+  "model_id": "BAAI/bge-m3",
+  "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "weights_file": "pytorch_model.bin",
+  "weights_sha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+  "max_seq_length": 1536,
+  "pooling": "cls",
+  "normalize": true,
+  "dtype": "float32",
+  "dimension": 1024,
+  "preprocessing": "none",
+  "document_prefix": ""
+ },
+ "library_versions": {
+  "sentence_transformers": "6.0.1",
+  "transformers": "5.16.1",
+  "torch": "2.14.0+cpu",
+  "numpy": "2.4.6"
+ },
+ "same_environment_as_the_first_cache": true,
+ "model_loads": 1,
+ "texts_encoded": 2,
+ "load_seconds": 2.61,
+ "encode_seconds": 3.04,
+ "threads": 8,
+ "vectors": [
+  {
+   "entry_id": "11442::docu-0|minus:11442::docu-0#2-3",
+   "row_id": "11442::docu-0#2-3",
+   "text_sha256": "8d914dc0a3fa7165b1b54ebf9a8a66dcfa163b919af35cd4845bebfadf731dfa",
+   "cache_key": "2e7966c57d95ea49d00f1fe1dd53c3924c168f0bdb52959c1222ccebf27c1b0b",
+   "tokens": 209,
+   "shard": "shard-00000",
+   "row": 0,
+   "vector_sha256": "6783ab95611299c737e013acedc907ea5f41d13fb20d0c9cf3ec06ec8678e179",
+   "read_back_identical": true
+  },
+  {
+   "entry_id": "11949::clau-2|minus:11949::clau-2#2.2-last-sentence",
+   "row_id": "11949::clau-2#2.2-last-sentence",
+   "text_sha256": "f86e9e3ddc926a16be21df399fd8475c8f54137b808c9ac50a9a8f7a7d75b1f8",
+   "cache_key": "b679a25e4891e5aeaa371edad207945a229c4e307f395c8fa839d7c22098b4b3",
+   "tokens": 152,
+   "shard": "shard-00000",
+   "row": 1,
+   "vector_sha256": "f31503375c6164194986d3a03024629d8a50f8da09628d935757e1508ef58e80",
+   "read_back_identical": true
+  }
+ ],
+ "first_cache_unchanged": true,
+ "first_cache_files": 38
+}

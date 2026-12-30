@@ -1,0 +1,33 @@
+{
+ "run_id": "4B-R73-P02",
+ "stage": "status",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "2143e1e3122a54446fdf6db065f9605ab943b2bcdac1c032e632c8912e61997e",
+ "status": "partly_answered",
+ "status_reasons": [
+  "part_not_answered",
+  "condition_open",
+  "open_part_named_by_the_output",
+  "coverage_not_determined"
+ ],
+ "completeness": "known_gaps",
+ "semantic_support": "not_assessed",
+ "cells": [
+  {
+   "period": "18 June 2062",
+   "role": "as_of",
+   "group": "banks",
+   "state": "scope_open",
+   "category": "bank"
+  }
+ ],
+ "temporal_certainty": {
+  "state": "established",
+  "start_dates_established": true,
+  "established_sources": [
+   "E3.1",
+   "E4.1"
+  ],
+  "sources": []
+ }
+}

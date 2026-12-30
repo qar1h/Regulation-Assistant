@@ -1,0 +1,27 @@
+{
+ "run_id": "4B-R71-N07",
+ "stage": "status",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "06688ec402e4d312603fd9c35c5a8d46feb9feabc079b1c355e05631e6d39a88",
+ "status": "not_answered",
+ "status_reasons": [
+  "part_not_answered",
+  "statement_left_out",
+  "source_defect"
+ ],
+ "completeness": "known_gaps",
+ "semantic_support": "not_assessed",
+ "cells": [
+  {
+   "period": "9 February 2075",
+   "role": "as_of",
+   "group": "banks",
+   "state": "not_interpreted",
+   "category": "bank"
+  }
+ ],
+ "temporal_certainty": {
+  "start_dates_established": true,
+  "sources": []
+ }
+}

@@ -1,0 +1,56 @@
+{
+ "text": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"On 9 February 2075, banks had to notify the vault custodian of a vault access credential cancellation within fifteen (21) business days after recording the cancellation in the central access register, as per the Avenfold Vault Credential Cancellation Circular issued on 2074-09-21 and effective from 1 January 2075.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": []\n}",
+ "thinking_text": "",
+ "done_reason": "stop",
+ "interrupted": null,
+ "streamed_pieces": 121,
+ "request_sent_at": 1798413207.161669,
+ "stopped_at_time_limit": false,
+ "reached_output_limit": false,
+ "wall_total_s": 17.461517699994147,
+ "ttft_s": 7.204254999989644,
+ "load_s": 0.0228527,
+ "prompt_eval_count": 1107,
+ "prompt_eval_s": 7.141731,
+ "prompt_tps": 155.00443799969503,
+ "eval_count": 122,
+ "eval_s": 10.2573,
+ "gen_tps": 11.8939681982588,
+ "total_s": 17.4521699,
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024,
+  "num_ctx": 4096
+ },
+ "request_fields": {
+  "model": "qwen3:4b-instruct",
+  "stream": true,
+  "keep_alive": "30m",
+  "options": {
+   "temperature": 0,
+   "seed": 20261223,
+   "num_predict": 1024,
+   "num_ctx": 4096
+  },
+  "format_sha256": "570807ede4548daa50d0e285b28c2d0291cd9b7fdfffb4c560689b99744e8eb4",
+  "body_sha256": "7e842ed8e7aefd7c7b6e22c67efc75a20b2a485aa83141f20da23d3aa723c216"
+ },
+ "final_chunk": {
+  "model": "qwen3:4b-instruct",
+  "created_at": "2026-12-27T23:13:44.6228773Z",
+  "message": {
+   "role": "assistant",
+   "content": ""
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 17452169900,
+  "load_duration": 22852700,
+  "prompt_eval_count": 1107,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 7141731000,
+  "eval_count": 122,
+  "eval_duration": 10257300000
+ }
+}

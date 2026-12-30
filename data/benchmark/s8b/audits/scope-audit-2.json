@@ -1,0 +1,2396 @@
+{
+ "audit_id": "s8-scope-audit-2",
+ "nature": "an agent's reading. The same assistant built the extractor. NOT human validation: no person has reviewed one verdict",
+ "method": "The saved RBI pages (data/raw) were read with a separate reader that imports nothing from the project. For each page: the opening, and every sentence with a word of applying, extending, exempting, covering or excluding next to a kind of company. Short circulars were read almost whole; long Directions were NOT read from end to end. Verdicts were typed before the extractor was compared with them. A change made after the comparison is in `typed_before_the_comparison` with its reason",
+ "inventory": {
+  "task": "59 documents: 30 cited without a reading, 18 outside audit 1 (7 of them also in the 30), 17 whose audit-1 verdict came from the extractor's own output, and 7395",
+  "read": 59,
+  "unfinished": 0,
+  "added": "5073, 5825, 8160 (siblings of 9005 and 9835; audit 1 did not separate the item from the page) and 7245, 10422 (the extension form)",
+  "outside_the_task_and_not_read": {
+   "count": 71,
+   "what": "other documents with a word of applicability that no audit has judged",
+   "cited_by_a_benchmark_or_development_input": [
+    630,
+    3543,
+    5082,
+    5087,
+    5504,
+    6914,
+    7222,
+    7486,
+    9658,
+    10569,
+    11422,
+    11624,
+    12027
+   ]
+  }
+ },
+ "notation": "as audit 1. reach 'item' = the statement speaks for one item of a compilation, not for the page",
+ "supersedes": "audit 1 for the documents listed here only. audit 1 is unchanged",
+ "documents": {
+  "199": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "letter to all NBFCs including RNBCs; amends five sets of Directions item by item. 'The provisions of prudential norms were extended to the residuary non-banking companies' retells earlier law",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/199.html",
+    "sha256": "8afbb7ed63d3e8abaef1eb9e085237f88246d1844345ee93e42054ad65fa6c07"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 20976,
+    "read_chars": 3527,
+    "excerpts": 8
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "2541": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "letter to deposit-taking NBFCs including RNBCs; 'It has been decided to issue guidelines to NBFCs (including RNBCs)' tells to whom it is issued",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/2541.html",
+    "sha256": "fb2c106c4e097fc46f71bbf5744639c20054a0c1738f0fd990be32edb7c0c777"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 27583,
+    "read_chars": 1572,
+    "excerpts": 4
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "3206": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "letter to commercial banks except RRBs about banks' links with NBFCs; the statements on whom norms apply to describe the position before it",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/3206.html",
+    "sha256": "ee7c49250ec994a4ce0da3b4f1b5fa05ab99bf732e0d12a28e7f303a2ae26a7a"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 21271,
+    "read_chars": 1489,
+    "excerpts": 6
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "3662": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(commercial_bank)"
+   ],
+   "excluded": [
+    "bank(regional_rural_bank)"
+   ],
+   "partly": [],
+   "must_quote": [
+    "To all Scheduled Commercial Banks"
+   ],
+   "note": "it regulates banks that lend to NBFCs; NBFCs are the borrowers and are not covered",
+   "conditions_and_exceptions": [
+    "except Regional Rural Banks"
+   ],
+   "material_definitions": [
+    "'NBFCs' means the Non-Banking Financial Companies registered with the Reserve Bank (para 1.1)"
+   ],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/3662.html",
+    "sha256": "c023b76a314dfe1a0b1ac035b6f901ea0e9a7d81e6d81f6c31f7f32ba8cc7622"
+   },
+   "wording": {
+    "offset_in_page_text": 2858,
+    "wording": "Application To all Scheduled Commercial Banks ( except Regional Rural Banks). Structure 1. Introduction 1.1 Terminology 1.2 Background 2. Bank Finance to NBFCs Registered with RBI 3. Bank Finance to NBFCs not Requiring Registration 4. Bank Finance to Residuary Non-Banking Companies (RNBCs) 5. Activities not Eligible for Bank Credit 6. Other Prohibition on Bank Finance to NBFCs 6.1 Bridge loans / interim finance 6.2 A"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "3801": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "as 2541",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/3801.html",
+    "sha256": "ab2fb015d0244356d970a9bfaa655a435fa141226b67ba08c683516f2056f062"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 16094,
+    "read_chars": 955,
+    "excerpts": 2
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "4270": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "unsettled",
+   "included": [],
+   "excluded": [
+    "other:Mutual Benefit Financial Company",
+    "other:Mutual Benefit Company"
+   ],
+   "partly": [],
+   "must_quote": [],
+   "note": "two statements, neither of which plainly names NBFCs as covered: para 3(2) excludes mutual benefit companies; para 12 extends the Directions to every other financial-institution company 'as they apply to ... a loan company'",
+   "conditions_and_exceptions": [
+    "para 3(2): only while the company's application is not rejected by the Government of India",
+    "para 9: paragraphs 4 to 8 do not apply to insurance companies, stock exchanges, stock brokers, and loan, investment and asset finance companies that hold no public deposit (with a yearly board resolution)",
+    "para 9A: paragraphs 4 to 7 do not apply to a Government company",
+    "para 12: not miscellaneous or residuary non-banking companies"
+   ],
+   "material_definitions": [
+    "para 2(1)(xi): 'non-banking financial company' means only a non-banking institution which is a loan, investment or asset finance company or a mutual benefit financial company"
+   ],
+   "unresolved_ambiguity": "who is covered follows from the definition and the operative paragraphs, not from one applicability sentence; it stays unsettled",
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/4270.html",
+    "sha256": "180f0d4618dcaddc517437a88d6a4942b56de4f012d3eba800d993b6ea8c5897"
+   },
+   "wording": {
+    "offset_in_page_text": 14408,
+    "wording": "The provisions contained in these directions shall not apply to a Mutual Benefit Financial Company or a Mutual Benefit Company; Provided that the application of Mutual Benefit Company is not rejected by Government of India under the provisions of the Companies Act, 1956 ( Act 1 of 1956).] Restrictions on a cceptance of public deposits by non-banking financial companies 4. Minimum Credit Rating (1) On and from January"
+   },
+   "source_establishes_the_scope": "unsettled",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "4272": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "nbfc*",
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "not accepting / holding public deposits",
+    "Government company"
+   ],
+   "note": null,
+   "conditions_and_exceptions": [
+    "para 1(3)(ii): paragraphs 16 and 18 not for loan, investment and asset finance companies that are not systemically important",
+    "para 1(3)(iii): not for an investment company with at least 90% of its assets in group securities, not trading in them, without public deposits and not systemically important",
+    "para 1(3)(iv): not for a Government company without public deposits, except paragraph 19"
+   ],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/4272.html",
+    "sha256": "34839ca9a1f12fe06b2d6912e9ea623e1649d8acc80cb38e834f324485cddbe0"
+   },
+   "wording": {
+    "offset_in_page_text": 3829,
+    "wording": "save as provided for in clauses (ii) (iii) and (iv) hereinafter, shall apply to - every non-banking financial company not accepting / holding public deposits. (ii)The provisions of paragraphs 16 and 18 of these Directions shall not apply to - (a) a loan company; (b) an investment company; (c) an asset finance company which is not a systemically important non-deposit taking non-banking financial company. (iii) These D"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "4294": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(commercial_bank)"
+   ],
+   "excluded": [
+    "bank(regional_rural_bank)"
+   ],
+   "partly": [],
+   "must_quote": [
+    "To all Scheduled Commercial Banks"
+   ],
+   "note": "it regulates banks that lend to NBFCs; NBFCs are the borrowers and are not covered",
+   "conditions_and_exceptions": [
+    "except Regional Rural Banks"
+   ],
+   "material_definitions": [
+    "'NBFCs' means the Non-Banking Financial Companies registered with the Reserve Bank (para 1.1)"
+   ],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/4294.html",
+    "sha256": "3a37bc7adb68250f556a59bdc42aee8e0c1a8fab7a9b24d44bb990316843e415"
+   },
+   "wording": {
+    "offset_in_page_text": 2843,
+    "wording": "Application To all Scheduled Commercial Banks (except Regional Rural Banks ). Structure 1. Introduction 1.1 Terminology 1.2 Background 2. Bank Finance to NBFCs Registered with RBI 3. Bank Finance to NBFCs not Requiring Registration 4 . Bank Finance to Residuary Non-Banking Companies (RNBCs) 5. Activities not Eligible for Bank Credit 6 Bank Finance to Factoring Companies . 7. Other Prohibition on Bank Finance to NBFCs"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "4588": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "letter to non-deposit companies of Rs. 100 crore and above; the operative sentence says that NBFCs-ND-SI may issue the instruments",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/4588.html",
+    "sha256": "6782c0e7c0b6d4b951080fcf51616707ed41bb2d33b6f5a9457e3d51f9807afe"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "5063": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "unsettled",
+   "included": [],
+   "excluded": [
+    "other:Mutual Benefit Financial Company",
+    "other:Mutual Benefit Company"
+   ],
+   "partly": [],
+   "must_quote": [],
+   "note": "two statements, neither of which plainly names NBFCs as covered: para 3(2) excludes mutual benefit companies; para 12 extends the Directions to every other financial-institution company 'as they apply to ... a loan company'",
+   "conditions_and_exceptions": [
+    "para 3(2): only while the company's application is not rejected by the Government of India",
+    "para 9: paragraphs 4 to 8 do not apply to insurance companies, stock exchanges, stock brokers, and loan, investment and asset finance companies that hold no public deposit (with a yearly board resolution)",
+    "para 9A: paragraphs 4 to 7 do not apply to a Government company",
+    "para 12: not miscellaneous or residuary non-banking companies"
+   ],
+   "material_definitions": [
+    "para 2(1)(xi): 'non-banking financial company' means only a non-banking institution which is a loan, investment or asset finance company or a mutual benefit financial company"
+   ],
+   "unresolved_ambiguity": "who is covered follows from the definition and the operative paragraphs, not from one applicability sentence; it stays unsettled",
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/5063.html",
+    "sha256": "8e6a3775f7e17eaed345696bf63a61e5f639336361ff88fdcb6f6c11b7d80995"
+   },
+   "wording": {
+    "offset_in_page_text": 14987,
+    "wording": "The provisions contained in these directions shall not apply to a Mutual Benefit Financial Company or a Mutual Benefit Company; Provided that the application of Mutual Benefit Company is not rejected by Government of India under the provisions of the Companies Act, 1956 ( Act 1 of 1956).] 17 Restrictions on a cceptance of public deposits by non-banking financial companies 4. Minimum Credit Rating (1) On and from Janu"
+   },
+   "source_establishes_the_scope": "unsettled",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "5064": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(commercial_bank)"
+   ],
+   "excluded": [
+    "bank(regional_rural_bank)"
+   ],
+   "partly": [],
+   "must_quote": [
+    "To all Scheduled Commercial Banks"
+   ],
+   "note": "it regulates banks that lend to NBFCs; NBFCs are the borrowers and are not covered",
+   "conditions_and_exceptions": [
+    "except Regional Rural Banks"
+   ],
+   "material_definitions": [
+    "'NBFCs' means the Non-Banking Financial Companies registered with the Reserve Bank (para 1.1)"
+   ],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/5064.html",
+    "sha256": "1f18c24b47afb01fa562a60e6f746c0126a432a58d7a08c5c3fae8e7b89a65aa"
+   },
+   "wording": {
+    "offset_in_page_text": 2833,
+    "wording": "Application To all Scheduled Commercial Banks (except Regional Rural Banks ). Structure 1. Introduction 1.1 Terminology 1.2 Background 2. Bank Finance to NBFCs Registered with RBI 3. Bank Finance to NBFCs not Requiring Registration 4. Bank Finance to Residuary Non-Banking Companies (RNBCs) 5. Activities not Eligible for Bank Credit 6. Bank Finance to Factoring Companies 7. Other Prohibition on Bank Finance to NBFCs 7"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "5072": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "a compilation; 'The abovementioned guidelines would be applicable to all the NBFCs ...' closes one item only",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/5072.html",
+    "sha256": "17160581c39852d6f29781b9cd908ce80420d3b1a20c14774fe7b68d1a2f1df1"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 25839,
+    "read_chars": 1819,
+    "excerpts": 6
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "5073": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "item",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "other:Residuary Non",
+    "other:Primary Dealers"
+   ],
+   "partly": [],
+   "must_quote": [
+    "as specified in the relevant paragraphs"
+   ],
+   "note": "the statement closes the item that retells the circular of 12 December 2006; 'this circular' is that circular. The other items come from other circulars (paragraphs 4 to 18 here)",
+   "conditions_and_exceptions": [
+    "Government owned companies are exempt from certain provisions; their date is to be decided later"
+   ],
+   "material_definitions": [],
+   "unresolved_ambiguity": "for items 2 to 9 no applicability statement was found; their own sentences speak of NBFCs-ND-SI",
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/5073.html",
+    "sha256": "2d5cd6244c097f737acb731600ad21bdccf59009950fd94fc70e8601a4e6eae9"
+   },
+   "wording": {
+    "offset_in_page_text": 10419,
+    "wording": "The guidelines contained in this circular will be applicable to the NBFCs as specified in the relevant paragraphs except the categories mentioned below: i) The Residuary Non Banking Companies (RNBCs) and Primary Dealers (PDs) are subject to a separate set of regulations. The Reserve Bank will constitute an Internal Group to review the existing guidelines applicable to these entities in the light of the guidelines con"
+   },
+   "source_establishes_the_scope": "for one item only",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": false,
+   "typed_before_the_comparison": null
+  },
+  "5089": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "nbfc*",
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "not accepting / holding public deposits",
+    "Government company"
+   ],
+   "note": null,
+   "conditions_and_exceptions": [
+    "para 1(3)(ii): paragraphs 16 and 18 not for loan, investment and asset finance companies that are not systemically important",
+    "para 1(3)(iii): not for an investment company with at least 90% of its assets in group securities, not trading in them, without public deposits and not systemically important",
+    "para 1(3)(iv): not for a Government company without public deposits, except paragraph 19"
+   ],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/5089.html",
+    "sha256": "ef47ba9694f4c0d5ab4fd2a7d237fb8c01e6035c73581c130596545bfb27d4b9"
+   },
+   "wording": {
+    "offset_in_page_text": 3908,
+    "wording": "save as provided for in clauses (ii) (iii) and (iv) hereinafter, shall apply to - every non-banking financial company not accepting / holding public deposits. (ii) The provisions of paragraphs 16 and 18 of these Directions shall not apply to - (a) a loan company; (b) an investment company; (c) an asset finance company which is not a systemically important non-deposit taking non-banking financial company. (iii) These "
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "5092": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*",
+    "other:residuary non-banking company"
+   ],
+   "excluded": [
+    "other:mutual benefit financial company",
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "accepting/holding public deposit",
+    "Government company"
+   ],
+   "note": null,
+   "conditions_and_exceptions": [
+    "a non-banking financial company only if it accepts or holds public deposits",
+    "not for a Government company that accepts or holds public deposits"
+   ],
+   "material_definitions": [
+    "mutual benefit companies as defined in the Public Deposits Directions, 1998",
+    "residuary non-banking company as defined in the 1987 Directions"
+   ],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/5092.html",
+    "sha256": "01518bd299c2d08cad34f8e92091e08380dfabea024cee31e6be3efc24da2108"
+   },
+   "wording": {
+    "offset_in_page_text": 3965,
+    "wording": "The provisions of these Directions, shall apply to: (a) a non-banking financial company, except a mutual benefit financial company [ and a mutual benefit company] as defined in the Non-Banking Financial Companies Acceptance of Public Deposits (Reserve Bank) Directions, 1998 and accepting/holding public deposit; (b) a residuary non-banking company as defined in the Residuary Non-Banking Companies (Reserve Bank) Direct"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "5771": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(commercial_bank)"
+   ],
+   "excluded": [
+    "bank(regional_rural_bank)"
+   ],
+   "partly": [],
+   "must_quote": [
+    "To all Scheduled Commercial Banks"
+   ],
+   "note": "it regulates banks that lend to NBFCs; NBFCs are the borrowers and are not covered",
+   "conditions_and_exceptions": [
+    "except Regional Rural Banks"
+   ],
+   "material_definitions": [
+    "'NBFCs' means the Non-Banking Financial Companies registered with the Reserve Bank (para 1.1)"
+   ],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/5771.html",
+    "sha256": "9d215137f8afa93a21c11d6360966dbb241456834d603f87c92e7b81f121c00e"
+   },
+   "wording": {
+    "offset_in_page_text": 2848,
+    "wording": "Application To all Scheduled Commercial Banks (except Regional Rural Banks ). Structure 1. Introduction 1.1 Terminology 1.2 Background 2. Bank Finance to NBFCs Registered with RBI 3. Bank Finance to NBFCs not Requiring Registration 4. Bank Finance to Residuary Non-Banking Companies (RNBCs) 5. Activities not Eligible for Bank Credit 6. Bank Finance to Factoring Companies 7. Other Prohibition on Bank Finance to NBFCs 7"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "5804": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "unsettled",
+   "included": [],
+   "excluded": [
+    "other:Mutual Benefit Financial Company",
+    "other:Mutual Benefit Company"
+   ],
+   "partly": [],
+   "must_quote": [],
+   "note": "two statements, neither of which plainly names NBFCs as covered: para 3(2) excludes mutual benefit companies; para 12 extends the Directions to every other financial-institution company 'as they apply to ... a loan company'",
+   "conditions_and_exceptions": [
+    "para 3(2): only while the company's application is not rejected by the Government of India",
+    "para 9: paragraphs 4 to 8 do not apply to insurance companies, stock exchanges, stock brokers, and loan, investment and asset finance companies that hold no public deposit (with a yearly board resolution)",
+    "para 9A: paragraphs 4 to 7 do not apply to a Government company",
+    "para 12: not miscellaneous or residuary non-banking companies"
+   ],
+   "material_definitions": [
+    "para 2(1)(xi): 'non-banking financial company' means only a non-banking institution which is a loan, investment or asset finance company or a mutual benefit financial company"
+   ],
+   "unresolved_ambiguity": "who is covered follows from the definition and the operative paragraphs, not from one applicability sentence; it stays unsettled",
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/5804.html",
+    "sha256": "135f674d97686244cce6a56d284e41d0b3b4523448e4805595ea7aae672efc20"
+   },
+   "wording": {
+    "offset_in_page_text": 14905,
+    "wording": "The provisions contained in these directions shall not apply to a Mutual Benefit Financial Company or a Mutual Benefit Company; Provided that the application of Mutual Benefit Company is not rejected by Government of India under the provisions of the Companies Act, 1956 ( Act 1 of 1956).] 17 Restrictions on a cceptance of public deposits by non-banking financial companies 4. Minimum Credit Rating (1) On and from Janu"
+   },
+   "source_establishes_the_scope": "unsettled",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "5805": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*",
+    "other:residuary non-banking company"
+   ],
+   "excluded": [
+    "other:mutual benefit financial company",
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "accepting/holding public deposit",
+    "Government company"
+   ],
+   "note": null,
+   "conditions_and_exceptions": [
+    "a non-banking financial company only if it accepts or holds public deposits",
+    "not for a Government company that accepts or holds public deposits"
+   ],
+   "material_definitions": [
+    "mutual benefit companies as defined in the Public Deposits Directions, 1998",
+    "residuary non-banking company as defined in the 1987 Directions"
+   ],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/5805.html",
+    "sha256": "a9819a04919705acb8cbcf5a11849bc3ad639df28ccd7e87e99e3de882387e3f"
+   },
+   "wording": {
+    "offset_in_page_text": 4063,
+    "wording": "The provisions of these Directions, shall apply to: (a) a non-banking financial company, except a mutual benefit financial company [and a mutual benefit company] as defined in the Non-Banking Financial Companies Acceptance of Public Deposits (Reserve Bank) Directions, 1998 and accepting/holding public deposit; (b) a residuary non-banking company as defined in the Residuary Non-Banking Companies (Reserve Bank) Directi"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "5806": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "nbfc*",
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "not accepting / holding public deposits",
+    "Government company"
+   ],
+   "note": null,
+   "conditions_and_exceptions": [
+    "para 1(3)(ii): paragraphs 16 and 18 not for loan, investment and asset finance companies that are not systemically important",
+    "para 1(3)(iii): not for an investment company with at least 90% of its assets in group securities, not trading in them, without public deposits and not systemically important",
+    "para 1(3)(iv): not for a Government company without public deposits, except paragraph 19"
+   ],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/5806.html",
+    "sha256": "a2b6d5d67e402026c4daca80f6c095cbeb95fc3d109e7d7c1c477ecdf973542f"
+   },
+   "wording": {
+    "offset_in_page_text": 3988,
+    "wording": "save as provided for in clauses (ii) (iii) and (iv) hereinafter, shall apply to - [every non-banking financial company not accepting / holding public deposits “including an infrastructure finance company”,] 1 (ii) The provisions of paragraphs 16 and 18 of these Directions shall not apply to - (a) a loan company; (b) an investment company; (c) an asset finance company which is not a systemically important non-deposit "
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "5825": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "item",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "other:Residuary Non",
+    "other:Primary Dealers"
+   ],
+   "partly": [],
+   "must_quote": [
+    "as specified in the relevant paragraphs"
+   ],
+   "note": "the statement closes the item that retells the circular of 12 December 2006; 'this circular' is that circular. The other items come from other circulars",
+   "conditions_and_exceptions": [
+    "Government owned companies are exempt from certain provisions; their date is to be decided later"
+   ],
+   "material_definitions": [],
+   "unresolved_ambiguity": "for items 2 to 9 no applicability statement was found; their own sentences speak of NBFCs-ND-SI",
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/5825.html",
+    "sha256": "e902eb6d7df0dece8a65479d5fa07a7d01fdba0d5fc36a29a1d8b5cabd1a063f"
+   },
+   "wording": {
+    "offset_in_page_text": 6355,
+    "wording": "The guidelines contained in this circular are applicable to the NBFCs as specified in the relevant paragraphs except the categories mentioned below: i). The Residuary Non Banking Companies(RNBCs) and Primary Dealers (PDs) as they are subjected to a separate set of regulations. ii).Government owned companies, as defined under Section 617 of the Companies Act, which are registered with the Reserve Bank of India as NBFC"
+   },
+   "source_establishes_the_scope": "for one item only",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": false,
+   "typed_before_the_comparison": null
+  },
+  "5845": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "as 5072",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/5845.html",
+    "sha256": "fc0663e4ad5451e2925cb336f1c323a5fd9d900a066ac54463ed04948d486d81"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 33784,
+    "read_chars": 2437,
+    "excerpts": 7
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "6574": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "unsettled",
+   "included": [],
+   "excluded": [
+    "other:Mutual Benefit Financial Company",
+    "other:Mutual Benefit Company"
+   ],
+   "partly": [],
+   "must_quote": [],
+   "note": "two statements, neither of which plainly names NBFCs as covered: para 3(2) excludes mutual benefit companies; para 12 extends the Directions to every other financial-institution company 'as they apply to ... a loan company'",
+   "conditions_and_exceptions": [
+    "para 3(2): only while the company's application is not rejected by the Government of India",
+    "para 9: paragraphs 4 to 8 do not apply to insurance companies, stock exchanges, stock brokers, and loan, investment and asset finance companies that hold no public deposit (with a yearly board resolution)",
+    "para 9A: paragraphs 4 to 7 do not apply to a Government company",
+    "para 12: not miscellaneous or residuary non-banking companies"
+   ],
+   "material_definitions": [
+    "para 2(1)(xi): 'non-banking financial company' means only a non-banking institution which is a loan, investment or asset finance company or a mutual benefit financial company"
+   ],
+   "unresolved_ambiguity": "who is covered follows from the definition and the operative paragraphs, not from one applicability sentence; it stays unsettled",
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/6574.html",
+    "sha256": "16786d43bc12245dfc00f3aaefb215a2b80f40d8e3f551e82fdcb3bb3d80eae5"
+   },
+   "wording": {
+    "offset_in_page_text": 14974,
+    "wording": "The provisions contained in these directions shall not apply to a Mutual Benefit Financial Company or a Mutual Benefit Company; Provided that the application of Mutual Benefit Company is not rejected by Government of India under the provisions of the Companies Act, 1956 ( Act 1 of 1956).] 18 Restrictions on a cceptance of public deposits by non-banking financial companies 4. Minimum Credit Rating (1) On and from Janu"
+   },
+   "source_establishes_the_scope": "unsettled",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "6585": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "nbfc*",
+    "nbfc*",
+    "cic*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "not accepting / holding public deposits",
+    "being a Core Investment Company"
+   ],
+   "note": null,
+   "conditions_and_exceptions": [
+    "para 1(3)(ii): paragraphs 16 and 18 not for loan, investment and asset finance companies that are not systemically important",
+    "para 1(3)(iii): not for an investment company with at least 90% of its assets in group securities, not trading in them, without public deposits and not systemically important",
+    "para 1(3)(iv): not for a Government company without public deposits, except paragraph 19",
+    "para 1(3)(v): not for a Core Investment Company that is not systemically important",
+    "para 1(3)(vi): paragraphs 15, 16 and 18 not for a systemically important CIC that meets the CIC conditions"
+   ],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/6585.html",
+    "sha256": "c50978c43663f48f57fcad5de86abd87648b4193aea1e4404c80399c2e78dc8b"
+   },
+   "wording": {
+    "offset_in_page_text": 3997,
+    "wording": "save as provided for in clauses (ii) (iii) and (iv) hereinafter, shall apply to - [every non-banking financial company not accepting / holding public deposits “including an infrastructure finance company”,] 1 (ii) The provisions of paragraphs 16 and 18 of these Directions shall not apply to - (a) a loan company; (b) an investment company; (c) an asset finance company which is not a systemically important non-deposit "
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "6586": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "'a reporting system for frauds is prescribed ..., which may be adopted by NBFCs' names no particular group",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/6586.html",
+    "sha256": "e2c58d59c87cc04be00b10c48755e49d344769b5242e69ac31933bd8bba42ba5"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 15531,
+    "read_chars": 700,
+    "excerpts": 1
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "7245": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "'extend the above reduction in risk weight to all Infrastructure Finance Companies' extends one provision by amending the 2007 Directions; it does not say whom the document covers",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/7245.html",
+    "sha256": "3192147b2f46bbecf4ab728b8320084d005cc2d1bb090db3ed67969bbbc0ab53"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": false,
+   "typed_before_the_comparison": null
+  },
+  "7323": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "para 1.1: 'which may be adopted by NBFCs, both NBFCs-D and NBFCs-ND-SI(NBFCs with asset size of Rs. 100 crore and above)'",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": "the sentence names the groups but says 'may be adopted by', not that the circular applies to them; kept as unknown",
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/7323.html",
+    "sha256": "ffcce8d96952c13cac0f61efe76e591a11213b06017b91dbd8ae71efae364dc3"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 16428,
+    "read_chars": 700,
+    "excerpts": 1
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "7394": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "as 5072",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/7394.html",
+    "sha256": "cf3076f4e3dcd3628ac1ab0c6366e557edbcdf47186eb3f820559b4d30d9a8f7"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 52827,
+    "read_chars": 2346,
+    "excerpts": 8
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "7395": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(commercial_bank)"
+   ],
+   "excluded": [
+    "bank(regional_rural_bank)"
+   ],
+   "partly": [],
+   "must_quote": [
+    "To all Scheduled Commercial Banks"
+   ],
+   "note": "it regulates banks that lend to NBFCs; NBFCs are the borrowers and are not covered",
+   "conditions_and_exceptions": [
+    "except Regional Rural Banks"
+   ],
+   "material_definitions": [
+    "'NBFCs' means the Non-Banking Financial Companies registered with the Reserve Bank (para 1.1)"
+   ],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/7395.html",
+    "sha256": "19b8f2e33d56cf9d9139ea980a236fa22548e6b8980d566c2b723d68d494583a"
+   },
+   "wording": {
+    "offset_in_page_text": 2879,
+    "wording": "Application To all Scheduled Commercial Banks (except Regional Rural Banks). Structure 1. Introduction 1.1 Terminology 1.2 Background 2. Bank Finance to NBFCs Registered with RBI 3. Bank Finance to NBFCs not Requiring Registration 4. Bank Finance to Residuary Non-Banking Companies (RNBCs) 5. Activities not Eligible for Bank Credit 6. Bank Finance to Factoring Companies 7. Other Prohibition on Bank Finance to NBFCs 7."
+   },
+   "source_establishes_the_scope": "yes",
+   "read": {
+    "body_chars": 17271,
+    "read_chars": 7399,
+    "excerpts": 10
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "7409": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "nbfc*",
+    "nbfc*",
+    "cic*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "not accepting / holding public deposits",
+    "being a Core Investment Company",
+    "NBFC-MFI"
+   ],
+   "note": null,
+   "conditions_and_exceptions": [
+    "para 1(3)(ii): paragraphs 16 and 18 not for loan, investment and asset finance companies that are not systemically important",
+    "para 1(3)(iii): not for an investment company with at least 90% of its assets in group securities, not trading in them, without public deposits and not systemically important",
+    "para 1(3)(iv): not for a Government company without public deposits, except paragraph 19",
+    "para 1(3)(v): not for a Core Investment Company that is not systemically important",
+    "para 1(3)(vi): paragraphs 15, 16 and 18 not for a systemically important CIC that meets the CIC conditions",
+    "para 1(3)(vii): paragraph 18 not for an NBFC-MFI; paragraphs 8 and 9 not from 1 April 2012"
+   ],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/7409.html",
+    "sha256": "90f167e60c4ea58c556e8f8c2d354328f8e34dddd637845329fedba77ee07b27"
+   },
+   "wording": {
+    "offset_in_page_text": 4886,
+    "wording": "save as provided for in clauses (ii) (iii) and (iv) hereinafter, shall apply to - [every non-banking financial company not accepting / holding public deposits “including an infrastructure finance company”,] 1 (ii) The provisions of paragraphs 16 and 18 of these Directions shall not apply to - (a) a loan company; (b) an investment company; (c) an asset finance company which is not a systemically important non-deposit "
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "7410": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*",
+    "other:residuary non-banking company"
+   ],
+   "excluded": [
+    "other:mutual benefit financial company",
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "accepting/holding public deposit",
+    "Government company"
+   ],
+   "note": null,
+   "conditions_and_exceptions": [
+    "a non-banking financial company only if it accepts or holds public deposits",
+    "not for a Government company that accepts or holds public deposits"
+   ],
+   "material_definitions": [
+    "mutual benefit companies as defined in the Public Deposits Directions, 1998",
+    "residuary non-banking company as defined in the 1987 Directions"
+   ],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/7410.html",
+    "sha256": "412186639f04f95d515b28f7fb2b5140eef74d98777f247af66827d4492f4796"
+   },
+   "wording": {
+    "offset_in_page_text": 5108,
+    "wording": "The provisions of these Directions, shall apply to: (a) a non-banking financial company, except a mutual benefit financial company [and a mutual benefit company] as defined in the Non-Banking Financial Companies Acceptance of Public Deposits (Reserve Bank) Directions, 1998 and accepting/holding public deposit; (b) a residuary non-banking company as defined in the Residuary Non-Banking Companies (Reserve Bank) Directi"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "8074": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "letter to all NBFCs including PDs; the Annex defines NBFC by Sections 45I(f) and 45I(c) of the RBI Act",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/8074.html",
+    "sha256": "703bf6fea5c31ad30e1bc18acc9c63b551777e47ff717a05295d3cba9314058a"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 6373,
+    "read_chars": 1610,
+    "excerpts": 5
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "8115": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(commercial_bank)"
+   ],
+   "excluded": [
+    "bank(regional_rural_bank)"
+   ],
+   "partly": [],
+   "must_quote": [
+    "To all Scheduled Commercial Banks"
+   ],
+   "note": "it regulates banks that lend to NBFCs; NBFCs are the borrowers and are not covered",
+   "conditions_and_exceptions": [
+    "except Regional Rural Banks"
+   ],
+   "material_definitions": [
+    "'NBFCs' means the Non-Banking Financial Companies registered with the Reserve Bank (para 1.1)"
+   ],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/8115.html",
+    "sha256": "8d69f5dbd451741e912fecbadf4eee2fba4fc9dd895fe1e285a8171af6d0242f"
+   },
+   "wording": {
+    "offset_in_page_text": 2843,
+    "wording": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks). Structure 1. Introduction 1.1 Terminology 1.2 Background 2. Bank Finance to NBFCs Registered with RBI 3. Bank Finance to NBFCs not Requiring Registration 4. Bank Finance to Residuary Non-Banking Companies (RNBCs) 5. Activities not Eligible for Bank Credit 6. Bank Finance to Factoring Companies 7. Other Prohibition on Bank Finance to NBFCs"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "8160": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "item",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "other:Residuary Non",
+    "other:Primary Dealers"
+   ],
+   "partly": [],
+   "must_quote": [
+    "as specified in the relevant paragraphs"
+   ],
+   "note": "the statement closes the item that retells the circular of 12 December 2006; 'this circular' is that circular. The other items come from other circulars",
+   "conditions_and_exceptions": [
+    "Government owned companies are exempt from certain provisions; their date is to be decided later"
+   ],
+   "material_definitions": [],
+   "unresolved_ambiguity": "for items 2 to 9 no applicability statement was found; their own sentences speak of NBFCs-ND-SI",
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/8160.html",
+    "sha256": "7f1a22aa84c2bc33429c5769d2c26d74fb164756f265c80738bb8b4017e7b927"
+   },
+   "wording": {
+    "offset_in_page_text": 7588,
+    "wording": "The guidelines contained in this circular are applicable to the NBFCs as specified in the relevant paragraphs except the categories mentioned below: i). The Residuary Non Banking Companies(RNBCs) and Primary Dealers (PDs) as they are subjected to a separate set of regulations. ii). Government owned companies, as defined under Section 617 of the Companies Act, which are registered with the Reserve Bank of India as NBF"
+   },
+   "source_establishes_the_scope": "for one item only",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": false,
+   "typed_before_the_comparison": null
+  },
+  "8162": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "as 7323",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": "as 7323",
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/8162.html",
+    "sha256": "4b2d9385601cbc3ef22fb50e1da74b3a6a016674d59fea30f3e98eb9ce7e66fb"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 21641,
+    "read_chars": 700,
+    "excerpts": 1
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "8168": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc"
+   ],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [
+    "applicable to all NBFCs"
+   ],
+   "note": "the letter is also addressed to miscellaneous and residuary non-banking companies, which the sentence does not name",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/8168.html",
+    "sha256": "6ad4403122ceb6e0c9090cc1c39f24f7a30b7911536d91aad48a58d80eda7303"
+   },
+   "wording": {
+    "offset_in_page_text": 5710,
+    "wording": "The instructions, contained in the master circular, are applicable to all NBFCs. ii) These guidelines are issued under Sections 45K and 45L of the RBI Act, 1934 and any contravention of the same or non-compliance will attract penalties under the relevant provisions of the Act. and Rule 7 of Prevention of Money-Laundering (Maintenance of Records of the Nature and Value of Transactions, the Procedure and Manner of Main"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "8173": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "as 5072; one item is 'To all NBFCs except Primary Dealers'",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/8173.html",
+    "sha256": "dc540ee4b9c44301fbdeb862d8f63e32a938451f23b76e3d84e43ccd3e44cb71"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 62823,
+    "read_chars": 2851,
+    "excerpts": 11
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "8679": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "letter to all NBFCs excluding PDs, with amending notifications",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/8679.html",
+    "sha256": "81db58e670ff52cf9a589c1fe25cc18447290295e1ec310b381244f5ab50e67a"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 10609,
+    "read_chars": 2011,
+    "excerpts": 4
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "8994": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(commercial_bank)"
+   ],
+   "excluded": [
+    "bank(regional_rural_bank)"
+   ],
+   "partly": [],
+   "must_quote": [
+    "To all Scheduled Commercial Banks"
+   ],
+   "note": "it regulates banks that lend to NBFCs; NBFCs are the borrowers and are not covered",
+   "conditions_and_exceptions": [
+    "except Regional Rural Banks"
+   ],
+   "material_definitions": [
+    "'NBFCs' means the Non-Banking Financial Companies registered with the Reserve Bank (para 1.1)"
+   ],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/8994.html",
+    "sha256": "26a5c92dadd2f76355f8287690a61586e9c479729763807edd98143b128b6654"
+   },
+   "wording": {
+    "offset_in_page_text": 2841,
+    "wording": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks). Structure 1. Introduction 1.1 Terminology 1.2 Background 2. Bank Finance to NBFCs Registered with RBI 3. Bank Finance to NBFCs not Requiring Registration 4. Bank Finance to Residuary Non-Banking Companies (RNBCs) 5. Activities not Eligible for Bank Credit 6. Bank Finance to Factoring Companies 7. Other Prohibition on Bank Finance to NBFCs"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "9005": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "item",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "other:Residuary Non",
+    "other:Primary Dealers"
+   ],
+   "partly": [],
+   "must_quote": [
+    "as specified in the relevant paragraphs"
+   ],
+   "note": "point E of item 1. 'This circular' is the circular of 12 December 2006 that item 1 retells; items 2 to 9 are taken from other circulars and are not covered by the sentence",
+   "conditions_and_exceptions": [
+    "Government owned companies are exempt from certain provisions; their date is to be decided later"
+   ],
+   "material_definitions": [],
+   "unresolved_ambiguity": "for items 2 to 9 no applicability statement was found; their own sentences speak of NBFCs-ND-SI",
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/9005.html",
+    "sha256": "c79d55df0a928582064e2afe1f9c63b2e72802f044a87bcdb1683c3ac55be6a1"
+   },
+   "wording": {
+    "offset_in_page_text": 7386,
+    "wording": "The guidelines contained in this circular are applicable to the NBFCs as specified in the relevant paragraphs except the categories mentioned below: i). The Residuary Non Banking Companies (RNBCs) and Primary Dealers (PDs) as they are subjected to a separate set of regulations. ii). Government owned companies, as defined under Section 617 of the Companies Act, which are registered with the Reserve Bank of India as NB"
+   },
+   "source_establishes_the_scope": "for one item only",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": {
+    "changed": {
+     "reach": "provision"
+    },
+    "why": "notation only: the value is now called item"
+   }
+  },
+  "9080": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*",
+    "other:residuary non-banking company"
+   ],
+   "excluded": [
+    "other:mutual benefit financial company",
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "accepting/holding public deposit",
+    "Government company"
+   ],
+   "note": null,
+   "conditions_and_exceptions": [
+    "a non-banking financial company only if it accepts or holds public deposits",
+    "not for a Government company that accepts or holds public deposits"
+   ],
+   "material_definitions": [
+    "mutual benefit companies as defined in the Public Deposits Directions, 1998",
+    "residuary non-banking company as defined in the 1987 Directions"
+   ],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/9080.html",
+    "sha256": "940bd9fb575d6f017d42876ddad606042bca408140bc049b17a50c2f83d0378b"
+   },
+   "wording": {
+    "offset_in_page_text": 5035,
+    "wording": "The provisions of these Directions, shall apply to: (a) a non-banking financial company, except a mutual benefit financial company [and a mutual benefit company] as defined in the Non-Banking Financial Companies Acceptance of Public Deposits (Reserve Bank) Directions, 1998 and accepting/holding public deposit; (b) a residuary non-banking company as defined in the Residuary Non-Banking Companies (Reserve Bank) Directi"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "9081": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "unsettled",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "'these guidelines' are the enclosed guidelines of the banking department, not this circular",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": "whether the sentence speaks for the whole circular cannot be settled from the page",
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/9081.html",
+    "sha256": "eedbbba9312ca613db9f658e019b1897e06a9af936baf956acd7303312b4f5d7"
+   },
+   "wording": {
+    "offset_in_page_text": 5146,
+    "wording": "These guidelines are equally applicable to NBFCs. All NBFCs were, therefore, advised to adopt the same with suitable modifications depending on the activity undertaken by them and ensure that a proper policy framework on ‘Know Your Customer’ and Anti-Money Laundering measures is formulated and put in place with the approval of the Board. NBFCs were advised to ensure that they are fully compliant with the instructions"
+   },
+   "source_establishes_the_scope": "unsettled",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "9180": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "operative sentences name their own groups: 'NBFCs lending against collateral of shares' (para 2), 'All NBFCs with asset size of Rs. 100 crore and above' (para 3 and the inserted paragraph 17F)",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": "para 2 has no asset limit, the inserted paragraph 17F has one",
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/9180.html",
+    "sha256": "ddb7cc8e4ac99388cffd552db50d76a533f9ad282290f768371628e7cb819e9e"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 6940,
+    "read_chars": 700,
+    "excerpts": 1
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "9820": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "asset size of Rs. 500 crore and above",
+    "NBFC-MFI"
+   ],
+   "note": null,
+   "conditions_and_exceptions": [
+    "except paragraph 25, not for Government companies without public deposits",
+    "paragraphs 15, 16 and 24 not for systemically important CICs",
+    "paragraphs 8, 9 and 24 not for NBFC-MFIs"
+   ],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/9820.html",
+    "sha256": "459db919240ece79c642898d49fadf9e0edbb50cf9047a7fd110c822f57fa5d8"
+   },
+   "wording": {
+    "offset_in_page_text": 5280,
+    "wording": "save as provided for in clauses (ii), (iii) and (iv) hereinafter, shall apply to every non-banking financial company not accepting / holding public deposits and having an asset size of Rs. 500 crore and above as per the last audited balance sheet,. (ii) These Directions, except the provisions of paragraph 25 shall not apply to a non-banking financial company being a Government company as defined under clause (45) of "
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "9828": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "unsettled",
+   "included": [],
+   "excluded": [
+    "other:Mutual Benefit Financial Company",
+    "other:Mutual Benefit Company"
+   ],
+   "partly": [],
+   "must_quote": [],
+   "note": "two statements, neither of which plainly names NBFCs as covered: para 3(2) excludes mutual benefit companies; para 12 extends the Directions to every other financial-institution company 'as they apply to ... a loan company'",
+   "conditions_and_exceptions": [
+    "para 3(2): only while the company's application is not rejected by the Government of India",
+    "para 9: paragraphs 4 to 8 do not apply to insurance companies, stock exchanges, stock brokers, and loan, investment and asset finance companies that hold no public deposit (with a yearly board resolution)",
+    "para 9A: paragraphs 4 to 7 do not apply to a Government company",
+    "para 12: not miscellaneous or residuary non-banking companies"
+   ],
+   "material_definitions": [
+    "para 2(1)(xi): 'non-banking financial company' means only a non-banking institution which is a loan, investment or asset finance company or a mutual benefit financial company"
+   ],
+   "unresolved_ambiguity": "who is covered follows from the definition and the operative paragraphs, not from one applicability sentence; it stays unsettled",
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/9828.html",
+    "sha256": "5b2843c5db60e38b2354183bcc8d0885baedb1041f98925ab3339b2492b1b302"
+   },
+   "wording": {
+    "offset_in_page_text": 17198,
+    "wording": "The provisions contained in these directions shall not apply to a Mutual Benefit Financial Company or a Mutual Benefit Company; Provided that the application of Mutual Benefit Company is not rejected by Government of India under the provisions of the Companies Act, 1956 (Act 1 of 1956).] Restrictions on acceptance of public deposits by non-banking financial companies 4. Minimum Credit Rating (1) On and from January 3"
+   },
+   "source_establishes_the_scope": "unsettled",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "9829": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*",
+    "other:residuary non-banking company"
+   ],
+   "excluded": [
+    "other:mutual benefit financial company",
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "accepting/holding public deposit",
+    "Government company"
+   ],
+   "note": null,
+   "conditions_and_exceptions": [
+    "a non-banking financial company only if it accepts or holds public deposits",
+    "not for a Government company that accepts or holds public deposits"
+   ],
+   "material_definitions": [
+    "mutual benefit companies as defined in the Public Deposits Directions, 1998",
+    "residuary non-banking company as defined in the 1987 Directions"
+   ],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/9829.html",
+    "sha256": "d61f6f6c53679cbc823d808b29721472a6875460ed29fa49155f2ef7ead7fcc1"
+   },
+   "wording": {
+    "offset_in_page_text": 5172,
+    "wording": "The provisions of these Directions, shall apply to: (a) a non-banking financial company, except a mutual benefit financial company [and a mutual benefit company] as defined in the Non-Banking Financial Companies Acceptance of Public Deposits (Reserve Bank) Directions, 1998 and accepting/holding public deposit; (b) a residuary non-banking company as defined in the Residuary Non-Banking Companies (Reserve Bank) Directi"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "9830": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "any",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "nbfc*",
+    "nbfc*",
+    "cic*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "which is non-systemically important",
+    "having asset size of less than Rs. 500 crore",
+    "NBFC-MFI"
+   ],
+   "note": "clause (v) is missing from the page itself",
+   "conditions_and_exceptions": [
+    "para 16 only for NBFC-MFIs and Infrastructure Finance Companies",
+    "except para 15, not for companies below Rs. 500 crore without public funds",
+    "except paragraph 26, not for Government companies without public deposits",
+    "not for CICs that are not systemically important",
+    "paragraphs 15, 16 and 17 not for systemically important CICs between Rs. 100 crore and Rs. 500 crore",
+    "paragraphs 8, 9 and 17 not for NBFC-MFIs"
+   ],
+   "material_definitions": [
+    "'non-systemically important' is defined in para 2(xxviii)"
+   ],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/9830.html",
+    "sha256": "2db3ca5342baabcda8497184cce4dda7747a2b93de1bf46770bb25a22c658d4b"
+   },
+   "wording": {
+    "offset_in_page_text": 5314,
+    "wording": "save as provided for in clauses (ii), (iii), (iv), (v), (vi) and (vii) hereinafter, shall apply to: every non-banking financial company not accepting/ holding public deposits which is non-systemically important as defined in para 2 (xxviii) of these directions. “Provided that para 16 of these directions shall be applicable only to NBFC-MFIs as defined in the Non-Banking Financial Company- Micro Finance Institutions ("
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "9835": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "item",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "other:Residuary Non",
+    "other:Primary Dealers"
+   ],
+   "partly": [],
+   "must_quote": [
+    "as specified in the relevant paragraphs"
+   ],
+   "note": "point E of item 1. 'This circular' is the circular of 12 December 2006 that item 1 retells; items 2 to 9 are taken from other circulars and are not covered by the sentence",
+   "conditions_and_exceptions": [
+    "Government owned companies are exempt from certain provisions; their date is to be decided later"
+   ],
+   "material_definitions": [],
+   "unresolved_ambiguity": "for items 2 to 9 no applicability statement was found; their own sentences speak of NBFCs-ND-SI",
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/9835.html",
+    "sha256": "c2dc2ba6afe2e307966709ecbb94017b89cce7d32b2c8f3ac5cc25546dc06e0a"
+   },
+   "wording": {
+    "offset_in_page_text": 6594,
+    "wording": "The guidelines contained in this circular are applicable to the NBFCs as specified in the relevant paragraphs except the categories mentioned below: i). The Residuary Non-Banking Companies (RNBCs) and Primary Dealers (PDs) as they are subjected to a separate set of regulations. ii). Government owned companies, as defined under Section 617 of the Companies Act, which are registered with the Reserve Bank of India as NB"
+   },
+   "source_establishes_the_scope": "for one item only",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": {
+    "changed": {
+     "reach": "provision"
+    },
+    "why": "notation only: the value is now called item"
+   }
+  },
+  "9838": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(commercial_bank)*",
+    "nbfc*"
+   ],
+   "excluded": [
+    "bank(regional_rural_bank)"
+   ],
+   "partly": [],
+   "must_quote": [
+    "to all NBFCs that engage in credit card business"
+   ],
+   "note": "both groups are limited to those that engage in the card business",
+   "conditions_and_exceptions": [
+    "banks: only those that engage in credit, debit or pre-paid card business directly or through subsidiaries or affiliates they control",
+    "NBFCs: only those that engage in credit card business",
+    "excluding RRBs"
+   ],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/9838.html",
+    "sha256": "c8e5c2fdaae5fbb28155265990aaaa394968dabd0271a0f0fe9e4050be1d376c"
+   },
+   "wording": {
+    "offset_in_page_text": 4082,
+    "wording": "D. Scope of Application: To all Scheduled Commercial Banks (excluding RRBs) that engage in credit, debit, pre-paid card business directly or through their subsidiaries or affiliated companies controlled by them and to all NBFCs that engage in credit card business. I. Credit Card Operations of Banks 1. Introduction This circular is aimed at providing general guidance to banks/NBFCs on their credit card operations, and"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "9843": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(commercial_bank)"
+   ],
+   "excluded": [
+    "bank(regional_rural_bank)"
+   ],
+   "partly": [],
+   "must_quote": [
+    "To all Scheduled Commercial Banks"
+   ],
+   "note": "it regulates banks that lend to NBFCs; NBFCs are the borrowers and are not covered",
+   "conditions_and_exceptions": [
+    "except Regional Rural Banks"
+   ],
+   "material_definitions": [
+    "'NBFCs' means the Non-Banking Financial Companies registered with the Reserve Bank (para 1.1)"
+   ],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/9843.html",
+    "sha256": "a4afca237c55a1e843ef59b3c59cfdf2a7520b2fe1c6f20046854366953748bb"
+   },
+   "wording": {
+    "offset_in_page_text": 2767,
+    "wording": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks). Structure 1. Introduction 1.1 Terminology 1.2 Background 2. Bank Finance to NBFCs Registered with RBI 3. Bank Finance to NBFCs not Requiring Registration 4. Bank Finance to Residuary Non-Banking Companies (RNBCs) 5. Activities not Eligible for Bank Credit 6. Bank Finance to Factoring Companies 7. Other Prohibition on Bank Finance to NBFCs"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "9914": {
+   "group": "other_wording",
+   "verdict": "confirmed",
+   "reach": "unsettled",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "'these guidelines' are the enclosed guidelines of the banking department, not this circular",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": "whether the sentence speaks for the whole circular cannot be settled from the page",
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/9914.html",
+    "sha256": "7472adc02073fe1f5c520a34fcccc00e5c1d74cff7234a54a5542fee0d098fb4"
+   },
+   "wording": {
+    "offset_in_page_text": 5418,
+    "wording": "These guidelines are equally applicable to NBFCs. All NBFCs were, therefore, advised to adopt the same with suitable modifications depending on the activity undertaken by them and ensure that a proper policy framework on ‘Know Your Customer’ and Anti-Money Laundering measures is formulated and put in place with the approval of the Board. NBFCs were advised to ensure that they are fully compliant with the instructions"
+   },
+   "source_establishes_the_scope": "unsettled",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "9966": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "letter to all NBFCs excluding Primary Dealers",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/9966.html",
+    "sha256": "b1851741ddd6e0e0d78562c7cc42f188c5da44a26a9d22c0087a4bcd7045ac39"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 52347,
+    "read_chars": 5134,
+    "excerpts": 12
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "10286": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "'instructions are being issued to NBFC - Factors for meticulous compliance'; paragraph 8.1 applying norms to an NBFC-Factor is text being substituted into the 2012 Directions",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/10286.html",
+    "sha256": "35396c617061be3652690448dcc1c2b23c0107381d0065316c96e47d1b47cbd9"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 7401,
+    "read_chars": 2140,
+    "excerpts": 3
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "10422": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "the modifications 'shall also be, mutatis mutandis, made applicable to NBFCs' by three enclosed amendments of three Directions with three different scopes; none is the scope of the page",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/10422.html",
+    "sha256": "0312d5afe22c711dcdbba7233633a7f934d9417a815de4f46bf45e2239a9ad58"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": false,
+   "typed_before_the_comparison": null
+  },
+  "12179": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "no sentence covers the framework as a whole. Each part names its layer: 'Regulatory changes under SBR applicable to NBFC-ML and NBFC-UL', 'NBFCs in the Base Layer ... shall be subject to'",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": "the group differs by paragraph; the layer named in the passage decides",
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/12179.html",
+    "sha256": "e93a35e9db6671517b9ae23fffa1514e417b29e30294d1d6d6fb2e76b979e376"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 25692,
+    "read_chars": 7177,
+    "excerpts": 24
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "12218": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(commercial_bank)"
+   ],
+   "excluded": [
+    "bank(regional_rural_bank)"
+   ],
+   "partly": [],
+   "must_quote": [
+    "To all Scheduled Commercial Banks"
+   ],
+   "note": "it regulates banks that lend to NBFCs; NBFCs are the borrowers and are not covered",
+   "conditions_and_exceptions": [
+    "except Regional Rural Banks"
+   ],
+   "material_definitions": [
+    "'NBFCs' means the Non-Banking Financial Companies registered with the Reserve Bank (para 1.1)"
+   ],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/12218.html",
+    "sha256": "8c9ccc2d8022e32d1ec281991e00446ad00dd0509ea2806d3a6f10fd49a55944"
+   },
+   "wording": {
+    "offset_in_page_text": 2705,
+    "wording": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks). Structure 1. Introduction 1.1 Terminology 1.2 Background 2. Bank Finance to NBFCs Registered with RBI 3. Bank Finance to NBFCs not Requiring Registration 4. Activities not Eligible for Bank Credit 5. Bank Finance to Factoring Companies 6. Other Prohibition on Bank Finance to NBFCs 6.1 Bridge loans / interim finance 6.2 Advances against co"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "12280": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(commercial_bank)"
+   ],
+   "excluded": [
+    "bank(regional_rural_bank)"
+   ],
+   "partly": [],
+   "must_quote": [
+    "To all Scheduled Commercial Banks"
+   ],
+   "note": "it regulates banks that lend to NBFCs; NBFCs are the borrowers and are not covered",
+   "conditions_and_exceptions": [
+    "except Regional Rural Banks"
+   ],
+   "material_definitions": [
+    "'NBFCs' means the Non-Banking Financial Companies registered with the Reserve Bank (para 1.1)"
+   ],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/12280.html",
+    "sha256": "8fbee87246fd75873f302a87de82839bfaaa54f8aef64f67a8edf1b3e143439a"
+   },
+   "wording": {
+    "offset_in_page_text": 2714,
+    "wording": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks). Structure 1. Introduction 1.1 Terminology 1.2 Background 2. Bank Finance to NBFCs Registered with RBI 3. Bank Finance to NBFCs not Requiring Registration 4. Activities not Eligible for Bank Credit 5. Bank Finance to Factoring Companies 6. Other Prohibition on Bank Finance to NBFCs 6.1 Bridge loans / interim finance 6.2 Advances against co"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "12396": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "letter to commercial banks including small finance banks, excluding local area, regional rural and payments banks",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/12396.html",
+    "sha256": "0331a4a9d20b3bf534c75b66fd4ed8d14e8f8efe5984fa57774ee1d461de582b"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 9422,
+    "read_chars": 3226,
+    "excerpts": 3
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "12476": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(commercial_bank)"
+   ],
+   "excluded": [
+    "bank(regional_rural_bank)"
+   ],
+   "partly": [],
+   "must_quote": [
+    "To all Scheduled Commercial Banks"
+   ],
+   "note": "it regulates banks that lend to NBFCs; NBFCs are the borrowers and are not covered",
+   "conditions_and_exceptions": [
+    "except Regional Rural Banks"
+   ],
+   "material_definitions": [
+    "'NBFCs' means the Non-Banking Financial Companies registered with the Reserve Bank (para 1.1)"
+   ],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/12476.html",
+    "sha256": "fab210f55cc117217b2ac66ee11726817c28c1c6585fac202a6d2a0732363e56"
+   },
+   "wording": {
+    "offset_in_page_text": 2708,
+    "wording": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks). Structure 1. Introduction 1.1 Terminology 1.2 Background 2. Bank Finance to NBFCs Registered with RBI 3. Bank Finance to NBFCs not Requiring Registration 4. Activities not Eligible for Bank Credit 5. Bank Finance to Factoring Companies 6. Other Prohibition on Bank Finance to NBFCs 6.1 Bridge loans / interim finance 6.2 Advances against co"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "12543": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "nbfc*"
+   ],
+   "excluded": [
+    "nbfc*"
+   ],
+   "partly": [],
+   "must_quote": [
+    "Government NBFCs (except those in Base Layer)"
+   ],
+   "note": "the circular's whole content is that the PCA Framework of 14 December 2021 is extended to this group",
+   "conditions_and_exceptions": [
+    "except those in the Base Layer",
+    "from 1 October 2024, on audited financials of 31 March 2024 or later"
+   ],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/12543.html",
+    "sha256": "3e98a7f7454343953f7022d2f0d81bc2b74ea7212182c1768182feed2f8c6386"
+   },
+   "wording": {
+    "offset_in_page_text": 2282,
+    "wording": "it has been decided to extend the same to Government NBFCs (except those in Base Layer) with effect from October 1, 2024, based on the audited financials of the NBFC as on March 31, 2024, or thereafter. Yours faithfully, (Tarun Singh) Chief General Manager 2026 All Months January February March April May June July August September October November December 2025 All Months January February March April May June July Au"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": {
+    "body_chars": 6996,
+    "read_chars": 2600,
+    "excerpts": 1
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": {
+    "changed": {
+     "included": [
+      "other:Government NBFCs"
+     ]
+    },
+    "why": "notation only: Government NBFCs are a part of the category NBFC, and the general notation for a part is nbfc*"
+   }
+  },
+  "12567": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "parts A(a), A(b), A(c) and B each name whose exposure they regulate; loans to HFCs are excluded in part B",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/12567.html",
+    "sha256": "9e89b0f81b463b72a67489470382db5d2ea828866c181f5c51f8f1b7a57f3982"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 11282,
+    "read_chars": 3841,
+    "excerpts": 5
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "12670": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(commercial_bank)"
+   ],
+   "excluded": [
+    "bank(regional_rural_bank)"
+   ],
+   "partly": [],
+   "must_quote": [
+    "To all Scheduled Commercial Banks"
+   ],
+   "note": "it regulates banks that lend to NBFCs; NBFCs are the borrowers and are not covered",
+   "conditions_and_exceptions": [
+    "except Regional Rural Banks"
+   ],
+   "material_definitions": [
+    "'NBFCs' means the Non-Banking Financial Companies registered with the Reserve Bank (para 1.1)"
+   ],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/12670.html",
+    "sha256": "8b1cf9207f109cd60ef2ec19269033bea52629986d5d32ec257df3c1965ef9d5"
+   },
+   "wording": {
+    "offset_in_page_text": 2952,
+    "wording": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks). Structure 1. Introduction 1.1 Terminology 1.2 Background 2. Bank Finance to NBFCs Registered with RBI 3. Bank Finance to NBFCs not Requiring Registration 4. Activities not Eligible for Bank Credit 5. Bank Finance to Factoring Companies 6. Other Prohibition on Bank Finance to NBFCs 6.1 Bridge loans / interim finance 6.2 Advances against co"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "12787": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "letter to commercial banks including small finance banks; concerns banks' exposures to NBFCs, excluding loans to HFCs",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/12787.html",
+    "sha256": "22aee810cf5dd9441567ca80a207e118ed147d5b3f47ab95e8d81efe9135c9ca"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 1677,
+    "read_chars": 1179,
+    "excerpts": 2
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "12823": {
+   "group": "audit_2",
+   "verdict": "confirmed",
+   "reach": "document",
+   "included": [
+    "bank(commercial_bank)"
+   ],
+   "excluded": [
+    "bank(regional_rural_bank)"
+   ],
+   "partly": [],
+   "must_quote": [
+    "To all Scheduled Commercial Banks"
+   ],
+   "note": "it regulates banks that lend to NBFCs; NBFCs are the borrowers and are not covered",
+   "conditions_and_exceptions": [
+    "except Regional Rural Banks"
+   ],
+   "material_definitions": [
+    "'NBFCs' means the Non-Banking Financial Companies registered with the Reserve Bank (para 1.1)"
+   ],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/circulars/12823.html",
+    "sha256": "329a992073c6edeff4d3aad3edb25033a1bd3ae7932431b0e46d411aeb5a7d82"
+   },
+   "wording": {
+    "offset_in_page_text": 2950,
+    "wording": "Application To all Scheduled Commercial Banks (excluding Regional Rural Banks). Structure 1. Introduction 1.1 Terminology 1.2 Background 2. Bank Finance to NBFCs Registered with RBI 3. Bank Finance to NBFCs not Requiring Registration 4. Activities not Eligible for Bank Credit 5. Bank Finance to Factoring Companies 6. Other Prohibition on Bank Finance to NBFCs 6.1 Bridge loans / interim finance 6.2 Advances against co"
+   },
+   "source_establishes_the_scope": "yes",
+   "read": "opening and the statement with its surroundings, from the page",
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  },
+  "13294": {
+   "group": "audit_2",
+   "verdict": "rejected",
+   "reach": "none",
+   "included": [],
+   "excluded": [],
+   "partly": [],
+   "must_quote": [],
+   "note": "an amendment: it inserts paragraphs into the November 2025 Directions, whose own applicability clause decides",
+   "conditions_and_exceptions": [],
+   "material_definitions": [],
+   "unresolved_ambiguity": null,
+   "basis": "source_excerpt",
+   "source": {
+    "file": "data/raw/live/13294.html",
+    "sha256": "ea1d724f560f9461c794bfc1b25e8a2e3f1fa009c86e1fa8a114f6c3d4abe213"
+   },
+   "wording": null,
+   "source_establishes_the_scope": "no statement",
+   "read": {
+    "body_chars": 8979,
+    "read_chars": 3290,
+    "excerpts": 2
+   },
+   "in_the_59": true,
+   "typed_before_the_comparison": null
+  }
+ },
+ "sample_without_wording": {
+  "drawn": "25 of the 76 pages outside both audits that the extractor classes as having no applicability wording, stratified by period and kind, seed 20261227",
+  "statement_missed": 0,
+  "finding": "no page states its scope in a form that was missed. Seven circulars name their group only inside the operative sentence ('NBFCs of Rs. 100 crore and above shall submit ...'): 2501, 4503, 4845, 9931, 12247, and outside the sample 9180 and 12179. The group is visible in the passage and holds for that provision only, so it is not promoted",
+  "documents": {
+   "7": {
+    "verdict": "no statement about whom the document covers",
+    "note": "amends the auditors' Directions",
+    "source": {
+     "file": "data/raw/circulars/7.html",
+     "sha256": "e6c69d9edbe89bd1a3431e4d004731673f468396c7059b609e5413d3a3de3d9a"
+    }
+   },
+   "8": {
+    "verdict": "no statement about whom the document covers",
+    "note": "replaces one item of a return form",
+    "source": {
+     "file": "data/raw/circulars/8.html",
+     "sha256": "1bd41c79adddcf22711195d7dcb1611d7868d197bb1340f785a4a173d8c62914"
+    }
+   },
+   "882": {
+    "verdict": "no statement about whom the document covers",
+    "note": "amends the deposit Directions",
+    "source": {
+     "file": "data/raw/circulars/882.html",
+     "sha256": "efae8672dee6fce318fe03efe534396b6fb429d5b50be2637dccb81227196b96"
+    }
+   },
+   "1280": {
+    "verdict": "no statement about whom the document covers",
+    "note": "letter to all NBFCs including RNBCs",
+    "source": {
+     "file": "data/raw/circulars/1280.html",
+     "sha256": "1bf06fd328784b5db2b36a42e37ebb3d478b8e145ad14ce148e8d72468fef4f8"
+    }
+   },
+   "456": {
+    "verdict": "no statement about whom the document covers",
+    "note": "amends the prudential norms",
+    "source": {
+     "file": "data/raw/circulars/456.html",
+     "sha256": "d5b4d9ce987fd60ea1033fca2478ff7010dd379efdd7b49fa6323277c7fa69d3"
+    }
+   },
+   "2501": {
+    "verdict": "no statement about whom the document covers",
+    "note": "the operative sentence names its group: all NBFCs of Rs. 100 crore and above must submit the return",
+    "source": {
+     "file": "data/raw/circulars/2501.html",
+     "sha256": "1fddb90f109c53ade78034d7bd1705605fa459fa993627a318a287795e040c20"
+    }
+   },
+   "3074": {
+    "verdict": "no statement about whom the document covers",
+    "note": "informs non-deposit NBFCs of a form",
+    "source": {
+     "file": "data/raw/circulars/3074.html",
+     "sha256": "89866a5427d1b025d2d2921c6a4f84faa8e9a3de1a787ea9258042f1fca14a87"
+    }
+   },
+   "3097": {
+    "verdict": "no statement about whom the document covers",
+    "note": "letter to all NBFCs including RNBCs",
+    "source": {
+     "file": "data/raw/circulars/3097.html",
+     "sha256": "490ecfb2b27c4b40db037def7fca01744c50c7aab53832195034a7309a510b35"
+    }
+   },
+   "3389": {
+    "verdict": "no statement about whom the document covers",
+    "note": "letter to deposit-taking NBFCs excluding RNBCs",
+    "source": {
+     "file": "data/raw/circulars/3389.html",
+     "sha256": "7647517a672c8a502197e41acc72b5c98b839469784aa2526d3a357018c47b03"
+    }
+   },
+   "4503": {
+    "verdict": "no statement about whom the document covers",
+    "note": "the operative sentence names its group: non-deposit NBFCs of Rs. 50 crore to Rs. 100 crore",
+    "source": {
+     "file": "data/raw/circulars/4503.html",
+     "sha256": "6b47cd20eacd3d26db8b3812585baa73fd7709ec100d8578917e3b0501e71ed3"
+    }
+   },
+   "4738": {
+    "verdict": "no statement about whom the document covers",
+    "note": "Directions 'to NBFCs'; letter excludes RNBCs",
+    "source": {
+     "file": "data/raw/circulars/4738.html",
+     "sha256": "c95b20dff3baacce51c2ecf37d4375234eaa76634db15ec1c51e67586f8d22eb"
+    }
+   },
+   "4845": {
+    "verdict": "no statement about whom the document covers",
+    "note": "the operative sentence names its group: eligible NBFCs-ND-SI, with three conditions",
+    "source": {
+     "file": "data/raw/circulars/4845.html",
+     "sha256": "2d407a26af195fa80a25e956dd4555e9e0e9bc5bf18fcb6cef3124590a9452b9"
+    }
+   },
+   "5843": {
+    "verdict": "no statement about whom the document covers",
+    "note": "lists returns by group of company",
+    "source": {
+     "file": "data/raw/circulars/5843.html",
+     "sha256": "a36609805683d5789d017047f820cabc8e012f891770753026472509b895e2c7"
+    }
+   },
+   "6313": {
+    "verdict": "no statement about whom the document covers",
+    "note": "letter to all NBFCs",
+    "source": {
+     "file": "data/raw/circulars/6313.html",
+     "sha256": "0c8eb44e100d65c5c13ba2d0eb3022edd0b86958edd531d8656352b9f16ddfa7"
+    }
+   },
+   "7203": {
+    "verdict": "no statement about whom the document covers",
+    "note": "letter excludes residuary and miscellaneous companies",
+    "source": {
+     "file": "data/raw/circulars/7203.html",
+     "sha256": "f3e3e0f5755b235e6386550092a35fc00a444052065400a805c6f33e3f57efba"
+    }
+   },
+   "8153": {
+    "verdict": "no statement about whom the document covers",
+    "note": "lists returns by group of company",
+    "source": {
+     "file": "data/raw/circulars/8153.html",
+     "sha256": "43d577731190a36aec035009cc5ee2bc5fe56044170afa145840247188c7e69e"
+    }
+   },
+   "9093": {
+    "verdict": "no statement about whom the document covers",
+    "note": "letter to all NBFCs",
+    "source": {
+     "file": "data/raw/circulars/9093.html",
+     "sha256": "42e55bba381aa23fa3d65ae2106e11dfc92bfc4ad5e87c2fabd8f505ddc937ec"
+    }
+   },
+   "9896": {
+    "verdict": "no statement about whom the document covers",
+    "note": "lists returns by group of company",
+    "source": {
+     "file": "data/raw/circulars/9896.html",
+     "sha256": "19a19c6aab53be9fc2071b7f02d7368632542f010d56ab4e096b208be44dbf68"
+    }
+   },
+   "9931": {
+    "verdict": "no statement about whom the document covers",
+    "note": "the operative sentence names its group: non-deposit NBFCs below Rs. 500 crore",
+    "source": {
+     "file": "data/raw/circulars/9931.html",
+     "sha256": "e34300e9b8beee0dd1820f00cec4430f91f1f5e73492d9211876f936ec2e8753"
+    }
+   },
+   "10144": {
+    "verdict": "no statement about whom the document covers",
+    "note": "letter to NBFC-MFIs",
+    "source": {
+     "file": "data/raw/circulars/10144.html",
+     "sha256": "2effc8eaaaa3c72f195447d867b44b7928f787e36f6de8a0e487b6009386bc4c"
+    }
+   },
+   "10301": {
+    "verdict": "no statement about whom the document covers",
+    "note": "letter excludes RNBCs; retells the capital ratio by group",
+    "source": {
+     "file": "data/raw/circulars/10301.html",
+     "sha256": "f4440f8a3ad391e8f1e63be5c8c828487128ab7613754e487bae02c61c514723"
+    }
+   },
+   "11479": {
+    "verdict": "no statement about whom the document covers",
+    "note": "letter to commercial banks excluding RRBs; exposures to CICs treated apart",
+    "source": {
+     "file": "data/raw/circulars/11479.html",
+     "sha256": "25dfaf8f0d9756d7d5c490e4a6589bc210674debc97b2c9987c7add672f511e3"
+    }
+   },
+   "11764": {
+    "verdict": "no statement about whom the document covers",
+    "note": "letter to P2P platforms",
+    "source": {
+     "file": "data/raw/circulars/11764.html",
+     "sha256": "5ea05cea54bf7ced620892d20346e59b67d24284c9e2e807b2c9b39425a97d81"
+    }
+   },
+   "12247": {
+    "verdict": "no statement about whom the document covers",
+    "note": "the operative sentence names its group: Middle and Upper Layer NBFCs with 10 or more service units",
+    "source": {
+     "file": "data/raw/circulars/12247.html",
+     "sha256": "8bcbab1f5c1fa71219bdf24e01577f8f06573f9f4ee11af57869e692a8ab14a1"
+    }
+   },
+   "12721": {
+    "verdict": "no statement about whom the document covers",
+    "note": "letter to P2P platforms; amends their Directions",
+    "source": {
+     "file": "data/raw/circulars/12721.html",
+     "sha256": "89cd9d0ae34ea7ec02a39056e63b0a45f96542d2291bf699f1400f38f64ea387"
+    }
+   }
+  }
+ },
+ "missed_forms": {
+  "extension ('it has been decided to extend the same to <group>')": {
+   "documents": [
+    12543
+   ],
+   "corrected": true,
+   "near_but_different": [
+    7245,
+    10422
+   ]
+  },
+  "residual ('shall apply to or in relation to every company which is a financial institution but ...')": {
+   "documents": [
+    3618,
+    4270,
+    5063,
+    5804,
+    6574,
+    7403,
+    9079,
+    9828
+   ],
+   "corrected": false,
+   "why": "it extends the Directions to a class defined by exclusion, with several conditions; the scope stays unsettled, which is the safe reading"
+  }
+ },
+ "defects_confirmed": {
+  "12543": "statement missed",
+  "8168": "explicit statement missed; a later sentence of doubtful reference was read instead",
+  "5073, 5825, 8160, 9005, 9835": "the statement of one item was given to the whole page",
+  "6585, 7409, 9830, and 9082, 9773 with the same wording": "the exclusion of Core Investment Companies that are not systemically important was also recorded as an exclusion of every 'NBFC being a Core Investment Company', without the condition"
+ }
+}

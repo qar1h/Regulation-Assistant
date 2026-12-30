@@ -1,0 +1,7 @@
+pilot documents: 40
+FAILURES: 0
+warnings (expected/known): 2
+   warn 228: no issue_date on page, so no effective date
+   warn 228: no issue_date found on page
+
+PASS

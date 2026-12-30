@@ -1,0 +1,74 @@
+{
+ "run_id": "4B-R71-N01",
+ "stage": "answer",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "bdb2e39d4fa94dbacda3e4b0e721dd63c9294493859df5e40fd20698980e437b",
+ "answer_build": "s8-answer-3",
+ "text": "Partial answer\n\nWhat the sources state:\n- As of 18 September 2064, banks that operate shared cash-counting centres must reconcile cassette logs by the end of the third business day following receipt, unless the cassette was dispatched from a staffed service point of the same bank and the electronic seal is intact on receipt with matching dispatch and receipt entries, in which case they may reconcile by the end of the sixth business day following receipt. [1]\n\nLeft open by the generated answer. This does not show that the sources are silent:\n- later deadline usage\n\nLimits:\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- Other parts of the question may be open too. That was not checked.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] FICTION/AVENFOLD/CCR-41, \"4. Reconciliation of cassette logs\", issued 12 April 2063. Whom it covers, in its own words: \"This Circular applies to banks that operate shared cash-counting centres.\"",
+ "answer": {
+  "answer_version": "s8-answer-3",
+  "contract_version": "s8b-answer-schema-3",
+  "claim_check_version": "s8-claim-check-2",
+  "extract_version": "s8-evidence-extract-1",
+  "status": "partly_answered",
+  "status_reasons": [
+   "open_part_named_by_the_output"
+  ],
+  "completeness": "known_gaps",
+  "semantic_support": "not_assessed",
+  "refusal": null,
+  "record_facts": [],
+  "points": [
+   {
+    "text": "As of 18 September 2064, banks that operate shared cash-counting centres must reconcile cassette logs by the end of the third business day following receipt, unless the cassette was dispatched from a staffed service point of the same bank and the electronic seal is intact on receipt with matching dispatch and receipt entries, in which case they may reconcile by the end of the sixth business day following receipt.",
+    "sources": [
+     {
+      "kind": "passage",
+      "id": "E1.1",
+      "document_id": 941001,
+      "reference": "FICTION/AVENFOLD/CCR-41",
+      "title": "Avenfold Cash Cassette Reconciliation Circular",
+      "clause": "4. Reconciliation of cassette logs",
+      "issued": "2063-04-12",
+      "scope_statement": "This Circular applies to banks that operate shared cash-counting centres."
+     }
+    ],
+    "conditions": [],
+    "periods": [
+     "18 September 2064"
+    ]
+   }
+  ],
+  "points_to_confirm": [],
+  "cells": [
+   {
+    "period": "18 September 2064",
+    "role": "as_of",
+    "group": "banks",
+    "state": "stated",
+    "category": "bank"
+   }
+  ],
+  "conflicts": [],
+  "disputed_sources": [],
+  "extracts": [],
+  "not_quoted": [],
+  "not_answered": [],
+  "left_open_by_the_output": [
+   "later deadline usage"
+  ],
+  "limitations": [
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "support": [],
+    "sources": []
+   }
+  ],
+  "withheld": {},
+  "temporal_certainty": {
+   "start_dates_established": true,
+   "sources": []
+  }
+ }
+}

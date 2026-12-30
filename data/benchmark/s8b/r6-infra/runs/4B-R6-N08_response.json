@@ -1,0 +1,56 @@
+{
+ "text": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"On 6 November 2077, non-banking financial companies other than housing finance companies had to run recovery tests for borrower-ledger backups at least once every five calendar months.\"},\n    {\"cites\": [\"E2.1\"], \"text\": \"On 6 November 2077, housing finance companies had to run recovery tests for borrower-ledger backups at least once every nine calendar months.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": []\n}",
+ "thinking_text": "",
+ "done_reason": "stop",
+ "interrupted": null,
+ "streamed_pieces": 127,
+ "request_sent_at": 1798402566.1553235,
+ "stopped_at_time_limit": false,
+ "reached_output_limit": false,
+ "wall_total_s": 16.18418880000536,
+ "ttft_s": 6.373913500006893,
+ "load_s": 0.0074562,
+ "prompt_eval_count": 1010,
+ "prompt_eval_s": 6.351874,
+ "prompt_tps": 159.00819191312675,
+ "eval_count": 128,
+ "eval_s": 9.810428,
+ "gen_tps": 13.047341053825582,
+ "total_s": 16.181185,
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024,
+  "num_ctx": 4096
+ },
+ "request_fields": {
+  "model": "qwen3:4b-instruct",
+  "stream": true,
+  "keep_alive": "30m",
+  "options": {
+   "temperature": 0,
+   "seed": 20261223,
+   "num_predict": 1024,
+   "num_ctx": 4096
+  },
+  "format_sha256": "d9b71dcd347326ed74807afbf359ab5db04ce75314f48ae71d9a14afd9cedf1a",
+  "body_sha256": "48543d726ae1d62d5fb3a151b6c9f0ac26217c4f2def8bba18b91e1d71bbac16"
+ },
+ "final_chunk": {
+  "model": "qwen3:4b-instruct",
+  "created_at": "2026-12-27T20:16:22.3396092Z",
+  "message": {
+   "role": "assistant",
+   "content": ""
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 16181185000,
+  "load_duration": 7456200,
+  "prompt_eval_count": 1010,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 6351874000,
+  "eval_count": 128,
+  "eval_duration": 9810428000
+ }
+}

@@ -1,0 +1,63 @@
+=== cache identity ===
+  ok   changing model_id changes the fingerprint and every key
+  ok   changing revision changes the fingerprint and every key
+  ok   changing weights_sha256 changes the fingerprint and every key
+  ok   changing weights_file changes the fingerprint and every key
+  ok   changing max_seq_length changes the fingerprint and every key
+  ok   changing pooling changes the fingerprint and every key
+  ok   changing normalize changes the fingerprint and every key
+  ok   changing dtype changes the fingerprint and every key
+  ok   changing dimension changes the fingerprint and every key
+  ok   changing preprocessing changes the fingerprint and every key
+  ok   changing document_prefix changes the fingerprint and every key
+  ok   the key depends on the exact text: one changed space changes it
+  ok   the same text under the same configuration has one key
+  ok   library versions are recorded, not keyed
+
+=== each distinct text embedded once; resumable ===
+  ok   an interrupted run keeps its completed shard
+  ok   resumption embeds only what is missing; each of the 25 distinct texts once
+  ok   a third run embeds nothing
+  ok   shared texts give identical rows to distinct entries
+  ok   vectors_for refuses an entry with no vector
+  ok   a text whose hash does not match is refused
+
+=== incomplete writes are never treated as complete ===
+  ok   a shard file with no record is an orphan, not cached data
+  ok   a truncated last record line is ignored
+  ok   the next write repairs the record file and the cache reopens cleanly
+
+=== corruption and incompatibility are detected ===
+  ok   an altered shard is refused by name
+  ok   repair drops it and its texts become missing again
+  ok   ... and are embedded again
+  ok   a recorded shard with a missing file is refused
+  ok   a cache made under another configuration is refused
+  ok   a non-unit vector is refused
+  ok   a NaN vector is refused
+  ok   a wrong dimension is refused
+  ok   one key per row
+  ok   nothing was written by refused shards
+
+=== a library change cannot silently mix vectors ===
+  ok   the creating versions are recorded in the manifest, apart from the key
+  ok   under changed versions, resuming is refused
+  ok   ... and so is reading vectors for an index
+  ok   ... and nothing was written
+  ok   a check whose vectors disagree rejects the cache and writes nothing
+  ok   ... and the rejection holds when the cache is opened again
+  ok   a check that agrees within the tolerance accepts the environment and records it
+  ok   ... it re-embedded the deterministic verification sample
+  ok   reopened under the accepted versions: resuming and reading are allowed
+  ok   the original versions stay accepted; a third set does not
+  ok   a cache with nothing cached for these entries cannot be accepted
+
+=== the token limit: refuse, never truncate ===
+  ok   a text over the maximum length stops the run before anything is embedded
+
+=== the real configuration (offline, weights not loaded) ===
+  ok   model, revision = the cache's refs/main, weights LFS hash, 1,536 tokens, CLS, normalised, float32, 1,024
+  ok   every distinct searchable text fits the approved 1,536 tokens (special tokens included)
+  ok   the project cache, data/baseline and data/baseline_live are unchanged
+
+PASS

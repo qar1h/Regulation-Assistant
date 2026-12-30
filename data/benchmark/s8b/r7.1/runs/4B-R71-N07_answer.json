@@ -1,0 +1,189 @@
+{
+ "run_id": "4B-R71-N07",
+ "stage": "answer",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "06688ec402e4d312603fd9c35c5a8d46feb9feabc079b1c355e05631e6d39a88",
+ "answer_build": "s8-answer-3",
+ "text": "Not answered\nThe printed text on this point has a known defect, so no single rule is given.\n\nA supplied text has a known defect:\n- The number written in words differs from the parenthetical numeral in the printed deadline. This is not settled, and nothing here corrects it. [1]\n  Disputed words, not a rule: \"fifteen (21) business days\"\n\nText with a known defect, word for word. Do not read the disputed words as the rule. It was not turned into an answer here:\n- FICTION/AVENFOLD/VCC-74, \"12. Notice of credential cancellation\". [1] Supplied for 9 February 2075. Start date 1 January 2075, established.\n  Text: \"12. From 1 January 2075, a bank shall notify the vault custodian of a vault access credential cancellation within fifteen (21) business days after recording the cancellation in the central access register.\"\n\nNot answered:\n- 9 February 2075: rule text that covers banks is supplied, but no usable statement was obtained from it.\n\nLimits:\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- 1 generated statement was left out because it did not pass the comparison with the cited text.\n- Other parts of the question may be open too. That was not checked.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] FICTION/AVENFOLD/VCC-74, \"12. Notice of credential cancellation\", issued 21 September 2074. Whom it covers, in its own words: \"This Circular applies to banks.\"",
+ "answer": {
+  "answer_version": "s8-answer-3",
+  "contract_version": "s8b-answer-schema-3",
+  "claim_check_version": "s8-claim-check-2",
+  "extract_version": "s8-evidence-extract-1",
+  "status": "not_answered",
+  "status_reasons": [
+   "part_not_answered",
+   "statement_left_out",
+   "source_defect"
+  ],
+  "completeness": "known_gaps",
+  "semantic_support": "not_assessed",
+  "refusal": {
+   "code": "source_defect",
+   "text": "The printed text on this point has a known defect, so no single rule is given."
+  },
+  "record_facts": [],
+  "points": [],
+  "points_to_confirm": [],
+  "cells": [
+   {
+    "period": "9 February 2075",
+    "role": "as_of",
+    "group": "banks",
+    "state": "not_interpreted",
+    "category": "bank"
+   }
+  ],
+  "conflicts": [],
+  "disputed_sources": [
+   {
+    "registry_id": "SQ-SYN-1",
+    "status": "unresolved",
+    "text": "The number written in words differs from the parenthetical numeral in the printed deadline.",
+    "sources": [
+     {
+      "kind": "passage",
+      "id": "E1.1",
+      "document_id": 941012,
+      "reference": "FICTION/AVENFOLD/VCC-74",
+      "title": "Avenfold Vault Credential Cancellation Circular",
+      "clause": "12. Notice of credential cancellation",
+      "issued": "2074-09-21",
+      "scope_statement": "This Circular applies to banks."
+     }
+    ],
+    "affected": [
+     "E1.1"
+    ],
+    "bears_on_the_question": true,
+    "printed": [
+     {
+      "document_id": 941012,
+      "role": "printed_text",
+      "quote": "fifteen (21) business days",
+      "disputed": true
+     }
+    ]
+   }
+  ],
+  "extracts": [
+   {
+    "kind": "defective_text",
+    "text": "12. From 1 January 2075, a bank shall notify the vault custodian of a vault access credential cancellation within fifteen (21) business days after recording the cancellation in the central access register.",
+    "text_span": [
+     0,
+     205
+    ],
+    "piece_id": "E1.1:p1",
+    "card_id": "E1",
+    "characters": 205,
+    "sources": [
+     {
+      "id": "E1.1",
+      "document_id": 941012,
+      "reference": "FICTION/AVENFOLD/VCC-74",
+      "title": "Avenfold Vault Credential Cancellation Circular",
+      "clause": "12. Notice of credential cancellation",
+      "issued": "2074-09-21",
+      "scope_statement": "This Circular applies to banks."
+     }
+    ],
+    "periods": [
+     "9 February 2075"
+    ],
+    "dates": {
+     "valid_from": "2075-01-01",
+     "valid_until": null,
+     "start_established": true,
+     "start_dates": [
+      {
+       "unit_id": "941012::vault-12",
+       "effective_from": "2075-01-01",
+       "start_date_state": "established",
+       "established": true
+      }
+     ],
+     "text_as_of": [
+      "2074-09-21"
+     ],
+     "revised_in_place": false
+    },
+    "applicability": {
+     "state": "stated",
+     "statement": "This Circular applies to banks.",
+     "asked_groups": [
+      {
+       "group": "banks",
+       "outcome": "match"
+      }
+     ]
+    },
+    "reasons": [
+     {
+      "code": "known_defect",
+      "text": "The printed text has a known defect. Do not read its disputed words as the rule.",
+      "sources": [
+       "E1.1"
+      ]
+     }
+    ],
+    "warnings": [
+     "SQ-SYN-1"
+    ],
+    "supports_an_answer": false,
+    "relevance": {
+     "question_words": [
+      "exact",
+      "notify",
+      "vault",
+      "custodian",
+      "recording",
+      "access",
+      "credential",
+      "cancellation",
+      "central",
+      "register"
+     ],
+     "found": [
+      "notify",
+      "vault",
+      "custodian",
+      "recording",
+      "access",
+      "credential",
+      "cancellation",
+      "central",
+      "register"
+     ],
+     "means": "shared words only; it does not show that the passage answers the question"
+    }
+   }
+  ],
+  "not_quoted": [],
+  "not_answered": [
+   {
+    "code": "not_interpreted",
+    "text": "9 February 2075: rule text that covers banks is supplied, but no usable statement was obtained from it.",
+    "support": [
+     "E1.1"
+    ]
+   }
+  ],
+  "left_open_by_the_output": [],
+  "limitations": [
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "support": [],
+    "sources": []
+   }
+  ],
+  "withheld": {
+   "unsupported": 1
+  },
+  "temporal_certainty": {
+   "start_dates_established": true,
+   "sources": []
+  }
+ }
+}

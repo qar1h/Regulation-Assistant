@@ -1,0 +1,12 @@
+  ok   every stored answer is labelled or cut
+  ok   a cut answer fails as a whole
+  -- r2/14B-B09 1 limits label Q -> consistent: The relationship identity is unverified.
+       []
+  -- r2/14B-B09 3 limits label Q -> consistent: The relationship identity is unverified.
+       []
+   {'texts': 109, 'claims': 21, 'false_acceptance': 0, 'false_rejection': 0, 'shown_without_its_condition': 2, 'qualified_without_need': 0, 'withheld_only_by_contract': 16, 'agree': 107}
+  ok   no wrong text is accepted
+  ok   no right text is rejected
+  ok   only the vague note of the 14B on B09 loses its condition
+
+all passed

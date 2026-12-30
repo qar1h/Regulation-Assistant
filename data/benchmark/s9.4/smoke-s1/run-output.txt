@@ -1,0 +1,22 @@
+S1: works
+ok   the expected outcome: the question is sent back
+ok   no day was put in the place of the range
+ok   nothing is said about the circulars, and every sentence is the program's
+ok   the trace says parser only, and nothing loaded
+ok   only the stages before retrieval ran
+ok   the trace is complete, sound and saved
+ok   no index, graph or evaluation file was opened
+ok   no store and no model library is in the process
+ok   no encoder, reranker or generator was called, and all are locked
+ok   the thermal stop is unchanged
+ok   no new safety condition
+
+temperatures {'zone': 65.0, 'card': 50.7} -> {'zone': 67.0, 'card': 50.5}, seconds 0.00
+
+The question could not be read with certainty, so nothing was searched.
+- One boundary of an interval could not be read: '1 July to 30 September 2021'. No date was taken from the question. An interval can be asked as two full dates (from 1 July 2021 to 30 September 2021), as two months, or as one month or year. Write each date or period in full, for example "from 1 July 2021 to 30 September 2021".
+- An interval ends here, and its start is no date: 'period applied from 1 July to 30 September 2021'. No date was taken from the question. An interval can be asked as two full dates (from 1 July 2021 to 30 September 2021), as two months, or as one month or year. Write each date or period in full, for example "from 1 July 2021 to 30 September 2021".
+This says nothing about the circulars.
+
+Whether this answer is right: to be read by a person
+exit 0

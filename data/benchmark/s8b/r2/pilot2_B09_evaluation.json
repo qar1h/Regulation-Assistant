@@ -1,0 +1,27 @@
+{
+ "results": [
+  {
+   "case_id": "B09",
+   "num_ctx": 4096,
+   "repeat": 0,
+   "ollama_version": "0.40.26",
+   "environment_amendment": {
+    "amendment_id": "s8b-env-1",
+    "amendment_sha256": "0f262ee7c9af6244cf02d635e942691b840344a880393d9b5ac15b7f671995d4",
+    "declared_ollama_version": "0.40.25",
+    "approved_execution_version": "0.40.26"
+   },
+   "json_valid": true,
+   "schema_errors": [],
+   "flags": [
+    "E1:unknown_segment"
+   ],
+   "claims": 1,
+   "status": "partially_answered",
+   "warned_sources_present": []
+  }
+ ],
+ "identical_repeats": {
+  "B09@4096": true
+ }
+}

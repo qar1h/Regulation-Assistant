@@ -1,0 +1,39 @@
+the freeze
+  ok   every frozen file is as frozen
+  ok   it covers all code that the runner can import, but the approvals
+  ok   the versions are those of the code
+  ok   model options and allowances are those of r7.2
+  ok   only three source files differ from r7.2, and all three are new
+  ok   the transition names them with their hashes
+  FAIL no approval, no run, no fresh case: got (False, (), False, True), want (False, (), False, False)
+  ok   the author's pages are those of r7.2, but for the folder of delivery and the case id in the format
+  ok   they name no defect, no revision and no known case
+  ok   a missing or changed frozen file is noticed
+the older freezes
+  ok   data/benchmark/s8b/r6-infra/infrastructure-freeze.json: the record and its 71 files
+  ok   data/benchmark/s8b/r6/freeze.json: the record and its 10 files
+  ok   data/benchmark/s8b/r7.1/freeze.json: the record and its 77 files
+  ok   data/benchmark/s8b/r7.2/freeze.json: the record and its 110 files
+  ok   data/benchmark/s8b/r7/freeze.json: the record and its 116 files
+the protected lists
+  ok   protected-8b.json
+  ok   protected-acceptance-readiness.json
+  ok   protected-acceptance.json
+  ok   protected-b01-hold.json
+  ok   protected-current.json
+  ok   protected-r5-runs.json
+  ok   protected-r5.json
+  ok   protected-r6-acceptance.json
+  ok   protected-r6-infra.json
+  ok   protected-r6-pilot.json
+  ok   protected-r6.json
+  ok   protected-r7.1-regression.json
+  ok   protected-r7.1.json: only the STOP file, moved as approved
+  ok   protected-r7.2.json
+  ok   protected-r7.3.json
+  ok   protected-r7.json
+  ok   protected-stage-a.json
+  ok   the STOP file is the same file at its new place
+  ok   B09 keeps its safety stop
+
+FAILED: no approval, no run, no fresh case

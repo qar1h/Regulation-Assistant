@@ -1,0 +1,30 @@
+who is let through
+ok   nobody without a guard
+ok   a guard that runs and is not handed over opens nothing
+ok   handed over, and outside a stage: not yet
+ok   in its stage
+ok   ... for that kind of model only
+ok   afterwards it is closed again
+ok   a guard that has ended opens nothing
+ok   invented sensors open nothing
+ok   nor does a guard that has stopped
+where the lock sits: libraries that load a model, and modules that speak to Ollama
+ok   importing any part of `src` is enough to lock the libraries; a tokenizer is no model
+ok   also when the library was there first
+ok   the real libraries of this environment, asked for a model that does not exist
+ok   one file speaks to Ollama
+ok   the files that load a model are the known ones
+ok   no other library loads one
+ok   its load and its request are locked, as they are used by every runner and by the runtime
+ok   unloading is never locked
+ok   a test server on another port is no model
+the older ways in
+ok   `src/pipeline.py` with the real encoder: it fails before the model is loaded, and says nothing about the circulars
+ok   ... its reranker too (in this test the offline guard replaces the function; the lock on the real one is shown above)
+ok   the encoder of the index
+ok   the baseline too, whose files are unchanged
+ok   the older component names no guard, and the lock below it holds
+the lock itself
+ok   it imports nothing of the project, so the baseline learns nothing from it
+ok   nothing in `src` opens it except the guarded pipeline
+PASS

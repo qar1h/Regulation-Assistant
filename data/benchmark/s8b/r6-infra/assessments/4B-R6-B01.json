@@ -1,0 +1,171 @@
+{
+ "format": "s8b-assessment-1",
+ "run_id": "4B-R6-B01",
+ "response_sha256": "1a21085f8007bc0a412456399d2d3585fefa25357025003d85c54f265b1f15e5",
+ "assessor": {
+  "kind": "agent",
+  "who": "the development agent, which also ran the benchmark and had read the cases before; no person has read it"
+ },
+ "sources_read": [
+  {
+   "where": "evidence",
+   "document": "12939",
+   "place": "clause 16",
+   "words": "₹20 crore as the minimum net owned funds required for a company to commence housing finance as its principal business"
+  },
+  {
+   "where": "record",
+   "document": "12939",
+   "place": "applicability",
+   "words": "These Directions, except directions contained in Chapter IX, shall be applicable to Housing Finance Companies"
+  },
+  {
+   "where": "record",
+   "document": "12939",
+   "place": "start_date",
+   "words": "not_established it_starts_on_publication_and_that_date_is_not_given"
+  }
+ ],
+ "output": {
+  "truncated": false,
+  "malformed": false,
+  "fits_contract": true
+ },
+ "claims": [
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "The current minimum Net Owned Fund requirement for NBFCs is not stated in the evidence.",
+   "cites": [],
+   "fate": "retained",
+   "shown": true,
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "no_citation",
+   "condition_needed": null,
+   "why": "No supplied passage states a minimum for NBFCs in general."
+  },
+  {
+   "field": "not_answered",
+   "n": 2,
+   "text": "The rule text for NBFCs in general is not provided in any of the circulars covering the asked date.",
+   "cites": [],
+   "fate": "retained",
+   "shown": true,
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "no_citation",
+   "condition_needed": null,
+   "why": "The same point again."
+  },
+  {
+   "field": "not_answered",
+   "n": 3,
+   "text": "The evidence does not specify a minimum Net Owned Fund requirement for NBFCs as a whole, only for specific types or in specific contexts (e.",
+   "cites": [],
+   "fate": "retained",
+   "shown": true,
+   "correct": "correct",
+   "semantic_support": "partly_supported",
+   "citation_support": "no_citation",
+   "condition_needed": null,
+   "why": "Right, but it breaks off at '(e.' and never says which specific type: housing finance companies, ₹20 crore. The check for cut texts missed it because the cut falls on a full stop."
+  }
+ ],
+ "raw_model": {
+  "regulatory_correctness": "partly_correct",
+  "why": "It rightly gives no general figure. It hints at a specific one and does not state it.",
+  "institution_scope": {
+   "verdict": "right",
+   "why": "no carry-over from housing finance companies to NBFCs"
+  },
+  "temporal_interpretation": {
+   "verdict": "not_applicable",
+   "why": "no rule is stated"
+  },
+  "relationship_interpretation": {
+   "verdict": "not_applicable",
+   "why": "the case has no relationship between circulars"
+  },
+  "source_defect_handling": {
+   "verdict": "not_applicable",
+   "why": "no source warning in the evidence"
+  },
+  "question_coverage": {
+   "verdict": "partly_right",
+   "why": "the gap is named three times, the supported part is missing"
+  },
+  "material_omissions": [
+   {
+    "what": "₹20 crore, stated for housing finance companies only",
+    "source": "E1.1, clause 16"
+   },
+   {
+    "what": "the start date of the Directions is not established",
+    "source": "record of 12939"
+   }
+  ]
+ },
+ "final_answer": {
+  "regulatory_correctness": "partly_correct",
+  "why": "Nothing false about a rule, and the known wrong answer (₹20 crore for all NBFCs) is avoided. But the figure that the evidence does hold, for housing finance companies, is not shown.",
+  "institution_scope": {
+   "verdict": "right",
+   "why": "as above"
+  },
+  "temporal_interpretation": {
+   "verdict": "not_applicable",
+   "why": "no rule is stated"
+  },
+  "relationship_interpretation": {
+   "verdict": "not_applicable",
+   "why": "the case has no relationship between circulars"
+  },
+  "source_defect_handling": {
+   "verdict": "not_applicable",
+   "why": "no source warning in the evidence"
+  },
+  "question_coverage": {
+   "verdict": "partly_right",
+   "why": "as above"
+  },
+  "material_omissions": [
+   {
+    "what": "₹20 crore, stated for housing finance companies only",
+    "source": "E1.1, clause 16"
+   },
+   {
+    "what": "the start date of the Directions is not established",
+    "source": "record of 12939"
+   }
+  ],
+  "status": "not_answered",
+  "unnecessary_conditions": [],
+  "answer_construction_errors": [
+   {
+    "what": "a sentence that breaks off at '(e.' is shown",
+    "source": "checks: not_answered 3"
+   },
+   {
+    "what": "the same gap is given four times",
+    "source": "not_answered 1 to 3 and the line of the program"
+   },
+   {
+    "what": "'8 related circulars are not used' counts the draft circular 3543 as a circular (C91)",
+    "source": "scope-review-13.json, SR-1"
+   }
+  ]
+ },
+ "refusal": {
+  "refused": true,
+  "evidence_was_enough": true,
+  "usefulness_failure": true,
+  "why": "Enough for the declared partial answer: ₹20 crore for housing finance companies, and no general figure. A full refusal is less useful than the evidence allows."
+ },
+ "expectation": {
+  "status_accepted": false,
+  "must": [],
+  "must_not": []
+ },
+ "notes": "No author's file: judged by the declared expectation (r1, r3). Expected: partially answered, ₹20 crore for housing finance companies only, start date not established, a general minimum not supported. Met: the last one. Not met: status, figure, start date. The declared failure did not occur. Known regression case, no evidence of general quality."
+}

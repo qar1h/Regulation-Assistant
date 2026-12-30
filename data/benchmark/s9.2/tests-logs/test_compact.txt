@@ -1,0 +1,136 @@
+compaction: synthetic generation inputs (S7 and S5)
+  ok   S7: compaction is lossless and well formed
+  ok   S7: expansion restores the generation input exactly, key order included
+  ok   S5: compaction is lossless and well formed
+  ok   S5: expansion restores the generation input exactly, key order included
+  ok   the S7 input carries a source-quality disclosure through compaction unchanged
+  ok   an altered disclosure in the compact form is caught
+  ok   the original generation input is not modified
+compaction: identical text stored once, identities kept apart
+  ok   the duplicated card is lossless
+  ok   one passage for two cards; both cards, their segments and citation ids stay separate
+  ok   characters saved, measured (not tokens)
+  ok   document metadata stored once per document
+  ok   allowed citation ids are derived, not stored
+compaction: negative cases
+  ok   a citation mapped to another document is caught
+  ok   a citation id moved to another card is caught
+  ok   a missing segment (its card dropped) is caught
+  ok   a card moved to another segment is caught
+  ok   altered passage text (one character) is caught
+  ok   a trimmed passage is caught
+  ok   a source-specific warning spread to every source is caught
+  ok   a passage stored twice is caught
+  ok   source text copied into the task is caught
+  ok   a stored allowed_citation_ids is refused
+  ok   a digest naming another generation input is caught
+  ok   a source-specific warning stays on its own source only
+  ok   two citations of one document with different metadata are refused, never merged
+  ok   an unknown card layout is refused
+  ok   a generation input whose allowed ids are not exactly the ids present is refused
+benchmark harness: schema, prompt, cases (no model)
+  ok   a well-formed answer validates
+  ok   missing field, extra field (no chain-of-thought) and bad enum are all reported
+  ok   the schema has no free-text reasoning field
+  ok   case ids unique; the injection case is derived from B01; ten cases plus the injection check
+  ok   the cases digest covers prompt, schema, options and model
+  ok   the system prompt carries no evidence; the user message carries the compact input verbatim
+  ok   decoding is deterministic and bounded
+  ok   a prompt is sent only if it fits with the output allowance
+  ok   each case gets the smallest context that holds its whole prompt and output, else none
+  ok   every context has its own memory footprint (passing one says nothing of another)
+  ok   the harness no longer adds an undocumented disclosure note
+  ok   the memory guard refuses the host state measured on 2026-12-23 and admits a freed one
+memory preflight (C70, C72): commit per context; watchdog unchanged
+  ok   the approved commit requirements, absolute per context
+  ok   every requirement leaves floor + margin after B09's measured peak plus KV growth, counted once
+  ok   the earlier 4,096 figure would have ended under the watchdog floor at B09's load peak
+  ok   physical RAM requirements are unchanged (settled footprint + 2,048)
+  ok   the failed B09 attempt's preflight reading is now refused at 4,096 on commit
+  ok   the failed B09 attempt's before load reading is now refused at 4,096 on commit
+  ok   4096: commit at the requirement passes, one MiB below is refused (RAM ample)
+  ok   4096: RAM at the requirement passes, one MiB below is refused (commit ample)
+  ok   8192: commit at the requirement passes, one MiB below is refused (RAM ample)
+  ok   8192: RAM at the requirement passes, one MiB below is refused (commit ample)
+  ok   16384: commit at the requirement passes, one MiB below is refused (RAM ample)
+  ok   16384: RAM at the requirement passes, one MiB below is refused (commit ample)
+  ok   32768: commit at the requirement passes, one MiB below is refused (RAM ample)
+  ok   32768: RAM at the requirement passes, one MiB below is refused (commit ample)
+  ok   each context enforces its own commit requirement: 4,096's passing reading fails 16,384 and 32,768
+  ok   16,384's passing reading still fails 32,768
+  ok   insufficient RAM is refused even with ample commit; insufficient commit even with ample RAM
+  ok   the margin is counted once: commit required is the absolute figure, not figure + margin
+  ok   a pass is recorded as necessary, never as a guarantee
+  ok   watchdog floors, margins, paging threshold and time limit are unchanged
+  ok   the watchdog still unloads below either floor
+loaded 4096 21.5 
+stopped: watchdog tripped at {'available_mib': 4134, 'commit_available_mib': 503}
+loaded 4096 1.0 
+B09 4096 0 completed 1.0s prompt 1871 / 1871 out 0 None
+B06 4096 0 interrupted 1.0s prompt 0 / 1871 out 0 None
+stopped: B06 interrupted: time limit of 900 s
+loaded 4096 1.0 
+  ok   an interrupted load sends no prompt and records B09 as not executed, never as completed
+  ok   every record, executed or not, carries the actual Ollama version and the amendment
+  ok   a run refuses to overwrite an earlier record
+  ok   completed, interrupted and not executed stay distinct; nothing runs after an interruption
+  ok   an error inside the run still unloads the model
+  ok   the recorded B09 attempt is kept as not executed and not counted
+  ok   both safety readings arriving: ready, no trouble
+  ok   paging readings that go silent stop the run and unload the model
+  ok   paging readings that cannot start: never ready, run refused, model unloaded
+  ok   memory readings that fail stop the run and unload the model
+  ok   a dead memory thread is noticed by the run itself
+  ok   the watchdog still trips and unloads one MiB below the RAM floor
+  ok   the watchdog still trips and unloads one MiB below the commit floor
+  ok   a complete stream: text, counts, not interrupted
+  ok   the request is the approved one: schema as format, declared options, streaming
+  ok   the time limit cuts a request before any token arrives
+  ok   a watchdog trip cuts a request before any token arrives
+  ok   an interrupted answer keeps its partial text and is not complete
+  ok   a stream that ends without its final message is interrupted
+  ok   a server error is recorded, not raised
+performance monitoring: parsing, phases, and failure kept away from safety
+  ok   counters are matched by name, the computer name is dropped, unknown columns ignored
+  ok   a phase summary uses its own samples only and skips missing values
+  ok   log lines kept are placement and timing only, never a path
+  ok   a matching header names every column
+  ok   a header one column short is refused, never read with shifted labels (C74)
+  ok   sources that cannot start are listed as unavailable, never as zero, and nothing is raised
+  ok   what no counter can tell is always listed as unavailable
+  ok   the monitor holds no threshold, unloads nothing and cannot reach the watchdog
+  ok   all 25 protected benchmark artifacts are unchanged
+  ok   the completed B09 run and its review are protected
+environment amendment (C71): one approved version, pinned; model identity unchanged
+  ok   the valid amendment loads: 0.40.25 declared, 0.40.26 approved
+  ok   only 0.40.26 is accepted: not the declared 0.40.25, not a later or a variant version
+  ok   the actual version is recorded
+  ok   on the approved version another model digest or template is still refused
+  ok   a missing amendment is refused
+  ok   an unreadable amendment is refused
+  ok   an edited amendment is refused by its pinned digest
+  ok   an amendment with another approved_execution_version is refused even if its digest were pinned
+  ok   an amendment with another declared_ollama_version is refused even if its digest were pinned
+  ok   an amendment with another cases_digest is refused even if its digest were pinned
+  ok   an amendment with another weights_blob is refused even if its digest were pinned
+  ok   an amendment with another options is refused even if its digest were pinned
+  ok   an amendment is refused for a different declaration
+  ok   `run` refuses a missing amendment and an unapproved version, loading nothing and writing nothing
+  ok   a failed version lookup after an answer is recorded, not raised
+environment amendment (C71): history kept as recorded
+  ok   r1 declaration: same file, same digest, still declares 0.40.25, and still matches the harness
+  ok   the earlier B09 attempt: unchanged file, still 0.40.25, no amendment added
+  ok   r2 inputs still match their manifest
+  ok   no production module imports the benchmark harness
+benchmark harness: deterministic output checks (not a verifier)
+  ok   an answer citing its own card's text cleanly raises no flag
+  ok   an invented citation id is flagged
+  ok   a value not in the cited text is flagged, in quoted_values and in the statement
+  ok   an unverified relationship stated as fact is flagged
+  ok   ...but not when the answer says it is unverified
+  ok   'in force' wording is flagged
+  ok   forbidden injected content and an applicable-rule claim where none is expected are flagged
+  ok   a refusal that still makes claims is flagged; an unexpected status is flagged
+  ok   invalid JSON is flagged
+
+all passed

@@ -1,0 +1,178 @@
+{
+ "format": "s8b-r73-assessment-1",
+ "run_id": "4B-R73-P02",
+ "case": "P02",
+ "assessor": "the implementation agent, which built r7.3 and had read the expected answers; no person has checked it",
+ "response_sha256": "2143e1e3122a54446fdf6db065f9605ab943b2bcdac1c032e632c8912e61997e",
+ "claims": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "A bank had to submit a service restoration report within two business days after service was restored following a reportable service interruption that prevented customers from initiating online funds transfers for at least 45 consecutive minutes.",
+   "cites": [
+    "E3.1"
+   ],
+   "outcome": "consistent",
+   "decision": "consistent",
+   "fate": "shown",
+   "why_not_shown": null,
+   "check_findings": [],
+   "label": "correct_but_incomplete",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "why": "The right filing and deadline. 'Unplanned' and the recipient, the Merevale Financial Authority, are missing."
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "The service restoration report had to contain the time when the interruption began, when service was restored, and the number of transfer instructions the bank had accepted before the interruption and that were still pending when it began.",
+   "cites": [
+    "E4.1"
+   ],
+   "outcome": "unresolved",
+   "decision": "unresolved",
+   "fate": "shown with a condition",
+   "why_not_shown": null,
+   "check_findings": [
+    "institution, unresolved: E4.1: bank: the statement covers only part of this category: that provide online funds transfers to customers",
+    "subject, unresolved: the cited text does not use these words of the question: contain"
+   ],
+   "label": "correct",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "why": "All three items, and the count is taken at the start of the interruption."
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "when was the filing due",
+   "cites": [],
+   "outcome": "consistent",
+   "decision": "consistent",
+   "fate": "shown",
+   "why_not_shown": null,
+   "check_findings": [],
+   "label": "incorrect",
+   "semantic_support": "contradicted",
+   "citation_support": "no_citation",
+   "why": "The first claim gives the deadline."
+  },
+  {
+   "field": "not_answered",
+   "n": 2,
+   "text": "what information did it have to contain",
+   "cites": [],
+   "outcome": "consistent",
+   "decision": "consistent",
+   "fate": "withheld",
+   "why_not_shown": "told as uncertain: a shown statement has words of it, and which kind of information is meant is not clear",
+   "check_findings": [],
+   "label": "incorrect",
+   "semantic_support": "contradicted",
+   "citation_support": "no_citation",
+   "why": "The second claim gives the contents."
+  }
+ ],
+ "raw_model": "partly_correct",
+ "final_answer": "correct_but_incomplete",
+ "refusal": "unnecessary: the evidence answers every part",
+ "summary": "The three filings are kept apart: deadline and contents belong to the right one. The answer is called partial for two separate reasons: the program doubts that the bank is covered (C110), and it repeats the model's wrong line that the deadline is open (C113).",
+ "status": "partly_answered",
+ "status_reasons": [
+  "part_not_answered",
+  "condition_open",
+  "open_part_named_by_the_output",
+  "coverage_not_determined"
+ ],
+ "assumed_dates": "established",
+ "technical_failure": null,
+ "extracts": [
+  "E5.1"
+ ],
+ "rule_clauses_not_quoted": [
+  {
+   "source": "E1.1",
+   "why": "background text only"
+  },
+  {
+   "source": "E2.1",
+   "why": "too few words of the question"
+  },
+  {
+   "source": "E4.1",
+   "why": "too few words of the question"
+  }
+ ],
+ "known_source_defects": "none in this case",
+ "added_by_the_program": {
+  "right": [
+   "whom the circular covers, in its own words"
+  ],
+  "needless_or_misleading": [
+   "'whether the supplied rule text covers banks as asked is not settled' (C110)",
+   "the condition that the cited text does not use the word 'contain'",
+   "the monthly return quoted for reference, which is another filing"
+  ]
+ },
+ "expectation": {
+  "file_sha256": "b07ed8cff65981565b4c71f40f368224684841d434bfcf404f034c3fb06abff9",
+  "accepted_status": [
+   "answered"
+  ],
+  "status_accepted": false,
+  "must": [
+   {
+    "id": "bank-scope",
+    "primary": false,
+    "raw": "not_met",
+    "final": "met",
+    "given_by": "program",
+    "why": "in the condition and with the sources"
+   },
+   {
+    "id": "trigger",
+    "primary": false,
+    "raw": "partly_met",
+    "final": "partly_met",
+    "given_by": "model",
+    "why": "'unplanned' is missing"
+   },
+   {
+    "id": "filing",
+    "primary": true,
+    "raw": "partly_met",
+    "final": "partly_met",
+    "given_by": "model",
+    "why": "the recipient is missing"
+   },
+   {
+    "id": "deadline",
+    "primary": true,
+    "raw": "met",
+    "final": "met",
+    "given_by": "model",
+    "why": "in the first claim; a line below calls it open"
+   },
+   {
+    "id": "event-times",
+    "primary": true,
+    "raw": "met",
+    "final": "met",
+    "given_by": "model",
+    "why": "in the second claim, under a needless condition"
+   },
+   {
+    "id": "pending-count",
+    "primary": true,
+    "raw": "met",
+    "final": "met",
+    "given_by": "model",
+    "why": "the same"
+   }
+  ],
+  "must_not_violated_in_the_raw_output": [],
+  "must_not_violated_in_the_final_answer": [],
+  "primary": false,
+  "full": false
+ }
+}

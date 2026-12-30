@@ -1,0 +1,69 @@
+scope label 2: what the statement includes, excludes and leaves open
+  ok   12952: seven groups included, eight excluded, whole quotation
+  ok   12952 against NBFCs in general: covers listed categories only, so no match
+  ok   12957: the groups to which it applies only partly are kept
+  ok   an undetected statement and an absence of wording are different answers
+  ok   the scope record is not modified
+  ok   an explicit scope without its quotation is refused
+  ok   an unknown scope without its reason is refused
+  ok   a revision-1 record is refused: it never looked for exclusions
+relationship label: what a record is, and what it does not establish
+  ok   each kind of record gets its own name; only a stated whole replacement says yes
+  ok   a replacement whose pair is not identified does not say yes
+  ok   order from the two issue dates
+  ok   without both dates, or with equal ones, or reversed, the order is not assumed
+  ok   the date keeps its basis
+  ok   a missing date stays missing
+the assessment of each earlier circular
+  ok   consolidations, an unidentified pair and a withdrawal together establish nothing
+  ok   a stated replacement is found beside a consolidation
+  ok   a withdrawal without any relationship: not established, and the withdrawal is still listed
+  ok   a question about a date gets no row for documents that are only withdrawn
+  ok   nothing says that no replacement exists
+view 3
+  ok   the text reads back to every fact
+  ok   its version, and that it may be a production candidate
+  ok   no relationship row speaks of superseding or superseded, whatever its type
+  ok   R3 is a consolidation of an unidentified pair, and says that it establishes no replacement
+  ok   Correction 0 alone is its own version, with the old relationship rows
+  ok   Correction A changes the relationship rows and nothing else
+  ok   labels of the wrong revision, or missing ones, are refused
+  ok   rendering is deterministic and changes nothing
+damage is caught
+  ok   a consolidation renamed as a replacement
+  ok   a record that claims to establish a replacement
+  ok   an unidentified pair presented as identified
+  ok   later and earlier swapped
+  ok   the assessment removed
+scope in the text, on the real corpus
+  ok   B01 reads back
+  ok   12952: included and excluded groups, by name
+  ok   a group limited by the source is never listed as excluded whole
+  ok   each statement is quoted once and whole, however many citations use it
+  ok   a document without a found statement says which kind of unknown it is
+  ok   B01 damage is caught: an applicability row removed
+  ok   B01 damage is caught: one word of an applicability statement
+  ok   B01 damage is caught: an exclusion cut from the end of a statement
+  ok   B01 damage is caught: an excluded group dropped
+  ok   B01 damage is caught: an included group added
+  ok   B01 damage is caught: the limit of a group dropped
+  ok   B01 damage is caught: HFC turned into NBFC
+B09: six consolidations, and the answer the 4B gave
+  ok   reads back
+  ok   all six are consolidations; one pair is not identified; none establishes a replacement
+  ok   each later circular keeps its own number and reference
+  ok   the assessment: not established by the supplied records, and the withdrawal is listed
+  ok   the withdrawal date is still in the text
+  ok   an inherited date is not shown as established
+  ok   damage is caught: two later circulars swapped
+  ok   damage is caught: a reference moved to another record
+  ok   damage is caught: the date made established
+  ok   the 4B's claim 2 is caught: it cites R2 and names R1's circular, in the statement and as a document number
+  ok   the other five claims name the right circulars
+  ok   all six claims call a consolidation a supersession, and all six are caught
+  ok   a correct statement raises nothing
+  ok   a reference that no record holds is caught
+  ok   a longer reference is not mistaken for a shorter one
+  ok   a stated replacement may be called one
+
+all passed

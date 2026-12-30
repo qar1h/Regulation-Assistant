@@ -13,6 +13,7 @@ import re
 import pandas as pd
 
 from ..parse.normalize import normalize_ref
+from .refs import OfficialList
 
 LISTS = ["withdrawn_dor", "withdrawn_dos", "withdrawn_rra2"]
 EDGES = pathlib.Path("data/graph/candidate_edges.jsonl")
@@ -74,13 +75,12 @@ def main():
     docs = {d["id"]: d for d in (json.loads(l) for l in DOCS.open(encoding="utf-8"))}
     ann = [e for e in edges if e["source"] == "annex_link"]
 
-    rows = []
+    official, rows = OfficialList.load(), []
     for e in ann:
         ref = e.get("target_ref") or ""
         core = re.sub(r"DATED.*$", "", ref)
         core = re.sub(r"^RBI/\d{4}-\d{2,4}/\d+", "", core).strip("/ .")
-        on_list = (e.get("superseded_id") in ids) or (ref in refs) or (
-            len(core) >= 9 and any(core in r or r in core for r in refs if len(r) >= 9))
+        on_list = official.match(e.get("superseded_id"), ref, e.get("target_date"))
         rows.append({
             "superseded_id": e["superseded_id"],
             "prefix": dept_prefix(core or ref),

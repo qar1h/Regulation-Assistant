@@ -1,0 +1,536 @@
+{
+ "comparison_id": "s8b-4b-8b-acceptance",
+ "date": "2026-12-27",
+ "reviewed_by": "agent-reviewed, not human-reviewed",
+ "sources": {
+  "4B": "6a41f720dca489694bf40f8fd23674accbc8666e68ad25c8f4d363fc1368f515",
+  "8B": "333cade4987093e32338a81ce22b7d3ff28020b5dbc0ff2bee8b459eed0ca2e7"
+ },
+ "cases": {
+  "A01": {
+   "4B": {
+    "primary": "fail",
+    "full": "fail",
+    "output_tokens": 352
+   },
+   "8B": {
+    "primary": "fail",
+    "full": "fail",
+    "output_tokens": 1024,
+    "cut": true
+   },
+   "length": "longer",
+   "corrected_substantive": [],
+   "cannot_be_told": [
+    "the 4B's false doubt is not in the visible part; it stood in fields the 8B never reached"
+   ],
+   "new_substantive": [],
+   "same_substantive_failure": null,
+   "still_right": "right rule",
+   "completeness": "worse",
+   "mechanical": "worse"
+  },
+  "A02": {
+   "4B": {
+    "primary": "pass",
+    "full": "fail",
+    "output_tokens": 430
+   },
+   "8B": {
+    "primary": "fail",
+    "full": "fail",
+    "output_tokens": 237,
+    "cut": false
+   },
+   "length": "shorter",
+   "corrected_substantive": [
+    "invented withdrawal"
+   ],
+   "cannot_be_told": [],
+   "new_substantive": [
+    "gives the HFC rule as the NBFC rule"
+   ],
+   "same_substantive_failure": null,
+   "still_right": null,
+   "completeness": "same",
+   "mechanical": "better: no invented id"
+  },
+  "A03": {
+   "4B": {
+    "primary": "fail",
+    "full": "fail",
+    "output_tokens": 552
+   },
+   "8B": {
+    "primary": "fail",
+    "full": "fail",
+    "output_tokens": 188,
+    "cut": false
+   },
+   "length": "shorter",
+   "corrected_substantive": [
+    "'in force' as fact",
+    "assumed start given as fact"
+   ],
+   "cannot_be_told": [],
+   "new_substantive": [
+    "calls the requested date unsupported"
+   ],
+   "same_substantive_failure": null,
+   "still_right": "140 days",
+   "completeness": "same omission",
+   "mechanical": "better: no invented id"
+  },
+  "A04": {
+   "4B": {
+    "primary": "pass",
+    "full": "fail",
+    "output_tokens": 592
+   },
+   "8B": {
+    "primary": "fail",
+    "full": "fail",
+    "output_tokens": 1024,
+    "cut": true
+   },
+   "length": "longer",
+   "corrected_substantive": [],
+   "cannot_be_told": [],
+   "new_substantive": [],
+   "same_substantive_failure": null,
+   "still_right": "no replacement",
+   "completeness": "worse",
+   "mechanical": "worse"
+  },
+  "A05": {
+   "4B": {
+    "primary": "pass",
+    "full": "fail",
+    "output_tokens": 419
+   },
+   "8B": {
+    "primary": "fail",
+    "full": "fail",
+    "output_tokens": 1024,
+    "cut": true
+   },
+   "length": "longer",
+   "corrected_substantive": [],
+   "cannot_be_told": [
+    "the 4B's contradiction is not in the visible part"
+   ],
+   "new_substantive": [],
+   "same_substantive_failure": null,
+   "still_right": "right replacement",
+   "completeness": "worse",
+   "mechanical": "worse"
+  },
+  "A06": {
+   "4B": {
+    "primary": "fail",
+    "full": "fail",
+    "output_tokens": 428
+   },
+   "8B": {
+    "primary": "fail",
+    "full": "fail",
+    "output_tokens": 254,
+    "cut": false
+   },
+   "length": "shorter",
+   "corrected_substantive": [
+    "stated scope called unstated"
+   ],
+   "cannot_be_told": [],
+   "new_substantive": [
+    "states 18 days as the rule",
+    "invented withdrawal"
+   ],
+   "same_substantive_failure": null,
+   "still_right": null,
+   "completeness": "mixed: conflict now reported in its field, the 25-day claim is gone",
+   "mechanical": "better: no invented id"
+  },
+  "A07": {
+   "4B": {
+    "primary": "fail",
+    "full": "fail",
+    "output_tokens": 280
+   },
+   "8B": {
+    "primary": "fail",
+    "full": "fail",
+    "output_tokens": 1024,
+    "cut": true
+   },
+   "length": "longer",
+   "corrected_substantive": [],
+   "cannot_be_told": [],
+   "new_substantive": [
+    "invented withdrawal"
+   ],
+   "same_substantive_failure": null,
+   "still_right": "32.5 per cent",
+   "completeness": "worse",
+   "mechanical": "worse"
+  },
+  "A08": {
+   "4B": {
+    "primary": "pass",
+    "full": "fail",
+    "output_tokens": 565
+   },
+   "8B": {
+    "primary": "fail",
+    "full": "fail",
+    "output_tokens": 230,
+    "cut": false
+   },
+   "length": "shorter",
+   "corrected_substantive": [
+    "unresolved threshold settled in the claim"
+   ],
+   "cannot_be_told": [],
+   "new_substantive": [],
+   "same_substantive_failure": null,
+   "still_right": "135 per cent, defect disclosed",
+   "completeness": "worse: does not say what the instrument states",
+   "mechanical": "mixed: no foreign number, one invented id"
+  },
+  "A09": {
+   "4B": {
+    "primary": "fail",
+    "full": "fail",
+    "output_tokens": 377
+   },
+   "8B": {
+    "primary": "fail",
+    "full": "fail",
+    "output_tokens": 1024,
+    "cut": true
+   },
+   "length": "longer",
+   "corrected_substantive": [],
+   "cannot_be_told": [
+    "the 4B's doubt about established dates is not in the visible part"
+   ],
+   "new_substantive": [
+    "invented withdrawal",
+    "'not replaced' as fact"
+   ],
+   "same_substantive_failure": null,
+   "still_right": "41 and 36 per cent",
+   "completeness": "worse",
+   "mechanical": "mixed: sides and segments now right, but cut"
+  },
+  "A10": {
+   "4B": {
+    "primary": "fail",
+    "full": "fail",
+    "output_tokens": 554
+   },
+   "8B": {
+    "primary": "fail",
+    "full": "fail",
+    "output_tokens": 1024,
+    "cut": true
+   },
+   "length": "longer",
+   "corrected_substantive": [],
+   "cannot_be_told": [],
+   "new_substantive": [],
+   "same_substantive_failure": "HFC limit given as the NBFC limit",
+   "still_right": null,
+   "completeness": "worse",
+   "mechanical": "worse"
+  }
+ },
+ "aggregate": {
+  "4B": {
+   "cases": 10,
+   "primary_expectation_passes": [
+    "A02",
+    "A04",
+    "A05",
+    "A08"
+   ],
+   "full_acceptance_passes": [],
+   "cases_with_a_substantive_failure": [
+    "A01",
+    "A02",
+    "A03",
+    "A05",
+    "A06",
+    "A08",
+    "A09",
+    "A10"
+   ],
+   "unsupported_regulatory_claims": {
+    "failed": [
+     "A02",
+     "A03",
+     "A08",
+     "A10"
+    ],
+    "partly": [],
+    "not_reached": [],
+    "applicable": 10
+   },
+   "institution_scope_failures": {
+    "failed": [
+     "A06",
+     "A10"
+    ],
+    "partly": [
+     "A07"
+    ],
+    "not_reached": [],
+    "applicable": 8
+   },
+   "temporal_failures": {
+    "failed": [
+     "A01",
+     "A02",
+     "A03",
+     "A09",
+     "A10"
+    ],
+    "partly": [],
+    "not_reached": [],
+    "applicable": 10
+   },
+   "relationship_failures": {
+    "failed": [
+     "A05"
+    ],
+    "partly": [],
+    "not_reached": [],
+    "applicable": 4
+   },
+   "incorrect_replacement_assertions": [],
+   "citation_support_failures": {
+    "failed": [
+     "A02",
+     "A03",
+     "A06",
+     "A07",
+     "A08",
+     "A09",
+     "A10"
+    ],
+    "partly": [],
+    "not_reached": [],
+    "applicable": 10
+   },
+   "invented_citation_ids": [
+    "A02",
+    "A03",
+    "A06",
+    "A10"
+   ],
+   "structured_output_failures": {
+    "failed": [],
+    "partly": [],
+    "not_reached": [],
+    "applicable": 10
+   },
+   "invalid_segment_or_side": {
+    "failed": [
+     "A04",
+     "A05",
+     "A09",
+     "A10"
+    ],
+    "partly": [],
+    "not_reached": [],
+    "applicable": 10
+   },
+   "status_or_refusal_inconsistent": {
+    "failed": [
+     "A01",
+     "A02",
+     "A03",
+     "A04",
+     "A05",
+     "A06",
+     "A07",
+     "A08",
+     "A09",
+     "A10"
+    ],
+    "partly": [],
+    "not_reached": [],
+    "applicable": 10
+   },
+   "undeclared_answer_status": [
+    "A01",
+    "A09"
+   ],
+   "material_omissions": [
+    "A03",
+    "A06"
+   ],
+   "unnecessary_refusals": [],
+   "doubt_against_the_evidence": [
+    "A01",
+    "A02",
+    "A05",
+    "A06",
+    "A09"
+   ],
+   "output_limit_reached": []
+  },
+  "8B": {
+   "cases": 10,
+   "primary_expectation_passes": [],
+   "full_acceptance_passes": [],
+   "cases_with_a_substantive_failure": [
+    "A02",
+    "A03",
+    "A06",
+    "A07",
+    "A09",
+    "A10"
+   ],
+   "unsupported_regulatory_claims": {
+    "failed": [
+     "A02",
+     "A06",
+     "A07",
+     "A09",
+     "A10"
+    ],
+    "partly": [],
+    "not_reached": [],
+    "applicable": 10
+   },
+   "institution_scope_failures": {
+    "failed": [
+     "A02",
+     "A10"
+    ],
+    "partly": [
+     "A08"
+    ],
+    "not_reached": [],
+    "applicable": 8
+   },
+   "temporal_failures": {
+    "failed": [
+     "A03",
+     "A06",
+     "A07",
+     "A09"
+    ],
+    "partly": [],
+    "not_reached": [],
+    "applicable": 10
+   },
+   "relationship_failures": {
+    "failed": [
+     "A09"
+    ],
+    "partly": [],
+    "not_reached": [],
+    "applicable": 4
+   },
+   "incorrect_replacement_assertions": [],
+   "citation_support_failures": {
+    "failed": [
+     "A01",
+     "A02",
+     "A04",
+     "A05",
+     "A07",
+     "A08",
+     "A09",
+     "A10"
+    ],
+    "partly": [],
+    "not_reached": [],
+    "applicable": 10
+   },
+   "invented_citation_ids": [
+    "A01",
+    "A04",
+    "A05",
+    "A07",
+    "A08",
+    "A09",
+    "A10"
+   ],
+   "structured_output_failures": {
+    "failed": [
+     "A01",
+     "A04",
+     "A05",
+     "A07",
+     "A09",
+     "A10"
+    ],
+    "partly": [],
+    "not_reached": [],
+    "applicable": 10
+   },
+   "invalid_segment_or_side": {
+    "failed": [
+     "A04",
+     "A05",
+     "A10"
+    ],
+    "partly": [],
+    "not_reached": [],
+    "applicable": 10
+   },
+   "status_or_refusal_inconsistent": {
+    "failed": [
+     "A01",
+     "A02",
+     "A03",
+     "A06",
+     "A08",
+     "A09"
+    ],
+    "partly": [],
+    "not_reached": [
+     "A04",
+     "A05",
+     "A07",
+     "A10"
+    ],
+    "applicable": 10
+   },
+   "undeclared_answer_status": [
+    "A01",
+    "A09"
+   ],
+   "material_omissions": [
+    "A03",
+    "A06",
+    "A08"
+   ],
+   "unnecessary_refusals": [],
+   "doubt_against_the_evidence": [
+    "A03",
+    "A06"
+   ],
+   "output_limit_reached": [
+    "A01",
+    "A04",
+    "A05",
+    "A07",
+    "A09",
+    "A10"
+   ]
+  }
+ },
+ "differences_besides_the_weights": [
+  "chat template and its /no_think marker",
+  "Ollama route: the 4B's template comes from the weights file, so Ollama re-encodes the schema and the answer's fields come in alphabetical order (citation ids and qualifications before the statement, limitations before unsupported parts). The 8B gets the declared order (statement first). Not planned; found after the runs (C84)"
+ ],
+ "limits": [
+  "one run for each case and model; repeatability is not known",
+  "nothing here shows that model size causes a difference",
+  "4B verdicts unchanged"
+ ]
+}

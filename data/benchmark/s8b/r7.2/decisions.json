@@ -1,0 +1,23 @@
+{
+ "record_id": "s8b-r72-decisions-1",
+ "recorded": "2026-12-28",
+ "source": "brief 'S8-B - Final targeted r7.2 corrections and independent-author preparation' of the architecture review",
+ "r7.1_regression": {
+  "review": "accepted as a valid development experiment",
+  "N01_to_N08": {
+   "full_acceptance": {"r6": "3 of 8", "r7.1": "4 of 8"},
+   "main_expectation": {"r6": "3 of 8", "r7.1": "6 of 8"},
+   "required_points_met": {"r6": "18 of 28", "r7.1": "26 of 28"},
+   "status_accepted": {"r6": "6 of 8", "r7.1": "5 of 8"},
+   "of_the_26_points": "14 come from deterministic software, not from claims of the model"
+  },
+  "claim_check": "the model generated no incorrect claim in N01 to N08, so zero incorrect claims displayed does not demonstrate successful semantic checking",
+  "B09": "a completed generation with a recorded safety stop; its performance stays out of comparisons of normal running time",
+  "B01": "remains an interpretation failure, despite useful quoted evidence",
+  "N08": "remains a completeness failure",
+  "human_validation": "none"
+ },
+ "approved": ["C102, together with the unsupported claim of B09", "C104", "C105", "a versioned freeze r7.2", "offline compatibility of the runner", "an author specification for four fresh cases"],
+ "not_approved": ["any generation", "writing or commissioning the four fresh cases", "C91 and C92 (a separate task after S8-B closes)", "tuning for B01, N05 or N08", "a change to prompt, schema, evidence, scope, graph, retrieval, index, model or settings", "S8-C, S9, Phase 6"],
+ "historical_results_changed": []
+}

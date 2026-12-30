@@ -1,0 +1,1711 @@
+{
+ "benchmark": "S7 integrated S5 + S7 (src/retrieve/benchmark_pipeline.py)",
+ "gold_read": false,
+ "reference_date": "2026-12-23",
+ "earlier_figures_F22": {
+  "single_date": {
+   "measured_bs1_seconds": [
+    26.7,
+    27.4
+   ],
+   "pairs": 30
+  },
+  "named_document": {
+   "measured_bs1_seconds": [
+    67.2,
+    63.4
+   ],
+   "pairs": 31
+  },
+  "full_year": {
+   "estimated_seconds": [
+    41,
+    58
+   ],
+   "distinct_pairs": 46,
+   "occurrences": 240
+  },
+  "comparison": {
+   "estimated_seconds": [
+    72,
+    101
+   ],
+   "distinct_pairs": 78,
+   "occurrences": 390
+  }
+ },
+ "identical_rankings_across_processes_and_strategies": {
+  "single_date": true,
+  "named_document": true,
+  "full_year": true,
+  "comparison": true,
+  "single_date_repeat_in_process": true
+ },
+ "harness_agreement": {
+  "pairs": 60,
+  "seconds": 72.3668786000053,
+  "identical": 60,
+  "max_abs_diff": 0.0,
+  "scorer_fingerprint": "488374817c4acb0edc323408e70594e82576e8d1349a8d065b75f70042af7afe",
+  "rows": [
+   {
+    "bin": "short",
+    "qid": "DEV-04",
+    "text_hash": "8b6150c073a7f9f4dd049071cfc179938d49a77e780280eb8e140be8bb0a91cf",
+    "harness": -3.2377395629882812,
+    "production": -3.2377395629882812,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "short",
+    "qid": "DEV-03",
+    "text_hash": "ed528f55e7890416153635a05e0860630dfcd529847d54790b88f41822a5f4d9",
+    "harness": -2.291455030441284,
+    "production": -2.291455030441284,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "short",
+    "qid": "DEV-25",
+    "text_hash": "f259e2c5335e551d349e61a5f7b56e8a510c01dea12549544bc511eef7e63c1b",
+    "harness": -2.160360097885132,
+    "production": -2.160360097885132,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "short",
+    "qid": "DEV-19",
+    "text_hash": "10e76a404a030c60142cba3f4b1860eeb4340bf8879d7ccc511ea3c674799138",
+    "harness": -4.304332733154297,
+    "production": -4.304332733154297,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "short",
+    "qid": "DEV-44",
+    "text_hash": "d08638cc4ca57488e43027b4b996c1ecd33a2322f9aafe7842c4413b09948550",
+    "harness": -7.324995040893555,
+    "production": -7.324995040893555,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "short",
+    "qid": "DEV-24",
+    "text_hash": "45df91f84f7bf3bac251a944de6b3af6f5242f2e0a94f63776e3f31596959336",
+    "harness": -3.9953274726867676,
+    "production": -3.9953274726867676,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "short",
+    "qid": "DEV-11",
+    "text_hash": "e27db400312dd3dd381e8b1d928a9cef1dc37462910d7bd3c3f8c5a21e239d73",
+    "harness": -7.176194190979004,
+    "production": -7.176194190979004,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "short",
+    "qid": "DEV-12",
+    "text_hash": "3f81d9d254d38a5519cd258632d0e6fad9b4623263733c867e11d3347bacb82f",
+    "harness": -10.56756591796875,
+    "production": -10.56756591796875,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "short",
+    "qid": "DEV-17",
+    "text_hash": "4ffc27762b936682e67e9a65aa6e79a523edb172ede3a03c82c04199a8dbe596",
+    "harness": -6.867351531982422,
+    "production": -6.867351531982422,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "short",
+    "qid": "DEV-09",
+    "text_hash": "1412cb684caf42a339e653eea3ce7e948ea5352c514a83691fb623401b17e90a",
+    "harness": -8.405881881713867,
+    "production": -8.405881881713867,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "short",
+    "qid": "DEV-14",
+    "text_hash": "be44d0664c90824ab71901d2313c6cb2c476b1c1e05953c3626b5744084b04da",
+    "harness": -7.86623477935791,
+    "production": -7.86623477935791,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "short",
+    "qid": "DEV-20",
+    "text_hash": "b5397b0a9d81134a6d4999dc874640bdf75a608f8f46c123e83d6e6b38a3f976",
+    "harness": -6.705984592437744,
+    "production": -6.705984592437744,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "short",
+    "qid": "S5-year",
+    "text_hash": "666ac560eb3fa75a2e984ab8c9a37c0a86b6caa2146ffe15dbe8793e2053a373",
+    "harness": -5.967989921569824,
+    "production": -5.967989921569824,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "short",
+    "qid": "DEV-23",
+    "text_hash": "96fc9992873911f82aec244b0919655dd8692383a40265b9f619f8e7753e53dc",
+    "harness": -5.3239006996154785,
+    "production": -5.3239006996154785,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "short",
+    "qid": "DEV-06",
+    "text_hash": "4cbf9a70debde6cd6472769d35d979eb53f64437ff3b22d119dab114bbac9ede",
+    "harness": -7.607610702514648,
+    "production": -7.607610702514648,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "short",
+    "qid": "DEV-26",
+    "text_hash": "55b8e6414a28dede783f106b08c971a39451efd2bb5440fae3244b47a3cca5fc",
+    "harness": -5.207990646362305,
+    "production": -5.207990646362305,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "short",
+    "qid": "DEV-10",
+    "text_hash": "5d710c8e15f6a66b7a1dd9299d40b7cd75f03289a91030036c7da4bb988c1ea8",
+    "harness": -7.6296892166137695,
+    "production": -7.6296892166137695,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "short",
+    "qid": "DEV-29",
+    "text_hash": "2e6b72bdf21e7daa87d9ef630aff6faf3587e4c1d3db0d670de312275fda9654",
+    "harness": -7.835555076599121,
+    "production": -7.835555076599121,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "short",
+    "qid": "DEV-22",
+    "text_hash": "3eaaebce53349049a97520b382b3019bc4cf82d960499821cdc4ea02acac44e4",
+    "harness": -7.706007957458496,
+    "production": -7.706007957458496,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "short",
+    "qid": "DEV-43",
+    "text_hash": "a213136f309d611aa37957e1ffc79e34d12dc2547a62fd26261c8cbd39134d38",
+    "harness": -4.002157211303711,
+    "production": -4.002157211303711,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "medium",
+    "qid": "DEV-42",
+    "text_hash": "72a9de17b3e346d6a975bcf12cc8e1794a50e74c489636355dc22e58e030b903",
+    "harness": -6.111220836639404,
+    "production": -6.111220836639404,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "medium",
+    "qid": "DEV-02",
+    "text_hash": "ceb821be9e74e43faca5606b27003d3e9780b8c1eaee20bcbcd06c2bccd1e08e",
+    "harness": -5.151311874389648,
+    "production": -5.151311874389648,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "medium",
+    "qid": "DEV-21",
+    "text_hash": "892384d9ac46b0c12367f8daf8393cbcd089850c303a841a4aaa5ed88b8a14b6",
+    "harness": 1.787377119064331,
+    "production": 1.787377119064331,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "medium",
+    "qid": "DEV-35",
+    "text_hash": "06430acef3ffa60169b7ae6cc1adfba23cc829879cf3d37c59459bd34a569097",
+    "harness": 0.12330017238855362,
+    "production": 0.12330017238855362,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "medium",
+    "qid": "DEV-12",
+    "text_hash": "122b11bd09d263002ff7af8e6ca7f172c894f6a0922bb5a37278b8df8f0d1c65",
+    "harness": -5.537951469421387,
+    "production": -5.537951469421387,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "medium",
+    "qid": "DEV-44",
+    "text_hash": "8bbc5b1f395430ed83dd824ae7b053db6cc21f4a19bd4ddb230e2d2f52bfd3fe",
+    "harness": -3.3635125160217285,
+    "production": -3.3635125160217285,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "medium",
+    "qid": "DEV-18",
+    "text_hash": "e1daac6d69de0e2922dbcd23d3821d387337876218d9f66787daaa205030cae8",
+    "harness": -3.646603584289551,
+    "production": -3.646603584289551,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "medium",
+    "qid": "DEV-19",
+    "text_hash": "91395c9c269d7a34c1cb6ea91842ccec58e7cefe87e816ca276bee6145b619e5",
+    "harness": -5.528834342956543,
+    "production": -5.528834342956543,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "medium",
+    "qid": "DEV-27",
+    "text_hash": "fedd04a2f083928c607e438d19c11645df083e841cfb87a27d10a0fd69141f93",
+    "harness": -0.13788051903247833,
+    "production": -0.13788051903247833,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "medium",
+    "qid": "DEV-29",
+    "text_hash": "e48bf019d97500d494f9c3503db012f012923363e9891389943a9714bc545037",
+    "harness": -9.145621299743652,
+    "production": -9.145621299743652,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "medium",
+    "qid": "DEV-07",
+    "text_hash": "9e49d75d4025359d7854032091076f359e9031da84219e93640af756a305b979",
+    "harness": -1.7214462757110596,
+    "production": -1.7214462757110596,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "medium",
+    "qid": "DEV-32",
+    "text_hash": "b38117add786bc776042c75be8ff3ff63537b1edde7350db1ba231cac208a367",
+    "harness": -8.865177154541016,
+    "production": -8.865177154541016,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "medium",
+    "qid": "DEV-09",
+    "text_hash": "fa86082fa1e5c64bc16e0e55c35d761cbdcfe1ecafd8b4b01a6efa33d7b831b1",
+    "harness": -3.476043224334717,
+    "production": -3.476043224334717,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "medium",
+    "qid": "DEV-17",
+    "text_hash": "5ec3cd6268511552423b026299aa86859b7818680110911260933e9eeaf12c4f",
+    "harness": -4.939583778381348,
+    "production": -4.939583778381348,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "medium",
+    "qid": "DEV-01",
+    "text_hash": "cb921ac12ff6ab0af1ddcc05ea824ea1694185cb6556da0e7052ab1edc854229",
+    "harness": -3.315858840942383,
+    "production": -3.315858840942383,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "medium",
+    "qid": "DEV-25",
+    "text_hash": "33ab6ebe9eee489a512cea2cb88e0e0effa78066dace577090cde194eeb7e3a9",
+    "harness": 0.9557294845581055,
+    "production": 0.9557294845581055,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "medium",
+    "qid": "DEV-05",
+    "text_hash": "b61e66b1f5a3655d7ed240f18c03ca8eeb20e979878095b2bf580ae25c07a69d",
+    "harness": 0.44493502378463745,
+    "production": 0.44493502378463745,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "medium",
+    "qid": "DEV-03",
+    "text_hash": "b6ee74105c0651ff9a7d0b91be56eafade6328943d79544972a241b204bf711e",
+    "harness": -2.0011720657348633,
+    "production": -2.0011720657348633,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "medium",
+    "qid": "S5-year",
+    "text_hash": "28236501db7b499587d8301653160cee824efdbbd555f67c3def234311f01d48",
+    "harness": -0.07243738323450089,
+    "production": -0.07243738323450089,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "medium",
+    "qid": "DEV-04",
+    "text_hash": "daf914b699ae9b7396ba9b3b410defc410b1dc9fa25c67a195a0b83cec700ab7",
+    "harness": -3.822421073913574,
+    "production": -3.822421073913574,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "long",
+    "qid": "DEV-10",
+    "text_hash": "d9ba4d4a6b194e7fd7dd6db6affc96aabe10a90d812c902c22ab9d9fafb47da4",
+    "harness": -4.70980167388916,
+    "production": -4.70980167388916,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "long",
+    "qid": "DEV-28",
+    "text_hash": "8a85a586a953e1271dca6caef83b02d6928637fefe528d813b1e722c1e57101f",
+    "harness": -1.3099863529205322,
+    "production": -1.3099863529205322,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "long",
+    "qid": "DEV-13",
+    "text_hash": "414aef1ab10b464b560dda447bdc713cecf684191184d329a63691ca0f499e51",
+    "harness": -0.9135867953300476,
+    "production": -0.9135867953300476,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "long",
+    "qid": "DEV-44",
+    "text_hash": "88946a3f48b4129802dd6b6cadd105be508dfbb98318c326cf7f70b0751ef0e7",
+    "harness": -3.0491576194763184,
+    "production": -3.0491576194763184,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "long",
+    "qid": "DEV-18",
+    "text_hash": "3f453c634218b1023bdd0be0551951f3889829f3024941e082b04ff9973a6080",
+    "harness": -1.4495775699615479,
+    "production": -1.4495775699615479,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "long",
+    "qid": "DEV-24",
+    "text_hash": "15759915e63ed2e77c478f90663983a6dc1cdd7e8e581f327f4ab14a5862edb7",
+    "harness": 0.7935140132904053,
+    "production": 0.7935140132904053,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "long",
+    "qid": "DEV-23",
+    "text_hash": "47e0ba7af0f5570b5d3feca9b14169f914717e00cc52a82457dae76c5ac1ecac",
+    "harness": -4.688636779785156,
+    "production": -4.688636779785156,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "long",
+    "qid": "DEV-25",
+    "text_hash": "e15add5cb7a167c137eda5239920fedd2ef2ba6e33790e56c1d961a4bbfa0f2b",
+    "harness": -0.2458968162536621,
+    "production": -0.2458968162536621,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "long",
+    "qid": "DEV-12",
+    "text_hash": "324fb6b757c93951909843c409200cb5559031541715727d8fd9b43786270029",
+    "harness": -5.135185241699219,
+    "production": -5.135185241699219,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "long",
+    "qid": "DEV-10",
+    "text_hash": "fe598916108142cde9b5277a62443a31af4eac52730e146979334ecbb5fe880c",
+    "harness": -6.062178611755371,
+    "production": -6.062178611755371,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "long",
+    "qid": "DEV-14",
+    "text_hash": "1bd3a2f27cafe2accefec9df61eb8036d573ba3cc029d3c4f81d31b91ac01f15",
+    "harness": -3.918234348297119,
+    "production": -3.918234348297119,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "long",
+    "qid": "DEV-09",
+    "text_hash": "755e55522032480f3c1ffd34c1d6a5dc0bf4e7fab3e6b160b7c5cd8ddb6117eb",
+    "harness": -6.537023067474365,
+    "production": -6.537023067474365,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "long",
+    "qid": "DEV-04",
+    "text_hash": "1346bdf5c7ace1ddf0290c30b686af2a3982c0874cfcfe4ba639d1c10e33cc4e",
+    "harness": 0.7190356254577637,
+    "production": 0.7190356254577637,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "long",
+    "qid": "DEV-07",
+    "text_hash": "5a0fc38eb5fba5f13e1e099d35fde9a32f6c43cd9a845fbfb41f3b777251fa6c",
+    "harness": 0.9490180611610413,
+    "production": 0.9490180611610413,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "long",
+    "qid": "S5-year",
+    "text_hash": "f4566f65a88597f8a16d2cd3c100b0ae44457a5e28d41ddc5d23772e31a8b475",
+    "harness": -0.7316003441810608,
+    "production": -0.7316003441810608,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "long",
+    "qid": "DEV-17",
+    "text_hash": "e76c39b0a7c9ac6704a667b98354d3f9db3f31d6c5e6f13200e21a61684f43d2",
+    "harness": -4.463535308837891,
+    "production": -4.463535308837891,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "long",
+    "qid": "DEV-32",
+    "text_hash": "e76c39b0a7c9ac6704a667b98354d3f9db3f31d6c5e6f13200e21a61684f43d2",
+    "harness": -5.32793664932251,
+    "production": -5.32793664932251,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "long",
+    "qid": "DEV-05",
+    "text_hash": "7df3b18979b88e75da00bb22f50afb68012399525c9429f812f01005aef300fa",
+    "harness": -1.124145269393921,
+    "production": -1.124145269393921,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "long",
+    "qid": "DEV-43",
+    "text_hash": "e3a03290f02a24e4da9dc2fd5666b265e62d9bc43e0cf98fea91853f063133b1",
+    "harness": -5.367855548858643,
+    "production": -5.367855548858643,
+    "abs_diff": 0.0
+   },
+   {
+    "bin": "long",
+    "qid": "DEV-06",
+    "text_hash": "5b5ec219260ada3956c4d0284564dd088f387d355c33db37f3721df9f9b12c13",
+    "harness": -6.4987382888793945,
+    "production": -6.4987382888793945,
+    "abs_diff": 0.0
+   }
+  ]
+ },
+ "runs": {
+  "resident": {
+   "strategy": "resident",
+   "rerank_config_fingerprint": "a12f382769a14297f88cdfe08ed4b754bda5781eb4f7662d37b01f33eb977d90",
+   "scorer": {
+    "model_id": "BAAI/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "scoring_settings": {
+     "model": "BAAI/bge-reranker-v2-m3",
+     "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+     "weights_file": "model.safetensors",
+     "weights_sha256": "d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286",
+     "tokenizer_sha256": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15",
+     "device": "cpu",
+     "dtype": "float32",
+     "threads": 8,
+     "batch_size": 1,
+     "max_length": 2048,
+     "truncation": false,
+     "input": "question_and_searchentry_text",
+     "score": "raw_logit"
+    },
+    "architecture": [
+     "XLMRobertaForSequenceClassification"
+    ],
+    "num_labels": 1,
+    "dtype": "torch.float32",
+    "device": "cpu",
+    "threads": 8,
+    "threads_before_load": 8,
+    "attn_implementation": "sdpa",
+    "position_limit": 8192,
+    "max_length": 2048,
+    "input_format": "tokenizer_pair(question, searchentry_text); no header, no prefix, no truncation",
+    "truncation": false,
+    "score": "raw logit; not a probability of answer correctness; no threshold",
+    "libraries": {
+     "torch": "2.14.0+cpu",
+     "transformers": "5.16.1",
+     "tokenizers": "0.23.2",
+     "safetensors": "0.8.0",
+     "numpy": "2.4.6",
+     "python": "3.11.9"
+    },
+    "verification": {
+     "snapshot": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+     "weights_blob_name_matches": true,
+     "weights_sha256_verified": "d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286",
+     "tokenizer_sha256_verified": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15",
+     "seconds": 6.305582900007721
+    },
+    "load": {
+     "verify_seconds": 6.305582900007721,
+     "load_seconds": 2.5272301000077277,
+     "total_seconds": 8.833294099982595
+    },
+    "fingerprint": "488374817c4acb0edc323408e70594e82576e8d1349a8d065b75f70042af7afe"
+   },
+   "cases": [
+    {
+     "case": "single_date",
+     "qid": "S5-single_date",
+     "question": "What was the prudential norm for NBFC investments on 15 March 2011?",
+     "state": "retrieved",
+     "intent": "point_in_time",
+     "segments": 1,
+     "segments_scored": 1,
+     "distinct_searches": 1,
+     "candidate_occurrences": 30,
+     "search_occurrences": 30,
+     "scoring_lookups": 30,
+     "distinct_scored_pairs": 30,
+     "model_evaluations": 30,
+     "cache_hits": 0,
+     "mandatory_evidence": 0,
+     "mandatory_items_in_budget": 0,
+     "ordinary_items": 5,
+     "extended_items": 3,
+     "score_status": {
+      "scored": 30,
+      "scored_by_piece": 0,
+      "unscored": 0
+     },
+     "max_pair_tokens": 734,
+     "seconds": {
+      "parse": 0.06451749999541789,
+      "retrieve": 4.959969099989394,
+      "s5_query_embedding": 4.034283399989363,
+      "handoff_check": 0.00827909997315146,
+      "rerank_total": 19.144350799993845,
+      "model_scoring": 19.079062600096222,
+      "model_loading": 8.833522300003096,
+      "model_release": 0,
+      "total_pipeline": 33.00258999998914
+     },
+     "model_events": [
+      {
+       "event": "load_reranker",
+       "seconds": 8.833522300003096,
+       "weights_hashed": true,
+       "verify_seconds": 6.305582900007721,
+       "load_seconds": 2.5272301000077277,
+       "total_seconds": 8.833294099982595
+      }
+     ],
+     "checker_problems": [],
+     "ranking_digest": "2ee5a78d12ed6d3c3305b9b804fdf07324bc32d50c68c6fc94486d973656c56f"
+    },
+    {
+     "case": "named_document",
+     "qid": "DEV-42",
+     "question": "Is the \u20b92000 crore threshold in Id 12957 the same today?",
+     "state": "retrieved",
+     "intent": "current",
+     "segments": 1,
+     "segments_scored": 1,
+     "distinct_searches": 1,
+     "candidate_occurrences": 31,
+     "search_occurrences": 31,
+     "scoring_lookups": 31,
+     "distinct_scored_pairs": 31,
+     "model_evaluations": 31,
+     "cache_hits": 0,
+     "mandatory_evidence": 0,
+     "mandatory_items_in_budget": 0,
+     "ordinary_items": 5,
+     "extended_items": 3,
+     "score_status": {
+      "scored": 31,
+      "scored_by_piece": 0,
+      "unscored": 0
+     },
+     "max_pair_tokens": 858,
+     "seconds": {
+      "parse": 0.003678100008983165,
+      "retrieve": 1.6316786000097636,
+      "s5_query_embedding": 0.1811757999821566,
+      "handoff_check": 0.008946100017055869,
+      "rerank_total": 60.039925699995365,
+      "model_scoring": 59.91367279997212,
+      "model_loading": 0,
+      "model_release": 0,
+      "total_pipeline": 61.675543799996376
+     },
+     "model_events": [],
+     "checker_problems": [],
+     "ranking_digest": "f4c68d648529baea7a87b565d4549675a32e408fcf301c3e33bf6f72a6a0df52"
+    },
+    {
+     "case": "full_year",
+     "qid": "S5-year",
+     "question": "What were the NBFC rules on bank finance in 2022?",
+     "state": "retrieved",
+     "intent": "point_in_time",
+     "segments": 8,
+     "segments_scored": 8,
+     "distinct_searches": 8,
+     "candidate_occurrences": 240,
+     "search_occurrences": 240,
+     "scoring_lookups": 240,
+     "distinct_scored_pairs": 46,
+     "model_evaluations": 46,
+     "cache_hits": 194,
+     "mandatory_evidence": 0,
+     "mandatory_items_in_budget": 0,
+     "ordinary_items": 40,
+     "extended_items": 24,
+     "score_status": {
+      "scored": 240,
+      "scored_by_piece": 0,
+      "unscored": 0
+     },
+     "max_pair_tokens": 910,
+     "seconds": {
+      "parse": 0.00215869999374263,
+      "retrieve": 6.2934268999961205,
+      "s5_query_embedding": 0.211624399991706,
+      "handoff_check": 0.06655569997383282,
+      "rerank_total": 42.540828400000464,
+      "model_scoring": 42.32812749996083,
+      "model_loading": 0,
+      "model_release": 0,
+      "total_pipeline": 48.83661060000304
+     },
+     "model_events": [],
+     "checker_problems": [],
+     "ranking_digest": "783a32c92df858969672eb8f12341ce1f0040c7d3efe1a66dbca0b4620817113"
+    },
+    {
+     "case": "comparison",
+     "qid": "S5-comparison",
+     "question": "How did the cooling-off period rules differ between 2023 and 2025?",
+     "state": "retrieved",
+     "intent": "what_changed",
+     "segments": 13,
+     "segments_scored": 13,
+     "distinct_searches": 13,
+     "candidate_occurrences": 390,
+     "search_occurrences": 390,
+     "scoring_lookups": 390,
+     "distinct_scored_pairs": 78,
+     "model_evaluations": 78,
+     "cache_hits": 312,
+     "mandatory_evidence": 0,
+     "mandatory_items_in_budget": 0,
+     "ordinary_items": 60,
+     "extended_items": 36,
+     "score_status": {
+      "scored": 390,
+      "scored_by_piece": 0,
+      "unscored": 0
+     },
+     "max_pair_tokens": 1419,
+     "seconds": {
+      "parse": 0.0018398000102024525,
+      "retrieve": 7.604303300002357,
+      "s5_query_embedding": 0.16523499999311753,
+      "handoff_check": 0.11860149999847636,
+      "rerank_total": 76.42659409999033,
+      "model_scoring": 76.08240459993249,
+      "model_loading": 0,
+      "model_release": 0,
+      "total_pipeline": 84.03294850001112
+     },
+     "model_events": [],
+     "checker_problems": [],
+     "ranking_digest": "6c96ce3757ddb1e61657236e95362646d2c6eb4a63c2ff3b1588e6572a912652"
+    },
+    {
+     "case": "single_date_repeat",
+     "qid": "S5-single_date",
+     "question": "What was the prudential norm for NBFC investments on 15 March 2011?",
+     "state": "retrieved",
+     "intent": "point_in_time",
+     "segments": 1,
+     "segments_scored": 1,
+     "distinct_searches": 1,
+     "candidate_occurrences": 30,
+     "search_occurrences": 30,
+     "scoring_lookups": 30,
+     "distinct_scored_pairs": 30,
+     "model_evaluations": 30,
+     "cache_hits": 0,
+     "mandatory_evidence": 0,
+     "mandatory_items_in_budget": 0,
+     "ordinary_items": 5,
+     "extended_items": 3,
+     "score_status": {
+      "scored": 30,
+      "scored_by_piece": 0,
+      "unscored": 0
+     },
+     "max_pair_tokens": 734,
+     "seconds": {
+      "parse": 0.0013469000114127994,
+      "retrieve": 0.32274010000401177,
+      "s5_query_embedding": 3.9000005926936865e-06,
+      "handoff_check": 0.00829410000005737,
+      "rerank_total": 18.916507699992508,
+      "model_scoring": 18.865319000120508,
+      "model_loading": 0,
+      "model_release": 0,
+      "total_pipeline": 19.24080609998782
+     },
+     "model_events": [],
+     "checker_problems": [],
+     "ranking_digest": "2ee5a78d12ed6d3c3305b9b804fdf07324bc32d50c68c6fc94486d973656c56f"
+    }
+   ],
+   "memory_marks": [
+    {
+     "stage": "start",
+     "t": 0.0,
+     "working_set": 22.0078125,
+     "private": 13.6171875,
+     "peak_working_set": 22.0078125,
+     "peak_private": 13.6171875,
+     "system_available": 10576.9296875,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "imports",
+     "t": 1.281113400007598,
+     "working_set": 65.95703125,
+     "private": 530.640625,
+     "peak_working_set": 65.95703125,
+     "peak_private": 530.640625,
+     "system_available": 10869.4375,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "retriever_loaded_no_model",
+     "t": 27.235219599999255,
+     "working_set": 856.0390625,
+     "private": 1788.41015625,
+     "peak_working_set": 856.0390625,
+     "peak_private": 1788.41015625,
+     "system_available": 10267.4609375,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "single_date:before_retrieve",
+     "t": 27.30096940000658,
+     "working_set": 857.9765625,
+     "private": 1790.2109375,
+     "peak_working_set": 857.9765625,
+     "peak_private": 1790.2109375,
+     "system_available": 10265.42578125,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "single_date:after_retrieve",
+     "t": 32.26098770002136,
+     "working_set": 2313.98828125,
+     "private": 4321.7890625,
+     "peak_working_set": 2348.578125,
+     "peak_private": 4356.44140625,
+     "system_available": 8844.32421875,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "single_date:after_load_reranker",
+     "t": 41.094570000015665,
+     "working_set": 2584.234375,
+     "private": 6767.8984375,
+     "peak_working_set": 2585.46484375,
+     "peak_private": 8936.69140625,
+     "system_available": 8647.55078125,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "single_date:after_rerank",
+     "t": 60.23896880002576,
+     "working_set": 3777.0078125,
+     "private": 6947.79296875,
+     "peak_working_set": 3813.421875,
+     "peak_private": 8936.69140625,
+     "system_available": 7042.45703125,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "named_document:before_retrieve",
+     "t": 60.24866000001202,
+     "working_set": 3777.0703125,
+     "private": 6947.79296875,
+     "peak_working_set": 3813.421875,
+     "peak_private": 8936.69140625,
+     "system_available": 7042.45703125,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "named_document:after_retrieve",
+     "t": 61.880404800002,
+     "working_set": 3782.7421875,
+     "private": 6953.03125,
+     "peak_working_set": 3816.390625,
+     "peak_private": 8936.69140625,
+     "system_available": 6959.8359375,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "named_document:after_load_reranker",
+     "t": 61.88046670000767,
+     "working_set": 3782.7421875,
+     "private": 6953.03125,
+     "peak_working_set": 3816.390625,
+     "peak_private": 8936.69140625,
+     "system_available": 6959.8359375,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "named_document:after_rerank",
+     "t": 121.9204150000005,
+     "working_set": 3807.171875,
+     "private": 7011.80078125,
+     "peak_working_set": 3829.66015625,
+     "peak_private": 8936.69140625,
+     "system_available": 6306.35546875,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "full_year:before_retrieve",
+     "t": 121.93408650002675,
+     "working_set": 3807.265625,
+     "private": 7011.80078125,
+     "peak_working_set": 3829.66015625,
+     "peak_private": 8936.69140625,
+     "system_available": 6306.05078125,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "full_year:after_retrieve",
+     "t": 128.22757680001087,
+     "working_set": 3817.25,
+     "private": 7020.92578125,
+     "peak_working_set": 3855.5859375,
+     "peak_private": 8936.69140625,
+     "system_available": 6195.765625,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "full_year:after_load_reranker",
+     "t": 128.2276184000075,
+     "working_set": 3817.25,
+     "private": 7020.92578125,
+     "peak_working_set": 3855.5859375,
+     "peak_private": 8936.69140625,
+     "system_available": 6195.765625,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "full_year:after_rerank",
+     "t": 170.7684614000027,
+     "working_set": 3836.5390625,
+     "private": 7044.72265625,
+     "peak_working_set": 3860.02734375,
+     "peak_private": 8936.69140625,
+     "system_available": 6282.828125,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "comparison:before_retrieve",
+     "t": 170.81998380000005,
+     "working_set": 3836.54296875,
+     "private": 7044.72265625,
+     "peak_working_set": 3860.02734375,
+     "peak_private": 8936.69140625,
+     "system_available": 6282.38671875,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "comparison:after_retrieve",
+     "t": 178.42433460001484,
+     "working_set": 3832.5546875,
+     "private": 7040.46875,
+     "peak_working_set": 3871.69921875,
+     "peak_private": 8936.69140625,
+     "system_available": 6379.59375,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "comparison:after_load_reranker",
+     "t": 178.42439820000436,
+     "working_set": 3832.5546875,
+     "private": 7040.46875,
+     "peak_working_set": 3871.69921875,
+     "peak_private": 8936.69140625,
+     "system_available": 6379.60546875,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "comparison:after_rerank",
+     "t": 254.85101020001457,
+     "working_set": 3870.0859375,
+     "private": 7053.87890625,
+     "peak_working_set": 3916.82421875,
+     "peak_private": 8936.69140625,
+     "system_available": 6396.2890625,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "single_date_repeat:before_retrieve",
+     "t": 254.92473200001405,
+     "working_set": 3870.6015625,
+     "private": 7053.87890625,
+     "peak_working_set": 3916.82421875,
+     "peak_private": 8936.69140625,
+     "system_available": 6396.265625,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "single_date_repeat:after_retrieve",
+     "t": 255.24751100002322,
+     "working_set": 3870.859375,
+     "private": 7053.90625,
+     "peak_working_set": 3916.82421875,
+     "peak_private": 8936.69140625,
+     "system_available": 6399.91796875,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "single_date_repeat:after_load_reranker",
+     "t": 255.2475967000064,
+     "working_set": 3870.859375,
+     "private": 7053.90625,
+     "peak_working_set": 3916.82421875,
+     "peak_private": 8936.69140625,
+     "system_available": 6399.91796875,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "single_date_repeat:after_rerank",
+     "t": 274.16411800001515,
+     "working_set": 3879.6484375,
+     "private": 7083.21484375,
+     "peak_working_set": 3916.82421875,
+     "peak_private": 8936.69140625,
+     "system_available": 6410.89453125,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "closed",
+     "t": 275.6309748000058,
+     "working_set": 982.453125,
+     "private": 2184.36328125,
+     "peak_working_set": 3916.82421875,
+     "peak_private": 8936.69140625,
+     "system_available": 9305.00390625,
+     "system_total": 32486.8359375
+    }
+   ],
+   "events": [
+    {
+     "event": "load_retriever",
+     "seconds": 25.930841199995484
+    },
+    {
+     "event": "load_reranker",
+     "seconds": 8.833522300003096,
+     "weights_hashed": true,
+     "verify_seconds": 6.305582900007721,
+     "load_seconds": 2.5272301000077277,
+     "total_seconds": 8.833294099982595
+    },
+    {
+     "event": "release_reranker",
+     "seconds": 0.7611409999954049
+    },
+    {
+     "event": "release_query_model",
+     "seconds": 0.6970634000026621
+    }
+   ],
+   "wall_seconds": 275.6311983000196
+  },
+  "sequential": {
+   "strategy": "sequential",
+   "rerank_config_fingerprint": "a12f382769a14297f88cdfe08ed4b754bda5781eb4f7662d37b01f33eb977d90",
+   "scorer": {
+    "model_id": "BAAI/bge-reranker-v2-m3",
+    "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+    "scoring_settings": {
+     "model": "BAAI/bge-reranker-v2-m3",
+     "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+     "weights_file": "model.safetensors",
+     "weights_sha256": "d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286",
+     "tokenizer_sha256": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15",
+     "device": "cpu",
+     "dtype": "float32",
+     "threads": 8,
+     "batch_size": 1,
+     "max_length": 2048,
+     "truncation": false,
+     "input": "question_and_searchentry_text",
+     "score": "raw_logit"
+    },
+    "architecture": [
+     "XLMRobertaForSequenceClassification"
+    ],
+    "num_labels": 1,
+    "dtype": "torch.float32",
+    "device": "cpu",
+    "threads": 8,
+    "threads_before_load": 8,
+    "attn_implementation": "sdpa",
+    "position_limit": 8192,
+    "max_length": 2048,
+    "input_format": "tokenizer_pair(question, searchentry_text); no header, no prefix, no truncation",
+    "truncation": false,
+    "score": "raw logit; not a probability of answer correctness; no threshold",
+    "libraries": {
+     "torch": "2.14.0+cpu",
+     "transformers": "5.16.1",
+     "tokenizers": "0.23.2",
+     "safetensors": "0.8.0",
+     "numpy": "2.4.6",
+     "python": "3.11.9"
+    },
+    "verification": {
+     "snapshot": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+     "weights_blob_name_matches": true,
+     "weights_sha256_verified": "d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286",
+     "tokenizer_sha256_verified": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15",
+     "seconds": 0.05428580002626404,
+     "weights_verified_earlier_in_session": true
+    },
+    "load": {
+     "verify_seconds": 0.05428580002626404,
+     "load_seconds": 2.326085000007879,
+     "total_seconds": 2.38044209999498
+    },
+    "fingerprint": "488374817c4acb0edc323408e70594e82576e8d1349a8d065b75f70042af7afe"
+   },
+   "cases": [
+    {
+     "case": "single_date",
+     "qid": "S5-single_date",
+     "question": "What was the prudential norm for NBFC investments on 15 March 2011?",
+     "state": "retrieved",
+     "intent": "point_in_time",
+     "segments": 1,
+     "segments_scored": 1,
+     "distinct_searches": 1,
+     "candidate_occurrences": 30,
+     "search_occurrences": 30,
+     "scoring_lookups": 30,
+     "distinct_scored_pairs": 30,
+     "model_evaluations": 30,
+     "cache_hits": 0,
+     "mandatory_evidence": 0,
+     "mandatory_items_in_budget": 0,
+     "ordinary_items": 5,
+     "extended_items": 3,
+     "score_status": {
+      "scored": 30,
+      "scored_by_piece": 0,
+      "unscored": 0
+     },
+     "max_pair_tokens": 734,
+     "seconds": {
+      "parse": 0.06130990001838654,
+      "retrieve": 4.973259799997322,
+      "s5_query_embedding": 3.985758300026646,
+      "handoff_check": 0.0059384000196587294,
+      "rerank_total": 20.13083280000137,
+      "model_scoring": 20.066333199909423,
+      "model_loading": 8.85923410000396,
+      "model_release": 1.8804644000483677,
+      "total_pipeline": 35.90555450000102
+     },
+     "model_events": [
+      {
+       "event": "release_query_model",
+       "seconds": 0.8665753000241239
+      },
+      {
+       "event": "load_reranker",
+       "seconds": 8.85923410000396,
+       "weights_hashed": true,
+       "verify_seconds": 6.673010999977123,
+       "load_seconds": 2.185471000004327,
+       "total_seconds": 8.858999699994456
+      },
+      {
+       "event": "release_reranker",
+       "seconds": 1.0138891000242438
+      }
+     ],
+     "checker_problems": [],
+     "ranking_digest": "2ee5a78d12ed6d3c3305b9b804fdf07324bc32d50c68c6fc94486d973656c56f"
+    },
+    {
+     "case": "named_document",
+     "qid": "DEV-42",
+     "question": "Is the \u20b92000 crore threshold in Id 12957 the same today?",
+     "state": "retrieved",
+     "intent": "current",
+     "segments": 1,
+     "segments_scored": 1,
+     "distinct_searches": 1,
+     "candidate_occurrences": 31,
+     "search_occurrences": 31,
+     "scoring_lookups": 31,
+     "distinct_scored_pairs": 31,
+     "model_evaluations": 31,
+     "cache_hits": 0,
+     "mandatory_evidence": 0,
+     "mandatory_items_in_budget": 0,
+     "ordinary_items": 5,
+     "extended_items": 3,
+     "score_status": {
+      "scored": 31,
+      "scored_by_piece": 0,
+      "unscored": 0
+     },
+     "max_pair_tokens": 858,
+     "seconds": {
+      "parse": 0.0042680999904405326,
+      "retrieve": 4.447354300005827,
+      "s5_query_embedding": 3.193837899976643,
+      "handoff_check": 0.006589500000700355,
+      "rerank_total": 64.6715961000009,
+      "model_scoring": 64.47962320008082,
+      "model_loading": 2.445673000009265,
+      "model_release": 2.2923048000084236,
+      "total_pipeline": 73.86177359998692
+     },
+     "model_events": [
+      {
+       "event": "release_query_model",
+       "seconds": 0.7193288000125904
+      },
+      {
+       "event": "load_reranker",
+       "seconds": 2.445673000009265,
+       "weights_hashed": false,
+       "verify_seconds": 0.056837999989511445,
+       "load_seconds": 2.388597099983599,
+       "total_seconds": 2.4454875999945216
+      },
+      {
+       "event": "release_reranker",
+       "seconds": 1.5729759999958333
+      }
+     ],
+     "checker_problems": [],
+     "ranking_digest": "f4c68d648529baea7a87b565d4549675a32e408fcf301c3e33bf6f72a6a0df52"
+    },
+    {
+     "case": "full_year",
+     "qid": "S5-year",
+     "question": "What were the NBFC rules on bank finance in 2022?",
+     "state": "retrieved",
+     "intent": "point_in_time",
+     "segments": 8,
+     "segments_scored": 8,
+     "distinct_searches": 8,
+     "candidate_occurrences": 240,
+     "search_occurrences": 240,
+     "scoring_lookups": 240,
+     "distinct_scored_pairs": 46,
+     "model_evaluations": 46,
+     "cache_hits": 194,
+     "mandatory_evidence": 0,
+     "mandatory_items_in_budget": 0,
+     "ordinary_items": 40,
+     "extended_items": 24,
+     "score_status": {
+      "scored": 240,
+      "scored_by_piece": 0,
+      "unscored": 0
+     },
+     "max_pair_tokens": 910,
+     "seconds": {
+      "parse": 0.006001600006129593,
+      "retrieve": 18.938459700002568,
+      "s5_query_embedding": 7.463691800017841,
+      "handoff_check": 0.1523184000106994,
+      "rerank_total": 64.67247130000032,
+      "model_scoring": 64.34842089997255,
+      "model_loading": 5.292794799985131,
+      "model_release": 2.401934000023175,
+      "total_pipeline": 91.31220799998846
+     },
+     "model_events": [
+      {
+       "event": "release_query_model",
+       "seconds": 1.594564300001366
+      },
+      {
+       "event": "load_reranker",
+       "seconds": 5.292794799985131,
+       "weights_hashed": false,
+       "verify_seconds": 0.12331269998685457,
+       "load_seconds": 5.169021600013366,
+       "total_seconds": 5.292437600000994
+      },
+      {
+       "event": "release_reranker",
+       "seconds": 0.807369700021809
+      }
+     ],
+     "checker_problems": [],
+     "ranking_digest": "783a32c92df858969672eb8f12341ce1f0040c7d3efe1a66dbca0b4620817113"
+    },
+    {
+     "case": "comparison",
+     "qid": "S5-comparison",
+     "question": "How did the cooling-off period rules differ between 2023 and 2025?",
+     "state": "retrieved",
+     "intent": "what_changed",
+     "segments": 13,
+     "segments_scored": 13,
+     "distinct_searches": 13,
+     "candidate_occurrences": 390,
+     "search_occurrences": 390,
+     "scoring_lookups": 390,
+     "distinct_scored_pairs": 78,
+     "model_evaluations": 78,
+     "cache_hits": 312,
+     "mandatory_evidence": 0,
+     "mandatory_items_in_budget": 0,
+     "ordinary_items": 60,
+     "extended_items": 36,
+     "score_status": {
+      "scored": 390,
+      "scored_by_piece": 0,
+      "unscored": 0
+     },
+     "max_pair_tokens": 1419,
+     "seconds": {
+      "parse": 0.0038573000056203455,
+      "retrieve": 11.641997500002617,
+      "s5_query_embedding": 3.4716403000056744,
+      "handoff_check": 0.10948539999662898,
+      "rerank_total": 73.98251860000892,
+      "model_scoring": 73.63032810014556,
+      "model_loading": 2.3806314999819733,
+      "model_release": 1.7811036999919452,
+      "total_pipeline": 89.79054620000534
+     },
+     "model_events": [
+      {
+       "event": "release_query_model",
+       "seconds": 0.8003620999807026
+      },
+      {
+       "event": "load_reranker",
+       "seconds": 2.3806314999819733,
+       "weights_hashed": false,
+       "verify_seconds": 0.05428580002626404,
+       "load_seconds": 2.326085000007879,
+       "total_seconds": 2.38044209999498
+      },
+      {
+       "event": "release_reranker",
+       "seconds": 0.9807416000112426
+      }
+     ],
+     "checker_problems": [],
+     "ranking_digest": "6c96ce3757ddb1e61657236e95362646d2c6eb4a63c2ff3b1588e6572a912652"
+    }
+   ],
+   "memory_marks": [
+    {
+     "stage": "start",
+     "t": 0.0,
+     "working_set": 21.8984375,
+     "private": 13.50390625,
+     "peak_working_set": 21.8984375,
+     "peak_private": 13.50390625,
+     "system_available": 10340.83203125,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "imports",
+     "t": 0.8619112000160385,
+     "working_set": 65.58203125,
+     "private": 530.28125,
+     "peak_working_set": 65.58203125,
+     "peak_private": 530.28125,
+     "system_available": 10278.90234375,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "retriever_loaded_no_model",
+     "t": 24.692992199998116,
+     "working_set": 855.75,
+     "private": 1788.1796875,
+     "peak_working_set": 855.75,
+     "peak_private": 1788.1796875,
+     "system_available": 9648.11328125,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "single_date:before_retrieve",
+     "t": 24.75501069999882,
+     "working_set": 857.5546875,
+     "private": 1789.625,
+     "peak_working_set": 857.5546875,
+     "peak_private": 1789.625,
+     "system_available": 9664.6796875,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "single_date:after_retrieve",
+     "t": 29.728311200015014,
+     "working_set": 2314.75390625,
+     "private": 4322.78515625,
+     "peak_working_set": 2348.90625,
+     "peak_private": 4357.12109375,
+     "system_available": 8185.91015625,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "single_date:after_release_query_model",
+     "t": 30.594956100016134,
+     "working_set": 896.17578125,
+     "private": 1862.63671875,
+     "peak_working_set": 2348.90625,
+     "peak_private": 4357.12109375,
+     "system_available": 9605.46875,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "single_date:after_load_reranker",
+     "t": 39.45435390001512,
+     "working_set": 1131.73046875,
+     "private": 4267.26171875,
+     "peak_working_set": 2348.90625,
+     "peak_private": 6437.07421875,
+     "system_available": 9363.6796875,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "single_date:after_rerank",
+     "t": 59.58522750000702,
+     "working_set": 2325.6171875,
+     "private": 4481.8984375,
+     "peak_working_set": 2361.6953125,
+     "peak_private": 6437.07421875,
+     "system_available": 8134.94140625,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "single_date:after_release_reranker",
+     "t": 60.599196800001664,
+     "working_set": 972.5234375,
+     "private": 2128.4609375,
+     "peak_working_set": 2361.6953125,
+     "peak_private": 6437.07421875,
+     "system_available": 9450.32421875,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "named_document:before_retrieve",
+     "t": 60.60937079999712,
+     "working_set": 974.28515625,
+     "private": 2130.56640625,
+     "peak_working_set": 2361.6953125,
+     "peak_private": 6437.07421875,
+     "system_available": 9449.94921875,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "named_document:after_retrieve",
+     "t": 65.05677110000397,
+     "working_set": 2357.27734375,
+     "private": 4534.23828125,
+     "peak_working_set": 2389.33984375,
+     "peak_private": 6437.07421875,
+     "system_available": 8140.97265625,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "named_document:after_release_query_model",
+     "t": 65.77616770000895,
+     "working_set": 964.82421875,
+     "private": 2119.328125,
+     "peak_working_set": 2389.33984375,
+     "peak_private": 6437.07421875,
+     "system_available": 9794.91796875,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "named_document:after_load_reranker",
+     "t": 68.22192929999437,
+     "working_set": 1162.01171875,
+     "private": 4496.98046875,
+     "peak_working_set": 2389.33984375,
+     "peak_private": 6665.71875,
+     "system_available": 9509.5859375,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "named_document:after_rerank",
+     "t": 132.8935737000138,
+     "working_set": 2352.6171875,
+     "private": 4524.33203125,
+     "peak_working_set": 2389.33984375,
+     "peak_private": 6665.71875,
+     "system_available": 7941.125,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "named_document:after_release_reranker",
+     "t": 134.46672120000585,
+     "working_set": 1006.79296875,
+     "private": 2184.359375,
+     "peak_working_set": 2389.33984375,
+     "peak_private": 6665.71875,
+     "system_available": 9157.0703125,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "full_year:before_retrieve",
+     "t": 134.48985549999634,
+     "working_set": 1008.234375,
+     "private": 2185.72265625,
+     "peak_working_set": 2389.33984375,
+     "peak_private": 6665.71875,
+     "system_available": 9148.18359375,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "full_year:after_retrieve",
+     "t": 153.42839340001228,
+     "working_set": 2370.66015625,
+     "private": 4560.6328125,
+     "peak_working_set": 2409.5546875,
+     "peak_private": 6665.71875,
+     "system_available": 7834.25,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "full_year:after_release_query_model",
+     "t": 155.02311450001434,
+     "working_set": 1022.37890625,
+     "private": 2202.3671875,
+     "peak_working_set": 2409.5546875,
+     "peak_private": 6665.71875,
+     "system_available": 9159.74609375,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "full_year:after_load_reranker",
+     "t": 160.31601750000846,
+     "working_set": 1182.4296875,
+     "private": 4530.13671875,
+     "peak_working_set": 2409.5546875,
+     "peak_private": 6698.84375,
+     "system_available": 9021.59375,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "full_year:after_rerank",
+     "t": 224.98854970000684,
+     "working_set": 2383.7890625,
+     "private": 4583.328125,
+     "peak_working_set": 2409.5546875,
+     "peak_private": 6698.84375,
+     "system_available": 8055.46875,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "full_year:after_release_reranker",
+     "t": 225.79598510000505,
+     "working_set": 1028.58984375,
+     "private": 2230.78515625,
+     "peak_working_set": 2409.5546875,
+     "peak_private": 6698.84375,
+     "system_available": 9414.03515625,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "comparison:before_retrieve",
+     "t": 225.8524282000144,
+     "working_set": 1034.2734375,
+     "private": 2236.546875,
+     "peak_working_set": 2409.5546875,
+     "peak_private": 6698.84375,
+     "system_available": 9406.16015625,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "comparison:after_retrieve",
+     "t": 237.49447219999274,
+     "working_set": 2401.15234375,
+     "private": 4619.11328125,
+     "peak_working_set": 2440.2890625,
+     "peak_private": 6698.84375,
+     "system_available": 8087.83203125,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "comparison:after_release_query_model",
+     "t": 238.29490700000315,
+     "working_set": 1034.9296875,
+     "private": 2239.171875,
+     "peak_working_set": 2440.2890625,
+     "peak_private": 6698.84375,
+     "system_available": 9439.1171875,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "comparison:after_load_reranker",
+     "t": 240.67566030001035,
+     "working_set": 1202.41015625,
+     "private": 4579.52734375,
+     "peak_working_set": 2440.2890625,
+     "peak_private": 6748.1796875,
+     "system_available": 9293.06640625,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "comparison:after_rerank",
+     "t": 314.65821749999304,
+     "working_set": 2417.1171875,
+     "private": 4590.84375,
+     "peak_working_set": 2461.21484375,
+     "peak_private": 6748.1796875,
+     "system_available": 8152.99609375,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "comparison:after_release_reranker",
+     "t": 315.63902910001343,
+     "working_set": 1031.2265625,
+     "private": 2214.10546875,
+     "peak_working_set": 2461.21484375,
+     "peak_private": 6748.1796875,
+     "system_available": 9488.70703125,
+     "system_total": 32486.8359375
+    },
+    {
+     "stage": "closed",
+     "t": 315.7200124000083,
+     "working_set": 1036.46875,
+     "private": 2219.45703125,
+     "peak_working_set": 2461.21484375,
+     "peak_private": 6748.1796875,
+     "system_available": 9483.2890625,
+     "system_total": 32486.8359375
+    }
+   ],
+   "events": [
+    {
+     "event": "load_retriever",
+     "seconds": 23.816013999981806
+    },
+    {
+     "event": "release_query_model",
+     "seconds": 0.8665753000241239
+    },
+    {
+     "event": "load_reranker",
+     "seconds": 8.85923410000396,
+     "weights_hashed": true,
+     "verify_seconds": 6.673010999977123,
+     "load_seconds": 2.185471000004327,
+     "total_seconds": 8.858999699994456
+    },
+    {
+     "event": "release_reranker",
+     "seconds": 1.0138891000242438
+    },
+    {
+     "event": "release_query_model",
+     "seconds": 0.7193288000125904
+    },
+    {
+     "event": "load_reranker",
+     "seconds": 2.445673000009265,
+     "weights_hashed": false,
+     "verify_seconds": 0.056837999989511445,
+     "load_seconds": 2.388597099983599,
+     "total_seconds": 2.4454875999945216
+    },
+    {
+     "event": "release_reranker",
+     "seconds": 1.5729759999958333
+    },
+    {
+     "event": "release_query_model",
+     "seconds": 1.594564300001366
+    },
+    {
+     "event": "load_reranker",
+     "seconds": 5.292794799985131,
+     "weights_hashed": false,
+     "verify_seconds": 0.12331269998685457,
+     "load_seconds": 5.169021600013366,
+     "total_seconds": 5.292437600000994
+    },
+    {
+     "event": "release_reranker",
+     "seconds": 0.807369700021809
+    },
+    {
+     "event": "release_query_model",
+     "seconds": 0.8003620999807026
+    },
+    {
+     "event": "load_reranker",
+     "seconds": 2.3806314999819733,
+     "weights_hashed": false,
+     "verify_seconds": 0.05428580002626404,
+     "load_seconds": 2.326085000007879,
+     "total_seconds": 2.38044209999498
+    },
+    {
+     "event": "release_reranker",
+     "seconds": 0.9807416000112426
+    }
+   ],
+   "wall_seconds": 315.72012290000566
+  }
+ }
+}

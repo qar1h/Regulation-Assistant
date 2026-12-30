@@ -1,0 +1,21 @@
+Partial answer
+
+From the records:
+- FICTION/AVENFOLD/TAR-22 (circular 941008) replaced FICTION/AVENFOLD/TAR-10 (circular 941007) on 1 June 2070. [1]
+- FICTION/AVENFOLD/TAR-49 (circular 941010) replaced FICTION/AVENFOLD/TAR-22 (circular 941008). The records do not establish the date. [2]
+- FICTION/AVENFOLD/TOC-38 (circular 941009) consolidated FICTION/AVENFOLD/TAR-22 (circular 941008) on 1 July 2071. The records do not call this a replacement. [3]
+- FICTION/AVENFOLD/CSI-16 (circular 941011) was withdrawn on 4 December 2072. The withdrawal record names no replacement. [4]
+
+Not answered:
+- Which circular replaced FICTION/AVENFOLD/CSI-16 (circular 941011): the supplied records do not show one. This does not mean that there is none.
+
+Limits:
+- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.
+- Other parts of the question may be open too. That was not checked.
+- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.
+
+Sources:
+[1] Relationship record rel:f9fa3cd9e6ef6ca9: FICTION/AVENFOLD/TAR-22 (circular 941008) replaced FICTION/AVENFOLD/TAR-10 (circular 941007). Date: 1 June 2070, established
+[2] Relationship record rel:5f4c8fc9d3cc6226: FICTION/AVENFOLD/TAR-49 (circular 941010) replaced FICTION/AVENFOLD/TAR-22 (circular 941008). Date: not known
+[3] Relationship record rel:f9bec17b9f4000a6: FICTION/AVENFOLD/TOC-38 (circular 941009) consolidated FICTION/AVENFOLD/TAR-22 (circular 941008). Date: 1 July 2071, established
+[4] Withdrawal record: FICTION/AVENFOLD/CSI-16 (circular 941011), withdrawn on 4 December 2072

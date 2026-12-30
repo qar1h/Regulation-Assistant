@@ -1,0 +1,40 @@
+{
+ "run_id": "4B-R73-P01",
+ "checked": "2026-12-29T05:28:57+0530",
+ "may_go_on": true,
+ "checks": {
+  "every record is there": true,
+  "all name this run and this contract": true,
+  "authorisation": true,
+  "request is the declared one": true,
+  "sent is saved": true,
+  "settings": true,
+  "model and runtime": true,
+  "prompt tokens declared, counted, processed": true,
+  "the run record holds the response": true,
+  "the stages name the response": true,
+  "the stages come out the same again": true,
+  "raw text kept": true,
+  "every added sentence has a source": true,
+  "extracts come from rule text only": true,
+  "completed, no safety stop": true,
+  "unloaded, memory back": true,
+  "mains power throughout": true,
+  "every phase monitored": true
+ },
+ "records": {
+  "request": "8bf4f8b36e01bae7ff6fea9deccefd3ccfad81f4b23c2f64073b7dd9d4fbc8cf",
+  "response": "e52ded5c40f23e059765851da07b38539f5f074ad2a04254c45a27becbb92f62",
+  "parsed": "90b61944e425d176aea154bbbb9a036751210afa3cdd0ba27f85285e14d1d49e",
+  "proposed": "17971635a95f6dc7843fc69447ee488ec69c687e8c127ef5cd5803e427ea76ed",
+  "checks": "236776e770cdc7fbc95b4df66b3f5f19a35faae6d96fa3d9391fe439c16ec06e",
+  "extracts": "328445d24f6bdf01a1ff91209ac8e3018ecd48eb360229a28e8e0e66b36e850f",
+  "disclosures": "287e61a58eed00764bcd6951bc585b1d81f591f2bccd2f3c0b4b58bd8b8bd90c",
+  "added": "f199c46e7ef6d309e8bcdc093f83a97554da6754bc5e9e1e7e1b600b961c6d66",
+  "provenance": "23deddd35817e6cb10c2dfcda07fdac6d3420476eafae14a1f73434979355f5c",
+  "status": "670187c1d0a6881236a7e2f779bae6eda82164607cc45a249ebf532d51e30ae8",
+  "answer": "2e9b8b69ae1f31196743c937dea8ac9ae8e5ce539944d0e9f9acc190aeb0840d",
+  "run": "10bd13fcc38c030e246d2121cd3c4915c4bdf5ad2deef45ed3c815ef0d8aa1a0",
+  "monitor": "821bee592c1e0dc09c25d4ac0bb214da391160a81ed8aa19bb6f2e38619e537b"
+ }
+}

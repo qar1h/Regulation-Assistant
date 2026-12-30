@@ -69,23 +69,99 @@ models:
   llm_base_url: http://localhost:11434
 
 index:
+  # Phase 5 S3-S4: a local embedded store, not a server (src/index/build_index.py).
   backend: qdrant
-  url: http://localhost:6333
-  collection: rbi_chunks
+  mode: local
+  path: data/index/qdrant
+  collection: search_entries
   vector_size: 1024
   distance: Cosine
   hybrid: true                # dense + BM25; notice numbers need exact match
 
 retrieve:
   # filter -> hybrid -> rerank. The ordering is not optional (CLAUDE.md §7).
-  filter_before_rank: true
-  top_k_retrieve: 30
-  top_k_rerank: 5
-  prune_superseded: true
-  remember_pruned: true       # pruned chunks feed the "what changed" note
+  # The approved S5 settings. src/retrieve/settings.py reads this block, and only this block,
+  # for every retrieval setting: the code holds no second set of defaults. Every key below is
+  # required and checked (type and range); an unknown key is refused. The settings fingerprint
+  # is recorded with every result. Never tuned on the gold questions.
+  eligibility: dates_and_graph   # the default temporal configuration: graph closures applied
+                                 # before ranking (superseded text is excluded, not pruned late)
+  dense:
+    budget: 50                # groups kept from the exact dense ranking
+  bm25:
+    budget: 50                # groups kept from BM25 over the eligible entries only
+    k1: 1.5                   # rank_bm25.BM25Okapi defaults, not tuned
+    b: 0.75
+    epsilon: 0.25
+  fusion:
+    method: rrf
+    rrf_k: 60
+    dense_weight: 1.0         # equal weights
+    bm25_weight: 1.0
+    fused_budget: 30          # groups passed on as the fused pool
+  named_document_minimum: 5   # groups per named document: a minimum, not a maximum
+  group_score_tolerance: 1.0e-6   # identical texts must score within this
+  excluded_evidence:          # the separate lookup of what is not in force (never ranked)
+    limit: 10
+    per_document: 5
+  rerank:
+    # S7 cross-encoder reranking (approved 2026-12-23, D-S6a to D-S6g; benchmark findings.md F22).
+    # Read by settings.load_rerank() with the same strict schema. It has its own fingerprint, so
+    # the S5 settings fingerprint above is unchanged. Every value is checked; only the values
+    # implemented are accepted (CPU, float32, batch size 1, no truncation, exact-text input).
+    model: BAAI/bge-reranker-v2-m3            # must equal models.reranker
+    revision: 953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e
+    weights_file: model.safetensors           # the only weights format accepted
+    weights_sha256: d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286
+    tokenizer_sha256: 69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15
+    device: cpu
+    dtype: float32
+    threads: 8
+    batch_size: 1             # a score depends only on its own question and text
+    max_length: 2048          # question + passage tokens, special tokens included; refuse above
+    truncation: false         # never truncate regulatory text
+    input: question_and_searchentry_text      # exact question, exact SearchEntry text, no header
+    score: raw_logit          # not a probability of answer correctness; no threshold
+    ordinary_budget: 5        # reranked positions 1-5
+    extended_budget: 8        # positions 6-8, reported separately
+    score_reuse: query_scoped # in memory, one question; never persisted
+    over_length: pieces_then_unscored         # multi-piece entries scored by piece; else unscored
+  annotate:
+    # S6 read-only graph and source-quality annotation (src/retrieve/annotate.py). Read by
+    # settings.load_annotate() with the same strict schema. Its own fingerprint, so the S5 and
+    # S7 fingerprints above are unchanged. Annotation never changes candidates, scores,
+    # rankings, eligibility or evidence roles.
+    registry: data/graph/source_quality.jsonl  # the system's own source-quality registry
+    registry_enabled: true    # switchable (plan D10); a run with it off is reported apart
+    chain_depth: 6            # bound on replacement-chain context (closes_superseded edges only)
+  evidence:
+    # S8-A evidence preparation (src/generate/evidence.py). Read by settings.load_evidence() with
+    # the same strict schema; its own fingerprint, so no S5, S6 or S7 fingerprint moves. The
+    # budgets must equal the approved S7 budgets above, and the S5-only selection uses the same
+    # ones, so a configuration without the reranker does not silently change evidence
+    # availability. No model-specific token budget here: S8-B measured one and proposes it for
+    # approval (phase5_s8b_generation_benchmark.json); nothing here applies it.
+    ordinary_budget: 5        # = rerank.ordinary_budget
+    extended_budget: 8        # = rerank.extended_budget
+    context_budget: 8         # snapshot-gap document-text and context lists, as S7 fills them
+    s5_selection: fused_rank_order   # the only S5-only policy implemented (fused groups only)
+    expansion:
+      # Approved 2026-12-23 (S8-B brief, item 2A). Caller-driven only: no autonomous loop.
+      # Mandatory evidence is independent of these limits. Sources: the segment's own pool
+      # remainder (already ranked, never rescored) first, then overflow (s8-expansion-2).
+      status: approved
+      max_requests_per_segment: 1
+      max_groups_per_request: 3
+      max_groups_per_question: 12   # additional group occurrences across the whole question
+
+not_implemented:
+  # Recorded for later stages. NOT read by any code and not active: generation and the Phase 6
+  # evaluation each get their own validated block when they are built.
+  generation:
+    remember_pruned: true     # pruned chunks feed the "what changed" note
 
 eval:
-  n_questions: 250
+  n_questions: 200            # plus 15 inferred, scored separately
   configs:
     - vanilla                 # no date awareness, deliberately bad baseline
     - date_filter

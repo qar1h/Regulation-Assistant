@@ -1,0 +1,27 @@
+{
+ "record_id": "s8b-r6-decisions-1",
+ "created": "2026-12-27",
+ "by": "architecture review (brief 'S8-B - Prepare frozen r6 for independent acceptance testing')",
+ "decisions": [
+  "The r6 contract is provisionally approved for controlled development testing, not for production.",
+  "qwen3:4b-instruct stays the selected development model.",
+  "The checker is not a complete regulatory or semantic verifier.",
+  "The third statement table shows significant remaining failures of interpretation.",
+  "The checker's error rates are development measurements written by the agent that built it, not independent estimates.",
+  "Every answer of the next benchmark gets a full assessment against its sources.",
+  "The model's original proposals and the final constructed answers are assessed separately.",
+  "The strict scope behaviour of the frozen r6 is unchanged.",
+  "Applicability stated for one provision may one day establish scope. Merely mentioning an institution does not.",
+  "The case loader is finished before the independent cases are written.",
+  "The 13 cited documents are reviewed before the real cases that use them run.",
+  "The missing human review still blocks production and the formal evaluation.",
+  "Performance optimisation is deferred."
+ ],
+ "not_authorised": [
+  "any generation benchmark",
+  "any change to the frozen generation contract",
+  "another redesign of the general checker before the independent test",
+  "S8-C, S9 and Phase 6"
+ ],
+ "kept": "all earlier benchmark results, checker tables and verdicts"
+}

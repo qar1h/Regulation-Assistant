@@ -1,0 +1,26 @@
+{
+ "run_id": "4B-R6-N06",
+ "checked": "2026-12-28T01:44:19+0530",
+ "next": "4B-R6-N07",
+ "may_go_on": true,
+ "checks": {
+  "nine records": true,
+  "all name this run": true,
+  "authorisation": true,
+  "request is the authorised one": true,
+  "request bytes": true,
+  "sent is saved": true,
+  "settings": true,
+  "model and runtime": true,
+  "prompt tokens declared, counted, processed": true,
+  "run record holds the response": true,
+  "stages name the response": true,
+  "stages come out the same again": true,
+  "raw text kept": true,
+  "completed, no safety stop": true,
+  "unloaded, memory back": true,
+  "mains power throughout": true,
+  "every phase monitored": true,
+  "next: authorised, has not run": true
+ }
+}

@@ -1,0 +1,147 @@
+{
+ "experiment": "offline construction from a saved r7.1 response; not a generation of r7.2",
+ "case": "N03",
+ "status": {
+  "r7.1": "partly_answered",
+  "r7.2": "answered"
+ },
+ "status_reasons": {
+  "r7.1": [
+   "open_part_named_by_the_output"
+  ],
+  "r7.2": []
+ },
+ "completeness": {
+  "r7.1": "known_gaps",
+  "r7.2": "not_established"
+ },
+ "open_parts": {
+  "r7.1": [
+   "which balances and co-lender shares counted in its calculation"
+  ],
+  "r7.2": []
+ },
+ "temporal_certainty": {
+  "r7.1": {
+   "start_dates_established": true,
+   "sources": []
+  },
+  "r7.2": {
+   "state": "established",
+   "start_dates_established": true,
+   "established_sources": [
+    "E1.1"
+   ],
+   "sources": []
+  }
+ },
+ "texts": [
+  {
+   "field": "claims",
+   "n": 1,
+   "cites": [
+    "E1.1"
+   ],
+   "text": "On 21 March 2069, housing finance companies had to maintain a minimum home-repair funding buffer of at least 7.25% of aggregate undrawn contractual commitments on open home-repair credit lines, measured at the close of the preceding calendar month, and the undrawn share of a co-lender was deducted only to the extent that the co-lender was contractually obliged to fund that share directly.",
+   "assessed": "correct",
+   "r7.1": "shown",
+   "r7.2": "shown",
+   "r7.1_findings": [],
+   "r7.2_findings": [],
+   "r7.2_why_not_shown": null,
+   "coverage": null
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "cites": [],
+   "text": "which balances and co-lender shares counted in its calculation",
+   "assessed": "incorrect",
+   "r7.1": "shown",
+   "r7.2": "removed: answered",
+   "r7.1_findings": [],
+   "r7.2_findings": [],
+   "r7.2_why_not_shown": "shown statements give this information, as their sources do",
+   "coverage": "established"
+  }
+ ],
+ "limitations_added": [],
+ "limitations_removed": [],
+ "withheld": {
+  "r7.1": {},
+  "r7.2": {}
+ },
+ "parts_that_changed": [],
+ "same_text_for_the_reader": false,
+ "response_sha256": "aa21564036cf237a334f9cea2878be79f5d698d3264f6481c5bc41236f9fb254",
+ "r7.1_is_reproduced": true,
+ "accepted_status": [
+  "answered"
+ ],
+ "answer": {
+  "answer_version": "s8-answer-4",
+  "contract_version": "s8b-answer-schema-3",
+  "claim_check_version": "s8-claim-check-3",
+  "extract_version": "s8-evidence-extract-1",
+  "status": "answered",
+  "status_reasons": [],
+  "completeness": "not_established",
+  "semantic_support": "not_assessed",
+  "refusal": null,
+  "record_facts": [],
+  "points": [
+   {
+    "text": "On 21 March 2069, housing finance companies had to maintain a minimum home-repair funding buffer of at least 7.25% of aggregate undrawn contractual commitments on open home-repair credit lines, measured at the close of the preceding calendar month, and the undrawn share of a co-lender was deducted only to the extent that the co-lender was contractually obliged to fund that share directly.",
+    "sources": [
+     {
+      "kind": "passage",
+      "id": "E1.1",
+      "document_id": 941003,
+      "reference": "FICTION/AVENFOLD/HRC-63",
+      "title": "Avenfold Home-Repair Credit Buffer Circular",
+      "clause": "3. Minimum funding buffer",
+      "issued": "2068-11-07",
+      "scope_statement": "This Circular applies to housing finance companies."
+     }
+    ],
+    "conditions": [],
+    "periods": [
+     "21 March 2069"
+    ]
+   }
+  ],
+  "points_to_confirm": [],
+  "cells": [
+   {
+    "period": "21 March 2069",
+    "role": "as_of",
+    "group": "housing finance companies (HFCs)",
+    "state": "stated",
+    "category": "hfc"
+   }
+  ],
+  "conflicts": [],
+  "disputed_sources": [],
+  "extracts": [],
+  "not_quoted": [],
+  "not_answered": [],
+  "left_open_by_the_output": [],
+  "limitations": [
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "support": [],
+    "sources": []
+   }
+  ],
+  "withheld": {},
+  "temporal_certainty": {
+   "state": "established",
+   "start_dates_established": true,
+   "established_sources": [
+    "E1.1"
+   ],
+   "sources": []
+  }
+ }
+}

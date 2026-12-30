@@ -1,0 +1,767 @@
+{
+  "snapshot": "2026-09-12",
+  "status": "architecture proposal only",
+  "primary_rows": [
+    {
+      "primary_id": "PC-01",
+      "row_id": "417::clau-28#7.6-higher-limit",
+      "document_id": 417,
+      "chunk_id": "417::clau-28",
+      "disposition": "confirmed_eligibility_restriction",
+      "rationale": "Remove only the two higher-tolerance sentences after 31 March 2002; keep the ordinary 15% limit. Apply date only over the existing source window.",
+      "chunk_source_span": [
+        633,
+        1019
+      ],
+      "text": "If an NBFC, in view of its current asset -liability profile and the consequential structural mismatches, needs higher tolerance level, it could operate with higher limit sanctioned by its Board / Management Committee giving specific reasons on the need for such higher limit. The discretion to allow a higher tolerance level is intended for a temporary period, i.e. till March 31, 2002.",
+      "raw_source": "data/raw/circulars/417.html",
+      "raw_source_sha256": "ea5f142a31a86db44a380a5461d65ef5dc1499ee5fbe4d45c5f3237db2697c3a",
+      "commencement": "2001-06-27",
+      "last_day": "2002-03-31",
+      "first_ineligible_day": "2002-04-01",
+      "date_basis": "stated",
+      "eligibility_changes": true,
+      "institution_applicability": "NBFCs covered by the ALM thresholds and institutional exclusions in covering paras 1–2",
+      "independent_source_record": "source-first-records.jsonl#document_id=417"
+    },
+    {
+      "primary_id": "PC-02",
+      "row_id": "12952::clau-2.15#83-proviso-i",
+      "document_id": 12952,
+      "chunk_id": "12952::clau-2.15",
+      "disposition": "confirmed_eligibility_restriction",
+      "rationale": "Remove only proviso (i) as a current permission over the published snapshot window. Keep the cohort stem and (ii)–(iv). Link to original historical text for earlier accounting years.",
+      "chunk_source_span": [
+        354,
+        688
+      ],
+      "text": "(i) The difference between the carrying value of such SRs and the valuation arrived at in terms of this clause, as on the next financial reporting date after the date of issuance of these directions, may be provided over a five-year period starting with the financial year ending March 31, 2022 – i.e. from FY 2021-22 till FY 2025-26.",
+      "raw_source": "data/raw/live/12952.html",
+      "raw_source_sha256": "a5ff37b13a5db8a3859a335543b728bd6dbc65694bc14868784e4c6b3547549b",
+      "commencement": "2021-22 phase-in; 2025 restatement at placement; snapshot 2026-09-12",
+      "last_day": "2026-03-31",
+      "first_ineligible_day": "2026-04-01",
+      "date_basis": "computed: the last day of FY 2025-26, the last year named. The source names the year, not the day",
+      "eligibility_changes": true,
+      "institution_applicability": "NBFCs to which Part A applies and which had affected SRs on 24 September 2021",
+      "independent_source_record": "source-first-records.jsonl#document_id=12952"
+    },
+    {
+      "primary_id": "PC-03",
+      "row_id": "12952::clau-2.15#83-proviso-iii",
+      "document_id": 12952,
+      "chunk_id": "12952::clau-2.15",
+      "disposition": "reject_proposed_removal_keep_information",
+      "rationale": "Retain proviso (iii), including board-approved plan and at least one fifth per financial year within the phase-in. It remains evidence of historical compliance.",
+      "chunk_source_span": [
+        838,
+        1077
+      ],
+      "text": "(iii) NBFCs concerned shall put in place a board approved plan to ensure that the provisioning made in each of the financial years in compliance of sub-clause (a) above is not less than one fifth of the required provisioning on this count.",
+      "raw_source": "data/raw/live/12952.html",
+      "raw_source_sha256": "a5ff37b13a5db8a3859a335543b728bd6dbc65694bc14868784e4c6b3547549b",
+      "commencement": "2025-11-28",
+      "last_day": null,
+      "first_ineligible_day": null,
+      "date_basis": null,
+      "eligibility_changes": false,
+      "institution_applicability": "NBFCs to which Part A applies and which had affected SRs on 24 September 2021",
+      "independent_source_record": "source-first-records.jsonl#document_id=12952"
+    },
+    {
+      "primary_id": "PC-04",
+      "row_id": "12977::clau-2.14#82-proviso-i",
+      "document_id": 12977,
+      "chunk_id": "12977::clau-2.14",
+      "disposition": "confirmed_eligibility_restriction",
+      "rationale": "Remove only proviso (i) as a current permission over the published snapshot window. Keep the cohort stem and (ii)–(iv). Link to original historical text for earlier accounting years.",
+      "chunk_source_span": [
+        1874,
+        2208
+      ],
+      "text": "(i) The difference between the carrying value of such SRs and the valuation arrived at in terms of this clause, as on the next financial reporting date after the date of issuance of these directions, may be provided over a five-year period starting with the financial year ending March 31, 2022 – i.e. from FY 2021-22 till FY 2025-26.",
+      "raw_source": "data/raw/live/12977.html",
+      "raw_source_sha256": "287918e5fa99e5e6e99e5057083f687e9debdce035988819087c31ac31d47f21",
+      "commencement": "2021-22 phase-in; 2025 restatement at placement; snapshot 2026-09-12",
+      "last_day": "2026-03-31",
+      "first_ineligible_day": "2026-04-01",
+      "date_basis": "computed: the last day of FY 2025-26, the last year named. The source names the year, not the day",
+      "eligibility_changes": true,
+      "institution_applicability": "AIFIs listed in para 3 and which had affected SRs on 24 September 2021",
+      "independent_source_record": "source-first-records.jsonl#document_id=12977"
+    },
+    {
+      "primary_id": "PC-05",
+      "row_id": "12977::clau-2.14#82-proviso-iii",
+      "document_id": 12977,
+      "chunk_id": "12977::clau-2.14",
+      "disposition": "reject_proposed_removal_keep_information",
+      "rationale": "Retain proviso (iii), including board-approved plan and at least one fifth per financial year within the phase-in. It remains evidence of historical compliance.",
+      "chunk_source_span": [
+        2358,
+        2597
+      ],
+      "text": "(iii) AIFIs concerned shall put in place a board approved plan to ensure that the provisioning made in each of the financial years in compliance of sub-clause (a) above is not less than one fifth of the required provisioning on this count.",
+      "raw_source": "data/raw/live/12977.html",
+      "raw_source_sha256": "287918e5fa99e5e6e99e5057083f687e9debdce035988819087c31ac31d47f21",
+      "commencement": "2025-11-28",
+      "last_day": null,
+      "first_ineligible_day": null,
+      "date_basis": null,
+      "eligibility_changes": false,
+      "institution_applicability": "AIFIs listed in para 3 and which had affected SRs on 24 September 2021",
+      "independent_source_record": "source-first-records.jsonl#document_id=12977"
+    },
+    {
+      "primary_id": "PC-06",
+      "row_id": "5073::clau-25",
+      "document_id": 5073,
+      "chunk_id": "5073::clau-25",
+      "disposition": "reject_boundary_record_scheme_uncertainty",
+      "rationale": "Reject hard end. Link this first piece of paragraph 32 to the second and the source-supported scheme dates; qualify as historical with provenance approval pending.",
+      "chunk_source_span": [
+        0,
+        282
+      ],
+      "text": "32. Framework for addressing the liquidity constraints of NBFCs The Government of India has approved a scheme for providing liquidity support to eligible NBFCs-ND-SI through a Special Purpose Vehicle (SPV) for meeting the temporary liquidity mismatches in the operations. NBFC-ND-SI",
+      "raw_source": "data/raw/circulars/5073.html",
+      "raw_source_sha256": "2d5cd6244c097f737acb731600ad21bdccf59009950fd94fc70e8601a4e6eae9",
+      "commencement": "2009-07-01 restatement",
+      "last_day": null,
+      "first_ineligible_day": null,
+      "date_basis": null,
+      "eligibility_changes": false,
+      "supporting_records": [
+        "4845-scheme-schedule"
+      ],
+      "institution_applicability": "NBFC-ND-SI; specific SPV scheme eligibility in para 32 or approval-route FX borrowing and reporting in para 30",
+      "independent_source_record": "source-first-records.jsonl#document_id=5073"
+    },
+    {
+      "primary_id": "PC-07",
+      "row_id": "5073::clau-26",
+      "document_id": 5073,
+      "chunk_id": "5073::clau-26",
+      "disposition": "reject_boundary_record_scheme_uncertainty",
+      "rationale": "Reject hard end. Link this second piece of paragraph 32 and the scheme dates; the October 2009 review confirms that purchase eligibility extended through 31 December 2009.",
+      "chunk_source_span": [
+        0,
+        514
+      ],
+      "text": "(i) should have CRAR as per extant guidelines (ii) should have made net profit in the preceding two years (iii) Net NPAs as on last Balance Sheet date should not be more than 5 percent IDBI SASF Trust has been notified as Special Purpose Vehicle for undertaking this operation. The SPV will purchase the short term papers from eligible NBFCs-ND-SI to meet temporary liquidity mismatches. (Details are given in DNBS (PD) CC.No.136 /03.10.001/2008-09 dated February 18, 2009 ) Criteria for deciding NBFC-ND-SI status",
+      "raw_source": "data/raw/circulars/5073.html",
+      "raw_source_sha256": "2d5cd6244c097f737acb731600ad21bdccf59009950fd94fc70e8601a4e6eae9",
+      "commencement": "2009-07-01 restatement",
+      "last_day": null,
+      "first_ineligible_day": null,
+      "date_basis": null,
+      "eligibility_changes": false,
+      "supporting_records": [
+        "4845-scheme-schedule"
+      ],
+      "institution_applicability": "NBFC-ND-SI; specific SPV scheme eligibility in para 32 or approval-route FX borrowing and reporting in para 30",
+      "independent_source_record": "source-first-records.jsonl#document_id=5073"
+    },
+    {
+      "primary_id": "PC-08",
+      "row_id": "8195::clau-8.1#ap-add-back",
+      "document_id": 8195,
+      "chunk_id": "8195::clau-8.1",
+      "disposition": "unresolved_daily_boundary_informational",
+      "rationale": "Annex 3 and the month-level body do not resolve a daily boundary. Keep the prohibition on write-back and phased provisioning separate from the add-back text.",
+      "chunk_source_span": [
+        1374,
+        1931
+      ],
+      "text": "5 For the calculation of CRAR, the provisioning made towards AP portfolio shall be notionally reckoned as part of NOF and there shall be progressive reduction in such recognition of the provisions for AP portfolio equally over a period of 5 years. Accordingly 100 per cent of the provision made for the AP portfolio as on March 31, 2013 would be added back notionally to NOF for CRAR purposes as on that date. This add-back would be progressively reduced by 20 per cent each year i.e. up to March 2017. An illustration of this has been provided in Annex-3 .",
+      "raw_source": "data/raw/circulars/8195.html",
+      "raw_source_sha256": "877506d1d1e76c1894c40178f21e9c911552ed2dc49c1ad4c0f08aaf67d38ba0",
+      "commencement": "2013-03-31 initial balance-sheet date",
+      "last_day": null,
+      "first_ineligible_day": null,
+      "date_basis": null,
+      "eligibility_changes": false,
+      "institution_applicability": "NBFC-MFIs with the affected AP portfolio at the reference date",
+      "independent_source_record": "source-first-records.jsonl#document_id=8195"
+    },
+    {
+      "primary_id": "PC-09",
+      "row_id": "9012::clau-7#ap-add-back",
+      "document_id": 9012,
+      "chunk_id": "9012::clau-7",
+      "disposition": "unresolved_daily_boundary_informational",
+      "rationale": "Annex 3 and the month-level body do not resolve a daily boundary. Keep the prohibition on write-back and phased provisioning separate from the add-back text.",
+      "chunk_source_span": [
+        1040,
+        1600
+      ],
+      "text": "5 c. For the calculation of CRAR, the provisioning made towards AP portfolio shall be notionally reckoned as part of NOF and there shall be progressive reduction in such recognition of the provisions for AP portfolio equally over a period of 5 years. Accordingly 100 per cent of the provision made for the AP portfolio as on March 31, 2013 would be added back notionally to NOF for CRAR purposes as on that date. This add-back would be progressively reduced by 20 per cent each year i.e. up to March 2017. An illustration of this has been provided in Annex-3 .",
+      "raw_source": "data/raw/circulars/9012.html",
+      "raw_source_sha256": "f8e30f3ecd4d21072a7781451585d2c8e3a405b9f6fc3f1a9076bb5d178c80dd",
+      "commencement": "2013-03-31 initial balance-sheet date",
+      "last_day": null,
+      "first_ineligible_day": null,
+      "date_basis": null,
+      "eligibility_changes": false,
+      "institution_applicability": "NBFC-MFIs with the affected AP portfolio at the reference date",
+      "independent_source_record": "source-first-records.jsonl#document_id=9012"
+    },
+    {
+      "primary_id": "PC-10",
+      "row_id": "12981::clau-50",
+      "document_id": 12981,
+      "chunk_id": "12981::clau-50",
+      "disposition": "confirmed_cross_reference_information",
+      "rationale": "Record the dates of the referenced 2025 and 2026 Directions at provision level. Preserve the entire cross-reference; no common calendar end.",
+      "chunk_source_span": [
+        0,
+        473
+      ],
+      "text": "F. Special Measures 130. Trade Relief Measures To mitigate the burden of debt servicing brought about by trade disruptions caused by global headwinds and to ensure the continuity of viable businesses, AIFIs extending export credit finance may provide relief measures to eligible borrowers, as specified under Reserve Bank of India (Trade Relief Measures) Directions, 2025 dated November 14, 2025 . The Directions inter alia include a defined sunset clause for the measures.",
+      "raw_source": "data/raw/live/12981.html",
+      "raw_source_sha256": "6f66fc5467c7ae0578c2bb75b6475755d59883814b2691c79fbf305c35df1163",
+      "commencement": "2025-11-28",
+      "last_day": null,
+      "first_ineligible_day": null,
+      "date_basis": null,
+      "eligibility_changes": false,
+      "supporting_records": [
+        "trade-2025-effective-period",
+        "trade-2026-disbursals",
+        "trade-packing-credit",
+        "trade-follow-on-duties"
+      ],
+      "institution_applicability": "AIFIs undertaking export finance",
+      "independent_source_record": "source-first-records.jsonl#document_id=12981"
+    },
+    {
+      "primary_id": "PC-11",
+      "row_id": "13002::clau-55",
+      "document_id": 13002,
+      "chunk_id": "13002::clau-55",
+      "disposition": "confirmed_cross_reference_information",
+      "rationale": "Record the dates of the referenced 2025 and 2026 Directions at provision level. Preserve the entire cross-reference; no common calendar end.",
+      "chunk_source_span": [
+        0,
+        473
+      ],
+      "text": "H. Special Measures 121. Trade Relief Measures To mitigate the burden of debt servicing brought about by trade disruptions caused by global headwinds and to ensure the continuity of viable businesses, banks extending export credit finance may provide relief measures to eligible borrowers, as specified under Reserve Bank of India (Trade Relief Measures) Directions, 2025 dated November 14, 2025 . The Directions inter alia include a defined sunset clause for the measures.",
+      "raw_source": "data/raw/live/13002.html",
+      "raw_source_sha256": "488e48e24a5dd0700a2df0bfe7b5420c1fde91887f1e1fca0b1eff9eb42405c7",
+      "commencement": "2025-11-28",
+      "last_day": null,
+      "first_ineligible_day": null,
+      "date_basis": null,
+      "eligibility_changes": false,
+      "supporting_records": [
+        "trade-2025-effective-period",
+        "trade-2026-disbursals",
+        "trade-packing-credit",
+        "trade-follow-on-duties"
+      ],
+      "institution_applicability": "Rural cooperative banks undertaking export finance",
+      "independent_source_record": "source-first-records.jsonl#document_id=13002"
+    },
+    {
+      "primary_id": "PC-12",
+      "row_id": "13028::clau-66",
+      "document_id": 13028,
+      "chunk_id": "13028::clau-66",
+      "disposition": "confirmed_cross_reference_information",
+      "rationale": "Record the dates of the referenced 2025 and 2026 Directions at provision level. Preserve the entire cross-reference; no common calendar end.",
+      "chunk_source_span": [
+        0,
+        473
+      ],
+      "text": "K. Special Measures 168. Trade Relief Measures To mitigate the burden of debt servicing brought about by trade disruptions caused by global headwinds and to ensure the continuity of viable businesses, banks extending export credit finance may provide relief measures to eligible borrowers, as specified under Reserve Bank of India (Trade Relief Measures) Directions, 2025 dated November 14, 2025 . The Directions inter alia include a defined sunset clause for the measures.",
+      "raw_source": "data/raw/live/13028.html",
+      "raw_source_sha256": "4512f1398c76c69d03ae00cde217cb06fbd5ff0a49bf555a32ef4dadedf2a53d",
+      "commencement": "2025-11-28",
+      "last_day": null,
+      "first_ineligible_day": null,
+      "date_basis": null,
+      "eligibility_changes": false,
+      "supporting_records": [
+        "trade-2025-effective-period",
+        "trade-2026-disbursals",
+        "trade-packing-credit",
+        "trade-follow-on-duties"
+      ],
+      "institution_applicability": "Primary urban cooperative banks undertaking export finance",
+      "independent_source_record": "source-first-records.jsonl#document_id=13028"
+    },
+    {
+      "primary_id": "PC-13",
+      "row_id": "13124::clau-145",
+      "document_id": 13124,
+      "chunk_id": "13124::clau-145",
+      "disposition": "confirmed_cross_reference_information",
+      "rationale": "Record the dates of the referenced 2025 and 2026 Directions at provision level. Preserve the entire cross-reference; no common calendar end.",
+      "chunk_source_span": [
+        0,
+        473
+      ],
+      "text": "K. Special Measures 378. Trade Relief Measures To mitigate the burden of debt servicing brought about by trade disruptions caused by global headwinds and to ensure the continuity of viable businesses, banks extending export credit finance may provide relief measures to eligible borrowers, as specified under Reserve Bank of India (Trade Relief Measures) Directions, 2025 dated November 14, 2025 . The Directions inter alia include a defined sunset clause for the measures.",
+      "raw_source": "data/raw/live/13124.html",
+      "raw_source_sha256": "05c15e2cc211036b245f6de8a9264cb3d92be4c4b350730edd25f7e8693520e4",
+      "commencement": "2025-11-28",
+      "last_day": null,
+      "first_ineligible_day": null,
+      "date_basis": null,
+      "eligibility_changes": false,
+      "supporting_records": [
+        "trade-2025-effective-period",
+        "trade-2026-disbursals",
+        "trade-packing-credit",
+        "trade-follow-on-duties"
+      ],
+      "institution_applicability": "Small finance banks, with action-specific eligibility",
+      "independent_source_record": "source-first-records.jsonl#document_id=13124"
+    },
+    {
+      "primary_id": "PC-14",
+      "row_id": "13156::clau-155",
+      "document_id": 13156,
+      "chunk_id": "13156::clau-155",
+      "disposition": "confirmed_cross_reference_information",
+      "rationale": "Record the dates of the referenced 2025 and 2026 Directions at provision level. Preserve the entire cross-reference; no common calendar end.",
+      "chunk_source_span": [
+        0,
+        473
+      ],
+      "text": "K. Special Measures 396. Trade Relief Measures To mitigate the burden of debt servicing brought about by trade disruptions caused by global headwinds and to ensure the continuity of viable businesses, banks extending export credit finance may provide relief measures to eligible borrowers, as specified under Reserve Bank of India (Trade Relief Measures) Directions, 2025 dated November 14, 2025 . The Directions inter alia include a defined sunset clause for the measures.",
+      "raw_source": "data/raw/live/13156.html",
+      "raw_source_sha256": "8a396be98b2305c6bc9a6eed100a2a7429b5c3a8c7f3bead1e473b7abd8cf92c",
+      "commencement": "2025-11-28",
+      "last_day": null,
+      "first_ineligible_day": null,
+      "date_basis": null,
+      "eligibility_changes": false,
+      "supporting_records": [
+        "trade-2025-effective-period",
+        "trade-2026-disbursals",
+        "trade-packing-credit",
+        "trade-follow-on-duties"
+      ],
+      "institution_applicability": "Commercial banks, with action-specific eligibility",
+      "independent_source_record": "source-first-records.jsonl#document_id=13156"
+    },
+    {
+      "primary_id": "PC-15",
+      "row_id": "13124::clau-159",
+      "document_id": 13124,
+      "chunk_id": "13124::clau-159",
+      "disposition": "unresolved_end_keep_qualified",
+      "rationale": "Calendar expiry unestablished. Apply a 60-day transaction limit to qualifying fertilizer subsidy finance, preserving the other-receivables rules.",
+      "chunk_source_span": [
+        243,
+        951
+      ],
+      "text": "The bank is permitted to finance subsidy receivable under current fertilizer subsidy schemes of the Government of India that are akin to the erstwhile Retention Price Scheme (RPS) for periods up to 60 days in case of fertilizer industry. It is clarified that the facility is being allowed as a purely temporary measure and the fertilizer companies should strengthen their financial position gradually so that they do not depend on the banks for finance against subsidy. No other subsidy receivables such as, those in respect of claims raised by units on the basis of expected revision in retention price because of escalation in costs of inputs and in respect of freight, etc., shall be financed by the bank.",
+      "raw_source": "data/raw/live/13124.html",
+      "raw_source_sha256": "05c15e2cc211036b245f6de8a9264cb3d92be4c4b350730edd25f7e8693520e4",
+      "commencement": "2025-11-28",
+      "last_day": null,
+      "first_ineligible_day": null,
+      "date_basis": null,
+      "eligibility_changes": false,
+      "institution_applicability": "Small finance banks, with action-specific eligibility",
+      "independent_source_record": "source-first-records.jsonl#document_id=13124"
+    },
+    {
+      "primary_id": "PC-16",
+      "row_id": "13156::clau-169",
+      "document_id": 13156,
+      "chunk_id": "13156::clau-169",
+      "disposition": "unresolved_end_keep_qualified",
+      "rationale": "Calendar expiry unestablished. Apply a 60-day transaction limit to qualifying fertilizer subsidy finance, preserving the other-receivables rules.",
+      "chunk_source_span": [
+        278,
+        986
+      ],
+      "text": "The bank is permitted to finance subsidy receivable under current fertilizer subsidy schemes of the Government of India that are akin to the erstwhile Retention Price Scheme (RPS) for periods up to 60 days in case of fertilizer industry. It is clarified that the facility is being allowed as a purely temporary measure and the fertilizer companies should strengthen their financial position gradually so that they do not depend on the banks for finance against subsidy. No other subsidy receivables such as, those in respect of claims raised by units on the basis of expected revision in retention price because of escalation in costs of inputs and in respect of freight, etc., shall be financed by the bank.",
+      "raw_source": "data/raw/live/13156.html",
+      "raw_source_sha256": "8a396be98b2305c6bc9a6eed100a2a7429b5c3a8c7f3bead1e473b7abd8cf92c",
+      "commencement": "2025-11-28",
+      "last_day": null,
+      "first_ineligible_day": null,
+      "date_basis": null,
+      "eligibility_changes": false,
+      "institution_applicability": "Commercial banks, with action-specific eligibility",
+      "independent_source_record": "source-first-records.jsonl#document_id=13156"
+    },
+    {
+      "primary_id": "PC-17",
+      "row_id": "5073::clau-23",
+      "document_id": 5073,
+      "chunk_id": "5073::clau-23",
+      "disposition": "unresolved_end_keep_qualified",
+      "rationale": "The saved paragraph relays borrowing under the separate press release and adds a monthly return. The underlying permission end is uncertain. Preserve the reporting obligation.",
+      "chunk_source_span": [
+        0,
+        770
+      ],
+      "text": "30. Systemically Important Non-Deposit taking NBFCs (NBFCs-ND-SI) have been permitted, as a temporary measure, to raise foreign currency short term borrowings under the approval route subject to certain conditions in terms of RBI Press Release: 2008-2009/602 dated October 31, 2008. In this connection, all the NBFCs-ND-SI that have availed short term foreign currency loans are advised to furnish a monthly return as per the enclosed format within 10 days from the end of the month to which it pertains. The first such return may be furnished for the month of December 2008 so as to reach Reserve Bank of India, DNBS, Central Office latest by January 10, 2009. (For further details please refer to DNBS.PD.CC.No.132/22.10.72/ 2008-09 December 23, 2008) Ratings of NBFCs",
+      "raw_source": "data/raw/circulars/5073.html",
+      "raw_source_sha256": "2d5cd6244c097f737acb731600ad21bdccf59009950fd94fc70e8601a4e6eae9",
+      "commencement": "2009-07-01",
+      "last_day": null,
+      "first_ineligible_day": null,
+      "date_basis": null,
+      "eligibility_changes": false,
+      "institution_applicability": "NBFC-ND-SI; specific SPV scheme eligibility in para 32 or approval-route FX borrowing and reporting in para 30",
+      "independent_source_record": "source-first-records.jsonl#document_id=5073"
+    }
+  ],
+  "shortened_texts": [
+    {
+      "chunk_id": "417::clau-28",
+      "source_segments": [
+        [
+          0,
+          633
+        ]
+      ],
+      "characters": 633,
+      "text_sha256": "28cab6daa8c47c88bb0004b200f43a70a1cdfc0b61fb2a998dc0abb154ebc7d1",
+      "text": "7.6 Within each time bucket, there could be mismatches depending on cash inflows and outflows. While the mismatches upto one year would be relevant since these provide early warning signals of impending liquidity problems, the main focus should be on the short-term mismatches viz., 1-30/31 days. NBFCs, however, are expected to monitor their cumulative mismatches (running total) across all time buckets by establishing internal prudential limits with the approval of the Board / Management Committee. The mismatches ( negative gap ) during 1-30/31 days in normal course may not exceed 15% of the cash outflows in this time bucket. ",
+      "active_search_entries_contain_hash": false,
+      "prior_proposed_hash": "28cab6daa8c47c88bb0004b200f43a70a1cdfc0b61fb2a998dc0abb154ebc7d1",
+      "starts_in_current_entry_at": "2001-06-27",
+      "after_cutoff_variant_from": "2002-04-01",
+      "embedding_cache_hit": false
+    },
+    {
+      "chunk_id": "12952::clau-2.15",
+      "source_segments": [
+        [
+          51,
+          354
+        ],
+        [
+          688,
+          2962
+        ]
+      ],
+      "characters": 2577,
+      "text_sha256": "cc41cd5327475a633e00a4f37990537fbf2cbf44df9eecfc42058f49c6fb2d45",
+      "text": "(2) face value of the SRs reduced by the notional provisioning rate applicable if the loans had continued on the books of the transferor. Provided that in respect of valuation of investment in SRs outstanding in the books of NBFCs, as on September 24, 2021, the following treatment shall be applicable:  (ii) Subsequent valuation of investments in such SRs on an ongoing basis shall, however, be strictly in terms of the provisions of these directions. (iii) NBFCs concerned shall put in place a board approved plan to ensure that the provisioning made in each of the financial years in compliance of sub-clause (a) above is not less than one fifth of the required provisioning on this count. (iv) Valuation of investments in SRs made by all lenders after the issuance of these directions shall be strictly in terms of the provisions of these directions. 84. (1) Notwithstanding the provisions contained in paragraph 83, or the proviso to paragraph 82, SRs guaranteed by the Government of India shall be valued periodically by reckoning the Net Asset Value (NAV) declared by the ARC based on the recovery ratings received for such instruments. (2) However, any unrealized gain recognized in the Profit and Loss Account on account of fair valuation of such investments shall be deducted from CET 1 capital, or net owned funds and no dividends shall be paid out of such unrealized gains. (3) Any SRs outstanding after the final settlement of the government guarantee or the expiry of the guarantee period, whichever is earlier, shall be valued at ₹1. (4) In the event of the SRs being converted to any other form of instruments as part of resolution, then the valuation and provisioning thereof, for such instruments shall be governed by the provisions as laid down under Reserve Bank of India (Non-Banking Financial Companies – Resolution of Stressed Assets) Directions, 2025 . 85. SRs/PTCs which are not redeemed as at the end of the resolution period (i.e., five years or eight years as the case may be) shall be treated as loss asset in books of the lender and fully provided for. 86. The valuation, classification and other norms applicable to investment in non-SLR instruments prescribed by RBI from time to time shall be applicable to lender’s investment in debentures/ bonds/ SRs /PTCs issued by ARC. However, if any of the above instruments issued by ARC is limited to the actual realisation of the financial assets assigned to the instruments in the concerned scheme, the NBFC shall reckon the NAV obtained from ARC from time to time, for valuation of such investments.",
+      "active_search_entries_contain_hash": false,
+      "prior_proposed_hash": "eb3b1cd387dd54d6e6e8fc23033ed93e19648122c21792bcf7a12cb720744d1e",
+      "starts_in_current_entry_at": "2026-09-12",
+      "after_cutoff_variant_from": "2026-09-12",
+      "embedding_cache_hit": false
+    },
+    {
+      "chunk_id": "12977::clau-2.14",
+      "source_segments": [
+        [
+          130,
+          1874
+        ],
+        [
+          2208,
+          3763
+        ]
+      ],
+      "characters": 3299,
+      "text_sha256": "aad16c349b10e69117353ce2dc422a694679ea081805eafb30d39a439c6fe391",
+      "text": "(1) Notwithstanding the provisions contained in paragraph 80, the AIFI can reverse the entire excess provision [viz. sale consideration (-) NBV] to the Profit and Loss Account in the year of transfer if the sale consideration comprises only of cash and SRs guaranteed by the Government of India. Provided that, the non-cash component of the excess provision [viz. excess provision (-) cash received at the time of transfer] shall be deducted from CET 1 capital, and no dividends shall be paid out of this component. 81. Investments by lenders in SRs / PTCs / other securities issued by ARCs shall be valued periodically by reckoning the Net Asset Value (NAV) declared by the ARC based on the recovery ratings received for such instruments. Provided that when transferors invest in the SRs/PTCs issued by ARCs in respect of the stressed loans transferred by them to the ARC, the transferors shall carry the investment in their books on an ongoing basis, until its transfer or realization, at lower of the redemption value of SRs arrived based on the NAV as above, and the NBV of the transferred stressed loan at the time of transfer. 82. If the investment by the transferor in SRs issued against loans transferred by it is more than 10 percent of all SRs issued against the transferred asset, then the valuation of the SRs on the books of the transferor shall be the lower of the following: (1) value arrived at in terms of paragraph 81; and (2) face value of the SRs reduced by the notional provisioning rate applicable if the loans had continued on the books of the transferor. Provided that in respect of valuation of investment in SRs outstanding in the books of AIFIs, as on September 24, 2021, the following treatment shall be applicable:  (ii) Subsequent valuation of investments in such SRs on an ongoing basis shall, however, be strictly in terms of the provisions of these directions. (iii) AIFIs concerned shall put in place a board approved plan to ensure that the provisioning made in each of the financial years in compliance of sub-clause (a) above is not less than one fifth of the required provisioning on this count. (iv) Valuation of investments in SRs made by all lenders after the issuance of these directions shall be strictly in terms of the provisions of these directions. 83. (1) Notwithstanding the provisions contained in paragraph 82, or the proviso to paragraph 81, SRs guaranteed by the Government of India shall be valued periodically by reckoning the Net Asset Value (NAV) declared by the ARC based on the recovery ratings received for such instruments. (2) However, any unrealized gain recognized in the Profit and Loss Account on account of fair valuation of such investments shall be deducted from CET 1 capital, and no dividends shall be paid out of such unrealized gains. (3) Any SRs outstanding after the final settlement of the government guarantee or the expiry of the guarantee period, whichever is earlier, shall be valued at ₹1. (4) In the event of the SRs being converted to any other form of instruments as part of resolution, then the valuation and provisioning thereof, for such instruments shall be governed by the provisions as laid down under Reserve Bank of India (All India Financial Institutions – Resolution of Stressed Assets) Directions, 2025 .",
+      "active_search_entries_contain_hash": false,
+      "prior_proposed_hash": "aa5372b86123cbfeb618f5b9d5dcc917911cdc671a3f2b523d7ec0aecb8b481a",
+      "starts_in_current_entry_at": "2026-09-12",
+      "after_cutoff_variant_from": "2026-09-12",
+      "embedding_cache_hit": false
+    }
+  ],
+  "additional_records": [
+    {
+      "id": "4845-scheme-schedule",
+      "document_id": 4845,
+      "raw_source": "data/raw/circulars/4845.html",
+      "raw_source_sha256": "2d407a26af195fa80a25e956dd4555e9e0e9bc5bf18fcb6cef3124590a9452b9",
+      "disposition": "correct existing whole-chunk expiry proposal; confidence in scheme dates differs from controlling instrument provenance",
+      "active_row": "4845::docu-0",
+      "source_boundary": {
+        "chunk_id": "4845::docu-0",
+        "span": [
+          1030,
+          1225
+        ],
+        "text": "The facility would not be available for any paper issued after March 31, 2009 and the SPV would cease to make fresh purchases after June 30, 2009 and would recover all dues by September 30, 2009."
+      },
+      "commencement": "2009-02-18",
+      "original": {
+        "eligible_issue_last": "2009-03-31",
+        "fresh_purchases_last": "2009-06-30",
+        "recovery_due": "2009-09-30"
+      },
+      "first_extension": {
+        "eligible_issue_last": "2009-06-30",
+        "fresh_purchases_last": "2009-09-30",
+        "recovery_due": "2009-12-31",
+        "source": "liquidity-2009-first-extension.html Annex I March entry and para 171"
+      },
+      "second_extension": {
+        "eligible_issue_last": "2009-09-30",
+        "eligible_issue_first_out": "2009-10-01",
+        "fresh_purchases_last": "2009-12-31",
+        "fresh_purchases_first_out": "2010-01-01",
+        "recovery_due": "2010-03-31",
+        "source": "liquidity-2009-second-extension.html para 181"
+      },
+      "original_row_recommendation": "Supersede the single 2009-09-30 hard end in an approved revision; encode the separate action dates only once the source basis is approved. Until then use qualified historical evidence and explicit uncertainty for any automatic change.",
+      "scope": "Scheme for qualifying NBFC-ND-SI; SPV acquisitions of investment-grade CP and NCD within stated residual maturity; qualifying CRAR, profit and NPA requirements in 4845 and 5073 paragraph 32.",
+      "unresolved": "Dedicated extension instruments and precise contemporaneous effective-date mechanics remain unlocated."
+    },
+    {
+      "id": "trade-2025-effective-period",
+      "document_id": 12921,
+      "disposition": "new confirmed eligibility information in supporting source",
+      "source": "trade-2025.html",
+      "provisions": "paras 4–9",
+      "instrument_start": "2025-11-14",
+      "item_reference_start": "2025-09-01",
+      "last_covered_due_or_interest_day": "2025-12-31",
+      "first_outside_cohort": "2026-01-01",
+      "scope": "Eligible affected exporters and covered REs under paras 5–8, CICs only under para 16. Term loan installments and CC/OD interest, plus discretionary drawing-power or limit adjustments during the effective period.",
+      "follow_on": "Keep accrued interest, asset classification, provisioning and reporting provisions. No subsequent source identified extending para 9."
+    },
+    {
+      "id": "trade-2026-disbursals",
+      "document_ids": [
+        12921,
+        13355
+      ],
+      "disposition": "new confirmed eligibility information and documented extension in supporting sources",
+      "sources": [
+        "trade-2025.html para 10",
+        "trade-2026.html paras 4–6",
+        "trade-2026-release.html"
+      ],
+      "start_original": "2025-11-14",
+      "start_extension": "2026-03-31",
+      "original_latest_disbursal": "2026-03-31",
+      "last_identified_eligible_disbursal_day": "2026-06-30",
+      "first_outside_disbursal_cohort": "2026-07-01",
+      "scope": "Export-credit-eligible REs; the 2026 applicability list names NBFC-Factors, not all NBFCs. Pre- and post-shipment credit up to 450 days for qualifying disbursals.",
+      "follow_on": "Existing eligible credit may run to its contractual or permitted tenor after the disbursal cutoff. Preserve current source uncertainty on subsequent amendments."
+    },
+    {
+      "id": "trade-packing-credit",
+      "document_ids": [
+        12921,
+        13355
+      ],
+      "disposition": "confirmed informational records for cohort, unresolved calendar end of liquidation permission",
+      "sources": [
+        "trade-2025.html para 11",
+        "trade-2026.html para 7"
+      ],
+      "eligible_origination_cohort_cutoffs": [
+        "2025-08-31",
+        "2026-03-31"
+      ],
+      "scope": "Where dispatch did not occur, an eligible RE may permit liquidation of already availed packing credit from legitimate alternate sources or substituted export-order proceeds."
+    },
+    {
+      "id": "trade-follow-on-duties",
+      "document_id": 12921,
+      "disposition": "confirmed informational records",
+      "source": "trade-2025.html paras 9,12–20",
+      "dates": {
+        "funded_loan_repayment_after": "2026-03-31",
+        "funded_loan_repayment_by": "2026-09-30",
+        "general_provision_due": "2025-12-31",
+        "residual_writeback_or_adjustment_due": "2026-06-30"
+      },
+      "scope": "REs that granted the covered relief; CIC duty under para 16. Continue any applicable loss provisioning, asset classification, CIC reporting and MIS following relief."
+    },
+    {
+      "id": "afc-renewal-only",
+      "document_ids": [
+        9079,
+        9623,
+        9828
+      ],
+      "sources": [
+        {
+          "document_id": 9079,
+          "raw_source": "data/raw/circulars/9079.html",
+          "raw_source_sha256": "6ea010d923e3991956f364421b29fd976337f25dbbe3c654cd57a1b96c02a3d0",
+          "normalized_html_span": {
+            "at": [
+              18458,
+              18586
+            ],
+            "text": "In the intervening period, i.e. till March 31, 2016, unrated Asset Finance Companies or those with a sub-investment grade rating"
+          },
+          "chunk": "9079::clau-10"
+        },
+        {
+          "document_id": 9623,
+          "raw_source": "data/raw/circulars/9623.html",
+          "raw_source_sha256": "1af54617f8ff789806453c39c6a43aa4432da144ecf6ec8bd8e49d49e22a1089",
+          "normalized_html_span": {
+            "at": [
+              5998,
+              6126
+            ],
+            "text": "In the intervening period, i.e. till March 31, 2016, unrated Asset Finance Companies or those with a sub-investment grade rating"
+          },
+          "chunk": "9623::clau-4"
+        },
+        {
+          "document_id": 9828,
+          "raw_source": "data/raw/circulars/9828.html",
+          "raw_source_sha256": "5b2843c5db60e38b2354183bcc8d0885baedb1041f98925ab3339b2492b1b302",
+          "normalized_html_span": {
+            "at": [
+              18385,
+              18513
+            ],
+            "text": "In the intervening period, i.e. till March 31, 2016, unrated Asset Finance Companies or those with a sub-investment grade rating"
+          },
+          "chunk": "9828::clau-7"
+        }
+      ],
+      "disposition": "confirmed temporary renewal rule; informational because successor is given within the same clause",
+      "start": "2015-03-27 amending notification in 9623; version-specific incorporation in later copies",
+      "last_day": "2016-03-31",
+      "first_day_out": "2016-04-01",
+      "scope": "Unrated/sub-investment-grade AFCs, existing deposits on maturity only, and only while they lack the rating within the period.",
+      "existing_index_effect": "No text split proposed. 9079 and 9828 have no eligible index entry; 9623 retains the original linked successor text."
+    },
+    {
+      "id": "mfi-margin-cap-transition",
+      "document_ids": [
+        8195,
+        9012
+      ],
+      "disposition": "confirmed informational record",
+      "historical_regime_last": "2014-03-31",
+      "successor_from": "2014-04-01",
+      "source": [
+        {
+          "document_id": 8195,
+          "raw_source": "data/raw/circulars/8195.html",
+          "raw_source_sha256": "877506d1d1e76c1894c40178f21e9c911552ed2dc49c1ad4c0f08aaf67d38ba0",
+          "normalized_html_span": {
+            "at": [
+              12553,
+              12854
+            ],
+            "text": "The margin cap for all NBFCs irrespective of their size would be 12 % per cent till March 31, 2014. However, with effect from 1st April, 2014 margin caps as defined by Malegam Committee may not exceed 10 per cent for large MFIs (loans portfolios exceeding Rs.100 crore) and 12 per cent for the others."
+          }
+        },
+        {
+          "document_id": 9012,
+          "raw_source": "data/raw/circulars/9012.html",
+          "raw_source_sha256": "f8e30f3ecd4d21072a7781451585d2c8e3a405b9f6fc3f1a9076bb5d178c80dd",
+          "normalized_html_span": {
+            "at": [
+              10881,
+              11175
+            ],
+            "text": "The margin cap for all NBFCs irrespective of their size was 12 per cent till March 31, 2014. However, with effect from 1st April, 2014 margin caps as defined by Malegam Committee may not exceed 10 per cent for large MFIs (loans portfolios exceeding Rs.100 crore) and 12 per cent for the others."
+          }
+        }
+      ],
+      "scope": "NBFC-MFI pricing transition: universal 12% gives way to at most 10% for large MFIs over Rs 100 crore and 12% for others."
+    },
+    {
+      "id": "cic-continuation",
+      "document_id": 8176,
+      "raw_source": "data/raw/circulars/8176.html",
+      "raw_source_sha256": "dabe237561d1642fe0942f2525cc7ea0ffea447570ccec1c5c05f6331c58bc66",
+      "disposition": "newly documented contingent temporary permission in earlier records",
+      "scope": "Existing CIC-ND-SI that applied for registration within the specified six months",
+      "source": {
+        "chunk_id": "8176::clau-7",
+        "span": [
+          342,
+          506
+        ],
+        "text": "companies which apply for CoR within the stipulated time of six months may continue to carry on the existing business till the disposal of their application by RBI."
+      },
+      "first_ineligible_day": "Individual RBI disposition controls; no common daily cutoff"
+    },
+    {
+      "id": "first-annual-return-exemption",
+      "document_id": 9931,
+      "raw_source": "data/raw/circulars/9931.html",
+      "raw_source_sha256": "e34300e9b8beee0dd1820f00cec4430f91f1f5e73492d9211876f936ec2e8753",
+      "disposition": "newly documented reporting-cohort exemption in earlier records",
+      "scope": "Non-deposit-taking NBFCs with assets Rs 50–500 crore already filing the prescribed return for quarter ending 31 March 2015",
+      "source": {
+        "chunk_id": "9931::docu-0",
+        "span": [
+          1271,
+          1526
+        ],
+        "text": "Further, Non-deposit taking NBFCs with assets of Rs. 50- 500 crore that have already submitted the prescribed returns for the quarter ending March 31, 2015 are not required to submit the annual return for the year ending March 2015 (to avoid duplication)."
+      },
+      "first_ineligible_day": "Exemption defined only for the FY ending March 2015 return"
+    },
+    {
+      "id": "2019-fallcr-frontloading",
+      "document_id": 11624,
+      "raw_source": "data/raw/circulars/11624.html",
+      "raw_source_sha256": "29242b4ff0da5425746d708bac8b6c5642bd73b68f6a55651ecf0f512ccda49e",
+      "disposition": "new confirmed informational phased temporary restriction",
+      "source": {
+        "chunk_id": "11624::docu-0",
+        "span": [
+          672,
+          1397
+        ],
+        "text": "As per the roadmap, FALLCR is scheduled to increase by 0.50 per cent of NDTL on August 1 and December 1, 2019, respectively. It has been decided that, with immediate effect, banks will be permitted to reckon this increase in FALLCR of 1.0 per cent of the bank’s NDTL as Level 1 HQLA for computing LCR, to the extent of incremental outstanding credit to NBFCs and Housing Finance Companies (HFCs) over and above the amount of credit to NBFCs/HFCs outstanding on their books as on date. The frontloading of FALLCR of one per cent, exclusively meant for incremental exposure to NBFCs/HFCs, will form part of general FALLCR as and when the increase in FALLCR takes place as per original schedule on August 1 and December 1, 2019."
+      },
+      "scope": "Scheduled commercial banks excluding RRBs and small finance banks; incremental outstanding credit to NBFCs and HFCs, limited by the stated NDTL amounts.",
+      "start": "2019-07-05",
+      "phase_dates": [
+        "2019-08-01",
+        "2019-12-01"
+      ],
+      "last_day_of_final_exclusive_tranche": "2019-11-30",
+      "first_day_after_frontloading": "2019-12-01",
+      "basis": "Stated general FALLCR phase-in dates; prior day computed. Both transition and continuing regime are in the same clause.",
+      "relation": "Implements the 4 April 2019 roadmap; leaves the earlier 11396/11442 extension chain distinct. Preserve the combined explanation."
+    },
+    {
+      "id": "2020-sls-trust-scheme",
+      "document_id": 11925,
+      "raw_source": "data/raw/circulars/11925.html",
+      "raw_source_sha256": "a30ec51d5114d9a15144015f2d98b4333607bc7db8463de54a7347b3d87d3d8f",
+      "disposition": "existing unresolved scheme, preserve dates by action and qualify subsequent applicability",
+      "source": {
+        "chunk_id": "11925::clau-1",
+        "span": [
+          1732,
+          1987
+        ],
+        "text": "The facility will not be available for any paper issued after September 30, 2020 and the SPV would cease to make fresh purchases after September 30, 2020 and would recover all dues by December 31, 2020; or as may be modified subsequently under the scheme."
+      },
+      "scope": "Separate SLS Trust scheme for qualifying NBFCs and HFCs; conditions and permitted use in paragraphs 1–2.",
+      "start": "2020-07-01",
+      "stated_eligible_issue_last": "2020-09-30",
+      "stated_fresh_purchase_last": "2020-09-30",
+      "stated_recovery_due": "2020-12-31",
+      "possible_modification": "Expressly reserved by the circular. No amendments confirmed within the saved evidence used here. Do not treat recovery as current permission.",
+      "index_effect": "No additional text variant or new enforcement proposed for this out-of-scan check."
+    }
+  ],
+  "index_effect": {
+    "estimate_only": true,
+    "active_entries": 4997,
+    "estimated_entries": 4998,
+    "active_snapshot_entries": 1001,
+    "estimated_snapshot_entries": 1001,
+    "proposed_additional_provision_units": 3,
+    "new_embedding_texts": 3,
+    "rationale": "417 adds one historical date variant. Existing September 2026 live windows for 12952 and 12977 each swap one current text. Withdrawn mutable files contribute no eligible entries. External sources are evidence only. Metadata/qualification on disputed schemes and informational records adds no new text variant in this estimate.",
+    "model_execution": false,
+    "rebuild_execution": false,
+    "conditions": "Assumes current version availability and metadata-only classification of uncertainty. Any future design that creates separate source fragments for the liquidity or AFC material needs a separate estimate."
+  }
+}

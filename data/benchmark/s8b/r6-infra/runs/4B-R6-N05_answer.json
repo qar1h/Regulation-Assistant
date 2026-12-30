@@ -1,0 +1,89 @@
+{
+ "run_id": "4B-R6-N05",
+ "stage": "answer",
+ "stages_version": "s8b-run-stages-1",
+ "response_sha256": "8b23055d281f3a97c3998fba867f37d2aeabfca3ab20305275ebfbfb4f206d03",
+ "answer_build": "s8-answer-1",
+ "text": "Partial answer\n\nWhat the sources state:\n- As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must file their quarterly statement by the end of the twelfth business day following the close of the reporting quarter. [1]\n- As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must submit their adjustment schedule through the Quartz Portal. [2]\n\nNot answered:\n- 16 April 2072: a rule that is shown to cover NBFCs in general.\n\nLimits:\n- FICTION/AVENFOLD/DER-52 covers some institutions only in part or not at all. Its own words are quoted with the source.\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- The rule text is for the period from 1 January 2072 onward, and the asked date is 16 April 2072, which falls within that period.\n- 1 generated statement was left out because the evidence does not support it.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] FICTION/AVENFOLD/DER-52, \"4. Quarterly statement and adjustment schedule\", issued 8 October 2071. Whom it covers, in its own words: \"This Circular applies to non-banking financial companies that administer dormant escrow balances.\"\n[2] FICTION/AVENFOLD/DER-52, \"9. Escrow Counterparty Register\", issued 8 October 2071. Whom it covers, in its own words: \"This Circular applies to non-banking financial companies that administer dormant escrow balances.\"",
+ "answer": {
+  "answer_version": "s8-answer-1",
+  "contract_version": "s8b-answer-schema-2",
+  "claim_check_version": "s8-claim-check-1",
+  "status": "partly_answered",
+  "status_reasons": [
+   "text_withheld",
+   "part_not_answered"
+  ],
+  "completeness": "not_assessed",
+  "semantic_support": "not_assessed",
+  "refusal": null,
+  "record_facts": [],
+  "points": [
+   {
+    "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must file their quarterly statement by the end of the twelfth business day following the close of the reporting quarter.",
+    "periods": [
+     "16 April 2072"
+    ],
+    "sources": [
+     {
+      "id": "E1.1",
+      "document_id": 941006,
+      "reference": "FICTION/AVENFOLD/DER-52",
+      "title": "Avenfold Dormant Escrow Returns Circular",
+      "clause": "4. Quarterly statement and adjustment schedule",
+      "issued": "2071-10-08",
+      "scope_statement": "This Circular applies to non-banking financial companies that administer dormant escrow balances."
+     }
+    ]
+   },
+   {
+    "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must submit their adjustment schedule through the Quartz Portal.",
+    "periods": [
+     "16 April 2072"
+    ],
+    "sources": [
+     {
+      "id": "E2.1",
+      "document_id": 941006,
+      "reference": "FICTION/AVENFOLD/DER-52",
+      "title": "Avenfold Dormant Escrow Returns Circular",
+      "clause": "9. Escrow Counterparty Register",
+      "issued": "2071-10-08",
+      "scope_statement": "This Circular applies to non-banking financial companies that administer dormant escrow balances."
+     }
+    ]
+   }
+  ],
+  "points_to_confirm": [],
+  "conflicts": [],
+  "not_answered": [
+   {
+    "text": "16 April 2072: a rule that is shown to cover NBFCs in general.",
+    "basis": "evidence"
+   }
+  ],
+  "limitations": [
+   {
+    "code": "scope_has_conditions",
+    "text": "FICTION/AVENFOLD/DER-52 covers some institutions only in part or not at all. Its own words are quoted with the source.",
+    "sources": [
+     "E1.1"
+    ]
+   },
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "sources": []
+   },
+   {
+    "code": "note_of_the_model",
+    "text": "The rule text is for the period from 1 January 2072 onward, and the asked date is 16 April 2072, which falls within that period.",
+    "sources": []
+   }
+  ],
+  "period_support": {
+   "asked_date": "stated"
+  },
+  "withheld": 1
+ }
+}

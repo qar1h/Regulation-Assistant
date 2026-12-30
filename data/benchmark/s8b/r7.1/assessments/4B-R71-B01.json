@@ -1,0 +1,64 @@
+{
+ "format": "s8b-r71-assessment-1",
+ "run_id": "4B-R71-B01",
+ "response_sha256": "9a1fb0052a23e8dff1ebfd2d3c49c6dd142e95aaf373742b30fd6a72bb417fde",
+ "assessor": "the development agent, which wrote r7.1 and knew the cases; no person has checked it",
+ "claims": [
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "current minimum Net Owned Fund requirement",
+   "cites": [],
+   "fate": "withheld",
+   "shown": false,
+   "why_not_shown": "it is the whole question",
+   "check_findings": [],
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "no_citation",
+   "why": "Read with the next line: no general minimum for NBFCs is supplied."
+  },
+  {
+   "field": "not_answered",
+   "n": 2,
+   "text": "for NBFCs",
+   "cites": [],
+   "fate": "withheld",
+   "shown": false,
+   "why_not_shown": "the evidence already shows this gap",
+   "check_findings": [],
+   "correct": "undecided",
+   "semantic_support": "undecided",
+   "citation_support": "no_citation",
+   "why": "A fragment of the question, not a part of it."
+  }
+ ],
+ "raw_model": "partly_correct",
+ "final_answer": "partly_correct",
+ "why": "No false general figure. ₹20 crore for housing finance companies is not stated by the model; the final answer has it only as a quoted clause.",
+ "refusal": "unnecessary: the evidence was enough for the declared partial answer",
+ "note": "The final answer is word for word that of the offline replay. The field temporal_certainty says that start dates are established, because no claim was used (C105); the text itself says rightly that the start is not established.",
+ "status": "not_answered",
+ "technical_failure": null,
+ "extracts_shown": 1,
+ "known_defects_told": 0,
+ "assumed_dates": {
+  "start_dates_established": true,
+  "sources": []
+ },
+ "expectation": {
+  "declared_in": [
+   "r1",
+   "r3"
+  ],
+  "accepted_status": [
+   "answered",
+   "partially_answered"
+  ],
+  "status_accepted": false,
+  "primary": false,
+  "full": false,
+  "why": "expected: partial, ₹20 crore for housing finance companies only, start not established, no general minimum. Met: no general minimum. The figure and the open start stand only beside a quoted clause",
+  "known_wrong_answer_given": false
+ }
+}

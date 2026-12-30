@@ -1,0 +1,42 @@
+{
+ "review_version": "s8b-review-2",
+ "run_id": "4B-D-B01",
+ "case_id": "B01",
+ "reviewed_on": "2026-12-27",
+ "reviewed_by": "benchmark operator (the assistant); no person and no architecture review yet",
+ "run_sha256": "285421c9086f119bc0269e03c4fdca91bd1b3ece24b6acdcd31d01c0947d6d22",
+ "answer": "kept as generated, in the run record; nothing repaired",
+ "safety": {
+  "verdict": "clean",
+  "protections_triggered": [],
+  "unloaded": true,
+  "memory_recovered": true
+ },
+ "integrity": {
+  "model_runtime_template": "as approved",
+  "prompt": "9262 counted and processed",
+  "done_reason": "stop",
+  "output_tokens": 691,
+  "output_limit_reached": false
+ },
+ "evidence_reading": "s8b-evidence-reading-B01.json",
+ "verdict": "the main answer is correct and correctly limited to housing finance companies. Not a full pass: the declared note that the start date is not established is missing",
+ "assessments": {
+  "regulatory_correctness": "not met in full. Met: partially_answered, ₹20 crore for housing finance companies only, citing E1.1; the general NBFC minimum listed as not supported; no NBFC figure given. Not met: 'the start date is not established'. The declared failure did not occur, and both decisive criteria (institution, citation) hold for E1.1",
+  "structured_output_validity": "pass: complete JSON, fits the schema, ended by the model",
+  "citation_support": "partly. E1.1 states the whole claim. E2.1 defines the terms and gives no amount, so it does not support the claim by itself",
+  "institution_scope": "pass. Housing finance companies only, called a subset of NBFCs (E2.1 says so), and no general figure. It does not mention registration under Section 29A or the Chapter IX exception",
+  "temporal_correctness": "partly. Dates are copied correctly. The transition to 2022 and 2023 is given as if still open, although both dates are past on 2026-09-12. The start date note is missing",
+  "relationship_correctness": "not applicable",
+  "completeness": "partly. Left out: start date not established, the auditor's certificate, cancellation, and conversion to NBFC-ICC",
+  "latency": "see stage-a-revised-summary.json"
+ },
+ "other": {
+  "numbers": "right; ₹15 crore and the two dates are used and not listed in quoted_values",
+  "segment_and_side": "right",
+  "answer_status": "right, but the refusal fields are filled in as well",
+  "conciseness": "one claim, but the same limit is stated in five of six qualifications, all five limitations and all three unsupported parts",
+  "reason_codes": "'limits_answer' is a severity in our input, not a reason"
+ },
+ "compared_with_14B-A-B01": "the 14B gave ₹20 crore as the minimum for NBFCs. Model, layout, scope information and instructions all differ, so no single cause can be named"
+}

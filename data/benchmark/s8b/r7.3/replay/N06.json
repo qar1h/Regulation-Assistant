@@ -1,0 +1,331 @@
+{
+ "experiment": "offline construction from a saved r7.1 response; not a generation of r7.3",
+ "case": "N06",
+ "status": {
+  "r7.2": "partly_answered",
+  "r7.3": "partly_answered"
+ },
+ "status_reasons": {
+  "r7.2": [
+   "part_not_answered"
+  ],
+  "r7.3": [
+   "part_not_answered"
+  ]
+ },
+ "completeness": {
+  "r7.2": "known_gaps",
+  "r7.3": "known_gaps"
+ },
+ "open_parts": {
+  "r7.2": [],
+  "r7.3": []
+ },
+ "temporal_certainty": {
+  "r7.2": {
+   "state": "not_applicable",
+   "start_dates_established": null,
+   "established_sources": [],
+   "sources": []
+  },
+  "r7.3": {
+   "state": "not_applicable",
+   "start_dates_established": null,
+   "established_sources": [],
+   "sources": []
+  }
+ },
+ "texts": [
+  {
+   "field": "claims",
+   "n": 1,
+   "cites": [
+    "R1"
+   ],
+   "text": "The circular FICTION/AVENFOLD/TAR-10 was directly replaced by FICTION/AVENFOLD/TAR-22, and this replacement took effect on 2070-06-01.",
+   "assessed": "correct",
+   "r7.2": "told from the records",
+   "r7.3": "told from the records",
+   "r7.2_findings": [],
+   "r7.3_findings": [],
+   "r7.3_why_not_shown": "the records already say this",
+   "coverage": null
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "cites": [
+    "R3"
+   ],
+   "text": "The circular FICTION/AVENFOLD/TAR-22 was directly replaced by FICTION/AVENFOLD/TAR-49, and this replacement is stated to have taken effect, though the exact date is not established.",
+   "assessed": "correct",
+   "r7.2": "told from the records",
+   "r7.3": "told from the records",
+   "r7.2_findings": [],
+   "r7.3_findings": [],
+   "r7.3_why_not_shown": "the records already say this",
+   "coverage": null
+  },
+  {
+   "field": "claims",
+   "n": 3,
+   "cites": [
+    "R2"
+   ],
+   "text": "The circular FICTION/AVENFOLD/TOC-38 is a consolidation of FICTION/AVENFOLD/TAR-22, effective from 2071-07-01, and does not directly replace it.",
+   "assessed": "correct",
+   "r7.2": "told from the records",
+   "r7.3": "told from the records",
+   "r7.2_findings": [],
+   "r7.3_findings": [],
+   "r7.3_why_not_shown": "the records already say this",
+   "coverage": null
+  },
+  {
+   "field": "claims",
+   "n": 4,
+   "cites": [
+    "W1"
+   ],
+   "text": "The circular FICTION/AVENFOLD/CSI-16 is not shown to have been replaced in the records, and the circular 941011 indicates no direct replacement for it.",
+   "assessed": "correct",
+   "r7.2": "told from the records",
+   "r7.3": "told from the records",
+   "r7.2_findings": [
+    "absence: the claim only says that something is not stated"
+   ],
+   "r7.3_findings": [
+    "absence: the claim only says that something is not stated"
+   ],
+   "r7.3_why_not_shown": "the records already say this",
+   "coverage": null
+  }
+ ],
+ "limitations_added": [],
+ "limitations_removed": [],
+ "withheld": {
+  "r7.2": {},
+  "r7.3": {}
+ },
+ "parts_that_changed": [],
+ "whole_answer_is_the_same_but_for_the_versions": true,
+ "same_text_for_the_reader": true,
+ "response_sha256": "d9ecfe196108ab067ee320e443e0ecba17fe417e5444f21d1ad75b71468d0416",
+ "r7.2_replay_is_reproduced": true,
+ "accepted_status": [
+  "partly_answered"
+ ],
+ "answer": {
+  "answer_version": "s8-answer-5",
+  "contract_version": "s8b-answer-schema-3",
+  "claim_check_version": "s8-claim-check-4",
+  "extract_version": "s8-evidence-extract-1",
+  "status": "partly_answered",
+  "status_reasons": [
+   "part_not_answered"
+  ],
+  "completeness": "known_gaps",
+  "semantic_support": "not_assessed",
+  "refusal": null,
+  "record_facts": [
+   {
+    "kind": "replacement",
+    "text": "FICTION/AVENFOLD/TAR-22 (circular 941008) replaced FICTION/AVENFOLD/TAR-10 (circular 941007) on 1 June 2070.",
+    "provenance": [
+     {
+      "kind": "relationship_record",
+      "id": "R1",
+      "relationship_id": "rel:f9fa3cd9e6ef6ca9",
+      "type": "replacement_of_whole_document",
+      "statement_kind": "direct_statement",
+      "acting": 941008,
+      "affected": 941007,
+      "pair_identity": "verified",
+      "date": "2070-06-01",
+      "date_basis": "stated",
+      "date_established": true
+     }
+    ],
+    "records": [
+     "R1"
+    ],
+    "sources": [
+     {
+      "kind": "relationship_record",
+      "id": "R1",
+      "relationship_id": "rel:f9fa3cd9e6ef6ca9",
+      "type": "replacement_of_whole_document",
+      "statement_kind": "direct_statement",
+      "acting": 941008,
+      "affected": 941007,
+      "pair_identity": "verified",
+      "date": "2070-06-01",
+      "date_basis": "stated",
+      "date_established": true,
+      "document_id": 941008,
+      "reference": "Relationship record rel:f9fa3cd9e6ef6ca9: FICTION/AVENFOLD/TAR-22 (circular 941008) replaced FICTION/AVENFOLD/TAR-10 (circular 941007). Date: 1 June 2070, established",
+      "title": null,
+      "clause": null,
+      "issued": null,
+      "scope_statement": null
+     }
+    ]
+   },
+   {
+    "kind": "replacement",
+    "text": "FICTION/AVENFOLD/TAR-49 (circular 941010) replaced FICTION/AVENFOLD/TAR-22 (circular 941008). The records do not establish the date.",
+    "provenance": [
+     {
+      "kind": "relationship_record",
+      "id": "R3",
+      "relationship_id": "rel:5f4c8fc9d3cc6226",
+      "type": "replacement_of_whole_document",
+      "statement_kind": "direct_statement",
+      "acting": 941010,
+      "affected": 941008,
+      "pair_identity": "verified",
+      "date": null,
+      "date_basis": "unknown",
+      "date_established": false
+     }
+    ],
+    "records": [
+     "R3"
+    ],
+    "sources": [
+     {
+      "kind": "relationship_record",
+      "id": "R3",
+      "relationship_id": "rel:5f4c8fc9d3cc6226",
+      "type": "replacement_of_whole_document",
+      "statement_kind": "direct_statement",
+      "acting": 941010,
+      "affected": 941008,
+      "pair_identity": "verified",
+      "date": null,
+      "date_basis": "unknown",
+      "date_established": false,
+      "document_id": 941010,
+      "reference": "Relationship record rel:5f4c8fc9d3cc6226: FICTION/AVENFOLD/TAR-49 (circular 941010) replaced FICTION/AVENFOLD/TAR-22 (circular 941008). Date: not known",
+      "title": null,
+      "clause": null,
+      "issued": null,
+      "scope_statement": null
+     }
+    ]
+   },
+   {
+    "kind": "consolidation",
+    "text": "FICTION/AVENFOLD/TOC-38 (circular 941009) consolidated FICTION/AVENFOLD/TAR-22 (circular 941008) on 1 July 2071. The records do not call this a replacement.",
+    "provenance": [
+     {
+      "kind": "relationship_record",
+      "id": "R2",
+      "relationship_id": "rel:f9bec17b9f4000a6",
+      "type": "consolidation",
+      "statement_kind": "direct_statement",
+      "acting": 941009,
+      "affected": 941008,
+      "pair_identity": "verified",
+      "date": "2071-07-01",
+      "date_basis": "stated",
+      "date_established": true
+     }
+    ],
+    "records": [
+     "R2"
+    ],
+    "sources": [
+     {
+      "kind": "relationship_record",
+      "id": "R2",
+      "relationship_id": "rel:f9bec17b9f4000a6",
+      "type": "consolidation",
+      "statement_kind": "direct_statement",
+      "acting": 941009,
+      "affected": 941008,
+      "pair_identity": "verified",
+      "date": "2071-07-01",
+      "date_basis": "stated",
+      "date_established": true,
+      "document_id": 941009,
+      "reference": "Relationship record rel:f9bec17b9f4000a6: FICTION/AVENFOLD/TOC-38 (circular 941009) consolidated FICTION/AVENFOLD/TAR-22 (circular 941008). Date: 1 July 2071, established",
+      "title": null,
+      "clause": null,
+      "issued": null,
+      "scope_statement": null
+     }
+    ]
+   },
+   {
+    "kind": "withdrawal",
+    "text": "FICTION/AVENFOLD/CSI-16 (circular 941011) was withdrawn on 4 December 2072. The withdrawal record names no replacement.",
+    "provenance": [
+     {
+      "kind": "withdrawal_record",
+      "id": "W1",
+      "relationship_id": null,
+      "type": "withdrawal",
+      "acting": null,
+      "affected": 941011,
+      "date": "2072-12-04",
+      "date_established": true
+     }
+    ],
+    "records": [
+     "W1"
+    ],
+    "sources": [
+     {
+      "kind": "withdrawal_record",
+      "id": "W1",
+      "relationship_id": null,
+      "type": "withdrawal",
+      "acting": null,
+      "affected": 941011,
+      "date": "2072-12-04",
+      "date_established": true,
+      "document_id": 941011,
+      "reference": "Withdrawal record: FICTION/AVENFOLD/CSI-16 (circular 941011), withdrawn on 4 December 2072",
+      "title": null,
+      "clause": null,
+      "issued": null,
+      "scope_statement": null
+     }
+    ]
+   }
+  ],
+  "points": [],
+  "points_to_confirm": [],
+  "cells": [],
+  "conflicts": [],
+  "disputed_sources": [],
+  "extracts": [],
+  "not_quoted": [],
+  "not_answered": [
+   {
+    "code": "no_replacement_in_records",
+    "text": "Which circular replaced FICTION/AVENFOLD/CSI-16 (circular 941011): the supplied records do not show one. This does not mean that there is none.",
+    "support": [
+     "W1"
+    ]
+   }
+  ],
+  "left_open_by_the_output": [],
+  "limitations": [
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "support": [],
+    "sources": []
+   }
+  ],
+  "withheld": {},
+  "temporal_certainty": {
+   "state": "not_applicable",
+   "start_dates_established": null,
+   "established_sources": [],
+   "sources": []
+  }
+ }
+}

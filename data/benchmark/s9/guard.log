@@ -1,0 +1,96 @@
+2026-12-29 18:15:09 | probe | REFUSED evaluation data: questions.jsonl
+2026-12-29 18:15:09 | probe | REFUSED evaluation data: questions.jsonl
+2026-12-29 18:15:09 | probe | REFUSED evaluation data: questions_inferred.jsonl
+2026-12-29 18:15:09 | probe | REFUSED evaluation data: questions_inferred.jsonl
+2026-12-29 18:15:09 | probe | REFUSED a report made from evaluation data: phase5_s1_reachability.jsonl
+2026-12-29 18:15:09 | probe | REFUSED a report made from evaluation data: phase5_s1_reachability.jsonl
+2026-12-29 18:15:09 | probe | REFUSED a report made from evaluation data: phase4_investigation.md
+2026-12-29 18:15:09 | probe | REFUSED a report made from evaluation data: phase4_investigation.md
+2026-12-29 18:15:09 | probe | REFUSED a backup, which can hold evaluation data: x.jsonl
+2026-12-29 18:15:09 | probe | REFUSED a backup, which can hold evaluation data: x.jsonl
+2026-12-29 18:15:09 | probe | BLOCKED connection ('::1', 11434, 0, 0)
+2026-12-29 18:15:09 | probe | BLOCKED connection ('127.0.0.1', 11434)
+2026-12-29 18:15:09 | probe | BLOCKED connection ('127.0.0.1', 11434)
+2026-12-29 18:15:09 | probe | BLOCKED connection ('127.0.0.1', 11434)
+2026-12-29 18:15:09 | probe | BLOCKED connection ('1.1.1.1', 443)
+2026-12-29 18:15:41 | probe | BLOCKED SentenceTransformer 
+2026-12-29 18:15:41 | probe | BLOCKED CrossEncoder 
+2026-12-29 18:15:41 | probe | BLOCKED AutoModelForSequenceClassification.from_pretrained ('BAAI/bge-reranker-v2-m3',)
+2026-12-29 18:15:41 | probe | BLOCKED AutoModelForCausalLM.from_pretrained ('x',)
+2026-12-29 18:55:54 | test_baseline_naivety | BLOCKED SentenceTransformer 
+2026-12-29 18:56:04 | test_benchmark_8b | REFUSED evaluation data: commencement_questions.jsonl
+2026-12-29 18:56:21 | test_benchmark_r5 | REFUSED evaluation data: commencement_questions.jsonl
+2026-12-29 18:56:35 | test_benchmark_r6 | REFUSED evaluation data: commencement_questions.jsonl
+2026-12-29 18:56:49 | test_benchmark_runner | REFUSED evaluation data: commencement_questions.jsonl
+2026-12-29 18:57:52 | test_benchmark_views | REFUSED evaluation data: commencement_questions.jsonl
+2026-12-29 18:57:52 | test_benchmark_views | REFUSED evaluation data: dataset_notes.json
+2026-12-29 18:57:52 | test_benchmark_views | REFUSED evaluation data: questions.jsonl
+2026-12-29 18:57:52 | test_benchmark_views | REFUSED evaluation data: questions_inferred.jsonl
+2026-12-29 18:57:52 | test_benchmark_views | REFUSED evaluation data: 1_current_rule_trap.yaml
+2026-12-29 18:57:52 | test_benchmark_views | REFUSED evaluation data: 2_current_rule_control.yaml
+2026-12-29 18:57:52 | test_benchmark_views | REFUSED evaluation data: 3_point_in_time.yaml
+2026-12-29 18:57:52 | test_benchmark_views | REFUSED evaluation data: 4_what_changed.yaml
+2026-12-29 18:57:52 | test_benchmark_views | REFUSED evaluation data: 5_historical_replacement.yaml
+2026-12-29 18:57:52 | test_benchmark_views | REFUSED evaluation data: 6_unanswerable.yaml
+2026-12-29 18:57:52 | test_benchmark_views | REFUSED evaluation data: 7_inferred_links.yaml
+2026-12-29 18:57:52 | test_benchmark_views | REFUSED evaluation data: 8_draft_review.yaml
+2026-12-29 18:57:52 | test_benchmark_views | REFUSED evaluation data: 9_dataset_notes.yaml
+2026-12-29 18:57:53 | test_benchmark_views | REFUSED evaluation data: commencement_questions.jsonl
+2026-12-29 18:57:53 | test_benchmark_views | REFUSED evaluation data: dataset_notes.json
+2026-12-29 18:57:53 | test_benchmark_views | REFUSED evaluation data: questions.jsonl
+2026-12-29 18:57:53 | test_benchmark_views | REFUSED evaluation data: questions_inferred.jsonl
+2026-12-29 18:57:53 | test_benchmark_views | REFUSED evaluation data: 1_current_rule_trap.yaml
+2026-12-29 18:57:53 | test_benchmark_views | REFUSED evaluation data: 2_current_rule_control.yaml
+2026-12-29 18:57:53 | test_benchmark_views | REFUSED evaluation data: 3_point_in_time.yaml
+2026-12-29 18:57:53 | test_benchmark_views | REFUSED evaluation data: 4_what_changed.yaml
+2026-12-29 18:57:53 | test_benchmark_views | REFUSED evaluation data: 5_historical_replacement.yaml
+2026-12-29 18:57:53 | test_benchmark_views | REFUSED evaluation data: 6_unanswerable.yaml
+2026-12-29 18:57:53 | test_benchmark_views | REFUSED evaluation data: 7_inferred_links.yaml
+2026-12-29 18:57:53 | test_benchmark_views | REFUSED evaluation data: 8_draft_review.yaml
+2026-12-29 18:57:53 | test_benchmark_views | REFUSED evaluation data: 9_dataset_notes.yaml
+2026-12-29 19:00:35 | test_contracts | REFUSED evaluation data: questions.jsonl
+2026-12-29 19:01:18 | test_eligibility | REFUSED evaluation data: questions.jsonl
+2026-12-29 19:08:12 | test_provisions | REFUSED evaluation data: questions.jsonl
+2026-12-29 19:08:16 | test_query_parser | REFUSED evaluation data: questions.jsonl
+2026-12-29 19:08:18 | test_r6_infrastructure | REFUSED evaluation data: commencement_questions.jsonl
+2026-12-29 19:08:21 | test_r72_freeze | REFUSED evaluation data: commencement_questions.jsonl
+2026-12-29 19:08:23 | test_r73_freeze | REFUSED evaluation data: commencement_questions.jsonl
+2026-12-29 19:08:26 | test_r7_freeze | REFUSED evaluation data: commencement_questions.jsonl
+2026-12-29 19:09:35 | test_search_entries | REFUSED evaluation data: questions.jsonl
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: commencement_questions.jsonl
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: dataset_notes.json
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: questions.jsonl
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: questions_inferred.jsonl
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: 1_current_rule_trap.yaml
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: 2_current_rule_control.yaml
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: 3_point_in_time.yaml
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: 4_what_changed.yaml
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: 5_historical_replacement.yaml
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: 6_unanswerable.yaml
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: 7_inferred_links.yaml
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: 8_draft_review.yaml
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: 9_dataset_notes.yaml
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: commencement_questions.jsonl
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: dataset_notes.json
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: questions.jsonl
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: questions_inferred.jsonl
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: 1_current_rule_trap.yaml
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: 2_current_rule_control.yaml
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: 3_point_in_time.yaml
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: 4_what_changed.yaml
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: 5_historical_replacement.yaml
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: 6_unanswerable.yaml
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: 7_inferred_links.yaml
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: 8_draft_review.yaml
+2026-12-29 19:50:19 | test_benchmark_views | REFUSED evaluation data: 9_dataset_notes.yaml
+2026-12-29 20:06:25 | test_r6_infrastructure | REFUSED evaluation data: commencement_questions.jsonl
+2026-12-29 20:06:39 | test_r73_freeze | REFUSED evaluation data: commencement_questions.jsonl
+2026-12-30 12:10:40 | gate | BLOCKED connection ('::1', 11434, 0, 0)
+2026-12-30 12:10:40 | gate | BLOCKED connection ('127.0.0.1', 11434)
+2026-12-30 12:11:10 | gate | BLOCKED CrossEncoder 
+2026-12-30 12:11:36 | gate | BLOCKED connection ('::1', 11434, 0, 0)
+2026-12-30 12:11:36 | gate | BLOCKED connection ('127.0.0.1', 11434)
+2026-12-30 12:12:06 | gate | BLOCKED CrossEncoder 
+2026-12-30 12:12:54 | gate | BLOCKED connection ('::1', 11434, 0, 0)
+2026-12-30 12:12:54 | gate | BLOCKED connection ('127.0.0.1', 11434)
+2026-12-30 12:13:24 | gate | BLOCKED CrossEncoder 

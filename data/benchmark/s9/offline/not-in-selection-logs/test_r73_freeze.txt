@@ -1,0 +1,45 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<home>\CODES\regulation_assistant\tests\test_r73_freeze.py", line 74, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "<home>\CODES\regulation_assistant\tests\test_r73_freeze.py", line 65, in main
+    check(f"{p.name}" + (": only the STOP file, moved as approved" if want else ""), changed(load(p)["files"]), want)
+                                                                                     ^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\CODES\regulation_assistant\tests\test_r73_freeze.py", line 37, in <lambda>
+    changed = lambda files: [p for p, h in files.items() if not (ROOT / p).exists() or sha(ROOT / p) != h]
+                            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\CODES\regulation_assistant\tests\test_r73_freeze.py", line 37, in <listcomp>
+    changed = lambda files: [p for p, h in files.items() if not (ROOT / p).exists() or sha(ROOT / p) != h]
+                                                                                       ^^^^^^^^^^^^^
+  File "<home>\CODES\regulation_assistant\tests\test_r73_freeze.py", line 18, in <lambda>
+    sha = lambda p: hashlib.sha256(Path(p).read_bytes()).hexdigest()
+                                   ^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Local\Programs\Python\Python311\Lib\pathlib.py", line 1050, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Local\Programs\Python\Python311\Lib\pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\CODES\regulation_assistant\tests\offline\guard\sitecustomize.py", line 46, in _hook
+    raise PermissionError(f"guard: {why} may not be opened")
+PermissionError: guard: evaluation data may not be opened
+the freeze
+  ok   every frozen file is as frozen
+  ok   it covers all code that the runner can import, but the approvals
+  ok   the versions are those of the code
+  ok   model options and allowances are those of r7.2
+  ok   only three source files differ from r7.2, and all three are new
+  FAIL the transition names them with their hashes: got ([], ['src/generate/benchmark_pins_r73.py'], True), want ([], [], True)
+  FAIL no approval, no run, no fresh case: got (False, ({'id': 's8b-r73-acceptance', 'file': WindowsPath('<home>/CODES/regulation_assistant/data/benchmark/s8b/r7.3/acceptance/authorisation.json'), 'sha256': '85dd10fe5fbbd2d4017d9012127a58082242a363bc6d4772f4d12acc1a156840'},), True, True), want (False, (), False, False)
+  ok   the author's pages are those of r7.2, but for the folder of delivery and the case id in the format
+  ok   they name no defect, no revision and no known case
+  ok   a missing or changed frozen file is noticed
+the older freezes
+  ok   data/benchmark/s8b/r6-infra/infrastructure-freeze.json: the record and its 71 files
+  ok   data/benchmark/s8b/r6/freeze.json: the record and its 10 files
+  ok   data/benchmark/s8b/r7.1/freeze.json: the record and its 77 files
+  ok   data/benchmark/s8b/r7.2/freeze.json: the record and its 110 files
+  ok   data/benchmark/s8b/r7/freeze.json: the record and its 116 files
+the protected lists

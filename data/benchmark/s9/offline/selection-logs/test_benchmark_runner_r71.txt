@@ -1,0 +1,86 @@
+the request
+  ok   messages, format, evidence, count and context of all ten are those of r7
+  ok   model, options, context, no thinking field
+  ok   room for the output and the reserve
+  ok   no expected or forbidden statement stands in a request
+  ok   the file of expected answers is not opened for a request
+  ok   only r7.1 ids of known cases
+  ok   a later case without a file is refused
+  ok   an input text that disagrees with its evidence is refused
+what must hold before a load
+  ok   without an approval all ten are refused
+refused: 4B-R71-B09 is not authorised
+  ok   the command says refused
+  ok   a complete one reaches the power check
+  ok   a case that is not listed
+  ok   the run before it has not been made
+  ok   refused: a draft
+  ok   refused: the format of r6
+  ok   refused: another freeze
+  ok   refused: the contract of r7
+  ok   refused: other options
+  ok   refused: no mains power
+  ok   refused: another messages_sha256
+  ok   refused: another format_sha256
+  ok   refused: another body_sha256
+  ok   refused: another request_bytes_sha256
+  ok   refused: another evidence_sha256
+  ok   refused: another expectation_sha256
+  ok   refused: another case_file_sha256
+  ok   refused: another prompt_tokens
+  ok   refused: another num_ctx
+  ok   refused: another model
+  ok   refused: a frozen file changed
+  ok   refused: the authorisation was edited
+  ok   refused: a record of the run exists, even one stage
+  ok   refused: another model approval
+the stages, from saved r6 responses
+  ok   nine records
+  ok   the same again
+  ok   the raw text is kept
+  ok   no sentence of the program without a source, but the fixed one
+  ok   extracts come from rule text only
+  ok   N05: the false duty is withheld, with its reason
+  ok   N07: the defect stands in its own record
+  ok   N06: claims that repeat a record are told from the records
+  ok   N02: the uncertainty stands in the status record
+  ok   a cut output is a technical failure, not missing evidence
+  ok   a interrupted output is a technical failure, not missing evidence
+  ok   a not JSON output is a technical failure, not missing evidence
+  ok   a another form output is a technical failure, not missing evidence
+run and verify: pinned here only, with a faked model
+  ok   every record is written
+  ok   one load, one question, unloaded
+  ok   the saved request is what was sent
+  ok   the run names revision, contract, authorisation
+  ok   all checks after the run hold
+  ok   a second attempt is refused; the next run may follow, and is verified
+  ok   a record that is gone stops the next run
+  ok   a record that was edited stops it
+  ok   a missing record fails the verification and stops the next run
+  ok   found: an answer that the response does not give
+  ok   found: another response
+  ok   found: another request
+  ok   found: battery during the run
+  ok   found: memory that did not come back
+  ok   a cut answer is a result: verified, the series goes on
+  ok   another prompt count stops the series
+  ok   an interrupted run stops it
+  ok   a safety stop at the load asks nothing and stops the series
+  ok   refused on battery, nothing loaded or written
+  ok   refused with too little commit, nothing loaded or written
+  ok   refused with too little RAM, nothing loaded or written
+  ok   refused beside another model, nothing loaded or written
+  ok   an error in the stages is not hidden, and the model was unloaded
+nothing of the safety is lost, nothing older is changed
+   lines of the frozen run that differ: ['tag, n, cid, r6 = q["model"], q["num_ctx"], q["case_id"], q["configuration"] == "R6"', 'folder = runs_dir(run_id)', 'rec = {"record_version": RECORD_VERSION, "run_id": run_id, "status": "started", "comparable": False, "safety_stop": None,', '"options": BG.OPTIONS, "answer_schema_version": q["contract"]["answer_schema"] if r6 else BG.SCHEMA_VERSION, "identity": live,', 'if r6:', 'if r6:', 'if r6:                          # the saved request is what was sent, or the run proves nothing', 'if r6 and ans is not None:']
+  ok   every other line of the frozen `run` stands in this one
+  ok   and the safety steps in the same order
+  ok   both r6 freezes hold
+  ok   the r7 freeze holds
+  ok   the r6 runner still makes the r6 request
+  ok   and refuses an r7.1 id
+  ok   one question to the model in the whole runner, in no loop
+  ok   the time limit is the approved one
+
+all passed

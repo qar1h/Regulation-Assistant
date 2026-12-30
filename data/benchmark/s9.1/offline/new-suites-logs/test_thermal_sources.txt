@@ -1,0 +1,20 @@
+the zone
+ok   tenths of a kelvin, with the 2732 that the firmware adds
+ok   no value stays no value
+the card
+ok   temperature and both signs
+ok   a sign that is on
+ok   a sign that cannot be read is no sign that all is well
+ok   switched off only if Windows says so; an unreadable card that is on stays unreadable
+the computer that the sensor was identified on
+ok   the same
+ok   another firmware, table, zone list or card: named
+real readings, no model
+ok   the zone answers with a possible value
+ok   the card answers about once a second, each reading with its own time
+ok   the reader of the card has ended
+ok   over 40 seconds there is never a gap of 5 seconds, whether the card is on or off
+     asleep in 151 of 160 readings; longest gap 1.0 s
+     zone 48.0 to 49.0 card 46.2 to 46.7
+     computer {'model': '20TK001JUS', 'bios': 'N2VET29W (1.14 )', 'dsdt_sha256': 'fede3130d198b4fe2747a4596eb54eee37982c8902f36bd448a81721e72b0f89', 'zones': ['\\_TZ.THM0'], 'card': 'NVIDIA GeForce GTX 1650 Ti with Max-Q Design'}
+PASS

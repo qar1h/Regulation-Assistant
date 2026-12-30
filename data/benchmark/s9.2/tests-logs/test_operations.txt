@@ -1,0 +1,28 @@
+heat
+FAIL the numbers are read
+     got  (90, ((85, 60),), 85, 'thermal-policy-2')
+     want (95, ((90, 180), (85, 600)), 92, 'thermal-policy-1')
+ok   active only as the file says
+ok   refused: a missing number
+ok   refused: an unknown key
+ok   refused: a text where a number belongs
+ok   refused: limits out of order
+ok   refused: a sensor less
+ok   refused: approved without an approval
+ok   refused: an approval of other numbers
+ok   an approval of these numbers holds
+ok   ... and not after a change
+ok   the computer is described whole
+traces
+ok   without a word it is a question of a user: hash only
+ok   development and evaluation keep the question
+ok   debugging keeps it only with its own switch
+ok   the switch does nothing silently elsewhere: it is refused for a user's question
+ok   an unknown purpose is refused
+ok   refused: a file that would keep the text of users' questions
+ok   refused: another default than the closed one
+ok   refused: debugging without its switch
+ok   refused: a folder outside data/traces
+ok   each purpose has a folder of its own, and Git ignores all of them
+ok   Git also ignores the stop file
+FAIL (1)

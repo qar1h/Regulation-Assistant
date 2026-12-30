@@ -1,0 +1,8 @@
+{
+ "approved_by": "architecture review",
+ "approved_on": "2026-12-30",
+ "scope": "S1 only, once, on the lazy path that loads no index and no model. S2, S3 and S4 remain suspended. This is no general permission for a real model and no confirmation of the project owner. The file was written by the agent from the review's brief 'Phase 5: Lazy initialisation and S1-only execution'. The review gave its approval before this freeze existed; the freeze is named here so that nothing else can run under it.",
+ "freeze_sha256": "4d020027fc4ce80b85f3c617ea10a3fad882ea20499e0d66308269b616412db5",
+ "questions": ["S1"],
+ "overlap_with_the_evaluation": "The smoke questions were selected from development requirements. Their overlap with the protected evaluation set has not been assessed."
+}

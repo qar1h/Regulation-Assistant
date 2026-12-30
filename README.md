@@ -5,9 +5,11 @@ lifespan. It answers *"what is the rule now"*, *"what was the rule on 15 March
 2021"*, and *"what changed"* — and refuses to hand back a rule that stopped
 being true three years ago.
 
-> **Status: Phase 0 — corpus collection (digital lending pilot).**
-> Numbers below are placeholders until the ablations run. Every one of them
-> will trace to [`results/ablation_table.md`](results/ablation_table.md).
+> **Status: paused in Phase 5 (31 December 2026).** The corpus, the supersession
+> graph and the evaluation set are prepared. The time-aware pipeline is built and
+> tested offline, but has not yet run from start to end with real models. No
+> evaluation has been run, so the table below is empty. See the
+> [checkpoint](data/notes/project-checkpoint.md).
 
 ---
 
@@ -23,7 +25,7 @@ being true three years ago.
 
 **Staleness rate** — how often the system cites a superseded rule as if it were
 current — is the metric this project is built around. One change per row, all
-250 evaluation questions re-run for each.
+200 evaluation questions re-run for each.
 
 ---
 
@@ -71,9 +73,14 @@ against a real answer key rather than a hand-checked sample of 100. See
 
 ## Evaluation set
 
-250 questions generated from the graph's edges and human-verified:
-80 trap questions (current-rule questions with a near-identical old version in
-the corpus), 60 point-in-time, 40 diff, 50 control, 20 unanswerable.
+200 questions: 37 trap questions (current-rule questions with a similar withdrawn
+version in the corpus), 43 control, 50 point-in-time, 30 what-changed, 15 historical
+replacement and 25 unanswerable. A further 15 rest on an inferred link from a
+withdrawn circular to a live one and are scored separately. Every quotation and date
+is checked by machine. A person has decided on the
+first thirty trap questions. Three of them turned out to compare housing finance
+companies with rules for other NBFCs, a different group of companies rather than an
+older rule, and are now controls. The other questions have not had a human review.
 
 ## Stack
 
@@ -96,7 +103,7 @@ changed in between.
 data/lists/     official withdrawal lists + replacement map (the ground truth)
 data/parsed/    documents.jsonl, chunks.jsonl
 data/graph/     supersession.json + validation report
-data/eval/      the 250 questions, one run file per ablation config
+data/eval/      the 200 + 15 questions, one run file per ablation config
 src/collect/    fetch by ID (cached, rate-limited), ID extraction, list parsing
 src/parse/      HTML to document record, three-dates logic, clause chunking
 src/graph/      relation extraction, graph build, validation

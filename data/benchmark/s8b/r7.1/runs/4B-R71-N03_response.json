@@ -1,0 +1,56 @@
+{
+ "text": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"On 21 March 2069, housing finance companies had to maintain a minimum home-repair funding buffer of at least 7.25% of aggregate undrawn contractual commitments on open home-repair credit lines, measured at the close of the preceding calendar month, and the undrawn share of a co-lender was deducted only to the extent that the co-lender was contractually obliged to fund that share directly.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": [\n    \"which balances and co-lender shares counted in its calculation\"\n  ]\n}",
+ "thinking_text": "",
+ "done_reason": "stop",
+ "interrupted": null,
+ "streamed_pieces": 147,
+ "request_sent_at": 1798412821.533074,
+ "stopped_at_time_limit": false,
+ "reached_output_limit": false,
+ "wall_total_s": 18.136283100000583,
+ "ttft_s": 7.160086999996565,
+ "load_s": 0.0062038,
+ "prompt_eval_count": 1107,
+ "prompt_eval_s": 7.139402,
+ "prompt_tps": 155.0550032061509,
+ "eval_count": 148,
+ "eval_s": 10.976176,
+ "gen_tps": 13.483748802861761,
+ "total_s": 18.1329276,
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024,
+  "num_ctx": 4096
+ },
+ "request_fields": {
+  "model": "qwen3:4b-instruct",
+  "stream": true,
+  "keep_alive": "30m",
+  "options": {
+   "temperature": 0,
+   "seed": 20261223,
+   "num_predict": 1024,
+   "num_ctx": 4096
+  },
+  "format_sha256": "936db66f37d9f4ba7e74b4a995ae6a1ec10d5781d03d26f85bb7108bf67bccfc",
+  "body_sha256": "502c8a7b6f6446c984b5b6eedf5d3c4ca8cb4199932a9d43d17b97e27c7e9ea2"
+ },
+ "final_chunk": {
+  "model": "qwen3:4b-instruct",
+  "created_at": "2026-12-27T23:07:19.6693461Z",
+  "message": {
+   "role": "assistant",
+   "content": ""
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 18132927600,
+  "load_duration": 6203800,
+  "prompt_eval_count": 1107,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 7139402000,
+  "eval_count": 148,
+  "eval_duration": 10976176000
+ }
+}

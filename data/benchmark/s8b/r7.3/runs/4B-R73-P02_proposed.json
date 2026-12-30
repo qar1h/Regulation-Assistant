@@ -1,0 +1,30 @@
+{
+ "run_id": "4B-R73-P02",
+ "stage": "proposed",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "2143e1e3122a54446fdf6db065f9605ab943b2bcdac1c032e632c8912e61997e",
+ "note": "the model's own fields, before any check. null: the output is not readable JSON",
+ "fields": {
+  "claims": [
+   {
+    "cites": [
+     "E3.1"
+    ],
+    "text": "A bank had to submit a service restoration report within two business days after service was restored following a reportable service interruption that prevented customers from initiating online funds transfers for at least 45 consecutive minutes."
+   },
+   {
+    "cites": [
+     "E4.1"
+    ],
+    "text": "The service restoration report had to contain the time when the interruption began, when service was restored, and the number of transfer instructions the bank had accepted before the interruption and that were still pending when it began."
+   }
+  ],
+  "conflicts": [],
+  "limits": [],
+  "not_answered": [
+   "when was the filing due",
+   "what information did it have to contain"
+  ]
+ },
+ "raw_text": "{\n  \"claims\": [\n    {\n      \"cites\": [\n        \"E3.1\"\n      ],\n      \"text\": \"A bank had to submit a service restoration report within two business days after service was restored following a reportable service interruption that prevented customers from initiating online funds transfers for at least 45 consecutive minutes.\"\n    },\n    {\n      \"cites\": [\n        \"E4.1\"\n      ],\n      \"text\": \"The service restoration report had to contain the time when the interruption began, when service was restored, and the number of transfer instructions the bank had accepted before the interruption and that were still pending when it began.\"\n    }\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": [\n    \"when was the filing due\",\n    \"what information did it have to contain\"\n  ]\n}"
+}

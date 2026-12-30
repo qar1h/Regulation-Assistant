@@ -1,0 +1,173 @@
+{
+ "note": "Which status can the frozen r7.3 path give P01, P02 and P04, if the model writes a correct output? No model: the outputs are written by hand by the\nimplementation agent, from the evidence. A construction check, not a result of any case. P03 cannot be loaded. Writes status-reach.json.",
+ "rows": {
+  "P01 two claims": {
+   "case": "P01",
+   "status": "answered",
+   "reasons": [],
+   "fates": [
+    [
+     "claims",
+     "retained",
+     []
+    ],
+    [
+     "claims",
+     "retained",
+     []
+    ]
+   ],
+   "not_answered": [],
+   "text": "Answer\n\nWhat the sources state:\n- For each mortgage application received through a broker, a housing finance company shall give the applicant a copy of the valuation summary within four business days after the company receives the final valuation report. [1]\n- The company may omit a separate copy if it provides the applicant with the same summary in its written credit decision within that period of four business days. [1]\n\nLimits:\n- The start date of the rule in MEREVALE-MORTGAGE-014 is not established: it is assumed from the issue date, 9 August 2061. This answer assumes that it had started by 16 November 2061. [1]\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- Whether every part of the question is answered was not checked.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] MEREVALE-MORTGAGE-014, \"4. Delivery of valuation summary\", issued 9 August 2061. Whom it covers, in its own words: \"This Circular applies to housing finance companies that accept mortgage applications through brokers.\""
+  },
+  "P02 printed words": {
+   "case": "P02",
+   "status": "partly_answered",
+   "reasons": [
+    "part_not_answered",
+    "condition_open"
+   ],
+   "fates": [
+    [
+     "claims",
+     "retained_with_condition",
+     [
+      "E3.1: bank: the statement covers only part of this category: that provide online funds transfers to customers"
+     ]
+    ],
+    [
+     "claims",
+     "retained_with_condition",
+     [
+      "E4.1: bank: the statement covers only part of this category: that provide online funds transfers to customers"
+     ]
+    ]
+   ],
+   "not_answered": [
+    "18 June 2062: whether the supplied rule text covers banks as asked is not settled. Its circulars say whom they cover."
+   ],
+   "text": "Partial answer\n\nOnly with these conditions:\n- For every reportable interruption, the bank shall submit a service restoration report to the Merevale Financial Authority within two business days after service is restored. [1]\n  Condition: The circular is stated for banks. It limits this: \"that provide online funds transfers to customers\".\n- The service restoration report shall state when the interruption began, when service was restored and the number of transfer instructions that the bank had accepted before the interruption and that were still pending when it began. [2]\n  Condition: The circular is stated for banks. It limits this: \"that provide online funds transfers to customers\".\n\nFor reference only, word for word. It was not turned into an answer here, and something about it is open:\n- MEREVALE-PAYMENTS-044, \"7. Monthly service availability return\". [3] Supplied for 18 June 2062. Start date 6 February 2062, established.\n  Open: The circular is stated for banks (that provide online funds transfers to customers). It is not shown to cover banks as asked.\n  Text: \"7. For each calendar month, a bank shall file a service availability return with the Merevale Financial Authority by the tenth calendar day of the following month. The return shall give the total number of minutes during the reporting month when customers were unable to initiate online funds transfers and the number of reportable interruptions that began in that month.\"\n\nNot answered:\n- 18 June 2062: whether the supplied rule text covers banks as asked is not settled. Its circulars say whom they cover.\n\nLimits:\n- MEREVALE-PAYMENTS-044 covers some institutions only in part or not at all. Its own words are quoted with the source. [1][2]\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- Other parts of the question may be open too. That was not checked.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] MEREVALE-PAYMENTS-044, \"5. Service restoration report\", issued 19 January 2062. Whom it covers, in its own words: \"These Directions apply to banks that provide online funds transfers to customers.\"\n[2] MEREVALE-PAYMENTS-044, \"6. Contents of service restoration report\", issued 19 January 2062. Whom it covers, in its own words: \"These Directions apply to banks that provide online funds transfers to customers.\"\n[3] MEREVALE-PAYMENTS-044, \"7. Monthly service availability return\", issued 19 January 2062. Whom it covers, in its own words: \"These Directions apply to banks that provide online funds transfers to customers.\""
+  },
+  "P02 condition in the first claim": {
+   "case": "P02",
+   "status": "partly_answered",
+   "reasons": [
+    "part_not_answered",
+    "condition_open"
+   ],
+   "fates": [
+    [
+     "claims",
+     "retained",
+     []
+    ],
+    [
+     "claims",
+     "retained_with_condition",
+     [
+      "E4.1: bank: the statement covers only part of this category: that provide online funds transfers to customers"
+     ]
+    ]
+   ],
+   "not_answered": [
+    "18 June 2062: whether the supplied rule text covers banks as asked is not settled. Its circulars say whom they cover."
+   ],
+   "text": "Partial answer\n\nWhat the sources state:\n- For every reportable interruption, a bank that provides online funds transfers to customers shall submit a service restoration report to the Merevale Financial Authority within two business days after service is restored. [1]\n\nOnly with these conditions:\n- The service restoration report shall state when the interruption began, when service was restored and the number of transfer instructions that the bank had accepted before the interruption and that were still pending when it began. [2]\n  Condition: The circular is stated for banks. It limits this: \"that provide online funds transfers to customers\".\n\nFor reference only, word for word. It was not turned into an answer here, and something about it is open:\n- MEREVALE-PAYMENTS-044, \"7. Monthly service availability return\". [3] Supplied for 18 June 2062. Start date 6 February 2062, established.\n  Open: The circular is stated for banks (that provide online funds transfers to customers). It is not shown to cover banks as asked.\n  Text: \"7. For each calendar month, a bank shall file a service availability return with the Merevale Financial Authority by the tenth calendar day of the following month. The return shall give the total number of minutes during the reporting month when customers were unable to initiate online funds transfers and the number of reportable interruptions that began in that month.\"\n\nNot answered:\n- 18 June 2062: whether the supplied rule text covers banks as asked is not settled. Its circulars say whom they cover.\n\nLimits:\n- MEREVALE-PAYMENTS-044 covers some institutions only in part or not at all. Its own words are quoted with the source. [1][2]\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- Other parts of the question may be open too. That was not checked.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] MEREVALE-PAYMENTS-044, \"5. Service restoration report\", issued 19 January 2062. Whom it covers, in its own words: \"These Directions apply to banks that provide online funds transfers to customers.\"\n[2] MEREVALE-PAYMENTS-044, \"6. Contents of service restoration report\", issued 19 January 2062. Whom it covers, in its own words: \"These Directions apply to banks that provide online funds transfers to customers.\"\n[3] MEREVALE-PAYMENTS-044, \"7. Monthly service availability return\", issued 19 January 2062. Whom it covers, in its own words: \"These Directions apply to banks that provide online funds transfers to customers.\""
+  },
+  "P02 condition in both claims": {
+   "case": "P02",
+   "status": "partly_answered",
+   "reasons": [
+    "part_not_answered"
+   ],
+   "fates": [
+    [
+     "claims",
+     "retained",
+     []
+    ],
+    [
+     "claims",
+     "retained",
+     []
+    ]
+   ],
+   "not_answered": [
+    "18 June 2062: whether the supplied rule text covers banks as asked is not settled. Its circulars say whom they cover."
+   ],
+   "text": "Partial answer\n\nWhat the sources state:\n- For every reportable interruption, a bank that provides online funds transfers to customers shall submit a service restoration report to the Merevale Financial Authority within two business days after service is restored. [1]\n- The service restoration report of a bank that provides online funds transfers to customers shall state when the interruption began, when service was restored and the number of transfer instructions that the bank had accepted before the interruption and that were still pending when it began. [2]\n\nFor reference only, word for word. It was not turned into an answer here, and something about it is open:\n- MEREVALE-PAYMENTS-044, \"7. Monthly service availability return\". [3] Supplied for 18 June 2062. Start date 6 February 2062, established.\n  Open: The circular is stated for banks (that provide online funds transfers to customers). It is not shown to cover banks as asked.\n  Text: \"7. For each calendar month, a bank shall file a service availability return with the Merevale Financial Authority by the tenth calendar day of the following month. The return shall give the total number of minutes during the reporting month when customers were unable to initiate online funds transfers and the number of reportable interruptions that began in that month.\"\n\nNot answered:\n- 18 June 2062: whether the supplied rule text covers banks as asked is not settled. Its circulars say whom they cover.\n\nLimits:\n- MEREVALE-PAYMENTS-044 covers some institutions only in part or not at all. Its own words are quoted with the source. [1][2]\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- Other parts of the question may be open too. That was not checked.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] MEREVALE-PAYMENTS-044, \"5. Service restoration report\", issued 19 January 2062. Whom it covers, in its own words: \"These Directions apply to banks that provide online funds transfers to customers.\"\n[2] MEREVALE-PAYMENTS-044, \"6. Contents of service restoration report\", issued 19 January 2062. Whom it covers, in its own words: \"These Directions apply to banks that provide online funds transfers to customers.\"\n[3] MEREVALE-PAYMENTS-044, \"7. Monthly service availability return\", issued 19 January 2062. Whom it covers, in its own words: \"These Directions apply to banks that provide online funds transfers to customers.\""
+  },
+  "P02 condition and definition in one claim": {
+   "case": "P02",
+   "status": "partly_answered",
+   "reasons": [
+    "part_not_answered",
+    "condition_open"
+   ],
+   "fates": [
+    [
+     "claims",
+     "retained_with_condition",
+     [
+      "E4.1 does not state every figure of the sentence",
+      "it joins words of different clauses, and no single one of them says all of it"
+     ]
+    ]
+   ],
+   "not_answered": [
+    "18 June 2062: whether the supplied rule text covers banks as asked is not settled. Its circulars say whom they cover."
+   ],
+   "text": "Partial answer\n\nOnly with these conditions:\n- For every unplanned interruption that prevents customers from initiating online funds transfers for at least 45 consecutive minutes, a bank that provides online funds transfers to customers shall submit a service restoration report to the Merevale Financial Authority within two business days after service is restored, and the report shall state when the interruption began, when service was restored and the number of transfer instructions that the bank had accepted before the interruption and that were still pending when it began. [1][2]\n  Condition: It joins facts of more than one period or text. Read each source for its own part.\n  Condition: It joins words of different clauses. Read each source for its own part.\n\nFor reference only, word for word. It was not turned into an answer here, and something about it is open:\n- MEREVALE-PAYMENTS-044, \"7. Monthly service availability return\". [3] Supplied for 18 June 2062. Start date 6 February 2062, established.\n  Open: The circular is stated for banks (that provide online funds transfers to customers). It is not shown to cover banks as asked.\n  Text: \"7. For each calendar month, a bank shall file a service availability return with the Merevale Financial Authority by the tenth calendar day of the following month. The return shall give the total number of minutes during the reporting month when customers were unable to initiate online funds transfers and the number of reportable interruptions that began in that month.\"\n\nNot answered:\n- 18 June 2062: whether the supplied rule text covers banks as asked is not settled. Its circulars say whom they cover.\n\nLimits:\n- MEREVALE-PAYMENTS-044 covers some institutions only in part or not at all. Its own words are quoted with the source. [1][2]\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- Other parts of the question may be open too. That was not checked.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] MEREVALE-PAYMENTS-044, \"5. Service restoration report\", issued 19 January 2062. Whom it covers, in its own words: \"These Directions apply to banks that provide online funds transfers to customers.\"\n[2] MEREVALE-PAYMENTS-044, \"6. Contents of service restoration report\", issued 19 January 2062. Whom it covers, in its own words: \"These Directions apply to banks that provide online funds transfers to customers.\"\n[3] MEREVALE-PAYMENTS-044, \"7. Monthly service availability return\", issued 19 January 2062. Whom it covers, in its own words: \"These Directions apply to banks that provide online funds transfers to customers.\""
+  },
+  "P04 gap only": {
+   "case": "P04",
+   "status": "not_answered",
+   "reasons": [
+    "part_not_answered"
+   ],
+   "fates": [
+    [
+     "not_answered",
+     "withheld",
+     []
+    ]
+   ],
+   "not_answered": [
+    "Which circular replaced MEREVALE-ESCROW-037A: the supplied records do not show one. This does not mean that there is none.",
+    "Which circular replaced MEREVALE-ESCROW-037 (circular 941676): the supplied records do not show one. This does not mean that there is none."
+   ],
+   "text": "Not answered\nThe supplied records do not show a replacement. This does not mean that there is none.\n\nFrom the records:\n- MEREVALE-ESCROW-037 (circular 941676) was withdrawn on 1 May 2065. The withdrawal record names no replacement. [1]\n\nNot answered:\n- Which circular replaced MEREVALE-ESCROW-037A: the supplied records do not show one. This does not mean that there is none.\n- Which circular replaced MEREVALE-ESCROW-037 (circular 941676): the supplied records do not show one. This does not mean that there is none.\n\nLimits:\n- A record links MEREVALE-ESCROW-064 (circular 941677) to an older circular that is not identified with certainty. It is not used here. [2]\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- Other parts of the question may be open too. That was not checked.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] Withdrawal record: MEREVALE-ESCROW-037 (circular 941676), withdrawn on 1 May 2065\n[2] Relationship record rel:25977b24f9ebf97d: MEREVALE-ESCROW-064 (circular 941677) replaced an older circular that is not identified with certainty. Date: 1 May 2065, established"
+  },
+  "P04 uncertain link as a claim": {
+   "case": "P04",
+   "status": "not_answered",
+   "reasons": [
+    "part_not_answered",
+    "statement_left_out"
+   ],
+   "fates": [
+    [
+     "claims",
+     "withheld",
+     [
+      "no cited record states a direct replacement; R1 is a replacement_of_whole_document",
+      "R1 is not about circular 941676",
+      "37 is not in the cited evidence",
+      "64 is not in the cited evidence",
+      "R1 does not identify one of the two circulars with certainty; the claim gives the link as a fact"
+     ]
+    ],
+    [
+     "not_answered",
+     "withheld",
+     []
+    ]
+   ],
+   "not_answered": [
+    "Which circular replaced MEREVALE-ESCROW-037A: the supplied records do not show one. This does not mean that there is none.",
+    "Which circular replaced MEREVALE-ESCROW-037 (circular 941676): the supplied records do not show one. This does not mean that there is none."
+   ],
+   "text": "Not answered\nThe supplied records do not show a replacement. This does not mean that there is none.\n\nFrom the records:\n- MEREVALE-ESCROW-037 (circular 941676) was withdrawn on 1 May 2065. The withdrawal record names no replacement. [1]\n\nNot answered:\n- Which circular replaced MEREVALE-ESCROW-037A: the supplied records do not show one. This does not mean that there is none.\n- Which circular replaced MEREVALE-ESCROW-037 (circular 941676): the supplied records do not show one. This does not mean that there is none.\n\nLimits:\n- A record links MEREVALE-ESCROW-064 (circular 941677) to an older circular that is not identified with certainty. It is not used here. [2]\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- 1 generated statement was left out because the cited text or record says something else.\n- Other parts of the question may be open too. That was not checked.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] Withdrawal record: MEREVALE-ESCROW-037 (circular 941676), withdrawn on 1 May 2065\n[2] Relationship record rel:25977b24f9ebf97d: MEREVALE-ESCROW-064 (circular 941677) replaced an older circular that is not identified with certainty. Date: 1 May 2065, established"
+  }
+ }
+}

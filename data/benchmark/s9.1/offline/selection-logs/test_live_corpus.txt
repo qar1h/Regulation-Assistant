@@ -1,0 +1,25 @@
+=== chunks of the live Directions ===
+  ok   saved files are what the code builds
+  ok   13 documents, 1,001 chunks
+  ok   chunk text is the whole document
+  ok   ids unique, also against the withdrawn chunks
+  ok   identity, URL, fetch date, mutability kept
+  ok   only Part B of the three Directions starts on 1 January 2026
+
+=== documents whose rules are only in a PDF ===
+  ok   12030 and 12550 are marked incomplete, and only they
+  ok   their chunks carry the mark
+
+=== the second baseline index ===
+  ok   rows and vectors match
+  ok   the first 6,270 rows are the first baseline, unchanged
+  ok   the rest is what the code makes from the live pages
+  ok   every vector has length 1
+  ok   it knows only id, position and text
+
+=== both systems hold the same documents ===
+  ok   documents only in the improved system
+  ok   documents only in the baseline are the 6 PDF shells
+  ok   each live document's words are at least 97% in the baseline too
+
+PASS

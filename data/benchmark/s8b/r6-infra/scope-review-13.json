@@ -1,0 +1,644 @@
+{
+ "review_id": "s8b-scope-review-13",
+ "created": "2026-12-27",
+ "nature": "An agent's reading, by the same assistant that built the extractor. No person has reviewed it.",
+ "method": "The 13 documents are those listed in scope-audit-2.json under inventory.outside_the_task_and_not_read.cited_by_a_benchmark_or_development_input. Each saved RBI page was read whole with a separate reader that imports nothing from the project, before the frozen reader's result was looked up. Every quotation was then checked against the page by program.",
+ "rule_applied": "As in audits 1 and 2: an address line ('To all NBFCs') or a group named inside one provision is recorded, but it is not a statement about the whole circular.",
+ "result": {
+  "read": 13,
+  "with_a_document_wide_statement": 0,
+  "frozen_reader_agrees": 13,
+  "new_scope_extraction_errors": 0
+ },
+ "documents": {
+  "630": {
+   "kind": "circular of several separate instructions",
+   "document_wide_statement": "no sentence says whom the whole circular covers",
+   "addressed_to": "All Non-Banking Financial Companies including Mutual Benefit Financial Companies, Mutual Benefit Companies, Residuary Non-Banking Companies and Miscellaneous Non-Banking Companies",
+   "groups_named": [
+    "nbfc"
+   ],
+   "exclusions_named": [],
+   "provisions_with_their_own_group": [
+    {
+     "where": "policy on call loans, item 2(1)",
+     "words": "all NBFCs granting/intending to grant demand/call loans should lay down a policy therefor duly approved by their Board of Directors"
+    },
+    {
+     "where": "returns, item 3(1)(iii)",
+     "words": "NBFCs including mutual benefit financial companies (notified nidhis), mutual benefit companies (potential nidhis), residuary non-banking companies (RNBCs) and miscellaneous non-banking companies (chit fund companies) are advised to ensure strict compliance with the requirement of submission of returns as applicable to them"
+    },
+    {
+     "where": "first ALM returns, item 3(2)",
+     "words": "Those NBFCs which are holding public deposits are required to submit the first ALM returns"
+    }
+   ],
+   "conditions_and_exceptions": [
+    "Such NBFCs were advised to form ALM Committee (ALCO)"
+   ],
+   "definitions": [
+    "features treated as a potential threat of non-recoverability (loss asset), item 2(3)"
+   ],
+   "ambiguity": "It is sent to nidhis, RNBCs and chit fund companies too, but items 2(1) to 2(3) change Directions of 1998 whose own coverage is not printed here. Whether those items reach these companies cannot be told from the page.",
+   "read": {
+    "part": "the whole circular text",
+    "characters": 11399
+   },
+   "source": {
+    "file": "data/raw/circulars/630.html",
+    "sha256": "2dc213a61f09198e46095f1b7e407dbf186a2d2d831119d24a11f3d6dc7af861"
+   },
+   "frozen_reader": {
+    "says": "no statement",
+    "agrees": true
+   },
+   "cited_as_evidence_in": [
+    "B02",
+    "DEV-43"
+   ]
+  },
+  "3543": {
+   "kind": "DRAFT for comments, with its covering letter; never an instruction",
+   "document_wide_statement": "no sentence says whom the whole circular covers",
+   "addressed_to": "To all public deposit taking NBFCs",
+   "groups_named": [
+    "nbfc, deposit taking"
+   ],
+   "exclusions_named": [],
+   "provisions_with_their_own_group": [
+    {
+     "where": "proposed rule, paragraph 3",
+     "words": "no deposit taking NBFC will be permitted to accept deposit, if its NOF is less than Rs. 200 lakh"
+    }
+   ],
+   "conditions_and_exceptions": [
+    "deposit taking NBFCs having NOF less than Rs 200 lakh would be given two years time from the date of this circular"
+   ],
+   "definitions": [],
+   "ambiguity": "None about whom it concerns. Its status is plain: it proposes, it does not order.",
+   "further_words": [
+    "NBFCs and other stakeholders are requested to forward their comments and feedback on the proposed draft Circular by close of business on June 07, 2007"
+   ],
+   "read": {
+    "part": "the whole circular text",
+    "characters": 4366
+   },
+   "source": {
+    "file": "data/raw/circulars/3543.html",
+    "sha256": "06d78973969efa5c665194104df74a90ef1ac627162698b2ae4834d9a5ad6409"
+   },
+   "frozen_reader": {
+    "says": "no statement",
+    "agrees": true
+   },
+   "cited_as_evidence_in": [
+    "DEV-13"
+   ]
+  },
+  "5082": {
+   "kind": "Master Circular",
+   "document_wide_statement": "no sentence says whom the whole circular covers",
+   "addressed_to": "All Non-Banking Financial Companies (NBFCs), Miscellaneous Non-Banking Companies (MNBCs), and Residuary Non-Banking Companies (RNBCs)",
+   "groups_named": [
+    "nbfc"
+   ],
+   "exclusions_named": [],
+   "provisions_with_their_own_group": [
+    {
+     "where": "records, paragraph 2",
+     "words": "NBFCs should introduce a system of maintaining proper record of transactions prescribed under Rule 3"
+    },
+    {
+     "where": "reports, paragraph 5",
+     "words": "NBFCs are required to report information relating to cash and suspicious transactions to the Director, Financial Intelligence Unit-India (FIU-IND)"
+    }
+   ],
+   "conditions_and_exceptions": [
+    "NBFCs which are not in a position to immediately file electronic reports may file manual reports to FIU-IND"
+   ],
+   "definitions": [
+    "integrally connected cash transactions, paragraph 12(a)"
+   ],
+   "ambiguity": "The body says only 'NBFCs'. That this includes MNBCs and RNBCs rests on the address line.",
+   "read": {
+    "part": "the whole circular text",
+    "characters": 18297
+   },
+   "source": {
+    "file": "data/raw/circulars/5082.html",
+    "sha256": "1defa4a4a7b0ccb8b5cfef94357290c15e1eab3dee96a10a5b88017caf86007f"
+   },
+   "frozen_reader": {
+    "says": "no statement",
+    "agrees": true
+   },
+   "cited_as_evidence_in": [
+    "DEV-12"
+   ]
+  },
+  "5087": {
+   "kind": "Master Circular that reprints three notifications",
+   "document_wide_statement": "no sentence says whom the whole circular covers",
+   "addressed_to": "all Non-Banking Financial Companies (accepting public deposits) and Residuary Non-Banking Companies",
+   "groups_named": [
+    "nbfc, deposit taking",
+    "residuary non-banking company"
+   ],
+   "exclusions_named": [],
+   "provisions_with_their_own_group": [
+    {
+     "where": "return NBS-3A",
+     "words": "every residuary non-banking company governed by the provisions of Residuary Non-Banking Companies (Reserve Bank) Directions, 1987"
+    },
+    {
+     "where": "return NBS-3",
+     "words": "every non-banking financial company, other than a residuary non-banking company as stated in clause (a) above, shall submit a return every quarter"
+    },
+    {
+     "where": "exemption, Notification 121",
+     "words": "all the non-banking financial companies other than residuary non-banking companies governed by the provisions of Residuary Non-Banking Companies (Reserve Bank) Directions, 1987"
+    },
+    {
+     "where": "ten per cent of deposits, Notification 120",
+     "words": "the percentage of assets to be maintained by a residuary non-banking company"
+    }
+   ],
+   "conditions_and_exceptions": [
+    "subject to the conditions that",
+    "On and from February 13, 2009 be not less than fifteen per cent of the"
+   ],
+   "definitions": [],
+   "ambiguity": "None. Each notification names its own group, and the groups differ, so no single statement holds for the page.",
+   "read": {
+    "part": "the whole circular text",
+    "characters": 6910
+   },
+   "source": {
+    "file": "data/raw/circulars/5087.html",
+    "sha256": "07df332f1796d181600199cf8f978fcfc2ede134d4bf3e46819104d5b26faeeb"
+   },
+   "frozen_reader": {
+    "says": "no statement",
+    "agrees": true
+   },
+   "cited_as_evidence_in": [
+    "DEV-19"
+   ]
+  },
+  "5504": {
+   "kind": "circular for banks",
+   "document_wide_statement": "no sentence says whom the whole circular covers",
+   "addressed_to": "All Commercial Banks (excluding RRBs and LABs)",
+   "groups_named": [
+    "bank"
+   ],
+   "exclusions_named": [
+    "RRBs and LABs"
+   ],
+   "provisions_with_their_own_group": [
+    {
+     "where": "risk weight, paragraph 2",
+     "words": "exposures to NBFC-IFCs will henceforth be risk weighted as per the ratings assigned to these NBFCs"
+    },
+    {
+     "where": "ceiling, paragraph 3",
+     "words": "the exposure of a bank to the IFCs should not exceed 15 per cent of its capital funds"
+    }
+   ],
+   "conditions_and_exceptions": [
+    "with a provision to increase it to 20 per cent if the same is on account of funds on-lent by the IFCs to the infrastructure sector"
+   ],
+   "definitions": [],
+   "ambiguity": "None. It binds banks. NBFCs are the borrowers it speaks about.",
+   "read": {
+    "part": "the whole circular text",
+    "characters": 2009
+   },
+   "source": {
+    "file": "data/raw/circulars/5504.html",
+    "sha256": "75cb450b291c641d24404fee6bfe626b8233db6b25a3f56a866a22f107779fdb"
+   },
+   "frozen_reader": {
+    "says": "no statement",
+    "agrees": true
+   },
+   "cited_as_evidence_in": [
+    "DEV-07"
+   ]
+  },
+  "6914": {
+   "kind": "clarification with two amending notifications",
+   "document_wide_statement": "no sentence says whom the whole circular covers",
+   "addressed_to": "To All NBFCs (excluding RNBCs)",
+   "groups_named": [
+    "nbfc"
+   ],
+   "exclusions_named": [
+    "RNBCs"
+   ],
+   "provisions_with_their_own_group": [
+    {
+     "where": "hedging, paragraph E",
+     "words": "NBFCs are only permitted to buy credit protection to hedge their credit risk on corporate bonds they hold"
+    },
+    {
+     "where": "Notification 239",
+     "words": "it is necessary to amend the Non-Banking Financial (Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2007"
+    },
+    {
+     "where": "Notification 240",
+     "words": "it is necessary to amend the Non-Banking Financial (Non-Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2007"
+    }
+   ],
+   "conditions_and_exceptions": [
+    "where there is no mismatch between the CDS and the hedged bond"
+   ],
+   "definitions": [],
+   "ambiguity": "None. The two notifications carry the same words for two different groups of company. Which size of non-deposit company is meant is settled by the amended Directions, which are not printed here.",
+   "read": {
+    "part": "the whole circular text",
+    "characters": 8787
+   },
+   "source": {
+    "file": "data/raw/circulars/6914.html",
+    "sha256": "729b0a7fe3856d9001a4176896665a48f5cd70a540e4be18e146cf79814b337d"
+   },
+   "frozen_reader": {
+    "says": "no statement",
+    "agrees": true
+   },
+   "cited_as_evidence_in": [
+    "B10",
+    "DEV-07"
+   ]
+  },
+  "7222": {
+   "kind": "circular for banks",
+   "document_wide_statement": "no sentence says whom the whole circular covers",
+   "addressed_to": "All Scheduled Commercial Banks (excluding RRBs)",
+   "groups_named": [
+    "bank"
+   ],
+   "exclusions_named": [
+    "RRBs"
+   ],
+   "provisions_with_their_own_group": [
+    {
+     "where": "ceiling, paragraph 4",
+     "words": "banks are advised to"
+    }
+   ],
+   "conditions_and_exceptions": [
+    "Banks which are currently having exposure to such NBFCs in excess of the above regulatory ceiling would be required to reduce their exposure within the prescribed limit at the earliest, but not later than six months from the date of this circular"
+   ],
+   "definitions": [
+    "NBFCs which are predominantly engaged in lending against collateral of gold jewellery (i.e. such loans comprising 50 per cent or more of their financial assets)"
+   ],
+   "ambiguity": "None. The loan-to-value figure of 60 per cent in the attached policy extract is a report of another rule for NBFCs, not an instruction of this circular.",
+   "read": {
+    "part": "the whole circular text",
+    "characters": 4626
+   },
+   "source": {
+    "file": "data/raw/circulars/7222.html",
+    "sha256": "975a96e0d90e407972ff6ce4edd1e881e889d2d424743f0c2e6be9eec48cbc6f"
+   },
+   "frozen_reader": {
+    "says": "no statement",
+    "agrees": true
+   },
+   "cited_as_evidence_in": [
+    "DEV-05",
+    "DEV-11",
+    "DEV-26",
+    "DEV-27"
+   ]
+  },
+  "7486": {
+   "kind": "clarification with two amending notifications",
+   "document_wide_statement": "no sentence says whom the whole circular covers",
+   "addressed_to": "To All NBFCs (excluding RNBCs)",
+   "groups_named": [
+    "nbfc"
+   ],
+   "exclusions_named": [
+    "RNBCs"
+   ],
+   "provisions_with_their_own_group": [
+    {
+     "where": "Notification 249",
+     "words": "it is necessary to amend the Non-Banking Financial (Non-Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2007"
+    },
+    {
+     "where": "Notification 248",
+     "words": "it is necessary to amend the Non-Banking Financial (Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2007"
+    }
+   ],
+   "conditions_and_exceptions": [
+    "Similar commitments that are unconditionally cancellable at any time by the NBFC without prior notice"
+   ],
+   "definitions": [],
+   "ambiguity": "As 6914.",
+   "read": {
+    "part": "the whole circular text",
+    "characters": 5493
+   },
+   "source": {
+    "file": "data/raw/circulars/7486.html",
+    "sha256": "3b161ed43e72da9ea381b76f5b638cffb80c8b91c5fb808b1ed63ec05618bd12"
+   },
+   "frozen_reader": {
+    "says": "no statement",
+    "agrees": true
+   },
+   "cited_as_evidence_in": [
+    "DEV-44"
+   ]
+  },
+  "9658": {
+   "kind": "clarification with three amending notifications",
+   "document_wide_statement": "no sentence says whom the whole circular covers",
+   "addressed_to": "All NBFCs with asset size of",
+   "groups_named": [
+    "nbfc, assets of Rs. 100 crore and above"
+   ],
+   "exclusions_named": [
+    "Primary Dealers"
+   ],
+   "provisions_with_their_own_group": [
+    {
+     "where": "Notifications 016 (paragraph 17 F) and 017 (paragraph 23)",
+     "words": "crore and above, lending against the collateral of listed shares shall, maintain a Loan to Value (LTV) ratio of 50%"
+    },
+    {
+     "where": "Notification 018, for systemically important companies",
+     "words": "NBFCs lending against the collateral of listed shares shall, maintain a Loan to Value (LTV) ratio of 50%"
+    }
+   ],
+   "conditions_and_exceptions": [
+    "The above mentioned circular is not applicable to unlisted shares",
+    "applicable only where the lending is done for investment in the capital market",
+    "subject to review by the Bank"
+   ],
+   "definitions": [],
+   "ambiguity": "None about the group. 'Not applicable to unlisted shares' limits the subject, not the companies. The two paragraphs 23 differ in their group because they amend two different Directions.",
+   "further_words": [
+    "(excluding Primary Dealers)",
+    "cr and above"
+   ],
+   "read": {
+    "part": "the whole circular text",
+    "characters": 7121
+   },
+   "source": {
+    "file": "data/raw/circulars/9658.html",
+    "sha256": "2a6982f5f34bd0a6d164caf812c82abb56af3280e599a9edef4ebc05c33c8bd8"
+   },
+   "frozen_reader": {
+    "says": "no statement",
+    "agrees": true
+   },
+   "cited_as_evidence_in": [
+    "B08",
+    "DEV-26"
+   ]
+  },
+  "10569": {
+   "kind": "circular for banks",
+   "document_wide_statement": "no sentence says whom the whole circular covers",
+   "addressed_to": "All Scheduled Commercial Banks (Excluding Local Area Banks and Regional Rural Banks)",
+   "groups_named": [
+    "bank"
+   ],
+   "exclusions_named": [
+    "Local Area Banks and Regional Rural Banks"
+   ],
+   "provisions_with_their_own_group": [
+    {
+     "where": "risk weight",
+     "words": "all unrated claims on corporates, AFCs, and NBFC-IFCs having aggregate exposure from banking system of more than INR 200 crore will attract a risk weight of 150%"
+    }
+   ],
+   "conditions_and_exceptions": [
+    "With effect from June 30, 2017",
+    "which were rated earlier and subsequently have become unrated will attract a risk weight of 150% with immediate effect"
+   ],
+   "definitions": [],
+   "ambiguity": "None. It binds banks. It has two start dates, one for each part of the rule.",
+   "read": {
+    "part": "the whole circular text",
+    "characters": 1236
+   },
+   "source": {
+    "file": "data/raw/circulars/10569.html",
+    "sha256": "b4ca7a1a71c0041c91d492e7a5407d2114683c72458f34c7ed24aa93f0a20100"
+   },
+   "frozen_reader": {
+    "says": "no statement",
+    "agrees": true
+   },
+   "cited_as_evidence_in": [
+    "B10",
+    "DEV-06",
+    "DEV-07"
+   ]
+  },
+  "11422": {
+   "kind": "relaxation for a limited time",
+   "document_wide_statement": "no sentence says whom the whole circular covers",
+   "addressed_to": "All NBFCs Madam/Sir",
+   "groups_named": [
+    "nbfc"
+   ],
+   "exclusions_named": [],
+   "provisions_with_their_own_group": [
+    {
+     "where": "relaxation, paragraph 2",
+     "words": "it has been decided to relax the Minimum Holding Period (MHP) requirement for originating NBFCs, in respect of loans of original maturity above 5 years"
+    }
+   ],
+   "conditions_and_exceptions": [
+    "The above dispensation shall be applicable to securitisation/assignment transactions carried out during a period of six months from the date of issuance of this circular",
+    "subject to the following prudential requirement"
+   ],
+   "definitions": [],
+   "ambiguity": "None. 'Shall be applicable to' limits the transactions and the time, not the companies.",
+   "read": {
+    "part": "the whole circular text",
+    "characters": 1573
+   },
+   "source": {
+    "file": "data/raw/circulars/11422.html",
+    "sha256": "58433d8ddd87b96d503932d9c9821809810c4ae48fb65ee30f469453a7960373"
+   },
+   "frozen_reader": {
+    "says": "no statement",
+    "agrees": true
+   },
+   "cited_as_evidence_in": [
+    "DEV-12",
+    "DEV-14"
+   ]
+  },
+  "11624": {
+   "kind": "circular for banks",
+   "document_wide_statement": "no sentence says whom the whole circular covers",
+   "addressed_to": "All Scheduled Commercial Banks (Excluding RRBs) & Small Finance Banks (SFBs)",
+   "groups_named": [
+    "bank"
+   ],
+   "exclusions_named": [
+    "RRBs"
+   ],
+   "provisions_with_their_own_group": [
+    {
+     "where": "liquid assets, paragraph 2",
+     "words": "banks will be permitted to reckon this increase in FALLCR of 1.0 per cent"
+    }
+   ],
+   "conditions_and_exceptions": [
+    "to the extent of incremental outstanding credit to NBFCs and Housing Finance Companies (HFCs) over and above the amount of credit to NBFCs/HFCs outstanding on their books as on date"
+   ],
+   "definitions": [],
+   "ambiguity": "The address can be read as 'excluding RRBs' only, with Small Finance Banks included. The body says 'banks'.",
+   "read": {
+    "part": "the whole circular text",
+    "characters": 1702
+   },
+   "source": {
+    "file": "data/raw/circulars/11624.html",
+    "sha256": "29242b4ff0da5425746d708bac8b6c5642bd73b68f6a55651ecf0f512ccda49e"
+   },
+   "frozen_reader": {
+    "says": "no statement",
+    "agrees": true
+   },
+   "cited_as_evidence_in": [
+    "DEV-07"
+   ]
+  },
+  "12027": {
+   "kind": "circular",
+   "document_wide_statement": "no sentence says whom the whole circular covers",
+   "addressed_to": "To Non-Banking Financial Companies (NBFCs) (including Housing Finance Companies) and Asset Reconstruction Companies",
+   "groups_named": [
+    "nbfc",
+    "hfc",
+    "asset reconstruction company"
+   ],
+   "exclusions_named": [],
+   "provisions_with_their_own_group": [
+    {
+     "where": "new investors, paragraph 3",
+     "words": "whether in existing NBFCs or in companies seeking Certification of Registration (COR), should not be allowed to directly or indirectly acquire"
+    }
+   ],
+   "conditions_and_exceptions": [
+    "Investors in existing NBFCs holding their investments prior to the classification"
+   ],
+   "definitions": [
+    "A jurisdiction, whose name does not appear in the two aforementioned lists, shall be referred to as a FATF compliant jurisdiction"
+   ],
+   "ambiguity": "The body speaks of NBFCs only. That it covers asset reconstruction companies too rests on the address line. 'These instructions are applicable with immediate effect' is about time.",
+   "read": {
+    "part": "the whole circular text",
+    "characters": 2393
+   },
+   "source": {
+    "file": "data/raw/circulars/12027.html",
+    "sha256": "0c29a0c17aea90764c094c4635e53928fce65719b001deee063da149b5380357"
+   },
+   "frozen_reader": {
+    "says": "no statement",
+    "agrees": true
+   },
+   "cited_as_evidence_in": [
+    "DEV-14",
+    "DEV-29"
+   ]
+  }
+ },
+ "findings": [
+  {
+   "id": "SR-1",
+   "material": true,
+   "about": 3543,
+   "what": "The page is a draft sent out for comments, with a covering letter that says so. Our data treats it as a circular with a start date (its issue date) and offers paragraph 3 ('It has now been decided to prescribe that ...') as rule text. The words 'Draft Circular' stand in another chunk, so neither the model nor the reader is told.",
+   "affected": {
+    "as rule evidence": [
+     "DEV-13"
+    ],
+    "only listed as a circular that is not used, no text": [
+     "B01",
+     "B06",
+     "B11"
+    ]
+   },
+   "blocked": [
+    "DEV-13"
+   ],
+   "why_the_others_are_not_blocked": "No text of the draft reaches B01, B06 or B11. The answer only counts it among the circulars 'not used'.",
+   "smallest_correction_proposed": "Record the document as a draft (one reviewed entry, with its quotation) and never offer a draft as rule evidence. 1149 ('Draft Guidelines ...') is the only other page of the corpus whose opening calls itself a draft; it is in none of our inputs. It should get the same check."
+  },
+  {
+   "id": "SR-2",
+   "material": true,
+   "about": 11422,
+   "what": "The relaxation holds only for transactions in the six months after 29 November 2018. Our data gives it no end before the withdrawal on 28 November 2025, so it is offered as rule text for much later dates. The circular is one chunk, so the six-month sentence is visible to the model.",
+   "affected": {
+    "as rule evidence": [
+     "DEV-12",
+     "DEV-14"
+    ]
+   },
+   "blocked": [
+    "DEV-14"
+   ],
+   "why_the_others_are_not_blocked": "DEV-12 asks about 2018, when the relaxation did hold from 29 November.",
+   "smallest_correction_proposed": "A reviewed list of provisions that state their own end, with the quotation, used like the reviewed relationships. Later RBI circulars may have extended the six months; that was not checked."
+  },
+  {
+   "id": "SR-3",
+   "material": false,
+   "about": 6914,
+   "what": "The title we show, 'Non-Banking Financial (Non-Deposit Accepting or Holding) Companies ... Directions, 2007', is that of one of the two notifications on the page, taken from the withdrawal list. The page's own title is 'Revised Capital Adequacy Framework for Off-Balance Sheet Items for NBFCs-Clarification', and its first notification is for deposit-taking companies.",
+   "affected": {
+    "as rule evidence": [
+     "B10",
+     "DEV-07"
+    ]
+   },
+   "blocked": [],
+   "why_the_others_are_not_blocked": "The instructions tell the model that a title never shows whom a rule applies to, the checker does not use titles, and B10 asks about the banks' own exposures, which this circular does not govern.",
+   "smallest_correction_proposed": "Take the title from the page when the list row names a notification inside the page."
+  },
+  {
+   "id": "SR-4",
+   "material": false,
+   "about": [
+    6914,
+    7486,
+    9658
+   ],
+   "what": "These pages hold two or three notifications with nearly the same words for different groups of company. The group stands in the heading of each notification, which is not in the cited passage. The input honestly says that no statement was found, but it does not say that the passages differ in their group.",
+   "affected": {
+    "as rule evidence": [
+     "B08",
+     "B10",
+     "DEV-07",
+     "DEV-26",
+     "DEV-44"
+    ]
+   },
+   "blocked": [],
+   "why_the_others_are_not_blocked": "B08 asks about no group and the figure is the same in all three. The claims stay conditional.",
+   "smallest_correction_proposed": "Later: carry the name of the amended Directions with each passage of an amending notification."
+  }
+ ],
+ "for_the_assessor": {
+  "B02": "630: the cited rule on call loans speaks of all NBFCs that grant such loans; the second passage is background from a press release, not a rule.",
+  "B08": "9658: two of the paragraphs are for companies with assets of Rs. 100 crore and above, the third is for systemically important companies; the circular is addressed to NBFCs excluding Primary Dealers.",
+  "B10": "10569 binds scheduled commercial banks except local area and regional rural banks, and has two start dates. 6914 is about the NBFCs' own capital, not about the banks' exposure to NBFCs."
+ },
+ "strict_scope_behaviour": "unchanged. Naming a group in an address line or in a provision may one day establish scope; in the frozen r6 it does not."
+}

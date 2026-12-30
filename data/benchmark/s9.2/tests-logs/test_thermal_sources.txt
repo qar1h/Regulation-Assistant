@@ -1,0 +1,12 @@
+the zone
+ok   tenths of a kelvin, with the 2732 that the firmware adds
+ok   no value stays no value
+the card
+ok   temperature and both signs
+ok   a sign that is on
+ok   a sign that cannot be read is no sign that all is well
+ok   switched off only if Windows says so; an unreadable card that is on stays unreadable
+the computer that the sensor was identified on
+ok   the same
+ok   another firmware, table, zone list or card: named
+PASS

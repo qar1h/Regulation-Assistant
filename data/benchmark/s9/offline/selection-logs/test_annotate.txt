@@ -1,0 +1,114 @@
+relationship records: identity, direction, closure and dates
+  ok   every relationship gets a distinct derived id
+  ok   whole stated replacement: direction, closure on its stated date, headline
+  ok   assumed date: closure labelled, admitted only by the labelled configurations
+  ok   unavailable date: sensitivity only
+  ok   amendment of a part: never closes; its provision and stated date kept
+  ok   consolidation: never closes, and its date is the older instrument's
+  ok   reference only: unresolved, out of the corpus, never joined to a document
+  ok   an id outside the corpus stays unresolved
+  ok   a link to another endpoint with the same number is not taken for the corpus page
+  ok   ...and is not indexed under that document
+  ok   a quotation of an earlier replacement: never closes
+  ok   joined by the official list without a link: resolved, basis recorded
+  ok   roles by direction
+  ok   a two-step chain over closure-capable relationships is flagged multi-step
+  ok   ...bounded by depth
+  ok   a partial withdrawal and an amendment are not chain steps
+  ok   two records with one natural key are refused
+temporal position: boundaries and unknown dates
+  ok   a date on the segment's first day has occurred by it
+  ok   a date on its last day falls within it
+  ok   the day after the segment is later: retrospective context only
+  ok   an assumed date is said to have occurred only if the assumption holds
+  ok   an unavailable date is unverified
+  ok   an inherited date is not the relationship's: timing unknown
+  ok   no date at all: never assumed to have occurred
+  ok   an undated request places nothing in time
+S5 and S7 annotation of one supported date
+  ok   the checker passes on the S5 annotation
+  ok   the checker passes on the S7 annotation
+  ok   annotation changes neither input
+  ok   one implementation: S7 annotates a subset of the S5 pool's documents, each identically
+  ok   ...and every member S7 lists carries the S5 annotation of that member
+  ok   S5 items are the pool, in pool order
+  ok   S7 items are its lists, in order
+  ok   an eligibility closure is linked to its relationship and marked later than the segment
+  ok   on 2020-01-01 the 2021 replacement is retrospective only; the quotation and chain kept apart
+  ok   the unavailable-date replacement is unverified, not occurred
+  ok   amendment and partial withdrawal of 507: roles kept, it is not closed
+  ok   consolidation: consolidated_into, timing unknown, no closure
+  ok   a reference-only and an other-endpoint target are listed as unresolved on the acting document
+  ok   no known relationship: said so, with the incompleteness limitation
+  ok   editions with no relationship: kept, the graph does not settle which replaced which
+  ok   editions linked by an amendment: the link is shown and is not a closure
+  ok   identical text: the warning is on 530 only, never on 531
+  ok   the warning keeps its unit scope and affects nothing
+  ok   relationship evidence for 501: replacement and quotation, never an applicable rule
+  ok   its withdrawal event is kept as withdrawal evidence
+  ok   unavailable content is labelled so and supports nothing
+  ok   the registry fingerprint and graph fingerprint are recorded
+a requested date after the closure: excluded evidence keeps the applied closure
+  ok   the closure eligibility applied is preserved with its relationship, already closed
+  ok   ...on 2022-01-01 the stated replacement and its quotation have occurred
+  ok   ...while 502's own 2023 replacement (the chain's second step) is later context only
+  ok   the checker passes
+  ok   whether the configuration admits a closure follows CLOSURE_BASES_ALLOWED
+snapshot gap: named-document evidence keeps its role; nothing is promoted
+  ok   gap segment: document-text evidence and context in their own lists, none supporting
+  ok   the unscored context keeps its not_scored record
+  ok   the checker passes on the gap
+  ok   negative: gap context promoted to applicable-rule support is caught
+undated relationship and official-link requests
+  ok   S5 undated: no segment; relationship evidence undated; candidates never chosen
+  ok   S5 official-link request: what our records hold, no invented link
+  ok   S5 checker passes
+  ok   S7 undated: no segment; relationship evidence undated; candidates never chosen
+  ok   S7 official-link request: what our records hold, no invented link
+  ok   S7 checker passes
+  ok   a candidate with no relationship says so
+S5 joined by bare id: an identity the graph does not resolve stays unverified
+  ok   the other-endpoint row is identity_unverified
+  ok   ...and 514 has no relationship of its own
+  ok   checker passes
+registry disabled
+  ok   no warning anywhere, and the run says the registry was off
+  ok   checker passes
+  ok   a registry state that is not the configured one is refused
+  ok   duplicate registry ids are refused
+  ok   input that is neither S5 nor S7 is refused
+checker negatives
+  ok   negative: the input is changed
+  ok   negative: a relationship id that is not in the records
+  ok   negative: direction reversed
+  ok   negative: an invented closure
+  ok   negative: an invented closing date
+  ok   negative: an invented relationship date
+  ok   negative: an unresolved identity presented as resolved
+  ok   negative: a provenance field changed
+  ok   negative: a later relationship shown as occurred
+  ok   negative: an undated relationship placed in time
+  ok   negative: a warning copied to the other member of an identical-text group
+  ok   negative: a warning dropped
+  ok   negative: an item dropped
+  ok   negative: items reordered
+  ok   negative: an extended item promoted to ordinary
+  ok   negative: a score changed
+  ok   negative: a rerank position changed
+  ok   negative: a member added
+  ok   negative: validity changed
+  ok   negative: a window end invented
+  ok   negative: a future window end shown as closed
+  ok   negative: excluded evidence presented as supporting
+  ok   negative: relationship evidence marked inferred
+  ok   negative: an unverified S5 join presented as verified
+  ok   negative: a document candidate chosen
+  ok   negative: no-relationship status without its limitation
+  ok   negative: independence claimed
+  ok   negative: a multi-step path not flagged
+  ok   negative: an edition lost its limitation
+  ok   negative: an edition link that is not a recorded relationship
+  ok   negative: a role relabelled
+  ok   negative: a field no targeted check names (caught by recomputation)
+
+all passed

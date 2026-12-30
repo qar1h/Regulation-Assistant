@@ -242,12 +242,14 @@ it produces no edges; and its coverage is systematically poor:
 - **0%** of pre-1995 rows do, 3% of 1995–99, rising to 91%+ only after 2005
 - the two NBFC departments account for **4.3%** of rows (DNBS 373, DNBR 90)
   against DBOD's 3,779
-- **50.2%** of the circulars RBI's own repeal annexes name as repealed appear
-  nowhere in it
+- **65%** (37 of 57) of the circulars RBI's own annexes name as *repealed*
+  appear nowhere in it. The 50.2% previously given here mixed in lists of
+  *consolidated* circulars (F1, C18)
 
 Where sources disagree, record both and flag it — never silently pick one.
 Relationship records carry `source_disagreement`
-(`absent_from_official_list` / `conflicting_replacement`). Full numbers in
+(`absent_from_official_list` / `conflicting_replacement` /
+`link_and_reference_differ`). Full numbers in
 `data/notes/findings.md` F1.
 
 **Note on D — the earlier claim here was wrong.** This section used to say the
@@ -271,7 +273,8 @@ Circular's "Table of Contents" also carries `Id=` links and contributed 64
 false edges from one document before the header-row test was added.
 
 Note also that the annex is often a **more complete record than the official
-list**: 254 of 574 annex-linked repeals name circulars that appear nowhere in
+list**: 254 of 574 annex links (most of them consolidations, not repeals; see
+C18) name circulars that appear nowhere in
 the 9,907-row withdrawal lists. Disagreement there is a gap in the official
 record, not an extraction error, so it must not be scored as one.
 
@@ -294,11 +297,17 @@ Circular HTML pages
 Question + as-of date (defaults to today)
   → parse intent: current | point_in_time | diff
   → filter chunks by validity window FIRST
+      (a closure-capable replacement ends the window: superseded text never reaches ranking,
+       and what was excluded stays visible as excluded evidence)
   → hybrid search (BM25 + dense embeddings) on what survives
   → cross-encoder rerank top 30 → top 5
-  → prune superseded chunks using the graph (but remember what was pruned)
+  → annotate with the graph and source quality (read-only; changes nothing)
+  → prepare evidence cards, institution scope, structural sufficiency (S8-A)
   → generate answer with citations + "what changed" note
 ```
+
+**Closure before ranking replaces post-retrieval pruning** (C65). There is no pruning step after
+retrieval: the stub `src/retrieve/prune.py` was removed.
 
 **The filter-before-rank ordering is not optional.** If you rank first and
 filter after, the top results fill with old versions and there's nothing left.
@@ -312,6 +321,7 @@ filter after, the top results fill with old versions and there's nothing left.
 {
   "id": 12848,
   "url": "https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id=12848&Mode=0",
+  "url_verified": true,
   "rbi_ref": "RBI/2025-26/36",
   "dept_ref": "DOR.STR.REC.19/21.07.001/2025-26",
   "title": "Reserve Bank of India (Digital Lending) Directions, 2025",
@@ -344,7 +354,11 @@ later revision date. `12030` is listed as 2025-05-05 but issued 2021-02-17.
 - `issue_date` — from the page header, **authoritative**
 - `issue_date_source` — which rule found it, so a bad date is traceable
 
-A null `issue_date` is correct when the page has none (8 documents). Never
+`url` is copied from the official list, never built from the id (§5).
+`url_verified` is true when the saved page names the same endpoint and id.
+
+A null `issue_date` is correct when the page has none: 6 documents (7, 8, 228,
+229, 231, 1330) plus the 6 PDF shells. *(This said 8 before C13.)* Never
 substitute the list date for it: a plausible wrong date is worse than a null,
 which is the §9 failure mode.
 
@@ -375,6 +389,14 @@ Every chunk also carries:
 | `chunk_granularity` | `"clause"` / `"paragraph"` / `"document"` |
 | `short_document` | true below the 2,000-char floor — see §15 |
 | `effective_from_source` | `commencement_default` or `commencement_override` |
+| `effective_from_status` | how the date is known — see §9. Only `stated` is established by the source |
+| `part_index`, `n_parts` | position when a long clause is split; `1` of `1` otherwise |
+| `overlap_chars` | characters repeated from the previous part |
+
+**Chunks hold 100% of the document text, and must keep doing so.** A clause over
+4,000 characters is split into parts (`12848::clau-34.1`, `.2`), never cut.
+`core_text()` in `src/parse/chunk.py` removes the overlap. When counting
+clauses, count `part_index == 1`, not rows (C14).
 
 When `chunk_granularity` is `"paragraph"`, `clause_ref` is `null` — do not
 invent one. **All downstream metrics report across all three confidence
@@ -388,10 +410,42 @@ against them.
 Note `effective_from` on the chunk, not the document. Same document, different
 paragraphs, different start dates.
 
+### Withdrawal record (`data/parsed/withdrawals.jsonl`)
+
+One per withdrawn document, all 281 dated (F12): 28 November 2025, 31 July 2026, or
+both for 11 pages that hold several instruments. `withdrawn_on` is null for those 11.
+**A withdrawal date is an upper limit for the document, not a rule's end date. Never copy
+it into `effective_to`.** An earlier stated replacement takes precedence.
+
+A list row belongs to a document only if the endpoint and the id both match (§5, C26).
+`excluded_list_rows` keeps a row that shared only the number (456), and `source_warnings`
+marks a row whose own link looks wrong (9829).
+
+`data/parsed/live_chunks.jsonl` holds the 1,001 chunks of the 13 live Directions.
+`content_incomplete` marks 12030 and 12550, whose rules are only in a PDF: never use
+their page text as if it were the document.
+
 ### Supersession graph (`data/graph/supersession.json`)
 
-Directed graph. A → B means B replaced A. A rule is **currently in force** if
-nothing points away from it (it's a leaf). Use `networkx`. Do not use a graph
+Directed graph, built by `src/graph/build_graph.py`. A → B means **B acted on
+A**; `relation_type` says how. Only edges with `closes_superseded: true` mean B
+replaced A.
+
+| field | values |
+|---|---|
+| `relation_type` | `replaces` / `partially_withdraws` / `amends` / `consolidates` |
+| `scope` | `whole` / `part` / `unspecified` |
+| `attribution` | `direct`, or `reprinted` when a Master Circular quotes an older Direction's words |
+| `closes_superseded` | true for a direct replacement of a whole document: **61 of 676** |
+| `closing_date` | the date A ended, only when the source states it: **9** |
+| `date_basis` | how the date is known; `effective_from_status` (§9) is kept beside it |
+
+**A leaf is NOT "in force".** This section used to say it was. Every corpus
+document is withdrawn, and 184 of 275 have no outgoing edge. Take current status
+from `status`. **Do not copy an edge's date into a chunk's `effective_to`**: a
+document-level relationship is not a clause-level end date (F11).
+
+Use `networkx`. Do not use a graph
 database — it adds a dependency with nothing to show for it.
 
 ---
@@ -434,7 +488,38 @@ Para 6's date sits **23 paragraphs away from para 6**.
    dates. A date appearing near a clause is almost always a cross-reference to
    another circular, not that clause's commencement.
 2. **`"come into force immediately"` resolves to `issue_date`. Never null.** So
-   does "with immediate effect" and "from the date of its issue".
+   does "with immediate effect" and "from the date of its issue". The one
+   exception is a page with no issue date: the result is then null, with status
+   `issue_date_unknown`.
+
+**A third rule, added after C16: the sentence must be about the instrument
+itself.** "With effect from <date>" usually concerns one provision, another law,
+or history. Taking the first match gave 9913 a 2007 date from a sentence on bond
+reporting. Other dates go in `dated_mentions` and are never applied.
+
+**But a `dated_mentions` sentence can still date one provision (C35).** 12179: "The instructions
+relating to ceiling on IPO funding given vide para 3.1(d) of the Annex shall come into effect from
+April 01, 2022", against the framework's 1 October 2022. It names an annex paragraph, so it never
+became an override. The question builder now refuses a passage inside such a provision unless it
+gives that date (`eff`/`effq`). The paragraph must be the *subject* of "shall come into effect /
+force", "be(come) effective" or "take effect": with "with effect from" or "applicable", all ten
+other matches in the corpus were false positives. 12179 is the only such case in the corpus. Its
+chunk `12179::clau-9` still carries 2022-10-01 for all of 3.1, items (a) to (d).
+
+`effective_date_status` records how the default is known:
+
+| status | docs | `default_effective_from` |
+|---|---:|---|
+| `stated` | 92 | the date the document gives |
+| `assumed_issue_date` | 118 | issue date, **our assumption** |
+| `restated` | 55 | issue date; the printed clause belongs to older Directions (`restated_effective_from`) |
+| `multiple` | 3 | several dates, kept in `stated_dates` |
+| `issue_date_unknown` | 5 | null |
+| `publication_date_unknown` | 1 | effective on publication, date not shown |
+| `unparsed_clause` | 1 | has a clause we cannot resolve |
+
+**Only `stated` establishes a date**, which covers 71 of 676 relationships
+(`findings.md` F10). Never present the others as fact.
 
 Parse the commencement clause into a structure, not a scalar:
 
@@ -468,10 +553,14 @@ into force with immediate effect"; `12256` — "effective from April 01, 2022,
 - A space before the comma is real: `October 22 , 2009` (doc 5322).
 - RBI misspells a month: `Febraury 10, 2022` (doc 12225). One instance
   corpus-wide, found by scanning every month-like token; keep a typo map.
-- Dual-calendar headers: `August 13, 2001 Shravana 22, ,1923(S)` (doc 456).
+- ~~Dual-calendar headers: `August 13, 2001 Shravana 22, ,1923(S)` (doc 456).~~
+  **Retracted (C10):** that was the wrong document. The corpus has none.
+- No space after the comma: `30,2013`. `dateutil` reads it as a decimal and
+  silently fills in the *current* year (doc 8985, C13).
+- Four documents print their date outside any `<p>` (1281, 3543, 4845, 4860).
 - `"dated <date>"` in the body is a cross-reference to a *different* circular.
   Anchor any such rule to the start of a paragraph, or it will silently take
-  the wrong document's date (this bit docs 7, 8 and 229).
+  the wrong document's date (this bit docs 7, 8 and 229, and 419 by way of C11).
 
 Log all dates per document with the rule that found each one
 (`issue_date_source`), so a wrong date is traceable. Hand-check 20 before
@@ -485,7 +574,7 @@ trusting the pipeline.
 
 | # | Source | Mechanism | Precision | Era reach |
 |---|---|---|---|---|
-| 1 | `annex_link` | `Id=` hyperlinks in a repeal annex table on the **superseding** doc | near-100% | 2008+ only |
+| 1 | `annex_link` | `Id=` hyperlinks in an annex table on the **superseding** doc | near-100% on *which* document, not on what happened to it | 2008+ only |
 | 2 | `banner_link` | repeal banner on the **superseded** doc links forward | near-100% | rare (2 docs) |
 | 3 | `prose` | regex + LLM over phrasings | measured, low | all eras |
 | 4 | `list` | official withdrawal list | status only — **no edges** | all eras |
@@ -496,11 +585,21 @@ reach zero documents before 2008, so the eras where prose extraction is least
 reliable are exactly the eras where nothing else is available. Report coverage
 and precision **per source and per era**, because that shape is the result.
 
+**Read the annex heading before calling it a repeal.** 511 of 562 annex links
+sit under "List of Circulars" or "Consolidated in the Master Circular". They are
+`consolidates`, never `replaces` (C18). Two smaller sources were added:
+`annex_row` (repeal-annex rows with no hyperlink) and `prose_reviewed` (hand-read
+statements in `data/graph/reviewed_relationships.jsonl`, each with its quotation).
+
+**Compare references with `src/graph/refs.py`, never as strings** (C19). A number
+can be issued twice, so the date must agree as well (C21).
+
 Prose is still two passes:
 
 1. **Rule-based** — regex over known phrasings. Cheap, catches most.
 2. **LLM pass** — structured JSON on whatever the regex missed. Must return
-   `null` when unsure rather than guessing.
+   `null` when unsure rather than guessing. **Not built.** 29 edge phrases still
+   have no resolved target; the clearest misses were read by hand instead.
 
 Phrasings to match — including RBI's own misspellings, which are in the corpus:
 
@@ -523,6 +622,9 @@ reference (`XXX.YYY/NN.NN.NNN/YYYY-YY`) or a document id. Otherwise log it as
 `unresolved_target` and count it.
 
 ### Split the phrasings by type first
+
+*(Corrected 2026-12-21: "cannot" is too strong. 8899, 9934 and 12719 do name one,
+and are recorded by hand. Edge phrases now resolve 76.4%. See F2.)*
 
 Three of them **structurally cannot** name a target: the document being read is
 the one being repealed. Measuring those alongside transitive phrasings produced
@@ -576,20 +678,62 @@ is a **gap in the official record**. Check a sample by hand and classify.
 
 ## 11. Evaluation
 
-### Test set: ~250 questions
+### Test set: 200 questions, plus 15 inferred
+
+Built by `python -m src.eval.build_questions` from the hand-written files in
+`data/eval/specs/`. Edit those, never the output. "Current" means the snapshot of
+**12 September 2026**.
 
 | Group | Count | Tests |
 |---|---|---|
-| Trap questions | 80 | Current-rule questions where a near-identical old version exists |
-| Point-in-time | 60 | "What was the rule on 15 March 2021?" |
-| Diff questions | 40 | "What changed about X since 2019?" |
-| Control | 50 | Normal questions, no temporal conflict — checks nothing broke |
-| Unanswerable | 20 | Plausible but not in the corpus — should refuse |
+| `current_rule_trap` | 37 | Current rule, with a similar withdrawn version in the corpus |
+| `current_rule_control` | 43 | Current rule, no temporal conflict — checks nothing broke. TRAP-27 to 29 are here (F16) |
+| `point_in_time` | 50 | "What was the rule on 15 March 2021?" 10 rest on an assumed date |
+| `what_changed` | 30 | Old value, new value and when |
+| `historical_replacement` | 15 | Which circular replaced this one |
+| `unanswerable` | 25 | Plausible but not supported — should refuse |
+| `inferred_withdrawn_to_live` | 15 | **Separate file and score.** RBI has not confirmed the link |
 
-**Build them from the graph.** Every "B replaced A on date D" edge
-automatically yields one trap question, one point-in-time question, and one
-diff question. LLM drafts them, human verifies each. Verification is fast
-because the answer is already known from the graph.
+Never combine inferred with confirmed results, or assumed-date with stated-date ones.
+Report stale citations and stale answers separately (F14). The earlier count, "18 of the 40
+traps have the same answer in the old text", is withdrawn: two reviewed questions had missed a
+withdrawn passage that agrees (C28). **Give no stale-answer rate until all 37 are reviewed.**
+Reviewed traps compare each withdrawn passage on its own (`historical_comparison`):
+`different_answer`, `same_answer`, `not_comparable`, `earlier_instruction_not_restated` (the current
+passages do not repeat it and nothing we hold says it was withdrawn) or `silent_on_point` (it discusses
+the subject but sets no rule on the point asked; silence is **not** evidence of a change). A label that
+cannot be settled from the text carries `historical_comparison_provisional` and a note (12514, TRAP-11).
+A relevant document we do not hold is listed in `historical_evidence_gaps`.
+A withdrawn passage whose own text is defective goes in `source_defects`, never among the compared
+passages (F15: 9773 prints notification 018 under a footnote citing 017). It has no label and **never
+enters `stale_risk`**. Citing it is a source-quality problem, and repeating it gives a wrong answer.
+Neither counts as staleness.
+
+Every trap carries `stale_risk`, worked out from those labels (C32):
+`citation` is `yes` when a passage addresses the point (`same_answer`, `different_answer`,
+`earlier_instruction_not_restated`), so citing it as current is stale **even when the answer would
+be right**; `answer` is `yes` for a settled `different_answer`, `unresolved` when that label is only
+provisional, else `no`. `basis` says whether the labels or, for an unreviewed trap, the old `same`
+flag decided it. A mixed question is both a stale-citation and a stale-answer risk.
+
+**A rule for another company group is `not_comparable`, not an earlier rule (F16).** This holds
+even when it uses the same sentence with another number. Example: the NBFC prudential norms
+against an HFC question, since HFCs were under the National Housing Bank until 9 August 2019. It
+adds no stale risk. The builder refuses a reviewed trap with no passage that addresses the point:
+such a question is a control. A control may list withdrawn passages, but only as `not_comparable`
+distractors (TRAP-27 to 29), and it never counts for staleness. A historical value that the live
+text repeats is `same_answer` (TRAP-22). What the scorer must handle, including these, is in
+`data/notes/evaluator_requirements.md`. It is not built yet.
+
+`data/eval/dataset_notes.json` holds what applies to many questions: which companies the live
+NBFC credit Directions (12957) cover, and the three dates of its gold chapter (C27). **1 April
+2026 was the last day to adopt that chapter, not its start date, and loans sanctioned before
+adoption stayed under the earlier instructions.**
+
+**The graph alone cannot supply them** (F11). 15 corpus documents have a complete
+replacement, 6 with a stated date. Current-rule questions come from the live
+Directions. The builder checks quotations, dates and links; **no question is
+marked as reviewed by a person yet**, and reading them found errors the checks missed (C25).
 
 Document the process. Interviewers care about method more than score.
 
@@ -637,7 +781,7 @@ Build the naive version first, on purpose. The bad baseline number is the story.
 | + cross-encoder reranker | | | |
 | + temporal query parsing | | | |
 
-One change per row. Re-run all 250 questions each time.
+One change per row. Re-run all 200 questions each time.
 
 ---
 
@@ -647,11 +791,11 @@ One change per row. Re-run all 250 questions each time.
 |---|---|---|
 | Scraping | `requests` + `BeautifulSoup` | Plain HTML, nothing fancy needed |
 | Vector store | **Qdrant** | Range filtering on payload is first-class, not an afterthought |
-| Keyword search | BM25 (via Qdrant sparse vectors or `rank_bm25`) | Notice numbers are exact strings that dense search handles badly |
+| Keyword search | `rank_bm25` in process, rebuilt over each date's eligible entries (`src/retrieve/bm25.py`) | Notice numbers are exact strings that dense search handles badly |
 | Embeddings | `BAAI/bge-m3` | Strong, multilingual, handles long context |
 | Reranker | `BAAI/bge-reranker-v2-m3` | Cross-encoder over top 30 |
 | Graph | `networkx` | A graph DB is overkill here |
-| LLM | `Qwen2.5-14B-Instruct` via Ollama or vLLM | Runs locally, follows citation instructions reliably |
+| LLM | Not decided. Next benchmark candidate `qwen3:4b-instruct`, fallback `qwen3:8b`, via Ollama | `Qwen2.5-14B-Instruct` ran at 0.8 to 1.4 tokens/s here and got B01 wrong (F29, F30) |
 | Tracing | Langfuse | See where retrieval failed |
 | UI | Streamlit | Date slider is the demo |
 | Data wrangling | `pandas` | |
@@ -675,16 +819,26 @@ README.
 
 ## 14. Build phases
 
+> **PAUSED, 31 December 2026, at the owner's request. Phase 5 is open.** Read
+> `data/notes/project-checkpoint.md` first: state, open decisions, where to resume.
+> - Phases 0 to 4 are completed, with documented limits. Phases 6 and 7 are not started.
+> - Phase 5 is implemented and accepted offline only. S1 passed its 11 checks; S2 to S4 are suspended;
+>   the local thermal stop is active; strict acceptance of answers is 0 of 4.
+> - Six headline configurations are approved. The other decisions of the evaluation design are open.
+>   Renting a machine and moving evaluation data are not authorised.
+> - **The GitHub repository is public. Never use `git add -A` or `git add .`:** the evaluation
+>   questions and some personal files are left out on purpose (section 5 of the checkpoint).
+
 | Phase | Work | Status |
 |---|---|---|
 | 0 | Corpus collection | **done** — 281 documents, 6 excluded as PDF shells |
-| 1 | HTML parsing, dates, mutable/immutable, chunking | **done** — 8,046 chunks, 3 confidence tiers |
-| 2 | Supersession extraction, 4 sources measured separately | **done** — 646 relationships |
-| 3 | Naive RAG baseline (deliberately date-blind) | **done** — 6,270 chunks, naivety test passes |
-| 4 | Evaluation set — 250 questions | ← current — **blocked on §6 item A**: corpus has no live document to contrast against |
-| 5 | Temporal retrieval, graph pruning, query parsing | |
-| 6 | Run all ablations, fill the table | |
-| 7 | Streamlit demo, README, writeup | |
+| 1 | HTML parsing, dates, mutable/immutable, chunking | **done**, repaired 2026-12-21 (C13–C17) — 8,478 chunks (was 8,046), 100% text coverage, 3 confidence tiers |
+| 2 | Supersession extraction, 4 sources measured separately | **done**, repaired 2026-12-21 (C18–C21) — 676 typed relationships, 61 of which end a document's validity. Not built: the LLM pass (§10) |
+| 3 | Naive RAG baseline (deliberately date-blind) | **done** — 6,270 chunks, naivety test passes. A second index, `data/baseline_live/`, adds the 13 live Directions (7,877 chunks) and is the one to compare against |
+| 4 | Evaluation set — 200 questions + 15 inferred | **done, with limits** — prepared 2026-12-21 and machine-checked. A person has decided on TRAP-01 to TRAP-30 and those decisions are applied (TRAP-27 to 29 became controls: 37 traps, 43 controls); nothing is marked as human reviewed. No scoring code and no evaluation run yet |
+| 5 | Temporal retrieval, graph pruning, query parsing | in progress — S0–S4 done (S4 built before S3). S5, hybrid retrieval (dense + eligible-only BM25 + RRF, forced inclusion, excluded-evidence lookup, handoff to reranking), built 2026-12-23, reviewed (C52–C58) and approved. **S7, cross-encoder reranking, built 2026-12-23 before S6** (the plan's numbering stands, D-S6a, C59): `BAAI/bge-reranker-v2-m3` at a pinned revision, CPU float32 batch 1, exact question + exact `SearchEntry` text, raw logits, no threshold, no truncation (2,048-token limit, piece/unscored fallback), query-scoped score reuse, ordinary top 5 + extended 6–8 + mandatory evidence, overflow on request only; contract `s7-rerank-1` (`src/retrieve/rerank.py`, checker `rerank_check.py`, model `rerank_model.py`, lifecycle `session.py`); measured in `findings.md` F22–F23. **S7 approved 2026-12-23**, then corrected (C61 gap context left unscored, C62 ambiguous requested references kept as `reference_candidate`): contract `s7-rerank-2`. **S6, read-only graph and source-quality annotation, built 2026-12-23** (contract `s6-annotate-1`, `src/retrieve/annotate.py`, checker `annotate_check.py`, coverage `measure_annotate.py`, F24): one implementation for S5 and S7 results. It changes no candidate, score or eligibility. Registry `data/graph/source_quality.jsonl` (`src/graph/build_source_quality.py`) holds 1 verified entry (9773 para 23). Amendment masking and `entity_scope` are not built. **S6 approved 2026-12-23.** S8 is split into S8-A (evidence preparation), S8-B (Qwen environment and benchmark) and S8-C (generation and verification). **S8-A built 2026-12-23** (contract `s8-evidence-1`, `src/generate/evidence.py`, `scope.py`, `sufficiency.py`, `expansion.py`, `generation_input.py`, checker `evidence_check.py`, measure `measure_evidence.py`, F25; settings `retrieve.evidence`): evidence cards per segment and group, a citation per source identity (`E<n>.<k>`, pieces `:p<j>`), roles, conservative institution scope from explicit applicability statements only, documented amendments (no masking), structural sufficiency (`semantic_sufficiency: not_assessed`, no thresholds), bounded caller-driven expansion (bounds proposed), and a model-independent generation input. Cleanups C64–C66. **S8-A approved 2026-12-23**: `s8-evidence-1` is the authoritative evidence contract (S0's `EvidenceCard` kept, legacy); τ removed from the plan permanently; eligibility is never a legal "in force" finding. **S8-B built 2026-12-23, incomplete**: expansion `s8-expansion-2` approved and active (1 request per segment, ≤3 groups per request, ≤12 per question; pool remainder first, never rescored; targeted overflow); C63 containment by endpoint-aware pair verification (C67, C68); `qwen2.5:14b-instruct` Q4_K_M obtained (Ollama id `7cdf5a0187d5`, Ollama 0.40.25, weights outside Git); lossless compaction `s8-compact-1` (`src/generate/compact.py`, `tests.test_compact`); isolated harness `src/generate/benchmark_generation.py` with provisional prompt `s8b-prompt-1`, schema `s8b-answer-schema-1`, 11 declared cases and a memory guard. **No answer was generated then**: the guard refused 4,096 and 8,192 on commit, and the lossless input of an ordinary question needs 16,384 (F26, `phase5_s8b_generation_benchmark.json`). Production generation settings stay inactive. **S8-B supporting implementation approved 2026-12-24; S8-B open until generation is benchmarked.** Benchmark artifacts in `data/benchmark/s8b/` (r1 original declaration and inputs, protected; r2 inputs under `s8-generation-input-2`, which carries verified source-quality disclosures, C69; compact `s8-compact-2`); prompt token composition in F27. The first pilot attempt (B09, 4,096) was stopped by the watchdog during the load (F28); the memory preflight then required 11,200 / 13,500 / 16,500 MiB of free commit at 4,096 / 16,384 / 32,768 (C70). Ollama 0.40.26 is approved by the pinned amendment `s8b-env-1` (C71). Two answers exist. B09 passes its primary expectation but is not fully correct (F29). B01 passes every declared check yet gives the housing-finance figure as the NBFC minimum, at 0.79 tokens/s and 658 s (F30). B03 is not executed. Commit requirements are now 12,900 / 13,700 / 15,200 / 18,300 MiB (C72); never edit a file listed in `data/benchmark/s8b/protected_manifest.json` or `data/benchmark/manifests/protected-current.json`. **Compact model input built 2026-12-27** (`s8-model-view-1`, `src/generate/model_view.py`, independent checker `model_view_check.py`) with the stated institution restored by `s8-scope-label-1` (`scope_label.py`, C75); ten of eleven cases fit 8,192 tokens (F31). Configuration B (`s8-model-view-1-control-c75`) keeps the old loss on purpose and is never for production. Six runs (`r3/runs_declared.json`) and ten synthetic acceptance cases (`acceptance/cases_declared.json`) are declared. **Stage A, 2026-12-27** (F32, C76, C77): `qwen3:4b-instruct` downloaded (approval `environment/s8b-env-2.json`); configuration C is now r4 (`s8-model-view-2`, `s8b-prompt-3`, `s8-record-names-1`), r3 unchanged; runs go through `src/generate/benchmark_runner.py`, which starts only a run named in a pinned authorisation, once. B09 ran: 7.8 tokens/s, 197 s, but cut at the output limit and it gives consolidations as supersession (fail). B01 was then approved alone but **held** before generation: 12952's applicability statement is missed by `scope.py` and the input says "not_stated" (C78, `r4/b01-hold.json`); its authorisation is prepared, not pinned. The other declared runs and the acceptance cases have not run. **Corrections built 2026-12-27, no model run** (C79 to C81, F34, F35): 0 scope extraction by wording, not heading (`s8-scope-2`, `s8-scope-label-2`; revision 1 frozen in `scope_v1.py`), A relationship terms (`s8-relation-label-1`, `s8-model-view-3`), B concise instructions (`s8b-prompt-4`). Inputs, four-layer validation and plan `s8b-comparison-2` are in `r5/` (`src/generate/benchmark_r5.py`); it supersedes the four open runs. **B09 and B01 ran once each on r5, 2026-12-27** (F36, F37; authorisation `s8b-r5-b09-b01`): both main answers right, neither a full pass (B09 invents a segment id, B01 omits that the start date is not established); 4.6 tokens/s at 8,192 and 1.5 at 16,384. Correction 0 is accepted for those two cases only. **The ten acceptance cases ran once each** (F38, F39, C82, C83; authorisation `s8b-r5-acceptance`): all outputs complete, 4 of 10 meet their declared expectation, none passes in full; A10 gives an HFC limit as the NBFC limit; 10 tokens/s at 4,096. **`qwen3:8b` ran the same ten cases once** (F40, F41, C84, C85; authorisation `s8b-8b-acceptance`, approval `s8b-env-3`, always `think: false`): no primary pass, six answers cut in repetition loops, the same A10 error, 3.5 tokens/s. Recommended for the next revision: the 4B. **Contract redesign built 2026-12-27, offline, no model run, awaiting review** (r6, frozen by `r6/freeze.json`; F42 to F44, C86 to C89): `s8-scope-3` with scope audit 2 (59 of 59 read by an agent, not by a person; 58 documents with scope wording still have no verdict, none of them cited), `s8-model-view-4`, `s8b-prompt-5`, `s8b-answer-schema-2` (four lists: claims, conflicts, limits, not_answered), `s8-claim-check-1` (`claim_check.py`: violation / unresolved / consistent, never "verified"; it accepted 8 of 18 wrong statements in its last unseen table) and `s8-answer-1` (`answer_build.py`). The 4B is the development model; no model is approved for production. Never tune the checker or the prompt to the new acceptance cases. **r6 is provisionally approved for development testing only (2026-12-27). Built since, no model run, awaiting review:** `s8-case-loader-1` (`case_loader.py`, invented cases to r6 inputs; expected answers live in a second file that it never opens), `s8b-runner-r6-1` (`benchmark_runner_r6.py`, run ids `4B-R6-…`; nothing runs until an approval is pinned in `benchmark_pins_r6.py`), `s8b-assessment-1` (`benchmark_assessment.py`; raw output and final answer judged apart, no score), the author's folder `data/benchmark/s8b/author-handoff/`, and the review of the 13 cited documents (F45): no scope error, but a draft used as a rule (3543, C91) and a relaxation without its own end (11422, C92), both unfixed; DEV-13 and DEV-14 are blocked. Frozen by `r6-infra/infrastructure-freeze.json`: a change to a listed file needs a new freeze record. Never write or read the independent cases while changing code. **Independent cases N01 to N08 validated offline 2026-12-27** (F47, C93; records in `data/benchmark/s8b/acceptance-readiness/`): evidence and expectations sound, but the frozen status rule cannot give N01 its accepted status and strains N02, N04 and N07. Not fixed. Two draft authorisations (B09 pilot, then the other nine). **Approval A, 2026-12-28: B09 ran once on frozen r6** (F48, `r6-infra/pilot-b09/`): runner sound, final answer correct, but written almost wholly by the program; the model gave no claim. The cases were copied to `independent-cases/`. **Approval B, 2026-12-28: N01 to N08 and B01 ran once each on frozen r6** (F49, F50, C94 to C97; `r6-infra/approval-b/review-packet.md`): 3 of 8 independent cases pass in full (N04, N06, N08), B01 does not meet its expectation; the length limit of the output format cuts right claims, and N05 shows a false duty with a real citation. N01 to N08 are now regression cases, never call them unseen again. **r7 built offline 2026-12-28, no model run, awaiting review** (F51, F52, C98 to C101; `r7/review-packet.md`; frozen by `r7/freeze.json`): `s8-model-view-5`, `s8b-prompt-6`, `s8b-answer-schema-3` (no length in the format), `s8-claim-check-2` (`claim_check2.py`), `s8-evidence-extract-1` (quoted passages, never raise a status), `s8-answer-2` (gaps, status and source defects come from the evidence, not from the model). C93 to C97 are corrected in r7 only. The replay of r6 responses is an offline construction experiment, never an r7 result. **r7.1 (`s8-answer-3`, `answer_build3.py`) and its runner `s8b-runner-r71-1` are built and frozen, 2026-12-28** (F53, C102, C103; `r7.1/review-packet.md`, `r7.1/freeze.json`): an assumed start date alone no longer makes an answer partial. B09 ran first and ended in a safety stop (paging; another program on the machine is a plausible cause, not a proven one). **N01 to N08 and B01 then ran once each, 2026-12-28** (F54, C104, C105; `r7.1/regression-packet.md`): 4 of 8 pass in full, 26 of 28 required points, 14 of them given by the program and not by the model; no wrong claim shown, but none was written, so the check was not tested; N08 is worse than on r6 and B01 still gives no claim. Never remove a `STOP` file or resume without a decision of the review. Before a series, run `r7.1/environment.ps1`. **r7.2 built and frozen offline 2026-12-28, no model run, awaiting review** (F55, C106, C107; `r7.2/review-packet.md`, `r7.2/freeze.json`): `s8-claim-check-3`, `s8-open-parts-1`, `s8-answer-4` and runner `s8b-runner-r72-1` are second instances of the frozen modules (`claim_check3.revised`) that correct C102, C104 and C105; the request is unchanged. The replay is no r7.2 result. r7.2 is accepted by the review, with "could not be determined" making an answer partial. **r7.3 built and frozen offline 2026-12-28, no model run, awaiting review** (F56, C106; `r7.3/review-packet.md`, `r7.3/freeze.json`): `s8-claim-check-4` and `s8-answer-5` read a compound written number whole or not at all; runner `s8b-runner-r73-1`; nothing else changed. C108 (a second figure told with "it") is open. The four fresh cases P01 to P04 are delivered (`independent-cases-r7.3/`, author folder `r7.3/author-handoff/`); never read those cases while changing code. **Their run stopped before generation, 2026-12-28** (C109, C110; `r7.3/acceptance/stop-report.md`): the frozen loader cannot read the two ranges compared in P03; no model ran then. **P01, P02, P03 version 2 and P04 ran once each on frozen r7.3, 2026-12-29** (F57, C111 to C113, none fixed; `r7.3/acceptance/review-packet.md`): 0 of 4 pass in full, 2 of 4 have the accepted status, no wrong statement shown, 4 of 8 claims leave out a condition and the check does not see it. Never call them unseen again. **S8-B is closed, 2026-12-29, as completed experimentation, not as successful validation of answers** (`data/benchmark/s8b/closure/`): r7.3 with `qwen3:4b-instruct` is the development architecture; 0 of 4 pass; never give one combined accuracy; never run either P03 version again; C112 is for S8-C; C108, C110, C111 and C113 are deferred; a thermal stopping policy is needed before long Phase 6 runs (the hottest sensor reached 93 °C, its component and limits are not known). **Temporal corrections built offline 2026-12-29, no model run, awaiting review** (C91, C92, C109, F58, F59; packet `data/notes/phase5_pre_integration_packet.md`): eligibility revision 2 is `src/retrieve/validity.py` (`s1-validity-2`), a second instance of the frozen `eligibility.py`; a draft for comments is never eligible (`data/graph/regulatory_status.jsonl`), a temporary provision ends at its own date with its extensions (`data/parsed/temporary_validity.jsonl`); index 2 in `data/index/v2/` (4,995 entries, no new embedding); `query_guard.py` refuses a comparison whose periods were not all read; `search_v2.py`, `evidence_v2.py` and `scope_notes.jsonl` carry it on. The review accepted them on 2026-12-29. **S8-C built offline 2026-12-29, awaiting review** (F60 to F62, C112, C114, C116, C117; packet `data/notes/phase5_s8c_packet.md`). One interface: `src/generate/component.py` (`s8c-generation-1`), question in, one of eight outcomes out (`answered`, `partial`, `insufficient_evidence`, `no_usable_statement`, `unsupported_question`, `invalid_model_output`, `runtime_failure`, `safety_interruption`); **a technical outcome never says that the circulars lack something**. It uses index revision 3 (`data/index/v3/`, 4,997 entries; 11442 and 11949 embedded in one approved run), `search_v3.py`, `range_guard.py` (a range with an unread end is refused, C114), `status_layer.py` (temporary provisions, drafts, scope notes, beside the unchanged generation input), `model_view6.py` (notes only; a question that touches none of these gets the r7.3 request to the letter), `evidence_extract2.py` and `answer_build6.py` (quoted passages for each part, period and group; never raise a status). Prompt, schema and claim checks are those of r7.3. `runtime.py`: the local model is off by default, takes one request, and has never run; **product code may not import a `benchmark_` module** (`benchmark_runtime_parts.py` hands the safety functions in). The checks are no semantic verifier: `material_omission` is always `not_checked`. **S8-C accepted by the review, 2026-12-29**, with `no_usable_statement` and with skipping the model when no admissible evidence can support the answer; skipped questions stay in the evaluation denominators. **The 76 documents were read by two agents, independently (62 agreements, 14 disagreements), and the review accepted the reconciled register, 2026-12-29** (`data/notes/temporal_review/acceptance-record.md`; agents, not a person). **S9 built offline and accepted by the review, 2026-12-29** (F63 to F65, C118 to C121; packet `data/notes/phase5_s9_packet.md`, record `data/notes/s9.1/acceptance-record.md`; the 630 invented questions used stand-ins and validate no model). Its entry is `src/pipeline.py` (`s9-pipeline-1`): `Pipeline.load(NAME, runtime).ask(question, reference_date=...)`. **For real models use only `src/pipeline2.py`, below.** NAME is a configuration of `pipeline.yaml` (`src/pipeline_config.py`); there is no default, and an unknown, wrong or unavailable one is refused. Every question leaves a local trace with all twelve stages (`src/trace.py`, `data/traces/`, not in Git, never sent anywhere; it holds the question as asked). Register revision 2 is `data/parsed/temporary_validity_v2.jsonl` (35 rows: 11 confirmed ends enforced, 22 **qualified**, 2 recorded). **Qualified means: the passage stays eligible, its validity is not settled or concerns a period that is over, and evidence, statement check and answer say so. Never give it an end date.** Index revision 4 is `data/index/v4/` (4,998 entries; three approved embeddings, no further one is approved). `component2.py` (`s9-generation-2`) replaces `component.py`, which stays frozen: `skip` names why the model was not asked, and skipped questions stay in every denominator. **Never edit `config.yaml` (frozen with r6-infra, C121), `component.py`, `search_v3.py`, `answer_build6.py` or index 3; the S9 versions are second instances.** **Thermal guard, trace privacy and the frozen smoke test built offline 2026-12-29, awaiting review** (F66 to F68, C122 to C126; packet `data/notes/phase5_thermal_readiness_packet.md`). **The entry for real models is `src/pipeline2.py`** (`s91-pipeline-2`): `Pipeline.load(NAME, harness=None, purpose="interactive")`, the same answers with a heat guard around encoder, reranker and generator. It refuses while `operations.yaml` has `status: proposed`; **only the review may approve the numbers** (approval names their hash). The hot sensor is what Lenovo's firmware calls the CPU sensor (`data/notes/s9.1/thermal-report.md`); a jump to exactly 48 °C means that it does not answer. The graphics card is switched off when idle and is then `asleep`, not missing. The offline tests alone heat the computer to 93 °C: never run them beside a real model. After a stop `data/runtime/THERMAL_STOP.json` blocks every start: **never remove it without a decision of the review.** A stop is a `safety_interruption`, never missing evidence. Traces (`src/trace2.py`): `development` and `evaluation` keep the question, `interactive` (the default) keeps its hash only, `debugging` needs its switch. **An evaluation must read `applicable_rule_support`, not `supports_applicable_rule`** (C122). Smoke test: `src/generate/benchmark_smoke.py`, four questions frozen in `data/benchmark/s9.1/smoke/`; any change of code in `src/` breaks that freeze. No real model has run in the pipeline. **The review rejected the proposed thermal numbers and set `thermal-policy-2`, 2026-12-30** (processor sensor: 90 °C at once, 85 °C for 60 s; card: 85 °C, 80 °C for 30 s; start at 70 and 65 °C or less). They are chosen by the project, not certified by a maker. **Never loosen them because a workload does not finish.** **The active guarded path is `src/pipeline4.py` (`s94-pipeline-4`): it reads the question first, answers what the parser sends back without loading anything, also while a thermal stop waits, and checks the stop, the approval, the computer and the heat before it reads the index (F72, C134; `data/notes/phase5_s1_readiness.md`).** `src/pipeline3.py` stays as its accepted predecessor. **`src/pipeline2.py` is protected, was changed in place by mistake and is restored (C131); it can load no real model. Naming a file as the path to use is never permission to edit it.** (F69 to F71, C127 to C132; `data/notes/phase5_smoke_readiness.md`, `phase5_s1_only.md`): `thermal2.py` writes temperatures by stage; **`src/model_gate.py` locks every real model outside the running guard, also for the baseline, the index builders and the benchmark runners**, so Phase 6 needs a guarded way for them; evidence whose time is not settled has the role `unresolved_applicability_evidence` (`evidence_v5.py`, `status_layer3.py`, `model_view8.py`, `answer_build8.py`, `component4.py`) and never supports an applicable rule. A scheme with several dated actions (4845, 5073) keeps its support, with a condition, while one of them was open: `settled_through` is no end date (C132). The supervised smoke runner is `src/generate/benchmark_smoke2.py` with the same four questions (`data/benchmark/s9.2/smoke/`, freeze `4b70d913…`): each question needs the project owner's own words that they are present (`presence/S<n>.json`; **never write that file without them**), and the next one needs their approval. Their overlap with the evaluation set has not been assessed. Reading the index alone heats the processor to 93 °C, so let it cool after `Pipeline.load`. **A genuine thermal stop of 30 December, 12:18, is waiting (`data/runtime/THERMAL_STOP.json`): never remove, rename or go round it. S2 to S4 are suspended. S1 alone has a runner, `src/generate/benchmark_s1.py` (`data/benchmark/s9.4/smoke-s1/`, freeze `4d020027…`): without index and model. **It ran once on 30 December 2026, after the owner's own words, and is never run again** (`smoke-s1/assessment.md`): all 11 checks hold, and the answer does not meet one frozen reader point as worded, which a person has to judge. Reading the index under the guard would, as measured, cause a new stop: an open blocker for S2 to S4.** `benchmark_smoke2.py` and its freeze name the earlier files and refuse now. **S1 accepted 2026-12-30** (`data/notes/s9.4/acceptance-record.md`; one frozen point unmet as written, human validation pending). **A plan to run S2 to S4 and Phase 6 on a Linux machine awaits review** (`data/notes/phase5_migration_plan.md`, F74): nothing is rented, transferred or implemented. Transfer bytes, never through Git (line ends, frozen hashes); encoder and reranker stay on the CPU; the laptop's limits and stop file do not move. **Migration decided in part, evaluation runs designed, 2026-12-30, awaiting review** (`data/notes/s9.5/migration-decisions.md`, `data/notes/phase5_evaluation_design.md`, F75, F76): the parity check is a condition of every remote run; all headline rows run on one verified machine and all give answers; results of two machines are never pooled. The amounts are not approved. **Rows 2 and 3 are identical at the snapshot (the same 1,001 entries), so a zero in row 3 says nothing about the graph.** Proposed, not approved: one plain answer contract for rows 1 to 5, a diagnostic without the graph, row 1b over all 9,479 chunks (2,534 new vectors). Real question ids name the category and never go to the machine that runs the system. **Before Phase 6:** the smoke test. `run_eval.py` is not built. Retrieval and reranking settings live only in `config.yaml` `retrieve:` (`src/retrieve/settings.py`). Plan: `data/notes/phase5_architecture_plan.md`; scoring: `evaluator_requirements.md` R12–R22 |
+| 6 | Run all ablations, fill the table | not started |
+| 7 | Streamlit demo, README, writeup | not started |
 
 Baseline comes **before** the eval set so the first evaluation can run
 immediately and produce the shocking bad number.
@@ -696,23 +850,76 @@ afternoon instead of a week.
 
 ### Phase 3 isolation rule
 
-`src/baseline/` imports **nothing** from `src/parse/`, `src/graph/`,
-`src/retrieve/` or `src/eval/`. Its HTML handling is duplicated on purpose. If
-the baseline inherited any of the temporal work, the headline staleness number
-would be measuring our own fixes and the whole ablation table would be
-worthless.
+`src/baseline/` imports **nothing** from the rest of the project: not
+`src/parse/`, `src/graph/`, `src/retrieve/`, `src/eval/`, `src/index/` or
+`src/generate/`, and not any package added later. Its HTML handling is
+duplicated on purpose. If the baseline inherited any of the temporal work, the
+headline staleness number would be measuring our own fixes and the whole
+ablation table would be worthless.
 
-Enforced by `tests/test_baseline_naivety.py`, which AST-scans every module in
-`src/baseline/` for forbidden imports, checks the vector payload carries no
-date/status/supersession field, and asserts the baseline **does** return the
-repealed 2022 digital-lending guidelines when asked for the current rules. A
-baseline that gets that right is not naive enough and the advantage must be
-found and removed.
+Enforced by `tests/test_baseline_naivety.py`.
+
+- **Imports:** it AST-scans every module in `src/baseline/` against an
+  allow-list, so only `src.baseline` itself may be imported. It catches
+  relative forms (`from .. import parse`), dynamic loading, and string paths to
+  other project code or to `data/parsed|graph|eval|index|traces`. The checker
+  is tested on synthetic code, and on a scratch copy of the baseline with one
+  forbidden import added (C37).
+- **Payload:** every row of `data/baseline/` and `data/baseline_live/` must be
+  exactly `{doc_id, chunk_ix, text}`.
+- **Naivety:** both indexes **must** return the repealed 2022 digital-lending
+  guidelines when asked for the current rules. A baseline that gets that right
+  is not naive enough, and the advantage must be found and removed.
+
+### After changing a parser, rebuild everything below it
+
+```
+build_documents, build_live_documents   (src.parse)
+  → build_commencement                  (src.parse)
+  → chunk (src.parse), extract_relations (src.graph)
+  → build_relationships                 (src.graph)
+  → build_graph, coverage               (src.graph)
+  → build_withdrawals                   (src.graph)
+build_live_documents → build_live_chunks (src.parse)
+  → build_questions                     (src.eval)
+chunk, build_live_chunks, build_commencement
+  → build_provision_spans               (src.parse)
+  → build_units                         (src.index)
+  → build_search_entries                (src.index)
+  → gold_reachability                   (src.eval)
+build_search_entries
+  → embed --run --approved-bulk-run    (src.index; only texts not yet cached)
+  → build_index --build, verify_index  (src.index; the Qdrant store is gitignored)
+build_documents, chunk, build_live_chunks
+  → build_regulatory_status (src.graph), build_temporary_validity, build_scope_notes (src.parse)
+  → measure_temporal_status            (src.parse; the review list)
+build_index, build_regulatory_status, build_temporary_validity
+  → build_index_v2, build_index_v2 --qdrant   (src.index; index revision 2)
+  → build_index_v3, build_index_v3 --qdrant   (src.index; index revision 3, used by S8-C; a new cut needs an approved embedding)
+build_index_v3, build_regulatory_status
+  → build_validity_sources, build_temporary_validity_v2   (src.parse)
+  → build_index_v4, build_index_v4 --qdrant   (src.index; index revision 4, used by the pipeline)
+```
+
+Skipping a step left 2,006 chunks contradicting their own documents while every
+test passed (C17). `tests/test_rebuild_consistency.py` now catches this, a
+stale `coverage.csv` (C33), and a stale `provision_spans.jsonl` or `units.jsonl` (S2). Run the
+suites one by one with `python -m tests.<name>`; there is no pytest. None of
+this touches the Phase 3 index, which has its own chunks. S5 retrieval
+(`src/retrieve/search.py`) only reads this chain, including the embedding cache and
+the Qdrant store, and writes nothing. After any rebuild, rerun `tests.test_search`,
+whose real-data part also checks the store is unchanged and compares dense ranking with
+`numpy_search`. After changing `config.yaml`, rerun `tests.test_settings`. S7 reranking (`src/retrieve/rerank.py`) reads only the S5 result and writes
+nothing; after a rebuild or a change to `retrieve.rerank`, rerun `tests.test_rerank`. S6 annotation reads the graph files and
+the registry and writes nothing; after a graph rebuild, a registry change (`build_source_quality --check`)
+or a change to `retrieve.annotate`, rerun `tests.test_annotate`. S8-A evidence preparation reads S5/S7
+results, their S6 annotation and the parsed chunks (scope) and writes nothing; after any of those changes,
+or a change to `retrieve.evidence`, rerun `tests.test_evidence`. After changing `generation_input.py`, `compact.py` or the S8-B harness, rerun `tests.test_compact`. After changing those, `scope.py`, `scope_label.py` or `model_view.py`, rerun `tests.test_scope_label`, `tests.test_model_view`, `tests.test_benchmark_views` and `tests.test_benchmark_runner` (also after changing `record_names.py` or `benchmark_runner.py`), and `tests.test_scope`, `tests.test_corrections` and `tests.test_benchmark_r5` (also after changing `relation_label.py` or `evidence_validation.py`), and `tests.test_benchmark_8b` after changing the runner or `BG.chat`; after changing the scope reader, `model_view4.py`, `answer_contract.py`, `claim_check.py` or `answer_build.py`, rerun `tests.test_model_view4`, `tests.test_claim_check`, `tests.test_preserved_outputs`, `tests.test_answer_contract`, `tests.test_answer_build` and `tests.test_benchmark_r6` (r5 uses `scope_v2`, never edit it); a new field in the generation input must be given a place in `model_view.LEDGER`, or rendering fails. After changing the loader, the r6 runner or the assessment form, rerun `tests.test_case_loader`, `tests.test_benchmark_runner_r6`, `tests.test_benchmark_assessment` and `tests.test_r6_infrastructure`. For r7: `tests.test_claim_check2`, `test_answer_contract3`, `test_model_view5`, `test_evidence_extract`, `test_answer_build2`, `test_benchmark_r7` and `test_r7_freeze`; for r7.1 also `test_answer_build3` and `test_benchmark_runner_r71`; for r7.2 `test_claim_check3`, `test_answer_build4`, `test_benchmark_runner_r72` and `test_r72_freeze`; for r7.3 `test_claim_check4`, `test_benchmark_runner_r73` and `test_r73_freeze`; `data/benchmark/s8b/r7/run_guard/suites.sh` runs all suites that need neither a model nor gold data (C101). For revision 2 of eligibility: `test_regulatory_status`, `test_temporary_validity`, `test_validity`, `test_query_guard`, `test_validity_pipeline` and `test_scope_notes`, and `--check` of each new builder. For S8-C: `test_range_guard`, `test_validity_pipeline_v3`, `test_evidence_extract2`, `test_answer_build6`, `test_status_layer` and `test_component`, one after the other (those that use index 3 share a store that takes a file lock), and `build_index_v3 --check`. For S9: `test_temporary_validity_v2`, `test_index_v4`, `test_open_validity`, `test_component2`, `test_pipeline_config`, `test_trace` and `test_pipeline`, and `--check` of `build_validity_sources`, `build_temporary_validity_v2` and `build_index_v4`. For the guard, traces and smoke test: `test_thermal`, `test_thermal_sources`, `test_operations`, `test_trace2`, `test_pipeline2`, `test_4845`, `test_evidence_roles`, `test_thermal_policy`, `test_model_gate`, `test_pipeline3`, `test_dated_actions`, `test_recovery`, `test_deadlines`, `test_pipeline4`, `test_s1_only` and `test_smoke2` (since the restoration of `pipeline2.py`, `test_model_gate`, `test_smoke2`, `test_evidence_roles` and `test_pipeline2` describe earlier states in part; `test_operations` and `test_smoke` check the state of 29 December and fail by design since the new policy). **Run Python through `bash tests/offline/guarded.sh LABEL ...`** (no model, no network, no evaluation file); `bash tests/offline/selection.sh` runs the whole offline selection, and `tests/offline/README.md` says what is not in it and why. **`tests.test_rerank` and `tests.test_benchmark_rerank` load the real reranker**; where models are forbidden use `test_rerank --synthetic` and leave the other's scorer section out (C90). The S8-B harness never runs in a suite: it loads a 9 GB model and is started by hand, only after its `preflight` passes. Test output is UTF-8 (`tests/__init__.py`, C66).
 
 ### Keep `data/notes/corrections.md` running
 
 Every bug found, with symptom, how it was found, root cause, fix and affected
-documents. Nine entries so far, including two retractions of previously
+documents. One hundred and thirty-four entries so far, including retractions of previously
 reported findings. When the README is written, a "things I got wrong" section
 will be more persuasive than any results table — and the entries are the
 evidence that the numbers elsewhere were actually checked.
@@ -774,7 +981,7 @@ the hardest case in the project. **Where it can't be cracked, document it as a
 known limitation rather than pretending it works.** Documented limitations read
 as maturity; silent failures read as carelessness.
 
-**PDF-only pages.** 8 documents are content-free shells whose entire body is a
+**PDF-only pages.** 6 documents (first counted as 8) are content-free shells whose entire body is a
 PDF link (`'Notifications ( 375 kb ) Statement 3: Asset Quality'`). They are
 listed in `data/lists/excluded.csv` and the parser must reject them. **Do not
 chase the linked PDFs** — that reopens the OCR problem RBI was chosen to avoid
@@ -799,7 +1006,8 @@ that set numbers.
 - Save **raw HTML**, not just extracted text — repeal banners live in the markup
   and are easier to find by structure than by wording
 - Cache every fetch; never re-download while iterating on the parser
-- `data/raw/` is gitignored (hundreds of MB); everything else is committed
+- `data/raw/` is gitignored (hundreds of MB). What else stays out of Git, and why, is in
+  section 5 of `data/notes/project-checkpoint.md`
 - Every claim in the README traces to a number in `results/ablation_table.md`
 - Keep `data/notes/log.md` updated as you go — which searches were run with
   which settings, how many results each gave, what was dropped and why

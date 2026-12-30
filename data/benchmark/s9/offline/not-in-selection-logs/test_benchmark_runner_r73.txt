@@ -1,0 +1,38 @@
+what it is
+  ok   only the four fresh cases have a run id
+  FAIL nothing is approved: got (({'id': 's8b-r73-acceptance', 'file': WindowsPath('<home>/CODES/regulation_assistant/data/benchmark/s8b/r7.3/acceptance/authorisation.json'), 'sha256': '85dd10fe5fbbd2d4017d9012127a58082242a363bc6d4772f4d12acc1a156840'},), [False, False, False, False]), want ((), [True, True, True, True])
+refused: a record of 4B-R73-P01 exists: a run is never repeated or overwritten
+  ok   the command says refused
+  FAIL no case file exists yet, and the runner says so: got False, want True
+  ok   contract: that of r7.1, with the two corrected parts
+  ok   model, settings and allowances are those of r7.1
+the older runner is as it was
+  ok   r7.1 keeps its versions, folders and pins
+  ok   so does r7.2
+  ok   and does not know the new ids
+  ok   running, checking and recording are the r7.1 functions
+requests
+  ok   the same request as r7.1 makes of the same case, byte for byte
+  ok   and as r7.2 makes of it
+  ok   the drafted approval names this revision
+  ok   the stages are built by the corrected construction
+  ok   a file with another case is refused
+saved responses of r7.1 through the stages
+  ok   B09: every record, the raw text kept, no added sentence without a source
+  ok   N01: every record, the raw text kept, no added sentence without a source
+  ok   N05: every record, the raw text kept, no added sentence without a source
+  ok   B01: every record, the raw text kept, no added sentence without a source
+run and verify: pinned here only, with a faked model
+  ok   every record is written
+  ok   all checks after the run hold
+  ok   the run names revision, runner, contract and authorisation
+  ok   one question for each run; no second attempt; the next one may follow
+  ok   a safety stop at the load asks nothing and stops the series
+  ok   refused on battery, nothing loaded or written
+  ok   refused with too little commit, nothing loaded or written
+  ok   refused after a frozen file changed, nothing loaded or written
+  ok   refused after a case was changed, nothing loaded or written
+  ok   refused without a file of expected answers, nothing loaded or written
+  ok   an error in the stages is not hidden, and the model was unloaded
+
+FAILED: nothing is approved, no case file exists yet, and the runner says so

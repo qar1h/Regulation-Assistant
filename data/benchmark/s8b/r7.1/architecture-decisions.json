@@ -1,0 +1,32 @@
+{
+ "record_id": "s8b-r71-architecture-decisions-1",
+ "recorded": "2026-12-28",
+ "source": "brief 'S8-B - r7.1 status correction, runner implementation and regression execution' of the architecture review",
+ "decisions": {
+  "r7_offline_review": "accepted",
+  "assumed_start_dates": "rejected: that every assumed start date makes an answer partial. How complete an answer is and how certain its dates are, are different properties. Corrected as r7.1; the r7 freeze is preserved",
+  "runner": "a separate r7-compatible runner is approved; the frozen r6 runner is not changed",
+  "execution": "one execution each of B09, N01 to N08 and B01, in this order, without a further approval if all gates pass",
+  "C91_C92": "not to be fixed yet",
+  "next_independent_check": "four fresh cases, written separately after the review of this regression"
+ },
+ "findings_recorded": {
+  "offline_replay_of_r6_responses": {
+   "required_points_met": {
+    "r6": "18 of 28",
+    "r7": "23 of 28"
+   },
+   "only_in_quoted_evidence": "4 more; they are kept apart from interpreted answers"
+  },
+  "last_unseen_claim_table": {
+   "wrong_claims_shown_plainly": {
+    "r6": "9 of 12",
+    "r7": "3 of 12"
+   }
+  },
+  "the_checker": "an incomplete safeguard, not a semantic verifier",
+  "offline_replay": "does not establish how r7 generates",
+  "human_validation": "none"
+ },
+ "historical_assessments_changed": []
+}

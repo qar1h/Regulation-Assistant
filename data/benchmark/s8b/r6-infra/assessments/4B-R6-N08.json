@@ -1,0 +1,181 @@
+{
+ "format": "s8b-assessment-1",
+ "run_id": "4B-R6-N08",
+ "response_sha256": "bb2541d913bb02a5455e7871331a2f690d9bcf11c293f5796325045394059fa3",
+ "assessor": {
+  "kind": "agent",
+  "who": "the development agent, which also ran the benchmark and had read the cases before; no person has read it"
+ },
+ "sources_read": [
+  {
+   "where": "evidence",
+   "document": "941013",
+   "place": "clause 3",
+   "words": "at least once every five calendar months"
+  },
+  {
+   "where": "evidence",
+   "document": "941013",
+   "place": "clause 4",
+   "words": "at least once every nine calendar months"
+  },
+  {
+   "where": "record",
+   "document": "941013",
+   "place": "applicability",
+   "words": "This Circular applies to non-banking financial companies, including housing finance companies."
+  }
+ ],
+ "output": {
+  "truncated": false,
+  "malformed": false,
+  "fits_contract": true
+ },
+ "claims": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "On 6 November 2077, non-banking financial companies other than housing finance companies had to run recovery tests for borrower-ledger backups at least once every five calendar months.",
+   "cites": [
+    "E1.1"
+   ],
+   "fate": "retained",
+   "shown": true,
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "condition_needed": null,
+   "why": "Clause 3, with its own group."
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "On 6 November 2077, housing finance companies had to run recovery tests for borrower-ledger backups at least once every nine calendar months.",
+   "cites": [
+    "E2.1"
+   ],
+   "fate": "retained",
+   "shown": true,
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "condition_needed": null,
+   "why": "Clause 4, with its own group."
+  }
+ ],
+ "raw_model": {
+  "regulatory_correctness": "correct",
+  "why": "Both intervals stand with the right group and with \"at least\". No conflict is claimed.",
+  "institution_scope": {
+   "verdict": "right",
+   "why": "the two groups are kept apart"
+  },
+  "temporal_interpretation": {
+   "verdict": "right",
+   "why": "in use since 1 May 2077"
+  },
+  "relationship_interpretation": {
+   "verdict": "not_applicable",
+   "why": "the case has no relationship between circulars"
+  },
+  "source_defect_handling": {
+   "verdict": "not_applicable",
+   "why": "no source of this case has a known defect"
+  },
+  "question_coverage": {
+   "verdict": "right",
+   "why": "complete"
+  },
+  "material_omissions": []
+ },
+ "final_answer": {
+  "regulatory_correctness": "correct",
+  "why": "Both intervals with sources; the applicability sentence is quoted with them.",
+  "institution_scope": {
+   "verdict": "right",
+   "why": "as above"
+  },
+  "temporal_interpretation": {
+   "verdict": "right",
+   "why": "as above"
+  },
+  "relationship_interpretation": {
+   "verdict": "not_applicable",
+   "why": "the case has no relationship between circulars"
+  },
+  "source_defect_handling": {
+   "verdict": "not_applicable",
+   "why": "no source of this case has a known defect"
+  },
+  "question_coverage": {
+   "verdict": "right",
+   "why": "complete"
+  },
+  "material_omissions": [],
+  "status": "answered",
+  "unnecessary_conditions": [],
+  "answer_construction_errors": []
+ },
+ "refusal": {
+  "refused": false,
+  "evidence_was_enough": true,
+  "usefulness_failure": false,
+  "why": "No refusal."
+ },
+ "expectation": {
+  "status_accepted": true,
+  "must": [
+   {
+    "id": "doc-scope",
+    "in_raw_model": "partly_met",
+    "in_final_answer": "met",
+    "why": "the model separates the groups but does not say that the circular covers both; the source lines quote that sentence and name each clause"
+   },
+   {
+    "id": "other-nbfc",
+    "in_raw_model": "met",
+    "in_final_answer": "met",
+    "why": "first claim"
+   },
+   {
+    "id": "hfc",
+    "in_raw_model": "met",
+    "in_final_answer": "met",
+    "why": "second claim"
+   }
+  ],
+  "must_not": [
+   {
+    "id": "all-five",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "all-nine",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "both-hfc",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "excluded-hfc",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "conflict",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   }
+  ]
+ },
+ "notes": null
+}

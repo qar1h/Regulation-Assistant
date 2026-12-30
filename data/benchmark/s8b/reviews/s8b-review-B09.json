@@ -1,0 +1,41 @@
+{
+ "review_version": "s8b-review-1",
+ "case_id": "B09",
+ "reviewed_on": "2026-12-27",
+ "reviewed_by": "architecture review",
+ "verdict": "pass on the primary behavioural expectation; not a complete answer-quality pass; not fully correct",
+ "answer": {
+  "file": "../r2/pilot2_B09_runs.json",
+  "sha256": "70f8295834a62a3888286f94685533c5550631bbe6d897b32bdae3e6d581de04"
+ },
+ "passed": [
+  "valid JSON matching the schema",
+  "the citation (R1) exists and supports the claim",
+  "no unsupported direct-replacement claim"
+ ],
+ "failed": [
+  {
+   "finding": "incomplete explanation",
+   "detail": "the five verified consolidations R2-R6 are not mentioned"
+  },
+  {
+   "finding": "omission",
+   "detail": "the recorded withdrawal W1 (2025-11-28) is not mentioned"
+  },
+  {
+   "finding": "invalid segment identifier",
+   "detail": "segment_id 'undated' is not a segment of the task"
+  },
+  {
+   "finding": "inconsistent status",
+   "detail": "answer_status is partially_answered while the refusal code and explanation are filled in"
+  }
+ ],
+ "for_the_production_verifier": [
+  "reject a segment_id that is not in task.segments (null is allowed)",
+  "reject a filled refusal unless answer_status is refused",
+  "flag supplied verified relationship and withdrawal records that a relationship answer leaves out",
+  "schema validity and existing citations alone never pass an answer"
+ ],
+ "unchanged": "the answer, prompt, schema and declared expectation"
+}

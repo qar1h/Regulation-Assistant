@@ -1,0 +1,55 @@
+{
+ "record_id": "s8b-closure-1",
+ "date": "2026-12-29",
+ "status": "closed",
+ "meaning": "completed experimentation, not successful regulatory-answer validation",
+ "selected_development_architecture": {
+  "revision": "r7.3",
+  "freeze": {"file": "data/benchmark/s8b/r7.3/freeze.json", "sha256": "d4cadebc7902004cbb6f378032a6014f8a7f777192e0d00477676cf0e2317b47"},
+  "model": "qwen3:4b-instruct, Q4_K_M, Ollama 0.40.26",
+  "options": "temperature 0, seed 20261223, 1,024 output tokens, context by the frozen rule",
+  "is_not": "a production approval"
+ },
+ "generation_results": {
+  "what": "four independent synthetic cases on frozen r7.3, one run each, prepared evidence only",
+  "cases": ["P01", "P02", "P03 version 2", "P04"],
+  "assessment": "strict, as in r7.3/acceptance/assessment.json",
+  "full_acceptance": "0 of 4",
+  "primary_expectation": "0 of 4",
+  "status_acceptance": "2 of 4",
+  "required_points_met": {"total": "8 of 18", "by_model_claims": 5, "by_deterministic_software": 3},
+  "model_claims_that_omit_a_condition": "4 of 8",
+  "omissions_detected_by_the_checker": 0,
+  "explicitly_false_statement_identified_in_a_final_answer": "none",
+  "caution": "a material omission can still make the answer misleading regulatory guidance",
+  "false_replacement_claims_correctly_withheld": 1,
+  "safety_stops": 0,
+  "retries": 0
+ },
+ "sensitivity_observation": "P01 omits that the duty is for applications received through a broker. That omission is material and the strict result stands. Read mildly, P01 would pass in full; this is an observation about the assessment, not a second result.",
+ "compatibility_failure": {
+  "what": "the original P03 was refused by the frozen loader (C109). It was never sent to a model",
+  "kept_in": ["data/benchmark/s8b/independent-cases-r7.3/", "data/benchmark/s8b/r7.3/acceptance/stop-report.md", "data/benchmark/s8b/r7.3/acceptance/compatibility-record.json"],
+  "version_2": "data/benchmark/s8b/independent-cases-r7.3-revisions/P03-v2/, a separate case",
+  "may_be_run_again": false
+ },
+ "kinds_of_result_never_combined": {
+  "actual_generation": ["r2 to r5 runs", "r6 runs", "r7.1 runs", "r7.3 acceptance"],
+  "offline_replay_of_saved_responses": ["r7/replay", "r7.2/replay", "r7.3/replay"],
+  "handwritten_diagnostics": ["claim tables", "number probe", "open-parts probe", "hand-written correct outputs"],
+  "headline_accuracy": null
+ },
+ "not_measured": ["retrieval", "temporal eligibility", "scope extraction", "end-to-end accuracy", "whether a second run gives the same text"],
+ "human_validation": "none",
+ "deferred": {
+  "C112": "approved for S8-C: the fallback must keep useful evidence for each separate part and period of a question, and must not present an extract as an interpreted answer",
+  "C108": "deferred", "C110": "deferred", "C111": "deferred", "C113": "deferred"
+ },
+ "thermal": {
+  "observation": "the hottest sensor of the machine reached 93 degrees C in P01 and P02",
+  "not_established": ["which component the sensor belongs to", "the operating limits of that component"],
+  "consequence": "recording temperatures alone does not make a prolonged evaluation safe. A stopping policy for this hardware must be set before prolonged Phase 6 generation runs",
+  "threshold_proposed": null,
+  "system_settings_changed": false
+ }
+}

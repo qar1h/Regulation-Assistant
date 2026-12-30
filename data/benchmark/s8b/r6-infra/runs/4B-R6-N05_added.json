@@ -1,0 +1,33 @@
+{
+ "run_id": "4B-R6-N05",
+ "stage": "added",
+ "stages_version": "s8b-run-stages-1",
+ "response_sha256": "8b23055d281f3a97c3998fba867f37d2aeabfca3ab20305275ebfbfb4f206d03",
+ "note": "written by the program from the evidence, not by the model",
+ "record_facts": [],
+ "limitations": [
+  {
+   "code": "scope_has_conditions",
+   "text": "FICTION/AVENFOLD/DER-52 covers some institutions only in part or not at all. Its own words are quoted with the source.",
+   "sources": [
+    "E1.1"
+   ]
+  },
+  {
+   "code": "collection",
+   "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+   "sources": []
+  }
+ ],
+ "conditions": [],
+ "not_answered": [
+  {
+   "text": "16 April 2072: a rule that is shown to cover NBFCs in general.",
+   "basis": "evidence"
+  }
+ ],
+ "period_support": {
+  "asked_date": "stated"
+ },
+ "refusal": null
+}

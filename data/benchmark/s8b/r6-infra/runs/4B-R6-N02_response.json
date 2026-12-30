@@ -1,0 +1,56 @@
+{
+ "text": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"The retention period for key destruction certificates held by core investment companies was 27 months from the date of the entry closing that batch in the key destruction register.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [\"The start date of the retention period is not established by the circulars themselves; it is assumed to be the date of the entry closing the\" ],\n  \"not_answered\": [\n    \"When the retention period started for each batch\"\n  ]\n}",
+ "thinking_text": "",
+ "done_reason": "stop",
+ "interrupted": null,
+ "streamed_pieces": 118,
+ "request_sent_at": 1798402078.4844527,
+ "stopped_at_time_limit": false,
+ "reached_output_limit": false,
+ "wall_total_s": 14.24528130001272,
+ "ttft_s": 5.793117400011397,
+ "load_s": 0.0058122,
+ "prompt_eval_count": 901,
+ "prompt_eval_s": 5.768791,
+ "prompt_tps": 156.18523881347062,
+ "eval_count": 119,
+ "eval_s": 8.452352999,
+ "gen_tps": 14.07891980068496,
+ "total_s": 14.2408605,
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024,
+  "num_ctx": 4096
+ },
+ "request_fields": {
+  "model": "qwen3:4b-instruct",
+  "stream": true,
+  "keep_alive": "30m",
+  "options": {
+   "temperature": 0,
+   "seed": 20261223,
+   "num_predict": 1024,
+   "num_ctx": 4096
+  },
+  "format_sha256": "b875462694be091a7a9e10ec1f08747ef1667073da507f2f88c9d04f7f187788",
+  "body_sha256": "04bafe0673c0cf990bba4bb64fc0502bcb1185d4aa6cac9691f4a41c7b0d26dd"
+ },
+ "final_chunk": {
+  "model": "qwen3:4b-instruct",
+  "created_at": "2026-12-27T20:08:12.7300478Z",
+  "message": {
+   "role": "assistant",
+   "content": ""
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 14240860500,
+  "load_duration": 5812200,
+  "prompt_eval_count": 901,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 5768791000,
+  "eval_count": 119,
+  "eval_duration": 8452352999
+ }
+}

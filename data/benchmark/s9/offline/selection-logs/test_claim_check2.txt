@@ -1,0 +1,19 @@
+the r7 table
+   {'statements': 59}
+  ok   every statement gets its label
+the r6 tables, read by the r7 checks
+   first {'statements': 87, 'right qualified without need': 1}
+   second {'statements': 36, 'wrong shown with a condition': 1, 'right withheld': 1, 'right qualified without need': 2}
+   third {'statements': 32, 'wrong shown plainly': 1, 'wrong shown with a condition': 4, 'right withheld': 1, 'right qualified without need': 2}
+the two held-out tables, with the rules as they are now. Nothing depends on these numbers; the only first runs are in r7/heldout-*-first-run.txt
+   first (6 of its 25 rows are now in the development table) {'statements': 25, 'wrong shown with a condition': 1}
+   second (1 of its 23 rows is) {'statements': 23, 'wrong shown plainly': 2, 'wrong shown with a condition': 1, 'right qualified without need': 1, 'shown without its condition': 1}
+the saved r6 responses of the earlier development cases, against their hand-made labels
+   {('S', 'consistent'): 7, ('C', 'violation'): 2, ('Q', 'unresolved'): 7, ('W', 'violation'): 5}
+  ok   no wrong claim is shown, no right one withheld
+the sources' own sentences
+   {'unresolved': 355, 'with a changed figure': 171, 'with a changed figure, not withheld': 1, 'consistent': 63, 'violation': 5}
+  ok   a quoted sentence is refused only for a defect or for another group
+  ok   a changed figure is refused, with at most one exception in the whole set
+
+all passed

@@ -1,0 +1,37 @@
+{
+ "approval_id": "s9-three-texts-1",
+ "approved_by": "the architecture review, brief \"Phase 5 - Final temporal corrections and S9 integration\", section 6",
+ "allows": "one load of the pinned encoder and one encoding of each of the three texts listed here. No generator, no reranker, no other text, no connection",
+ "model": {
+  "model_id": "BAAI/bge-m3",
+  "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "weights_sha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38"
+ },
+ "embedding_fingerprint": "8eb32caa8a187f34f1bc611eb6aa2279cab844631c52f5cfc7885cd9c8174ea5",
+ "texts": [
+  {
+   "document_id": 417,
+   "row_id": "417::clau-28#7.6-higher-limit",
+   "entry_id": "417::clau-28|minus:417::clau-28#7.6-higher-limit",
+   "text_sha256": "28cab6daa8c47c88bb0004b200f43a70a1cdfc0b61fb2a998dc0abb154ebc7d1",
+   "characters": 633,
+   "from": "2002-04-01"
+  },
+  {
+   "document_id": 12952,
+   "row_id": "12952::clau-2.15#83-proviso-i",
+   "entry_id": "12952::clau-2.15|minus:12952::clau-2.15#83-proviso-i",
+   "text_sha256": "cc41cd5327475a633e00a4f37990537fbf2cbf44df9eecfc42058f49c6fb2d45",
+   "characters": 2577,
+   "from": "2026-09-12"
+  },
+  {
+   "document_id": 12977,
+   "row_id": "12977::clau-2.14#82-proviso-i",
+   "entry_id": "12977::clau-2.14|minus:12977::clau-2.14#82-proviso-i",
+   "text_sha256": "aad16c349b10e69117353ce2dc422a694679ea081805eafb30d39a439c6fe391",
+   "characters": 3299,
+   "from": "2026-09-12"
+  }
+ ]
+}

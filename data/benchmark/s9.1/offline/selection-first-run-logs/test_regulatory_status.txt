@@ -1,0 +1,22 @@
+ok   the drafts are 3543, 1149 and 1330
+ok   3543: every quotation and heading holds
+ok   1149: every quotation and heading holds
+ok   1330: every quotation and heading holds
+ok   4243: refers to a draft, and is operative
+ok   4243: a mention of a draft is refused as proof that it is one
+ok   4395: refers to a draft, and is operative
+ok   4395: a mention of a draft is refused as proof that it is one
+ok   refused: a changed quotation
+ok   refused: no page heading
+ok   refused: a heading and nothing else
+ok   refused: a heading that is only in the body
+ok   refused: another document's quotation
+ok   refused: an unknown status
+ok   refused: a document outside the corpus
+ok   an unresolved status must say why
+ok   ... and holds when it does
+ok   the saved file is what the builder makes
+ok   one row per document
+ok   every row records where its evidence was read
+ok   the evaluation set is not read
+PASS

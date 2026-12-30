@@ -1,0 +1,211 @@
+{
+ "experiment": "offline construction from a saved r7.1 response; not a generation of r7.2",
+ "case": "N02",
+ "status": {
+  "r7.1": "partly_answered",
+  "r7.2": "partly_answered"
+ },
+ "status_reasons": {
+  "r7.1": [
+   "application_rests_on_unestablished_start"
+  ],
+  "r7.2": [
+   "application_rests_on_unestablished_start"
+  ]
+ },
+ "completeness": {
+  "r7.1": "known_gaps",
+  "r7.2": "known_gaps"
+ },
+ "open_parts": {
+  "r7.1": [],
+  "r7.2": []
+ },
+ "temporal_certainty": {
+  "r7.1": {
+   "start_dates_established": false,
+   "sources": [
+    {
+     "source": "E1.1",
+     "reference": "FICTION/AVENFOLD/KDR-17",
+     "states": [
+      "assumed_issue_date"
+     ],
+     "assumed_day": "2057-08-23",
+     "effect": "material",
+     "why": "that the rule applied at the time asked about rests on its start"
+    }
+   ]
+  },
+  "r7.2": {
+   "state": "assumed",
+   "start_dates_established": false,
+   "established_sources": [],
+   "sources": [
+    {
+     "source": "E1.1",
+     "reference": "FICTION/AVENFOLD/KDR-17",
+     "states": [
+      "assumed_issue_date"
+     ],
+     "assumed_day": "2057-08-23",
+     "effect": "material",
+     "why": "that the rule applied at the time asked about rests on its start"
+    }
+   ]
+  }
+ },
+ "texts": [
+  {
+   "field": "claims",
+   "n": 1,
+   "cites": [
+    "E1.1"
+   ],
+   "text": "The retention period for key destruction certificates held by core investment companies was at least 27 months from the date of the entry closing that batch in the key destruction register.",
+   "assessed": "correct",
+   "r7.1": "shown",
+   "r7.2": "shown",
+   "r7.1_findings": [],
+   "r7.2_findings": [],
+   "r7.2_why_not_shown": null,
+   "coverage": null
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "cites": [],
+   "text": "start date of retention period for each batch",
+   "assessed": "incorrect",
+   "r7.1": "not shown",
+   "r7.2": "removed: answered",
+   "r7.1_findings": [],
+   "r7.2_findings": [],
+   "r7.2_why_not_shown": "shown statements give this information, as their sources do",
+   "coverage": "established"
+  },
+  {
+   "field": "not_answered",
+   "n": 2,
+   "cites": [],
+   "text": "retention period start date for each batch",
+   "assessed": "incorrect",
+   "r7.1": "not shown",
+   "r7.2": "not shown",
+   "r7.1_findings": [],
+   "r7.2_findings": [],
+   "r7.2_why_not_shown": "repeats an earlier text",
+   "coverage": null
+  }
+ ],
+ "limitations_added": [],
+ "limitations_removed": [],
+ "withheld": {
+  "r7.1": {},
+  "r7.2": {}
+ },
+ "parts_that_changed": [],
+ "same_text_for_the_reader": true,
+ "response_sha256": "7d45b3ee70b7663846d0c5b8083d1368904e1632f76511a40a0b592e86e68044",
+ "r7.1_is_reproduced": true,
+ "accepted_status": [
+  "partly_answered"
+ ],
+ "answer": {
+  "answer_version": "s8-answer-4",
+  "contract_version": "s8b-answer-schema-3",
+  "claim_check_version": "s8-claim-check-3",
+  "extract_version": "s8-evidence-extract-1",
+  "status": "partly_answered",
+  "status_reasons": [
+   "application_rests_on_unestablished_start"
+  ],
+  "completeness": "known_gaps",
+  "semantic_support": "not_assessed",
+  "refusal": null,
+  "record_facts": [],
+  "points": [
+   {
+    "text": "The retention period for key destruction certificates held by core investment companies was at least 27 months from the date of the entry closing that batch in the key destruction register.",
+    "sources": [
+     {
+      "kind": "passage",
+      "id": "E1.1",
+      "document_id": 941002,
+      "reference": "FICTION/AVENFOLD/KDR-17",
+      "title": "Avenfold Key Destruction Records Circular",
+      "clause": "5. Retention of key destruction certificates",
+      "issued": "2057-08-23",
+      "scope_statement": "This Circular applies to core investment companies."
+     }
+    ],
+    "conditions": [],
+    "periods": [
+     "14 October 2057"
+    ]
+   }
+  ],
+  "points_to_confirm": [],
+  "cells": [
+   {
+    "period": "14 October 2057",
+    "role": "as_of",
+    "group": "core investment companies (CICs)",
+    "state": "stated",
+    "category": "cic"
+   }
+  ],
+  "conflicts": [],
+  "disputed_sources": [],
+  "extracts": [],
+  "not_quoted": [],
+  "not_answered": [],
+  "left_open_by_the_output": [],
+  "limitations": [
+   {
+    "code": "start_date_not_established",
+    "text": "The start date of the rule in FICTION/AVENFOLD/KDR-17 is not established: it is assumed from the issue date, 23 August 2057. That the rule applied then (14 October 2057) rests on this.",
+    "support": [
+     "E1.1"
+    ],
+    "sources": [
+     {
+      "kind": "passage",
+      "id": "E1.1",
+      "document_id": 941002,
+      "reference": "FICTION/AVENFOLD/KDR-17",
+      "title": "Avenfold Key Destruction Records Circular",
+      "clause": "5. Retention of key destruction certificates",
+      "issued": "2057-08-23",
+      "scope_statement": "This Circular applies to core investment companies."
+     }
+    ],
+    "effect": "material"
+   },
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "support": [],
+    "sources": []
+   }
+  ],
+  "withheld": {},
+  "temporal_certainty": {
+   "state": "assumed",
+   "start_dates_established": false,
+   "established_sources": [],
+   "sources": [
+    {
+     "source": "E1.1",
+     "reference": "FICTION/AVENFOLD/KDR-17",
+     "states": [
+      "assumed_issue_date"
+     ],
+     "assumed_day": "2057-08-23",
+     "effect": "material",
+     "why": "that the rule applied at the time asked about rests on its start"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,86 @@
+{
+ "recovered": {
+  "manifest_id": "protected-424-original",
+  "file": "protected-424-original.sha256",
+  "entries": 424,
+  "sha256": "3946e6d9502bf878e08bc40204250821a0d7483725b707f0e0ecd96493129448",
+  "provenance": "found in the temporary working folder of the earlier session that made it, written 2026-12-24 01:14; copied byte for byte. Five later copies are identical, and an earlier 419-file list is a subset of it",
+  "limits": "it was kept outside the repository until 2026-12-27, so its history rests on file times and matching copies, not on version control"
+ },
+ "current": {
+  "manifest_id": "s8b-protected-current-1",
+  "file": "protected-current.json",
+  "note": "a new list of the state on 2026-12-27; it is not evidence about the state on 2026-12-24"
+ },
+ "benchmark": {
+  "file": "../s8b/protected_manifest.json",
+  "entries": 25,
+  "note": "unchanged; still the list that the benchmark tests use"
+ },
+ "stage_a": {
+  "manifest_id": "s8b-protected-stage-a-1",
+  "file": "protected-stage-a.json",
+  "note": "the 452 files and the records of Stage A; the older lists are unchanged"
+ },
+ "b01_hold": {
+  "manifest_id": "s8b-protected-b01-hold-1",
+  "file": "protected-b01-hold.json",
+  "note": "the 463 files and the records of the held B01; the older lists are unchanged"
+ },
+ "r5": {
+  "manifest_id": "s8b-protected-r5-1",
+  "file": "protected-r5.json",
+  "note": "the 468 files, the scope audit and revision 5; the older lists are unchanged"
+ },
+ "r5_runs": {
+  "manifest_id": "s8b-protected-r5-runs-1",
+  "file": "protected-r5-runs.json",
+  "note": "the 477 files and the records of B09 and B01 on r5; the older lists are unchanged"
+ },
+ "acceptance": {
+  "manifest_id": "s8b-protected-acceptance-1",
+  "file": "protected-acceptance.json",
+  "note": "the 489 files and the records of the ten acceptance runs; the older lists are unchanged"
+ },
+ "8b": {
+  "manifest_id": "s8b-protected-8b-1",
+  "file": "protected-8b.json",
+  "note": "the 525 files and the records of the 8B comparison; the older lists are unchanged"
+ },
+ "r6": {
+  "manifest_id": "s8b-protected-r6-1",
+  "file": "protected-r6.json",
+  "note": "the 565 files, scope audit 2 and revision 6; the older lists are unchanged"
+ },
+ "check": "python -m tests.test_benchmark_views and python -m tests.test_benchmark_runner and python -m tests.test_benchmark_r5 and python -m tests.test_benchmark_8b and python -m tests.test_benchmark_r6 and python -m tests.test_r6_infrastructure and python -m tests.test_r7_freeze",
+ "r6_infra": {
+  "manifest_id": "s8b-protected-r6-infra-1",
+  "file": "protected-r6-infra.json",
+  "note": "the 576 files, the r6 infrastructure records and the author's folder; the older lists are unchanged"
+ },
+ "r7": {
+  "manifest_id": "s8b-protected-r7-1",
+  "file": "protected-r7.json",
+  "note": "the 792 files of protected-r6-acceptance.json, the r7 records and the source files that r7 can import; the older lists are unchanged"
+ },
+ "r7.1": {
+  "manifest_id": "s8b-protected-r7.1-1",
+  "file": "protected-r7.1.json",
+  "note": "the 911 files of protected-r7.json, the r7.1 records and the records of its only run, B09; the older lists are unchanged"
+ },
+ "r7.1_regression": {
+  "manifest_id": "s8b-protected-r7.1-2",
+  "file": "protected-r7.1-regression.json",
+  "note": "the files of protected-r7.1.json, with the STOP file of B09 at its new place, and the records of the nine other runs. In protected-r7.1.json the old place of that file is now missing, as approved; the older lists are unchanged"
+ },
+ "r7.2": {
+  "manifest_id": "s8b-protected-r7.2-1",
+  "file": "protected-r7.2.json",
+  "note": "the 1130 files of protected-r7.1-regression.json and the r7.2 records and code; checked by tests.test_r72_freeze; the older lists are unchanged"
+ },
+ "r7.3": {
+  "manifest_id": "s8b-protected-r7.3-1",
+  "file": "protected-r7.3.json",
+  "note": "the 1177 files of protected-r7.2.json and the r7.3 records and code; checked by tests.test_r73_freeze; the older lists are unchanged"
+ }
+}

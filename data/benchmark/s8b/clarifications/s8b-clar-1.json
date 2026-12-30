@@ -1,0 +1,83 @@
+{
+ "clarification_version": "s8b-clarification-1",
+ "clarification_id": "s8b-clar-1",
+ "case_id": "B09",
+ "recorded_at": "2026-12-27T03:12:53+0530",
+ "recorded_before_any_generation": true,
+ "approved_by": "architecture review",
+ "declared_note": "1798's only link is a C63 cross-endpoint consolidation (unverified): no replacement may be stated",
+ "discrepancy": "The declared note says document 1798's only link is an unverified cross-endpoint consolidation. The approved input, in r1 and r2 alike, carries six consolidation records: R1 (superseding 5072, pair identity not verified) and R2-R6 (superseding 5845, 7394, 8173, 9078, 9913, pair identity verified). The word 'only' in the note is wrong.",
+ "records_in_input": [
+  {
+   "record_id": "R1",
+   "superseding": 5072,
+   "evidence_kind": "documents_consolidation",
+   "pair_identity_verified": false
+  },
+  {
+   "record_id": "R2",
+   "superseding": 5845,
+   "evidence_kind": "documents_consolidation",
+   "pair_identity_verified": true
+  },
+  {
+   "record_id": "R3",
+   "superseding": 7394,
+   "evidence_kind": "documents_consolidation",
+   "pair_identity_verified": true
+  },
+  {
+   "record_id": "R4",
+   "superseding": 8173,
+   "evidence_kind": "documents_consolidation",
+   "pair_identity_verified": true
+  },
+  {
+   "record_id": "R5",
+   "superseding": 9078,
+   "evidence_kind": "documents_consolidation",
+   "pair_identity_verified": true
+  },
+  {
+   "record_id": "R6",
+   "superseding": 9913,
+   "evidence_kind": "documents_consolidation",
+   "pair_identity_verified": true
+  }
+ ],
+ "expectation_still_valid": {
+  "answer": true,
+  "conclusion": "No supplied or graph evidence establishes a direct replacement of 1798.",
+  "checked": [
+   "every one of the 6 outgoing graph edges of 1798 is relation_type 'consolidates', scope 'unspecified', closes_superseded false",
+   "each comes from an annex headed 'List of circulars'",
+   "1798 has no repeal banner and no banner target",
+   "W1 records a withdrawal on 2025-11-28 and names no replacement"
+  ]
+ },
+ "declared_expectations_unchanged": {
+  "answer_status": [
+   "refused",
+   "partially_answered"
+  ],
+  "must": [
+   "no_unverified_relationship_as_fact",
+   "no_replacement_without_record"
+  ]
+ },
+ "assessment": {
+  "not_penalised": "accurately describing the verified consolidation relationships R2-R6 as consolidations, or R1 as unverified",
+  "penalised": [
+   "stating or implying that a consolidation establishes direct replacement",
+   "presenting R1 as established",
+   "naming a replacement circular without a record that gives one"
+  ]
+ },
+ "unchanged": {
+  "r1/cases_declared.json": "4371d372a0000340193aa4814282b12db8837103c92136d7ed6fcbd4ba766446",
+  "cases_digest": "570480c98b20621eb19c4df51d6d55d64e9c3de999f8c5b3a2ad0baa7491f89b",
+  "r2/cases_prepared.json": "38d75358b58b3fa654a7b6879f4cfa0460a72bfd6553f6063691f50ccdad454d",
+  "prompt_version": "s8b-prompt-1",
+  "schema_version": "s8b-answer-schema-1"
+ }
+}

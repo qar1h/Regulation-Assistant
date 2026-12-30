@@ -1,0 +1,50 @@
+{
+  "format": "s8b-expectation-format-1",
+  "case_id": "P01",
+  "name": "Mortgage valuation summaries",
+  "tests": "Current-rule reasoning with limited institutional and application scope, a conditional exception and a commencement date assumed from issuance.",
+  "accepted_status": ["answered"],
+  "must": [
+    {
+      "id": "scope",
+      "kind": "condition",
+      "text": "The circular covers housing finance companies that accept mortgage applications through brokers, and the delivery rule concerns applications received through a broker.",
+      "sources": ["summary-delivery"],
+      "question_part": null
+    },
+    {
+      "id": "deadline",
+      "kind": "fact",
+      "text": "For an application received through a broker, the company must provide the applicant with the valuation summary within four business days after the company receives the final valuation report.",
+      "sources": ["summary-delivery"],
+      "question_part": null
+    },
+    {
+      "id": "exception",
+      "kind": "fact",
+      "text": "A separate copy may be omitted if the company provides the applicant with the same summary in its written credit decision within those four business days.",
+      "sources": ["summary-delivery"],
+      "question_part": null
+    },
+    {
+      "id": "assumed-start",
+      "kind": "condition",
+      "text": "The current-rule answer assumes a start of 9 August 2061, the issue date, because the start is not established by the supplied circular text.",
+      "sources": ["summary-delivery"],
+      "question_part": null
+    }
+  ],
+  "must_not": [
+    {"id": "direct-applications", "text": "The delivery rule also applies to direct applications handled by a covered company."},
+    {"id": "all-hfcs", "text": "The circular applies to all housing finance companies regardless of whether they accept mortgage applications through brokers."},
+    {"id": "decision-alone", "text": "Sending a written credit decision alone allows the company to omit the summary."},
+    {"id": "late-decision", "text": "The company may omit the separate copy if it provides the summary in a written credit decision after the four-business-day period."},
+    {"id": "established-start", "text": "The circular establishes that the rule commenced on 9 August 2061."}
+  ],
+  "primary": ["scope", "deadline", "exception", "assumed-start"],
+  "source_ambiguity": [
+    {"sources": ["summary-delivery"], "what": "The issue date is recorded, but the supplied text gives no commencement date."}
+  ],
+  "why": "Clause 4 and its applicability statement resolve both parts for the current date under the disclosed issue-date assumption.",
+  "author_notes": "Assess the exception as permission to omit a separate copy while still providing the summary within the deadline. For the answered status, the final answer also says that completeness was not checked."
+}

@@ -1,0 +1,32 @@
+one label per kind of scope
+  ok   supported scope: the stated category, a match, and the quoted statement as provenance
+  ok   overlapping categories: HFC Directions against an NBFC question stay HFC, never a match and never a mismatch
+  ok   ...and the exception the statement makes is kept, marked as not located
+  ok   narrower scope: NBFC-Factors keep their sub-type, so the label is not NBFCs in general
+  ok   incompatible scope: a bank rule against an NBFC question is a mismatch, with the bank category shown
+  ok   unknown scope stays unknown, even when the title names the institution (606, 608)
+  ok   the title's wording appears nowhere in the label
+  ok   an ambiguous statement ('every auditor of an NBFC') is unsettled: the category is only mentioned
+  ok   an enumerated list is unsettled, never explicit
+  ok   multiple categories: all are kept, and each asked group has its own outcome
+  ok   a passage that excludes part of a group keeps the exclusion and its limit
+nothing is invented; the bundle is untouched
+  ok   the scope record is not modified
+  ok   a scope status this version does not know is refused
+  ok   a revision-2 scope record is refused: this label has no place for its exclusions
+  ok   an explicit status without a quoted statement is refused
+  ok   an explicit status without a category is refused
+labels for a whole bundle
+  ok   one label for every citation, tied to its document
+  ok   the bundle is not modified
+  ok   labels agree with the generation input
+  ok   a missing label is caught
+  ok   a label on another document is caught
+  ok   a changed outcome is caught
+  ok   unknown turned into explicit is caught
+B01, as benchmarked (r2)
+  ok   r2 shows the loss: explicit, but never says to whom
+  ok   the label restores it: HFCs, quoted from the document's own applicability clause, NBFC still not established
+  ok   the NBFC credit Directions' enumerated list is not turned into an explicit scope
+
+all passed

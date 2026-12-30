@@ -1,0 +1,148 @@
+{
+ "record_id": "s8b-r6-pilot-performance-1",
+ "run_id": "4B-R6-B09",
+ "columns": [
+  "14B r2",
+  "4B r4",
+  "4B r5",
+  "4B r6"
+ ],
+ "context": [
+  4096,
+  4096,
+  8192,
+  4096
+ ],
+ "prompt_tokens": [
+  1871,
+  2130,
+  2930,
+  2116
+ ],
+ "output_tokens": [
+  251,
+  1024,
+  503,
+  78
+ ],
+ "ended_by": [
+  "model",
+  "output limit",
+  "model",
+  "model"
+ ],
+ "load_s": [
+  82.3,
+  75.3,
+  11.7,
+  9.2
+ ],
+ "time_to_first_token_s": [
+  95.4,
+  65.8,
+  21.2,
+  14.0
+ ],
+ "prompt_tokens_per_s": [
+  20.0,
+  32.4,
+  138.8,
+  151.0
+ ],
+ "output_tokens_per_s": [
+  1.42,
+  7.79,
+  4.56,
+  11.14
+ ],
+ "inference_s": [
+  272.7,
+  197.2,
+  131.4,
+  21.0
+ ],
+ "complete_execution_s": [
+  null,
+  303.7,
+  171.4,
+  58.4
+ ],
+ "layers_on_gpu": [
+  "9/49",
+  "26/37",
+  "21/37",
+  "26/37"
+ ],
+ "ram_peak_rise_mib": [
+  null,
+  3355,
+  2439,
+  2093
+ ],
+ "ram_settled_after_load_mib": [
+  null,
+  1536,
+  2217,
+  1681
+ ],
+ "commit_peak_rise_mib": [
+  11328,
+  6171,
+  4858,
+  4645
+ ],
+ "commit_settled_after_load_mib": [
+  10184,
+  3998,
+  4657,
+  4177
+ ],
+ "readings_over_2000_pages_per_s_in_the_answer": [
+  11,
+  0,
+  0,
+  2
+ ],
+ "hottest_thermal_zone_c": [
+  null,
+  84,
+  89,
+  91
+ ],
+ "hottest_gpu_c": [
+  null,
+  78.4,
+  74.9,
+  72.9
+ ],
+ "thermal_throttling": [
+  null,
+  "none",
+  "a software slowdown flag on the GPU while reading the prompt",
+  "none"
+ ],
+ "r6": {
+  "lowest_free_mib": {
+   "ram": 14785,
+   "commit": 16417
+  },
+  "model_process_private_mib_max": 4246,
+  "power": "mains, 56 of 56 readings, battery 100%",
+  "paging": "2 of 23 readings above 2,000 pages/s, 10 stop a run; page file use did not grow; the proposed rule, recorded only, would not have stopped it",
+  "safety_stop": null,
+  "unload_s": 2.1,
+  "memory_not_returned_mib": {
+   "ram": 239,
+   "commit": 310
+  },
+  "tolerance_mib": 1024
+ },
+ "not_a_clean_comparison": [
+  "prompt, output format, instructions and evidence layout differ in every column; the 14B is another model",
+  "the r6 output is 78 tokens, so its speed rests on 7 seconds of generation",
+  "r5 ran at 8,192, with fewer layers on the GPU",
+  "r4 had the same context and the same 26 layers but a one-off GPU compile cost in its first prompt (F32) and a slower processor clock (92% of nominal on average while generating, 157% here)",
+  "so most of the shorter time comes from a shorter output; no single design change is shown to cause any part of it",
+  "nothing here predicts B01 at 16,384"
+ ]
+}

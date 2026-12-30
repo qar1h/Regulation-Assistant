@@ -1,0 +1,594 @@
+{
+ "record_id": "s8b-r6-approval-b-performance-1",
+ "made": "2026-12-28T01:51:06+0530",
+ "runs": [
+  {
+   "run_id": "4B-R6-N01",
+   "context": 4096,
+   "prompt_tokens": 1130,
+   "output_tokens": 266,
+   "done": "stop",
+   "load_s": 6.1,
+   "first_token_s": 7.0,
+   "prompt_tps": 163.1,
+   "output_tps": 12.99,
+   "inference_s": 27.4,
+   "complete_s": 60.4,
+   "gpu_layers": "26/37",
+   "ram_peak_rise_mib": 1660,
+   "ram_settled_mib": 1648,
+   "commit_peak_rise_mib": 4145,
+   "commit_settled_mib": 4046,
+   "lowest_free_ram_mib": 17770,
+   "lowest_free_commit_mib": 19322,
+   "paging_over_2000": "0 of 29",
+   "paging_max_per_s": 16.910935,
+   "proposed_rule_would_stop": false,
+   "hottest_zone_c": 92,
+   "gpu_max_c": 68.9,
+   "gpu_thermal_slowdown": [
+    0,
+    0
+   ],
+   "cpu_throttle_reasons": 0,
+   "gpu_busy_generation_mean": 32.25,
+   "mains": true,
+   "unload_s": 2.1,
+   "not_returned_mib": {
+    "available_mib": 1,
+    "commit_available_mib": -13
+   },
+   "recovered": true,
+   "before_ram": 19430,
+   "before_commit": 23467,
+   "started": "2026-12-28T01:36:19+0530"
+  },
+  {
+   "run_id": "4B-R6-N02",
+   "context": 4096,
+   "prompt_tokens": 901,
+   "output_tokens": 119,
+   "done": "stop",
+   "load_s": 6.1,
+   "first_token_s": 5.8,
+   "prompt_tps": 156.2,
+   "output_tps": 14.08,
+   "inference_s": 14.2,
+   "complete_s": 46.9,
+   "gpu_layers": "26/37",
+   "ram_peak_rise_mib": 1689,
+   "ram_settled_mib": 1623,
+   "commit_peak_rise_mib": 4222,
+   "commit_settled_mib": 4089,
+   "lowest_free_ram_mib": 17756,
+   "lowest_free_commit_mib": 19286,
+   "paging_over_2000": "0 of 16",
+   "paging_max_per_s": 3.97079,
+   "proposed_rule_would_stop": false,
+   "hottest_zone_c": 91,
+   "gpu_max_c": 68.2,
+   "gpu_thermal_slowdown": [
+    0,
+    0
+   ],
+   "cpu_throttle_reasons": 0,
+   "gpu_busy_generation_mean": 29.0,
+   "mains": true,
+   "unload_s": 2.0,
+   "not_returned_mib": {
+    "available_mib": -14,
+    "commit_available_mib": -12
+   },
+   "recovered": true,
+   "before_ram": 19445,
+   "before_commit": 23508,
+   "started": "2026-12-28T01:37:45+0530"
+  },
+  {
+   "run_id": "4B-R6-N03",
+   "context": 4096,
+   "prompt_tokens": 1036,
+   "output_tokens": 170,
+   "done": "stop",
+   "load_s": 6.1,
+   "first_token_s": 6.5,
+   "prompt_tps": 161.1,
+   "output_tps": 13.22,
+   "inference_s": 19.3,
+   "complete_s": 52.2,
+   "gpu_layers": "26/37",
+   "ram_peak_rise_mib": 1655,
+   "ram_settled_mib": 1656,
+   "commit_peak_rise_mib": 4135,
+   "commit_settled_mib": 4058,
+   "lowest_free_ram_mib": 17764,
+   "lowest_free_commit_mib": 19319,
+   "paging_over_2000": "0 of 21",
+   "paging_max_per_s": 29.548735,
+   "proposed_rule_would_stop": false,
+   "hottest_zone_c": 92,
+   "gpu_max_c": 69.7,
+   "gpu_thermal_slowdown": [
+    0,
+    0
+   ],
+   "cpu_throttle_reasons": 0,
+   "gpu_busy_generation_mean": 31.5,
+   "mains": true,
+   "unload_s": 2.1,
+   "not_returned_mib": {
+    "available_mib": -30,
+    "commit_available_mib": -60
+   },
+   "recovered": true,
+   "before_ram": 19419,
+   "before_commit": 23454,
+   "started": "2026-12-28T01:38:58+0530"
+  },
+  {
+   "run_id": "4B-R6-N04",
+   "context": 4096,
+   "prompt_tokens": 1288,
+   "output_tokens": 241,
+   "done": "stop",
+   "load_s": 6.1,
+   "first_token_s": 8.1,
+   "prompt_tps": 159.1,
+   "output_tps": 12.68,
+   "inference_s": 27.1,
+   "complete_s": 59.1,
+   "gpu_layers": "26/37",
+   "ram_peak_rise_mib": 1662,
+   "ram_settled_mib": 1658,
+   "commit_peak_rise_mib": 4122,
+   "commit_settled_mib": 4078,
+   "lowest_free_ram_mib": 17755,
+   "lowest_free_commit_mib": 19347,
+   "paging_over_2000": "0 of 29",
+   "paging_max_per_s": 93.207744,
+   "proposed_rule_would_stop": false,
+   "hottest_zone_c": 93,
+   "gpu_max_c": 71.8,
+   "gpu_thermal_slowdown": [
+    0,
+    0
+   ],
+   "cpu_throttle_reasons": 0,
+   "gpu_busy_generation_mean": 32.25,
+   "mains": true,
+   "unload_s": 2.1,
+   "not_returned_mib": {
+    "available_mib": -19,
+    "commit_available_mib": -19
+   },
+   "recovered": true,
+   "before_ram": 19417,
+   "before_commit": 23469,
+   "started": "2026-12-28T01:40:17+0530"
+  },
+  {
+   "run_id": "4B-R6-N05",
+   "context": 4096,
+   "prompt_tokens": 1046,
+   "output_tokens": 203,
+   "done": "stop",
+   "load_s": 6.2,
+   "first_token_s": 6.6,
+   "prompt_tps": 158.7,
+   "output_tps": 13.07,
+   "inference_s": 22.1,
+   "complete_s": 55.1,
+   "gpu_layers": "26/37",
+   "ram_peak_rise_mib": 1696,
+   "ram_settled_mib": 1617,
+   "commit_peak_rise_mib": 4186,
+   "commit_settled_mib": 4070,
+   "lowest_free_ram_mib": 17755,
+   "lowest_free_commit_mib": 19321,
+   "paging_over_2000": "0 of 24",
+   "paging_max_per_s": 19.853176,
+   "proposed_rule_would_stop": false,
+   "hottest_zone_c": 91,
+   "gpu_max_c": 70.7,
+   "gpu_thermal_slowdown": [
+    0,
+    0
+   ],
+   "cpu_throttle_reasons": 0,
+   "gpu_busy_generation_mean": 30.67,
+   "mains": true,
+   "unload_s": 2.1,
+   "not_returned_mib": {
+    "available_mib": -4,
+    "commit_available_mib": -20
+   },
+   "recovered": true,
+   "before_ram": 19451,
+   "before_commit": 23507,
+   "started": "2026-12-28T01:41:43+0530"
+  },
+  {
+   "run_id": "4B-R6-N06",
+   "context": 4096,
+   "prompt_tokens": 1371,
+   "output_tokens": 287,
+   "done": "stop",
+   "load_s": 6.1,
+   "first_token_s": 8.7,
+   "prompt_tps": 158.2,
+   "output_tps": 12.22,
+   "inference_s": 32.2,
+   "complete_s": 65.1,
+   "gpu_layers": "26/37",
+   "ram_peak_rise_mib": 1664,
+   "ram_settled_mib": 1623,
+   "commit_peak_rise_mib": 4165,
+   "commit_settled_mib": 4084,
+   "lowest_free_ram_mib": 17761,
+   "lowest_free_commit_mib": 19319,
+   "paging_over_2000": "0 of 34",
+   "paging_max_per_s": 2.969882,
+   "proposed_rule_would_stop": false,
+   "hottest_zone_c": 88,
+   "gpu_max_c": 71.2,
+   "gpu_thermal_slowdown": [
+    0,
+    0
+   ],
+   "cpu_throttle_reasons": 0,
+   "gpu_busy_generation_mean": 47.0,
+   "mains": true,
+   "unload_s": 2.1,
+   "not_returned_mib": {
+    "available_mib": -2,
+    "commit_available_mib": -2
+   },
+   "recovered": true,
+   "before_ram": 19425,
+   "before_commit": 23484,
+   "started": "2026-12-28T01:43:04+0530"
+  },
+  {
+   "run_id": "4B-R6-N07",
+   "context": 4096,
+   "prompt_tokens": 1036,
+   "output_tokens": 97,
+   "done": "stop",
+   "load_s": 6.5,
+   "first_token_s": 6.6,
+   "prompt_tps": 156.4,
+   "output_tps": 12.81,
+   "inference_s": 14.2,
+   "complete_s": 47.7,
+   "gpu_layers": "26/37",
+   "ram_peak_rise_mib": 1687,
+   "ram_settled_mib": 1671,
+   "commit_peak_rise_mib": 4182,
+   "commit_settled_mib": 4093,
+   "lowest_free_ram_mib": 17756,
+   "lowest_free_commit_mib": 19334,
+   "paging_over_2000": "0 of 16",
+   "paging_max_per_s": 65.538016,
+   "proposed_rule_would_stop": false,
+   "hottest_zone_c": 79,
+   "gpu_max_c": 68.8,
+   "gpu_thermal_slowdown": [
+    0,
+    0
+   ],
+   "cpu_throttle_reasons": 0,
+   "gpu_busy_generation_mean": 27.0,
+   "mains": true,
+   "unload_s": 2.1,
+   "not_returned_mib": {
+    "available_mib": 10,
+    "commit_available_mib": 15
+   },
+   "recovered": true,
+   "before_ram": 19443,
+   "before_commit": 23516,
+   "started": "2026-12-28T01:44:36+0530"
+  },
+  {
+   "run_id": "4B-R6-N08",
+   "context": 4096,
+   "prompt_tokens": 1010,
+   "output_tokens": 128,
+   "done": "stop",
+   "load_s": 6.5,
+   "first_token_s": 6.4,
+   "prompt_tps": 159.0,
+   "output_tps": 13.05,
+   "inference_s": 16.2,
+   "complete_s": 49.7,
+   "gpu_layers": "26/37",
+   "ram_peak_rise_mib": 1715,
+   "ram_settled_mib": 1702,
+   "commit_peak_rise_mib": 4203,
+   "commit_settled_mib": 4144,
+   "lowest_free_ram_mib": 17723,
+   "lowest_free_commit_mib": 19315,
+   "paging_over_2000": "0 of 18",
+   "paging_max_per_s": 15.834148,
+   "proposed_rule_would_stop": false,
+   "hottest_zone_c": 76,
+   "gpu_max_c": 67.4,
+   "gpu_thermal_slowdown": [
+    0,
+    0
+   ],
+   "cpu_throttle_reasons": 0,
+   "gpu_busy_generation_mean": 30.0,
+   "mains": true,
+   "unload_s": 2.1,
+   "not_returned_mib": {
+    "available_mib": -21,
+    "commit_available_mib": -18
+   },
+   "recovered": true,
+   "before_ram": 19438,
+   "before_commit": 23518,
+   "started": "2026-12-28T01:45:52+0530"
+  },
+  {
+   "run_id": "4B-R6-B01",
+   "context": 16384,
+   "prompt_tokens": 8452,
+   "output_tokens": 105,
+   "done": "stop",
+   "load_s": 7.0,
+   "first_token_s": 84.4,
+   "prompt_tps": 100.2,
+   "output_tps": 2.31,
+   "inference_s": 129.8,
+   "complete_s": 163.9,
+   "gpu_layers": "15/37",
+   "ram_peak_rise_mib": 3595,
+   "ram_settled_mib": 3479,
+   "commit_peak_rise_mib": 6024,
+   "commit_settled_mib": 5871,
+   "lowest_free_ram_mib": 15822,
+   "lowest_free_commit_mib": 17468,
+   "paging_over_2000": "0 of 131",
+   "paging_max_per_s": 79.528563,
+   "proposed_rule_would_stop": false,
+   "hottest_zone_c": 89,
+   "gpu_max_c": 75.0,
+   "gpu_thermal_slowdown": [
+    0,
+    1.0
+   ],
+   "cpu_throttle_reasons": 0,
+   "gpu_busy_generation_mean": 20.88,
+   "mains": true,
+   "unload_s": 2.1,
+   "not_returned_mib": {
+    "available_mib": 6,
+    "commit_available_mib": 19
+   },
+   "recovered": true,
+   "before_ram": 19417,
+   "before_commit": 23492,
+   "started": "2026-12-28T01:47:39+0530"
+  }
+ ],
+ "independent_cases": {
+  "n": 8,
+  "context": 4096,
+  "prompt_tokens": {
+   "median": 1041.0,
+   "min": 901,
+   "max": 1371
+  },
+  "output_tokens": {
+   "median": 186.5,
+   "min": 97,
+   "max": 287
+  },
+  "load_s": {
+   "median": 6.1,
+   "min": 6.1,
+   "max": 6.5
+  },
+  "first_token_s": {
+   "median": 6.6,
+   "min": 5.8,
+   "max": 8.7
+  },
+  "prompt_tps": {
+   "median": 158.85,
+   "min": 156.2,
+   "max": 163.1
+  },
+  "output_tps": {
+   "median": 13.02,
+   "min": 12.22,
+   "max": 14.08
+  },
+  "inference_s": {
+   "median": 20.7,
+   "min": 14.2,
+   "max": 32.2
+  },
+  "complete_s": {
+   "median": 53.65,
+   "min": 46.9,
+   "max": 65.1
+  },
+  "ram_peak_rise_mib": {
+   "median": 1675.5,
+   "min": 1655,
+   "max": 1715
+  },
+  "commit_peak_rise_mib": {
+   "median": 4173.5,
+   "min": 4122,
+   "max": 4222
+  },
+  "hottest_zone_c": {
+   "median": 91.0,
+   "min": 76,
+   "max": 93
+  },
+  "gpu_max_c": {
+   "median": 69.3,
+   "min": 67.4,
+   "max": 71.8
+  }
+ },
+ "B01_apart": {
+  "r6": {
+   "run_id": "4B-R6-B01",
+   "context": 16384,
+   "prompt_tokens": 8452,
+   "output_tokens": 105,
+   "done": "stop",
+   "load_s": 7.0,
+   "first_token_s": 84.4,
+   "prompt_tps": 100.2,
+   "output_tps": 2.31,
+   "inference_s": 129.8,
+   "complete_s": 163.9,
+   "gpu_layers": "15/37",
+   "ram_peak_rise_mib": 3595,
+   "ram_settled_mib": 3479,
+   "commit_peak_rise_mib": 6024,
+   "commit_settled_mib": 5871,
+   "lowest_free_ram_mib": 15822,
+   "lowest_free_commit_mib": 17468,
+   "paging_over_2000": "0 of 131",
+   "paging_max_per_s": 79.528563,
+   "proposed_rule_would_stop": false,
+   "hottest_zone_c": 89,
+   "gpu_max_c": 75.0,
+   "gpu_thermal_slowdown": [
+    0,
+    1.0
+   ],
+   "cpu_throttle_reasons": 0,
+   "gpu_busy_generation_mean": 20.88,
+   "mains": true,
+   "unload_s": 2.1,
+   "not_returned_mib": {
+    "available_mib": 6,
+    "commit_available_mib": 19
+   },
+   "recovered": true,
+   "before_ram": 19417,
+   "before_commit": 23492,
+   "started": "2026-12-28T01:47:39+0530"
+  },
+  "r5": {
+   "run_id": "4B-D-B01",
+   "context": 16384,
+   "prompt_tokens": 9262,
+   "output_tokens": 691,
+   "done": "stop",
+   "load_s": 13.9,
+   "first_token_s": 97.5,
+   "prompt_tps": 95.1,
+   "output_tps": 1.47,
+   "inference_s": 566.3,
+   "complete_s": 608.2,
+   "gpu_layers": "15/37",
+   "ram_peak_rise_mib": 4836,
+   "ram_settled_mib": 3470,
+   "commit_peak_rise_mib": 7578,
+   "commit_settled_mib": 5888,
+   "lowest_free_ram_mib": 13599,
+   "lowest_free_commit_mib": 14730,
+   "paging_over_2000": "0 of 564",
+   "paging_max_per_s": 1525.845598,
+   "proposed_rule_would_stop": false,
+   "hottest_zone_c": 82,
+   "gpu_max_c": 74.9,
+   "gpu_thermal_slowdown": [
+    0,
+    1.0
+   ],
+   "cpu_throttle_reasons": 0,
+   "gpu_busy_generation_mean": 10.99,
+   "mains": true,
+   "unload_s": 2.0,
+   "not_returned_mib": {
+    "available_mib": -643,
+    "commit_available_mib": -684
+   },
+   "recovered": true,
+   "before_ram": 18435,
+   "before_commit": 22308,
+   "started": "2026-12-27T17:35:27+0530"
+  },
+  "14B": "F30: 8,657 / 265 tokens, load 26.8 s, first token 324.4 s, 26.7 and 0.79 tokens/s, 658.3 s, 7 of 49 layers, commit rise 12,557 MiB"
+ },
+ "earlier_synthetic_cases_r5": {
+  "n": 10,
+  "prompt_tokens": {
+   "median": 1692.5,
+   "min": 1457,
+   "max": 1986
+  },
+  "output_tokens": {
+   "median": 429.0,
+   "min": 280,
+   "max": 592
+  },
+  "load_s": {
+   "median": 6.7,
+   "min": 6.3,
+   "max": 7.3
+  },
+  "first_token_s": {
+   "median": 10.85,
+   "min": 9.2,
+   "max": 13.1
+  },
+  "prompt_tps": {
+   "median": 156.45,
+   "min": 151.9,
+   "max": 159.1
+  },
+  "output_tps": {
+   "median": 10.32,
+   "min": 9.61,
+   "max": 11.18
+  },
+  "inference_s": {
+   "median": 53.0,
+   "min": 36.5,
+   "max": 70.8
+  },
+  "complete_s": {
+   "median": 86.55,
+   "min": 69.6,
+   "max": 104.2
+  },
+  "ram_peak_rise_mib": {
+   "median": 1655.0,
+   "min": 1634,
+   "max": 1689
+  },
+  "commit_peak_rise_mib": {
+   "median": 4159.0,
+   "min": 4124,
+   "max": 4175
+  },
+  "hottest_zone_c": {
+   "median": 92.0,
+   "min": 83,
+   "max": 94
+  },
+  "gpu_max_c": {
+   "median": 74.0,
+   "min": 72.7,
+   "max": 75.0
+  }
+ },
+ "totals_s": {
+  "inference_N01_N08": 172.7,
+  "runner_N01_N08": 436.2,
+  "runner_all_nine": 600.1,
+  "wall_clock": "01:36:03 to 01:46:53 for N01 to N08, 01:47:22 to 01:50:35 for B01, checks between runs included"
+ },
+ "not_controlled": "questions, evidence, prompt, output format and lengths differ between revisions; no difference is attributed to one change"
+}

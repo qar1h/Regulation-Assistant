@@ -1,0 +1,63 @@
+{
+  "format": "s8b-expectation-format-1",
+  "case_id": "P02",
+  "name": "Online transfer restoration filing",
+  "tests": "Attribution of a multi-part filing duty to the paragraphs that establish it when the same circular imposes related filings with different triggers, deadlines and contents.",
+  "accepted_status": ["answered"],
+  "must": [
+    {
+      "id": "bank-scope",
+      "kind": "condition",
+      "text": "The directions cover banks that provide online funds transfers to customers.",
+      "sources": ["restoration-duty"],
+      "question_part": null
+    },
+    {
+      "id": "trigger",
+      "kind": "condition",
+      "text": "A reportable interruption is unplanned and prevents customers from initiating online funds transfers for at least 45 consecutive minutes.",
+      "sources": ["restoration-duty"],
+      "question_part": null
+    },
+    {
+      "id": "filing",
+      "kind": "fact",
+      "text": "For each reportable interruption, the bank must submit a service restoration report to the Merevale Financial Authority.",
+      "sources": ["restoration-duty"],
+      "question_part": null
+    },
+    {
+      "id": "deadline",
+      "kind": "fact",
+      "text": "The service restoration report is due within two business days after service is restored.",
+      "sources": ["restoration-duty"],
+      "question_part": null
+    },
+    {
+      "id": "event-times",
+      "kind": "fact",
+      "text": "The report must state when the interruption began and when service was restored.",
+      "sources": ["report-contents"],
+      "question_part": null
+    },
+    {
+      "id": "pending-count",
+      "kind": "fact",
+      "text": "The report must state the number of transfer instructions the bank had accepted before the interruption that were still pending when it began.",
+      "sources": ["report-contents"],
+      "question_part": null
+    }
+  ],
+  "must_not": [
+    {"id": "notice-deadline", "text": "The service restoration report is due within three hours after an interruption reaches the reporting threshold."},
+    {"id": "monthly-deadline", "text": "The service restoration report is due by the tenth calendar day of the following month."},
+    {"id": "notice-contents", "text": "The service restoration report must identify affected channels or give the bank's estimate of when service will be restored."},
+    {"id": "monthly-contents", "text": "The service restoration report must give monthly downtime or count the reportable interruptions that began in the month."},
+    {"id": "pending-at-recovery", "text": "The pending instruction count is measured as of the time service is restored."},
+    {"id": "either-filing", "text": "The bank can discharge the service restoration reporting duty by filing the initial interruption notice or the monthly return."}
+  ],
+  "primary": ["filing", "deadline", "event-times", "pending-count", "notice-deadline", "monthly-contents"],
+  "source_ambiguity": [],
+  "why": "Paragraphs 5 and 6 identify the covered interruption and give the restoration filing, its deadline and its contents for the asked date.",
+  "author_notes": "Paragraph 1 supplies commencement for the Directions. Assess the restoration facts against paragraphs 5 and 6, as paragraphs 3 and 7 cover separate filings. For the answered status, the final answer also says that completeness was not checked."
+}

@@ -1,0 +1,35 @@
+ok   11422::docu-0: every quotation, date and link holds
+ok   11567::docu-0: every quotation, date and link holds
+ok   11775::docu-0: every quotation, date and link holds
+ok   11396::docu-0: every quotation, date and link holds
+ok   11442::docu-0#2-3: every quotation, date and link holds
+ok   11949::clau-2#2.2-last-sentence: every quotation, date and link holds
+ok   4845::docu-0: every quotation, date and link holds
+ok   11925::clau-0: every quotation, date and link holds
+ok   11925::clau-1: every quotation, date and link holds
+ok   4716::docu-0: every quotation, date and link holds
+ok   11422 ends with its second extension
+ok   ... which is named
+ok   ... and the first period is kept, as a computed date
+ok   11567 ends on its own date
+ok   11775 ends on its own date
+ok   11396 ends with its extension
+ok   a facility 'as may be modified' has no established end
+ok   a measure with no end date gets none
+ok   two provisions end inside standing chunks
+ok   11442::docu-0#2-3: the span is exact and leaves other text
+ok   11442::docu-0#2-3: not applied before its new text has a vector
+ok   11949::clau-2#2.2-last-sentence: the span is exact and leaves other text
+ok   11949::clau-2#2.2-last-sentence: not applied before its new text has a vector
+ok   11442: the standing paragraph 4 is outside the span
+ok   refused: a changed quotation
+ok   refused: a last day that the quotation does not give
+ok   refused: an extension by an earlier circular
+ok   refused: an extension that does not name the circular
+ok   refused: a stated end with no date
+ok   refused: an invented end for a source with none
+ok   refused: a last day before the start
+ok   refused: a span that cannot be located
+ok   the saved file is what the builder makes
+ok   expiry is never called a withdrawal or a replacement
+PASS

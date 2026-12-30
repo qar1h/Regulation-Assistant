@@ -1,0 +1,1834 @@
+{
+ "what": "documents that the wide scan chose and that nobody has read for a temporary provision; an inventory, not a review",
+ "documents": 76,
+ "passages_with_a_hit": 132,
+ "hits": 179,
+ "characters": 3780223,
+ "families": 43,
+ "waves": {
+  "1": {
+   "documents": 7,
+   "hits": 14,
+   "characters": 977333
+  },
+  "2": {
+   "documents": 15,
+   "hits": 82,
+   "characters": 986151
+  },
+  "3": {
+   "documents": 54,
+   "hits": 83,
+   "characters": 1816739
+  }
+ },
+ "inventory": [
+  {
+   "document_id": 12981,
+   "title": "Reserve Bank of India (All India Financial Institutions – Credit Facilities) Directions, 2025 (updated as on July 15, 2026)",
+   "issue_date": "2025-11-28",
+   "live": true,
+   "mutable": true,
+   "characters": 82332,
+   "family": "reserve bank of india all india financial institutions credit facilities directions updated as on july",
+   "wave": 1,
+   "hits": [
+    {
+     "chunk_id": "12981::clau-46",
+     "wording": "temporary",
+     "says_temporary": true
+    },
+    {
+     "chunk_id": "12981::clau-50",
+     "wording": "sunset",
+     "says_temporary": true
+    }
+   ]
+  },
+  {
+   "document_id": 12977,
+   "title": "Reserve Bank of India (All India Financial Institutions - Transfer and Distribution of Credit Risk) Directions, 2025",
+   "issue_date": "2025-11-28",
+   "live": true,
+   "mutable": true,
+   "characters": 73170,
+   "family": "reserve bank of india all india financial institutions transfer and distribution of credit risk directions",
+   "wave": 1,
+   "hits": [
+    {
+     "chunk_id": "12977::clau-2.14",
+     "wording": "ending March 31, 2022",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 13156,
+   "title": "Reserve Bank of India (Commercial Banks – Credit Facilities) Directions, 2025 (Updated as on July 15, 2026)",
+   "issue_date": "2025-11-28",
+   "live": true,
+   "mutable": true,
+   "characters": 262137,
+   "family": "reserve bank of india commercial banks credit facilities directions updated as on july",
+   "wave": 1,
+   "hits": [
+    {
+     "chunk_id": "13156::clau-48",
+     "wording": "till June 06, 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "13156::clau-48",
+     "wording": "up to March 31, 2023",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "13156::clau-155",
+     "wording": "sunset",
+     "says_temporary": true
+    },
+    {
+     "chunk_id": "13156::clau-169",
+     "wording": "temporary",
+     "says_temporary": true
+    }
+   ]
+  },
+  {
+   "document_id": 12952,
+   "title": "Reserve Bank of India (Non-Banking Financial Companies - Transfer and Distribution of Credit Risk) Directions, 2025 (Updated as on July 01, 2026)",
+   "issue_date": "2025-11-28",
+   "live": true,
+   "mutable": true,
+   "characters": 73581,
+   "family": "reserve bank of india non banking financial companies transfer and distribution of credit risk directions updated as on july",
+   "wave": 1,
+   "hits": [
+    {
+     "chunk_id": "12952::clau-2.15",
+     "wording": "ending March 31, 2022",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 13002,
+   "title": "Reserve Bank of India (Rural Cooperative Banks – Credit Facilities) Directions, 2025 (Updated as on April 01, 2026)",
+   "issue_date": "2025-11-28",
+   "live": true,
+   "mutable": true,
+   "characters": 82738,
+   "family": "reserve bank of india rural cooperative banks credit facilities directions updated as on april",
+   "wave": 1,
+   "hits": [
+    {
+     "chunk_id": "13002::clau-55",
+     "wording": "sunset",
+     "says_temporary": true
+    }
+   ]
+  },
+  {
+   "document_id": 13124,
+   "title": "Reserve Bank of India (Small Finance Banks – Credit Facilities) Directions, 2025 (Updated as on July 15, 2026)",
+   "issue_date": "2025-11-28",
+   "live": true,
+   "mutable": true,
+   "characters": 246074,
+   "family": "reserve bank of india small finance banks credit facilities directions updated as on july",
+   "wave": 1,
+   "hits": [
+    {
+     "chunk_id": "13124::clau-47",
+     "wording": "till June 06 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "13124::clau-47",
+     "wording": "up to March 31, 2023",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "13124::clau-145",
+     "wording": "sunset",
+     "says_temporary": true
+    },
+    {
+     "chunk_id": "13124::clau-159",
+     "wording": "temporary",
+     "says_temporary": true
+    }
+   ]
+  },
+  {
+   "document_id": 13028,
+   "title": "Reserve Bank of India (Urban Co-operative Banks – Credit Facilities) Directions, 2025 (Updated as on July 15, 2026)",
+   "issue_date": "2025-11-28",
+   "live": true,
+   "mutable": true,
+   "characters": 157301,
+   "family": "reserve bank of india urban co operative banks credit facilities directions updated as on july",
+   "wave": 1,
+   "hits": [
+    {
+     "chunk_id": "13028::clau-66",
+     "wording": "sunset",
+     "says_temporary": true
+    }
+   ]
+  },
+  {
+   "document_id": 417,
+   "title": "Asset Liability Management (ALM) System for NBFCs - Guidelines",
+   "issue_date": "2001-06-27",
+   "live": false,
+   "mutable": false,
+   "characters": 46028,
+   "family": "asset liability management alm system for nbfcs guidelines",
+   "wave": 2,
+   "hits": [
+    {
+     "chunk_id": "417::clau-2",
+     "wording": "ending 30 September 2001",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "417::clau-2",
+     "wording": "ending 31 March 2002",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "417::clau-5",
+     "wording": "ending 30 September 2001",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "417::clau-28",
+     "wording": "temporary",
+     "says_temporary": true
+    },
+    {
+     "chunk_id": "417::clau-28",
+     "wording": "till March 31, 2002",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 9819,
+   "title": "Master Circular – “Non-Banking Financial Companies – Corporate Governance (Reserve Bank) Directions, 2015”",
+   "issue_date": "2015-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 40223,
+   "family": "non banking financial companies corporate governance reserve bank directions",
+   "wave": 2,
+   "hits": [
+    {
+     "chunk_id": "9819::clau-14.2",
+     "wording": "temporarily",
+     "says_temporary": true
+    }
+   ]
+  },
+  {
+   "document_id": 9775,
+   "title": "Master Circular – “Non-Banking Financial Companies – Corporate Governance (Reserve Bank) Directions, 2015”",
+   "issue_date": "2015-06-03",
+   "live": false,
+   "mutable": false,
+   "characters": 40252,
+   "family": "non banking financial companies corporate governance reserve bank directions",
+   "wave": 2,
+   "hits": [
+    {
+     "chunk_id": "9775::clau-17",
+     "wording": "temporarily",
+     "says_temporary": true
+    }
+   ]
+  },
+  {
+   "document_id": 9012,
+   "title": "Master Circular - ‘Non Banking Financial Company-Micro Finance Institutions’ (NBFC-MFIs) - Directions",
+   "issue_date": "2014-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 23064,
+   "family": "non banking financial company micro finance institutions nbfc mfis directions",
+   "wave": 2,
+   "hits": [
+    {
+     "chunk_id": "9012::clau-0",
+     "wording": "up to May 25, 2015",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9012::clau-4",
+     "wording": "special dispensation",
+     "says_temporary": true
+    },
+    {
+     "chunk_id": "9012::clau-7",
+     "wording": "up to March 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9012::clau-9",
+     "wording": "till March 31, 2014",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 9829,
+   "title": "Master Circular – “Non-Banking Financial (Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2007”",
+   "issue_date": "2015-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 180939,
+   "family": "non banking financial deposit accepting or holding companies prudential norms reserve bank directions",
+   "wave": 2,
+   "hits": [
+    {
+     "chunk_id": "9829::clau-5.1",
+     "wording": "ending March 31, 2016",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9829::clau-5.1",
+     "wording": "ending March 31, 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9829::clau-5.1",
+     "wording": "ending March 31, 2018",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9829::clau-5.3",
+     "wording": "ending March 31, 2016",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9829::clau-5.3",
+     "wording": "ending March 31, 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9829::clau-5.3",
+     "wording": "ending March 31, 2018",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9829::clau-5.3",
+     "wording": "ending March 31, 2016",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9829::clau-5.3",
+     "wording": "ending March 31, 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9829::clau-5.3",
+     "wording": "ending March 31, 2018",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9829::clau-5.3",
+     "wording": "ending March 31, 2016",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9829::clau-5.3",
+     "wording": "ending March 31, 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9829::clau-5.3",
+     "wording": "ending March 31, 2018",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9829::clau-5.4",
+     "wording": "ending March 31, 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9829::clau-5.4",
+     "wording": "ending March 31, 2018",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9829::clau-71",
+     "wording": "ending March 2014",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9829::clau-95.4",
+     "wording": "cease to be applicable",
+     "says_temporary": true
+    },
+    {
+     "chunk_id": "9829::clau-95.5",
+     "wording": "cease to be applicable",
+     "says_temporary": true
+    }
+   ]
+  },
+  {
+   "document_id": 9830,
+   "title": "Master Circular – \"Non-Systemically Important Non-Banking Financial (Non-Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2015\".",
+   "issue_date": "2015-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 173677,
+   "family": "non systemically important non banking financial non deposit accepting or holding companies prudential norms reserve bank directions",
+   "wave": 2,
+   "hits": [
+    {
+     "chunk_id": "9830::clau-73",
+     "wording": "ending March 2014",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9830::clau-97.4",
+     "wording": "cease to be applicable",
+     "says_temporary": true
+    },
+    {
+     "chunk_id": "9830::clau-97.5",
+     "wording": "cease to be applicable",
+     "says_temporary": true
+    }
+   ]
+  },
+  {
+   "document_id": 11137,
+   "title": "RBI/DNBR/2017-18/57 Master Direction DNBR (PD) 090/03.10.124/2017-18",
+   "issue_date": "2017-10-04",
+   "live": false,
+   "mutable": true,
+   "characters": 82390,
+   "family": "rbi dnbr master direction dnbr pd",
+   "wave": 2,
+   "hits": [
+    {
+     "chunk_id": "11137::clau-38",
+     "wording": "temporarily",
+     "says_temporary": true
+    }
+   ]
+  },
+  {
+   "document_id": 9820,
+   "title": "RBI/2015-16/13 DNBR (PD) CC.No.043/03.10.119/2015-16",
+   "issue_date": "2015-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 86908,
+   "family": "rbi dnbr pd cc no",
+   "wave": 2,
+   "hits": [
+    {
+     "chunk_id": "9820::clau-5.1",
+     "wording": "ending March 31, 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9820::clau-5.1",
+     "wording": "ending March 31, 2018",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9820::clau-5.4",
+     "wording": "ending March 31, 2016",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9820::clau-5.4",
+     "wording": "ending March 31, 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9820::clau-5.4",
+     "wording": "ending March 31, 2018",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9820::clau-5.4",
+     "wording": "ending March 31, 2016",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9820::clau-5.4",
+     "wording": "ending March 31, 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9820::clau-5.4",
+     "wording": "ending March 31, 2018",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9820::clau-5.4",
+     "wording": "ending March 31, 2016",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9820::clau-5.4",
+     "wording": "ending March 31, 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9820::clau-5.4",
+     "wording": "ending March 31, 2018",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9820::clau-46.4",
+     "wording": "cease to be applicable",
+     "says_temporary": true
+    },
+    {
+     "chunk_id": "9820::clau-46.5",
+     "wording": "cease to be applicable",
+     "says_temporary": true
+    }
+   ]
+  },
+  {
+   "document_id": 9080,
+   "title": "RBI/2014-15/54 DNBS (PD) CC No. 380/03.02.001/2014-15",
+   "issue_date": "2014-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 166429,
+   "family": "rbi dnbs pd cc no",
+   "wave": 2,
+   "hits": [
+    {
+     "chunk_id": "9080::clau-0",
+     "wording": "up to May 25, 2015",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9080::clau-5",
+     "wording": "ending March 31, 2016",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9080::clau-5",
+     "wording": "ending March 31, 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9080::clau-5",
+     "wording": "ending March 31, 2018",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9080::clau-6.2",
+     "wording": "ending March 31, 2016",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9080::clau-6.2",
+     "wording": "ending March 31, 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9080::clau-6.2",
+     "wording": "ending March 31, 2018",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9080::clau-6.2",
+     "wording": "ending March 31, 2016",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9080::clau-6.2",
+     "wording": "ending March 31, 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9080::clau-6.2",
+     "wording": "ending March 31, 2018",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9080::clau-6.2",
+     "wording": "ending March 31, 2016",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9080::clau-6.2",
+     "wording": "ending March 31, 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9080::clau-6.2",
+     "wording": "ending March 31, 2018",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9080::clau-67.1",
+     "wording": "ending March 2014",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9080::clau-67.5",
+     "wording": "cease to be applicable",
+     "says_temporary": true
+    }
+   ]
+  },
+  {
+   "document_id": 8160,
+   "title": "RBI/2013-14/45 DNBS (PD) CC No.343/03.10.001/2013-14",
+   "issue_date": "2013-07-01",
+   "live": false,
+   "mutable": false,
+   "characters": 16236,
+   "family": "rbi dnbs pd cc no",
+   "wave": 2,
+   "hits": [
+    {
+     "chunk_id": "8160::clau-12",
+     "wording": "ending March 31, 2007",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "8160::clau-15",
+     "wording": "ending March 31, 2009",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "8160::clau-19",
+     "wording": "temporary",
+     "says_temporary": true
+    }
+   ]
+  },
+  {
+   "document_id": 8195,
+   "title": "RBI/2013-14/49 DNBS.(PD)CC.No. 347 /03.10.38/2013-14",
+   "issue_date": "2013-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 24668,
+   "family": "rbi dnbs pd cc no",
+   "wave": 2,
+   "hits": [
+    {
+     "chunk_id": "8195::clau-6",
+     "wording": "special dispensation",
+     "says_temporary": true
+    },
+    {
+     "chunk_id": "8195::clau-8.1",
+     "wording": "up to March 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "8195::clau-9",
+     "wording": "till March 31, 2014",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 7394,
+   "title": "RBI/2012-13/33 DNBS(PD).CC.No.290/03.02.001/2012-13",
+   "issue_date": "2012-07-02",
+   "live": false,
+   "mutable": false,
+   "characters": 51752,
+   "family": "rbi dnbs pd cc no",
+   "wave": 2,
+   "hits": [
+    {
+     "chunk_id": "7394::clau-1",
+     "wording": "upto June 30, 2012",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "7394::clau-8",
+     "wording": "temporary",
+     "says_temporary": true
+    },
+    {
+     "chunk_id": "7394::clau-24",
+     "wording": "ending March 31, 2009",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 9835,
+   "title": "Master Circulars- Miscellaneous Instructions to NBFC- ND-SI",
+   "issue_date": "2015-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 14197,
+   "family": "s miscellaneous instructions to nbfc nd si",
+   "wave": 2,
+   "hits": [
+    {
+     "chunk_id": "9835::clau-11",
+     "wording": "ending March 31, 2007",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9835::clau-16",
+     "wording": "temporary",
+     "says_temporary": true
+    }
+   ]
+  },
+  {
+   "document_id": 9005,
+   "title": "Master Circulars - Miscellaneous Instructions to NBFC- ND-SI",
+   "issue_date": "2014-07-01",
+   "live": false,
+   "mutable": false,
+   "characters": 15739,
+   "family": "s miscellaneous instructions to nbfc nd si",
+   "wave": 2,
+   "hits": [
+    {
+     "chunk_id": "9005::clau-12",
+     "wording": "ending March 31, 2007",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9005::clau-15",
+     "wording": "ending March 31, 2009",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9005::clau-19",
+     "wording": "temporary",
+     "says_temporary": true
+    }
+   ]
+  },
+  {
+   "document_id": 5073,
+   "title": "Master Circulars - Miscellaneous Instructions to NBFC-ND-SI",
+   "issue_date": "2009-07-01",
+   "live": false,
+   "mutable": false,
+   "characters": 23649,
+   "family": "s miscellaneous instructions to nbfc nd si",
+   "wave": 2,
+   "hits": [
+    {
+     "chunk_id": "5073::clau-15",
+     "wording": "ending March 31, 2007",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "5073::clau-19",
+     "wording": "ending March 31, 2009",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "5073::clau-20",
+     "wording": "ending March 31, 2002",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "5073::clau-21",
+     "wording": "ending September 30, 2008",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "5073::clau-23",
+     "wording": "temporary",
+     "says_temporary": true
+    },
+    {
+     "chunk_id": "5073::clau-25",
+     "wording": "temporary",
+     "says_temporary": true
+    },
+    {
+     "chunk_id": "5073::clau-26",
+     "wording": "temporary",
+     "says_temporary": true
+    },
+    {
+     "chunk_id": "5073::clau-27",
+     "wording": "temporary",
+     "says_temporary": true
+    }
+   ]
+  },
+  {
+   "document_id": 1113,
+   "title": "Amended upto 30.06.2005 - Schedule : Non-Banking Financial Companies Acceptance of Public Deposits (Reserve Bank) Directions, 1998",
+   "issue_date": "1998-01-31",
+   "live": false,
+   "mutable": true,
+   "characters": 41019,
+   "family": "amended upto schedule non banking financial companies acceptance of public deposits reserve bank directions",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "1113::clau-0",
+     "wording": "UPTO October 1, 2002",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "1113::clau-186",
+     "wording": "ending March 31, 1998",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "1113::clau-186",
+     "wording": "ending December 31, 2002",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 1699,
+   "title": "Amendment to Prudential Norms for NBFCs/RNBCs - Widening of the Definition of Infrastructure loan - Risk weight on Investments in Securities issued by Public Financial Institutions",
+   "issue_date": "2004-06-15",
+   "live": false,
+   "mutable": true,
+   "characters": 5903,
+   "family": "amendment to prudential norms for nbfcs rnbcs widening of the definition of infrastructure loan risk weight on investments in securities issued by public financial institutions",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "1699::clau-2",
+     "wording": "up to August 1, 2003",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "1699::clau-3",
+     "wording": "up to August 1, 2003",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "1699::clau-6",
+     "wording": "up to August 1, 2003",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 199,
+   "title": "Amendments to NBFC Regulations",
+   "issue_date": "2000-06-30",
+   "live": false,
+   "mutable": false,
+   "characters": 20742,
+   "family": "amendments to nbfc regulations",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "199::clau-11",
+     "wording": "expired on January 10, 2000",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 12823,
+   "title": "Master Circular - Bank Finance to Non-Banking Financial Companies (NBFCs)",
+   "issue_date": "2025-04-01",
+   "live": false,
+   "mutable": false,
+   "characters": 15428,
+   "family": "bank finance to non banking financial companies nbfcs",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "12823::clau-1",
+     "wording": "up to March 31, 2025",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 12670,
+   "title": "Master Circular - Bank Finance to Non-Banking Financial Companies (NBFCs)",
+   "issue_date": "2024-04-24",
+   "live": false,
+   "mutable": false,
+   "characters": 15763,
+   "family": "bank finance to non banking financial companies nbfcs",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "12670::clau-1",
+     "wording": "up to April 23, 2024",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 12476,
+   "title": "Master Circular - Bank Finance to Non-Banking Financial Companies (NBFCs)",
+   "issue_date": "2023-04-03",
+   "live": false,
+   "mutable": false,
+   "characters": 16140,
+   "family": "bank finance to non banking financial companies nbfcs",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "12476::clau-1",
+     "wording": "up to March 31, 2023",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 12280,
+   "title": "Master Circular - Bank Finance to Non-Banking Financial Companies (NBFCs)",
+   "issue_date": "2022-04-01",
+   "live": false,
+   "mutable": false,
+   "characters": 15754,
+   "family": "bank finance to non banking financial companies nbfcs",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "12280::clau-1",
+     "wording": "up to March 31, 2022",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 12218,
+   "title": "Master Circular - Bank Finance to Non-Banking Financial Companies (NBFCs)",
+   "issue_date": "2022-01-05",
+   "live": false,
+   "mutable": false,
+   "characters": 15754,
+   "family": "bank finance to non banking financial companies nbfcs",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "12218::clau-1",
+     "wording": "up to January 04, 2022",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 9843,
+   "title": "Master Circular - Bank Finance to Non-Banking Financial Companies(NBFCs)",
+   "issue_date": "2015-07-01",
+   "live": false,
+   "mutable": false,
+   "characters": 17910,
+   "family": "bank finance to non banking financial companies nbfcs",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "9843::clau-1",
+     "wording": "up to June 30, 2015",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 1330,
+   "title": "Draft Guidelines on NBFC-ND-SI regarding Prudential Norms",
+   "issue_date": null,
+   "live": false,
+   "mutable": false,
+   "characters": 23614,
+   "family": "draft guidelines on nbfc nd si regarding prudential norms",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "1330::clau-4",
+     "wording": "ending 31 March 2002",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "1330::clau-7",
+     "wording": "ending April 30, 2009",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "1330::clau-8",
+     "wording": "ending March 31, 2009",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 9824,
+   "title": "Master Circular – Frauds –Future approach towards monitoring of frauds in NBFCs",
+   "issue_date": "2015-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 20993,
+   "family": "frauds future approach towards monitoring of frauds in nbfcs",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "9824::clau-5.3",
+     "wording": "ending March 31, 2013",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 6586,
+   "title": "Master Circular - Frauds - Future approach towards monitoring of frauds in NBFCs",
+   "issue_date": "2011-07-01",
+   "live": false,
+   "mutable": false,
+   "characters": 15205,
+   "family": "frauds future approach towards monitoring of frauds in nbfcs",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "6586::clau-0",
+     "wording": "up to 30th June 2011",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 4395,
+   "title": "Guidelines for NBFC-ND-SI as regards capital adequacy, liquidity and disclosure norms",
+   "issue_date": "2008-08-01",
+   "live": false,
+   "mutable": false,
+   "characters": 15107,
+   "family": "guidelines for nbfc nd si as regards capital adequacy liquidity and disclosure norms",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "4395::clau-2",
+     "wording": "ending March 31, 2009",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "4395::clau-2",
+     "wording": "ending March 31, 2002",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "4395::clau-4",
+     "wording": "ending September 30, 2008",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 12382,
+   "title": "Guidelines on Digital Lending",
+   "issue_date": "2022-09-02",
+   "live": false,
+   "mutable": false,
+   "characters": 17593,
+   "family": "guidelines on digital lending",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "12382::clau-1",
+     "wording": "till November 30, 2022",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 5809,
+   "title": "Master Circular - 'Know Your Customer' (KYC) Guidelines - Anti Money Laundering Standards (AML) - 'Prevention of Money Laundering Act, 2002 - Obligations of NBFCs in terms of Rules notified thereunder'",
+   "issue_date": "2010-07-01",
+   "live": false,
+   "mutable": false,
+   "characters": 71611,
+   "family": "know your customer kyc guidelines anti money laundering standards aml prevention of money laundering act obligations of nbfcs in terms of rules notified thereunder",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "5809::clau-0",
+     "wording": "up to 30th June 2010",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "5809::clau-54",
+     "wording": "for a period of ten years from",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "5809::clau-54",
+     "wording": "for a period of ten years from",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 10422,
+   "title": "May 26, 2016",
+   "issue_date": "2016-05-26",
+   "live": false,
+   "mutable": true,
+   "characters": 13372,
+   "family": "may",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "10422::clau-3",
+     "wording": "up to April 07, 2016",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "10422::clau-7",
+     "wording": "upto March 10, 2016",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "10422::clau-11",
+     "wording": "upto March 10, 2016",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 231,
+   "title": "NBFC Prudential Norms (Reserve Bank) Directions, 1998",
+   "issue_date": null,
+   "live": false,
+   "mutable": false,
+   "characters": 23182,
+   "family": "nbfc prudential norms reserve bank directions",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "231::clau-47",
+     "wording": "ending March 31, 1998",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 9828,
+   "title": "Master Circular – “Non-Banking Financial Companies Acceptance of Public Deposits (Reserve Bank) Directions, 1998”",
+   "issue_date": "2015-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 60836,
+   "family": "non banking financial companies acceptance of public deposits reserve bank directions",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "9828::clau-7",
+     "wording": "till March 31, 2016",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 9079,
+   "title": "Master Circular – “Non-Banking Financial Companies Acceptance of Public Deposits (Reserve Bank) Directions, 1998”",
+   "issue_date": "2014-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 64728,
+   "family": "non banking financial companies acceptance of public deposits reserve bank directions",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "9079::clau-0",
+     "wording": "up to May 25, 2015",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9079::clau-10",
+     "wording": "till March 31, 2016",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 5063,
+   "title": "Master Circular - 'Non-Banking Financial Companies Acceptance of Public Deposits (Reserve Bank) Directions, 1998'",
+   "issue_date": "2009-07-01",
+   "live": false,
+   "mutable": false,
+   "characters": 57275,
+   "family": "non banking financial companies acceptance of public deposits reserve bank directions",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "5063::clau-0",
+     "wording": "up to 30th June 2009",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 3618,
+   "title": "Master Circular - 'Non-Banking Financial Companies Acceptance of Public Deposits (Reserve Bank) Directions, 1998",
+   "issue_date": "2007-07-02",
+   "live": false,
+   "mutable": true,
+   "characters": 65609,
+   "family": "non banking financial companies acceptance of public deposits reserve bank directions",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "3618::clau-131",
+     "wording": "ending 31st March 2001",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 5092,
+   "title": "Master Circular - 'Non-Banking Financial (Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2007'",
+   "issue_date": "2009-07-01",
+   "live": false,
+   "mutable": false,
+   "characters": 47326,
+   "family": "non banking financial deposit accepting or holding companies prudential norms reserve bank directions",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "5092::clau-0",
+     "wording": "up to 30th June 2009",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 5089,
+   "title": "Master Circular - 'Non-Banking Financial (Non-Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2007'",
+   "issue_date": "2009-07-01",
+   "live": false,
+   "mutable": false,
+   "characters": 47071,
+   "family": "non banking financial non deposit accepting or holding companies prudential norms reserve bank directions",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "5089::clau-0",
+     "wording": "up to 30th June 2009",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 6574,
+   "title": "Notification as amended up to June 30, 2011 – “Non-Banking Financial Companies Acceptance of Public Deposits (Reserve Bank) Directions, 1998”",
+   "issue_date": "2011-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 58661,
+   "family": "notification as amended up to june non banking financial companies acceptance of public deposits reserve bank directions",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "6574::clau-0",
+     "wording": "upto June 30, 2011",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 5804,
+   "title": "Notification as amended up to June 30, 2010 - 'Non-Banking Financial Companies Acceptance of Public Deposits (Reserve Bank) Directions, 1998'",
+   "issue_date": "2010-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 58523,
+   "family": "notification as amended up to june non banking financial companies acceptance of public deposits reserve bank directions",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "5804::clau-0",
+     "wording": "up to June 30, 2010",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 6565,
+   "title": "Notification as amended up to June 30, 2011 “Non-Banking Financial Companies Auditor's Report (Reserve Bank) Directions, 2008”",
+   "issue_date": "2011-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 12983,
+   "family": "notification as amended up to june non banking financial companies auditor s report reserve bank directions",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "6565::clau-0",
+     "wording": "upto June 30, 2011",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 5811,
+   "title": "Notification as amended up to June 30, 2010 - 'Non-Banking Financial Companies Auditor's Report (Reserve Bank) Directions, 2008'",
+   "issue_date": "2010-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 12989,
+   "family": "notification as amended up to june non banking financial companies auditor s report reserve bank directions",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "5811::clau-0",
+     "wording": "up to June 30, 2010",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 6576,
+   "title": "Notification as amended up to June 30, 2011 – “Non-Banking Financial (Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2007”",
+   "issue_date": "2011-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 49564,
+   "family": "notification as amended up to june non banking financial deposit accepting or holding companies prudential norms reserve bank directions",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "6576::clau-0",
+     "wording": "upto June 30, 2011",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 5805,
+   "title": "Notification as amended up to June 30, 2010 - 'Non-Banking Financial (Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2007'",
+   "issue_date": "2010-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 48100,
+   "family": "notification as amended up to june non banking financial deposit accepting or holding companies prudential norms reserve bank directions",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "5805::clau-0",
+     "wording": "up to June 30, 2010",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 6585,
+   "title": "Notification as amended up to June 30, 2011 – “Non-Banking Financial (Non-Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2007”",
+   "issue_date": "2011-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 55720,
+   "family": "notification as amended up to june non banking financial non deposit accepting or holding companies prudential norms reserve bank directions",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "6585::clau-0",
+     "wording": "upto June 30, 2011",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 5806,
+   "title": "Notification as amended up to June 30, 2010 - 'Non-Banking Financial (Non-Deposit Accepting or Holding) Companies Prudential Norms (Reserve Bank) Directions, 2007'",
+   "issue_date": "2010-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 53560,
+   "family": "notification as amended up to june non banking financial non deposit accepting or holding companies prudential norms reserve bank directions",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "5806::clau-0",
+     "wording": "up to June 30, 2010",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 8994,
+   "title": "Master Circular on Bank Finance to Non-Banking Financial Companies (NBFCs)",
+   "issue_date": "2014-07-01",
+   "live": false,
+   "mutable": false,
+   "characters": 17949,
+   "family": "on bank finance to non banking financial companies nbfcs",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "8994::clau-0",
+     "wording": "up to June 30, 2014",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 5082,
+   "title": "Master Circular - 'Prevention of Money Laundering Act, 2002 - Obligations of NBFCs in Terms of Rules Notified thereunder'",
+   "issue_date": "2009-07-01",
+   "live": false,
+   "mutable": false,
+   "characters": 18165,
+   "family": "prevention of money laundering act obligations of nbfcs in terms of rules notified thereunder",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "5082::clau-0",
+     "wording": "up to 30th June 2009",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 8115,
+   "title": "RBI/2013-14/57 DBOD.BP.BC.No.6/21.04.172/2013-14",
+   "issue_date": "2013-07-01",
+   "live": false,
+   "mutable": false,
+   "characters": 17982,
+   "family": "rbi dbod bp bc no",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "8115::clau-1",
+     "wording": "up to June 30, 2013",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 7395,
+   "title": "RBI/2012-13/96 DBOD.BP.BC.No.27/21.04.172/2012-13",
+   "issue_date": "2012-07-02",
+   "live": false,
+   "mutable": false,
+   "characters": 16722,
+   "family": "rbi dbod bp bc no",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "7395::clau-1",
+     "wording": "up to June 30, 2012",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 9838,
+   "title": "RBI/2015-16/31 DBR.No.FSD.BC.18/24.01.009/2015-16",
+   "issue_date": "2015-07-01",
+   "live": false,
+   "mutable": false,
+   "characters": 48846,
+   "family": "rbi dbr no fsd bc",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "9838::clau-1",
+     "wording": "up to June 30, 2015",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 10336,
+   "title": "RBI/2015-16/363 DNBR (PD) CC.No.077/03.10.001/2015-16",
+   "issue_date": "2016-04-07",
+   "live": false,
+   "mutable": true,
+   "characters": 2565,
+   "family": "rbi dnbr pd cc no",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "10336::clau-2",
+     "wording": "upto March 10, 2016",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 9774,
+   "title": "RBI/2014-15/629 DNBR (PD) CC No. 037/03.01.001/2014-15",
+   "issue_date": "2015-06-03",
+   "live": false,
+   "mutable": false,
+   "characters": 67806,
+   "family": "rbi dnbr pd cc no",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "9774::clau-5.1",
+     "wording": "ending March 31, 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9774::clau-5.1",
+     "wording": "ending March 31, 2018",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9774::clau-5.4",
+     "wording": "ending March 31, 2016",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9774::clau-5.4",
+     "wording": "ending March 31, 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9774::clau-5.4",
+     "wording": "ending March 31, 2018",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9774::clau-5.4",
+     "wording": "ending March 31, 2016",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9774::clau-5.4",
+     "wording": "ending March 31, 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9774::clau-5.4",
+     "wording": "ending March 31, 2018",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9774::clau-5.4",
+     "wording": "ending March 31, 2016",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9774::clau-5.4",
+     "wording": "ending March 31, 2017",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "9774::clau-5.4",
+     "wording": "ending March 31, 2018",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 10622,
+   "title": "RBI/DNBS/2016-17/49 Master Direction DNBS. PPD.01/66.15.001/2016-17",
+   "issue_date": "2016-09-29",
+   "live": false,
+   "mutable": false,
+   "characters": 20294,
+   "family": "rbi dnbs master direction dnbs ppd",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "10622::clau-8",
+     "wording": "ending March 31, 2013",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 8985,
+   "title": "RBI /2014-15/33 DNBS (PD) CC No. 396/03.02.001/2014-15",
+   "issue_date": "2014-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 8413,
+   "family": "rbi dnbs pd cc no",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "8985::clau-0",
+     "wording": "up to May 25,2015",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 9068,
+   "title": "RBI/2014-15/44 DNBS.PD.CC. No.385/03.10.042/2014-15",
+   "issue_date": "2014-07-01",
+   "live": false,
+   "mutable": false,
+   "characters": 20896,
+   "family": "rbi dnbs pd cc no",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "9068::clau-6",
+     "wording": "ending March 31, 2013",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 9082,
+   "title": "RBI/2014-15/55 DNBS (PD) CC No.381/03.02.001/2014-15",
+   "issue_date": "2014-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 74604,
+   "family": "rbi dnbs pd cc no",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "9082::clau-0",
+     "wording": "up to October 30, 2014",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 8162,
+   "title": "RBI/2013-14/39 DNBS.PD.CC. No.337/03.10.042/2013-14",
+   "issue_date": "2013-07-01",
+   "live": false,
+   "mutable": false,
+   "characters": 21175,
+   "family": "rbi dnbs pd cc no",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "8162::clau-1",
+     "wording": "up to 30th June 2013",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "8162::clau-14",
+     "wording": "ending March 31, 2013",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 8168,
+   "title": "RBI/2013-14/41 DNBS (PD) CC No.339 /03.10.42/ 2013-14",
+   "issue_date": "2013-07-01",
+   "live": false,
+   "mutable": false,
+   "characters": 92883,
+   "family": "rbi dnbs pd cc no",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "8168::clau-1",
+     "wording": "up to 30th June 2013",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "8168::clau-5",
+     "wording": "up to June 30, 2012",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "8168::clau-21",
+     "wording": "for a period of ten years from",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "8168::clau-21",
+     "wording": "for a period of ten years from",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 7322,
+   "title": "RBI/2012-13/22 DNBS (PD) CC No.280/03.02.001/2012-13",
+   "issue_date": "2012-07-02",
+   "live": false,
+   "mutable": true,
+   "characters": 14214,
+   "family": "rbi dnbs pd cc no",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "7322::clau-1",
+     "wording": "upto June 30, 2012",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 7323,
+   "title": "RBI/2012-13/23 DNBS.PD.CC. No.283/03.10.042/2012-13",
+   "issue_date": "2012-07-02",
+   "live": false,
+   "mutable": false,
+   "characters": 16048,
+   "family": "rbi dnbs pd cc no",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "7323::clau-1",
+     "wording": "up to 30th June 2012",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 7403,
+   "title": "RBI/2012-13/36 DNBS (PD) CC No 277/03.02.001/2012-13",
+   "issue_date": "2012-07-02",
+   "live": false,
+   "mutable": true,
+   "characters": 63067,
+   "family": "rbi dnbs pd cc no",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "7403::clau-1",
+     "wording": "upto June 30, 2012",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 7409,
+   "title": "RBI/2012-13/37 DNBS (PD) CC No. 279/03.02.001/2012-13",
+   "issue_date": "2012-07-02",
+   "live": false,
+   "mutable": true,
+   "characters": 68455,
+   "family": "rbi dnbs pd cc no",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "7409::clau-1",
+     "wording": "upto June 30, 2012",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 7410,
+   "title": "RBI/2012-13/38 DNBS (PD) CC No.278/03.02.001/2012-13",
+   "issue_date": "2012-07-02",
+   "live": false,
+   "mutable": true,
+   "characters": 60154,
+   "family": "rbi dnbs pd cc no",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "7410::clau-1",
+     "wording": "upto June 30, 2012",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 709,
+   "title": "RBI Regulations for NBFCs - Amendment to NBFC Directions on Prudential Norms",
+   "issue_date": "2002-06-06",
+   "live": false,
+   "mutable": true,
+   "characters": 13204,
+   "family": "rbi regulations for nbfcs amendment to nbfc directions on prudential norms",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "709::clau-0",
+     "wording": "upto April 22, 2002",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 9833,
+   "title": "Master Circular– Requirement for Obtaining Prior Approval ofRBI in Cases of Acquisition / Transfer of Control of NBFCs",
+   "issue_date": "2015-07-01",
+   "live": false,
+   "mutable": true,
+   "characters": 11895,
+   "family": "requirement for obtaining prior approval ofrbi in cases of acquisition transfer of control of nbfcs",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "9833::clau-0",
+     "wording": "up to August 04, 2015",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 5845,
+   "title": "Master Circulars - Miscellaneous Instructions to All Non-Banking Financial Companies",
+   "issue_date": "2010-07-01",
+   "live": false,
+   "mutable": false,
+   "characters": 33097,
+   "family": "s miscellaneous instructions to all non banking financial companies",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "5845::para-2",
+     "wording": "upto June 30, 2010",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "5845::para-31",
+     "wording": "ending March 31, 2009",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 5072,
+   "title": "Master Circulars - Miscellaneous Instructions to Non-Banking Financial Companies",
+   "issue_date": "2009-07-01",
+   "live": false,
+   "mutable": false,
+   "characters": 25214,
+   "family": "s miscellaneous instructions to non banking financial companies",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "5072::para-2.1",
+     "wording": "upto June 30, 2009",
+     "says_temporary": false
+    },
+    {
+     "chunk_id": "5072::para-6",
+     "wording": "ending March 31, 2009",
+     "says_temporary": false
+    }
+   ]
+  },
+  {
+   "document_id": 12179,
+   "title": "Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs",
+   "issue_date": "2021-10-22",
+   "live": false,
+   "mutable": false,
+   "characters": 25056,
+   "family": "scale based regulation sbr a revised regulatory framework for nbfcs",
+   "wave": 3,
+   "hits": [
+    {
+     "chunk_id": "12179::clau-14.1",
+     "wording": "for a period of five years from",
+     "says_temporary": false
+    }
+   ]
+  }
+ ]
+}

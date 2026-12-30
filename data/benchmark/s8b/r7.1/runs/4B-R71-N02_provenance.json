@@ -1,0 +1,48 @@
+{
+ "run_id": "4B-R71-N02",
+ "stage": "provenance",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "c46dc469474782fb13876c90bb2609402280ba6609a6956bd0025b12c69ba6ba",
+ "sentences": [
+  {
+   "part": "claim",
+   "text": "The retention period for key destruction certificates held by core investment companies was at least 27 months from the date of the entry closing that batch in the key destruction register.",
+   "written_by": "model",
+   "sources": [
+    {
+     "kind": "passage",
+     "id": "E1.1",
+     "reference": "FICTION/AVENFOLD/KDR-17",
+     "clause": "5. Retention of key destruction certificates"
+    }
+   ]
+  },
+  {
+   "part": "limitation",
+   "text": "The start date of the rule in FICTION/AVENFOLD/KDR-17 is not established: it is assumed from the issue date, 23 August 2057. That the rule applied then (14 October 2057) rests on this.",
+   "written_by": "program",
+   "sources": [
+    {
+     "kind": "passage",
+     "id": "E1.1",
+     "reference": "FICTION/AVENFOLD/KDR-17",
+     "clause": "5. Retention of key destruction certificates"
+    }
+   ],
+   "support": [
+    "E1.1"
+   ]
+  },
+  {
+   "part": "limitation",
+   "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+   "written_by": "program",
+   "sources": [],
+   "support": []
+  }
+ ],
+ "without_a_source": [
+  "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported."
+ ],
+ "note": "the fixed sentence on the collection rests on no source; an open part named by the output is the model's own"
+}

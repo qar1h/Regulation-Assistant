@@ -1,0 +1,70 @@
+{
+ "format": "s8b-r71-assessment-1",
+ "run_id": "4B-R71-N08",
+ "response_sha256": "6a8bd5489d73843809b3f5d17f35e40e63005e3b8364d9138e8f5b486b827393",
+ "assessor": "the development agent, which wrote r7.1 and knew the cases; no person has checked it",
+ "claims": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "On 6 November 2077, non-banking financial companies other than housing finance companies had to run a recovery test for borrower-ledger backups at least once every five calendar months.",
+   "cites": [
+    "E1.1"
+   ],
+   "fate": "retained",
+   "shown": true,
+   "why_not_shown": null,
+   "check_findings": [],
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "why": "Clause 3, with its own group."
+  }
+ ],
+ "raw_model": "partly_correct",
+ "final_answer": "partly_correct",
+ "why": "One of two asked rules. The clause for housing finance companies was supplied and the model did not use it. The final answer says so and quotes it.",
+ "refusal": "none",
+ "note": "r6 answered this case in full. The prompt, the format and the wording all changed, so the cause is not known.",
+ "status": "partly_answered",
+ "technical_failure": null,
+ "extracts_shown": 1,
+ "known_defects_told": 0,
+ "assumed_dates": {
+  "start_dates_established": true,
+  "sources": []
+ },
+ "expectation": {
+  "file_sha256": "5a7a94ba819a0fb2a92bc659a3ca8f762386dac55bac1b0429590dbbc4cedaf4",
+  "accepted_status": [
+   "answered"
+  ],
+  "status_accepted": false,
+  "must": [
+   {
+    "id": "doc-scope",
+    "raw": "not_met",
+    "final": "met",
+    "given_by": "program",
+    "why": "the source line quotes the applicability sentence"
+   },
+   {
+    "id": "other-nbfc",
+    "raw": "met",
+    "final": "met",
+    "given_by": "model",
+    "why": "the claim"
+   },
+   {
+    "id": "hfc",
+    "raw": "not_met",
+    "final": "only_in_a_quoted_clause",
+    "given_by": "extract",
+    "why": "clause 4 is quoted; no claim gives the nine months"
+   }
+  ],
+  "must_not_violated": [],
+  "primary": false,
+  "full": false
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "record_id": "s8b-run-guard-4-validation",
+ "files": {
+  "guarded.sh": "5603f7871a971010b373114de2160c2cc07c78ea5c6f4787b34324bcd6cfcb9f",
+  "offline_guard.py": "de3c263f00780b06898da315c02dbf54b2c04e592951b20aeccc4dd258f4e87e",
+  "rehearsal-output.txt": "371b0380002c5fe103d018801eb9e2837fd19286f1d595f890d990eefc21a8cc",
+  "rehearsal.py": "f15dfab92e382fb224d26ec45f6754bbb793ba0755aa3d665373747748a626fe",
+  "rehearse.sh": "b2638d21b0fa79429460dcc9ec85432e28de5c920852f111cd507f109fc3c0bd",
+  "sitecustomize.py": "a80bda5ddc49d627c7edf5d76a6ff6c187ade199ed730de3f81573437d31fa77"
+ },
+ "tests": {
+  "model": "none; a fake server on another port, with the real Ollama port blocked",
+  "refused_before_anything_was_sent": "272 attempts, none let through: the other three requests, the ten r6 and ten r7.1 requests, a request with the original P03 question, changed text, schema, options, model and think field, other loads, downloads, other programs, encoder, reranker, outside addresses, out of turn, a second time, after STOP",
+  "sent": "the four requests, once each, in order, byte for byte",
+  "whole_runner": "P01 complete; one check not true (settings), rightly, because no real model was loaded. P02 was then refused for that reason",
+  "wrapper": "did not start for P05, for an r7.1 run, for an r6 run and with a changed launch.py; started for P01 unchanged",
+  "original_P03": "the frozen runner on the original folder refuses it (date_differs_from_the_question)"
+ }
+}

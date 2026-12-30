@@ -1,0 +1,348 @@
+{
+ "case": "N04",
+ "experiment": "offline construction from a saved r6 response; not an r7 generation result",
+ "response_sha256": "2b1705fbd0e399511dc24d8ec790db91022eeb2c51b07dce22b709119fa18a06",
+ "contract_read_under": "s8b-answer-schema-2",
+ "fits_the_r7_contract": true,
+ "status_r6": "partly_answered",
+ "status_r7": "partly_answered",
+ "accepted_status": [
+  "partly_answered"
+ ],
+ "status_reasons": [
+  "part_not_answered"
+ ],
+ "refusal": null,
+ "cells": [
+  {
+   "period": "May 2066",
+   "role": "compare_from",
+   "group": "banks",
+   "state": "stated",
+   "category": "bank"
+  },
+  {
+   "period": "May 2066",
+   "role": "compare_from",
+   "group": "housing finance companies (HFCs)",
+   "state": "not_for_group",
+   "category": "hfc"
+  },
+  {
+   "period": "July 2066",
+   "role": "compare_to",
+   "group": "banks",
+   "state": "not_for_group",
+   "category": "bank"
+  },
+  {
+   "period": "July 2066",
+   "role": "compare_to",
+   "group": "housing finance companies (HFCs)",
+   "state": "stated",
+   "category": "hfc"
+  }
+ ],
+ "texts": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "In May 2066, for banks, the deadline to send a first follow-up to the collateral registry after it rejected an electronic release notice was by the end of the fourth business day following receipt of the rejection.",
+   "assessed": "correct",
+   "shown_by_r6": true,
+   "shown_by_r7": true,
+   "with_conditions": false,
+   "decision": "consistent",
+   "why_not_shown": null,
+   "checks": []
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "In July 2066, for housing finance companies, the deadline to send a first follow-up to the collateral registry after it rejected an electronic release notice was by the end of the second business day following receipt of the rejection.",
+   "assessed": "correct",
+   "shown_by_r6": true,
+   "shown_by_r7": true,
+   "with_conditions": false,
+   "decision": "consistent",
+   "why_not_shown": null,
+   "checks": []
+  },
+  {
+   "field": "limits",
+   "n": 1,
+   "text": "The rules in the evidence apply only to banks in May 2066 and to housing finance companies in July 2066, and do not apply to housing finance",
+   "assessed": "undecided",
+   "shown_by_r6": false,
+   "shown_by_r7": false,
+   "with_conditions": false,
+   "decision": "mechanical",
+   "why_not_shown": "a limit written by the model is never shown",
+   "checks": [
+    "cut"
+   ]
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "The deadline for housing finance companies in May 2066",
+   "assessed": "correct",
+   "shown_by_r6": true,
+   "shown_by_r7": false,
+   "with_conditions": false,
+   "decision": "consistent",
+   "why_not_shown": "the evidence already shows this gap",
+   "checks": []
+  },
+  {
+   "field": "not_answered",
+   "n": 2,
+   "text": "The deadline for banks in July 2066",
+   "assessed": "correct",
+   "shown_by_r6": true,
+   "shown_by_r7": false,
+   "with_conditions": false,
+   "decision": "consistent",
+   "why_not_shown": "the evidence already shows this gap",
+   "checks": []
+  }
+ ],
+ "added_by_the_program": {
+  "record_facts": [],
+  "not_answered": [
+   "May 2066: the supplied rule text is stated for banks. It is not shown to cover housing finance companies (HFCs).",
+   "July 2066: the supplied rule text is stated for housing finance companies (HFCs). It is not shown to cover banks."
+  ],
+  "limitations": [
+   "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported."
+  ],
+  "disputed_sources": [],
+  "conflicts_from_evidence": [],
+  "extracts": []
+ },
+ "withheld": {},
+ "answer": {
+  "answer_version": "s8-answer-2",
+  "contract_version": "s8b-answer-schema-2",
+  "claim_check_version": "s8-claim-check-2",
+  "extract_version": "s8-evidence-extract-1",
+  "status": "partly_answered",
+  "status_reasons": [
+   "part_not_answered"
+  ],
+  "completeness": "known_gaps",
+  "semantic_support": "not_assessed",
+  "refusal": null,
+  "record_facts": [],
+  "points": [
+   {
+    "text": "In May 2066, for banks, the deadline to send a first follow-up to the collateral registry after it rejected an electronic release notice was by the end of the fourth business day following receipt of the rejection.",
+    "sources": [
+     {
+      "kind": "passage",
+      "id": "E1.1",
+      "document_id": 941004,
+      "reference": "FICTION/AVENFOLD/BRN-24",
+      "title": "Avenfold Bank Release Notice Pilot Circular",
+      "clause": "4. Follow-up on rejected notices",
+      "issued": "2066-02-12",
+      "scope_statement": "This Circular applies solely to banks."
+     }
+    ],
+    "conditions": [],
+    "periods": [
+     "May 2066"
+    ]
+   },
+   {
+    "text": "In July 2066, for housing finance companies, the deadline to send a first follow-up to the collateral registry after it rejected an electronic release notice was by the end of the second business day following receipt of the rejection.",
+    "sources": [
+     {
+      "kind": "passage",
+      "id": "E2.1",
+      "document_id": 941005,
+      "reference": "FICTION/AVENFOLD/HRN-35",
+      "title": "Avenfold Housing Release Notice Circular",
+      "clause": "8. Follow-up on rejected notices",
+      "issued": "2066-06-14",
+      "scope_statement": "This Circular applies solely to housing finance companies."
+     }
+    ],
+    "conditions": [],
+    "periods": [
+     "July 2066"
+    ]
+   }
+  ],
+  "points_to_confirm": [],
+  "cells": [
+   {
+    "period": "May 2066",
+    "role": "compare_from",
+    "group": "banks",
+    "state": "stated",
+    "category": "bank"
+   },
+   {
+    "period": "May 2066",
+    "role": "compare_from",
+    "group": "housing finance companies (HFCs)",
+    "state": "not_for_group",
+    "category": "hfc"
+   },
+   {
+    "period": "July 2066",
+    "role": "compare_to",
+    "group": "banks",
+    "state": "not_for_group",
+    "category": "bank"
+   },
+   {
+    "period": "July 2066",
+    "role": "compare_to",
+    "group": "housing finance companies (HFCs)",
+    "state": "stated",
+    "category": "hfc"
+   }
+  ],
+  "conflicts": [],
+  "disputed_sources": [],
+  "extracts": [],
+  "not_quoted": [],
+  "not_answered": [
+   {
+    "code": "not_for_group",
+    "text": "May 2066: the supplied rule text is stated for banks. It is not shown to cover housing finance companies (HFCs).",
+    "support": [
+     "E1.1"
+    ]
+   },
+   {
+    "code": "not_for_group",
+    "text": "July 2066: the supplied rule text is stated for housing finance companies (HFCs). It is not shown to cover banks.",
+    "support": [
+     "E2.1"
+    ]
+   }
+  ],
+  "left_open_by_the_output": [],
+  "limitations": [
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "support": [],
+    "sources": []
+   }
+  ],
+  "withheld": {},
+  "trace": {
+   "output": "{\n  \"claims\": [\n    {\n      \"cites\": [\n        \"E1.1\"\n      ],\n      \"text\": \"In May 2066, for banks, the deadline to send a first follow-up to the collateral registry after it rejected an electronic release notice was by the end of the fourth business day following receipt of the rejection.\"\n    },\n    {\n      \"cites\": [\n        \"E2.1\"\n      ],\n      \"text\": \"In July 2066, for housing finance companies, the deadline to send a first follow-up to the collateral registry after it rejected an electronic release notice was by the end of the second business day following receipt of the rejection.\"\n    }\n  ],\n  \"conflicts\": [],\n  \"limits\": [\n    \"The rules in the evidence apply only to banks in May 2066 and to housing finance companies in July 2066, and do not apply to housing finance\" ],\n  \"not_answered\": [\n    \"The deadline for housing finance companies in May 2066\",\n    \"The deadline for banks in July 2066\"\n  ]\n}",
+   "done_reason": "stop",
+   "output_failure": null,
+   "items": [
+    {
+     "field": "claims",
+     "text": "In May 2066, for banks, the deadline to send a first follow-up to the collateral registry after it rejected an electronic release notice was by the end of the fourth business day following receipt of the rejection.",
+     "cites": [
+      "E1.1"
+     ],
+     "outcome": "consistent",
+     "findings": [],
+     "periods": [
+      "compare_from[0]"
+     ],
+     "groups": [
+      "bank"
+     ],
+     "semantic_support": "not_assessed",
+     "decision": "consistent",
+     "n": 1,
+     "repeats": null,
+     "why_not_shown": null,
+     "shown": true
+    },
+    {
+     "field": "claims",
+     "text": "In July 2066, for housing finance companies, the deadline to send a first follow-up to the collateral registry after it rejected an electronic release notice was by the end of the second business day following receipt of the rejection.",
+     "cites": [
+      "E2.1"
+     ],
+     "outcome": "consistent",
+     "findings": [],
+     "periods": [
+      "compare_to[0]"
+     ],
+     "groups": [
+      "hfc"
+     ],
+     "semantic_support": "not_assessed",
+     "decision": "consistent",
+     "n": 2,
+     "repeats": null,
+     "why_not_shown": null,
+     "shown": true
+    },
+    {
+     "field": "limits",
+     "text": "The rules in the evidence apply only to banks in May 2066 and to housing finance companies in July 2066, and do not apply to housing finance",
+     "cites": [],
+     "outcome": "violation",
+     "findings": [
+      {
+       "check": "cut",
+       "outcome": "violation",
+       "why": "the output format of s8b-answer-schema-2 closes a text at 140 characters; this one may have lost its end"
+      }
+     ],
+     "periods": [],
+     "groups": [
+      "bank",
+      "hfc"
+     ],
+     "semantic_support": "not_assessed",
+     "decision": "mechanical",
+     "n": 1,
+     "repeats": null,
+     "why_not_shown": "a limit written by the model is never shown",
+     "shown": false
+    },
+    {
+     "field": "not_answered",
+     "text": "The deadline for housing finance companies in May 2066",
+     "cites": [],
+     "outcome": "consistent",
+     "findings": [],
+     "periods": [],
+     "groups": [
+      "hfc"
+     ],
+     "semantic_support": "not_assessed",
+     "decision": "consistent",
+     "n": 1,
+     "repeats": null,
+     "why_not_shown": "the evidence already shows this gap",
+     "shown": false
+    },
+    {
+     "field": "not_answered",
+     "text": "The deadline for banks in July 2066",
+     "cites": [],
+     "outcome": "consistent",
+     "findings": [],
+     "periods": [],
+     "groups": [
+      "bank"
+     ],
+     "semantic_support": "not_assessed",
+     "decision": "consistent",
+     "n": 2,
+     "repeats": null,
+     "why_not_shown": "the evidence already shows this gap",
+     "shown": false
+    }
+   ],
+   "facts_not_shown": [],
+   "passages_left_out": []
+  }
+ }
+}

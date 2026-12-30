@@ -1,0 +1,48 @@
+supporting sources
+ok   five, each with hash, official address, date and identity found in the saved page
+ok   none is searchable, none is a corpus document, none is younger than the snapshot
+ok   a changed page is refused
+ok   a wrong identity is refused
+against revision 1
+ok   revision 1 is not touched and still builds as it was
+ok   its other eight rows keep their dates, texts and evidence
+ok   the two that waited for an embedding are applied
+ok   4845 has no hard end any more
+the cuts, against the reconciliation
+ok   exactly the three confirmed rows, with the reviewer's words, places and days
+ok   417::clau-28: what is left is what the reviewer read
+ok   12952::clau-2.15: what is left is what the reviewer read
+ok   12977::clau-2.14: what is left is what the reviewer read
+ok   the plan of item (iii) stays in both security-receipt passages
+ok   the day computed from a financial year is marked as computed
+what is qualified and never cut
+ok   every primary row has a disposition here
+ok   every additional record too
+ok   no qualified row has a date that ends eligibility
+ok   the liquidity scheme: three actions with their own days, from the RBI review of October 2009
+ok   ... and both parts of paragraph 32 of 5073 have the same
+ok   the ban on write-back is outside the qualified words
+ok   trade relief: two windows, not one
+ok   ... follow-on duties are kept apart, with their own quotations
+ok   the Andhra Pradesh add-back: annual steps, no daily end
+ok   the monthly return of 4716 and 5073 is outside the qualified words
+ok   the ban on other subsidy receivables is outside the qualified words
+what a period makes of a row
+ok   4845: settled, then open
+ok   ... each action on its own: papers closed, purchases open
+ok   ... on both sides of each day
+ok   a period across a last day is told as such
+ok   trade relief on both sides of both days
+ok   fertilizer finance: no end in the source, always open
+ok   the renewal of deposits: a confirmed end, not an open one
+ok   the words for a reader name day and source, and call nothing an established end that is not
+the checks refuse
+ok   another last day for a cut
+ok   another last day for a step
+ok   a quotation that is not in the supporting page
+ok   another percentage of the annex
+ok   a computed day that is not the end of the named financial year
+ok   a qualified row with a date that would end eligibility
+the files
+ok   both are current
+PASS

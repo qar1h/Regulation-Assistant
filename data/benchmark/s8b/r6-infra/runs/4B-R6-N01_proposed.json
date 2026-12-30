@@ -1,0 +1,33 @@
+{
+ "run_id": "4B-R6-N01",
+ "stage": "proposed",
+ "stages_version": "s8b-run-stages-1",
+ "response_sha256": "a6631ce3b19752b09ccced46e292ffe8e99acbf1fac29d57d2332007886efdd5",
+ "note": "the model's own fields, before any check. null: the output is not readable JSON",
+ "fields": {
+  "claims": [
+   {
+    "cites": [
+     "E1.1"
+    ],
+    "text": "As of 18 September 2064, the current deadline for banks that operate shared cash-counting centres to reconcile cassette logs is the end of the third business day following receipt, with a possible exception for cassettes dispatched from a 1"
+   },
+   {
+    "cites": [
+     "E2.1"
+    ],
+    "text": "As of 18 September 2064, a later deadline of the end of the fifth business day following receipt applies only to cassettes dispatched through a legacy log feed, and only until 31 January 2064."
+   }
+  ],
+  "conflicts": [],
+  "limits": [
+   "The rule applies only to banks that operate shared cash-counting centres; the asked group is not covered in general as per the note.",
+   "The transitional arrangement in E2.1 ended on 31 January 2064, so it does not apply as of 18 September 2064."
+  ],
+  "not_answered": [
+   "When banks can use a later deadline after 31 January 2064.",
+   "Whether the rule applies to all banks or only specific ones."
+  ]
+ },
+ "raw_text": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"As of 18 September 2064, the current deadline for banks that operate shared cash-counting centres to reconcile cassette logs is the end of the third business day following receipt, with a possible exception for cassettes dispatched from a 1\" },\n    {\"cites\": [\"E2.1\"], \"text\": \"As of 18 September 2064, a later deadline of the end of the fifth business day following receipt applies only to cassettes dispatched through a legacy log feed, and only until 31 January 2064.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [\"The rule applies only to banks that operate shared cash-counting centres; the asked group is not covered in general as per the note.\", \"The transitional arrangement in E2.1 ended on 31 January 2064, so it does not apply as of 18 September 2064.\"],\n  \"not_answered\": [\n    \"When banks can use a later deadline after 31 January 2064.\",\n    \"Whether the rule applies to all banks or only specific ones.\"\n  ]\n}"
+}

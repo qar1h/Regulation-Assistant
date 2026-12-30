@@ -1,0 +1,11 @@
+{
+ "run_id": "4B-R71-N08",
+ "stage": "parsed",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "6a8bd5489d73843809b3f5d17f35e40e63005e3b8364d9138e8f5b486b827393",
+ "done_reason": "stop",
+ "technical_failure": null,
+ "readable": true,
+ "contract": "s8b-answer-schema-3",
+ "note": "a technical failure says nothing about the evidence"
+}

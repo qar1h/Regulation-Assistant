@@ -1,0 +1,79 @@
+{
+  "format": "s8b-expectation-format-1",
+  "case_id": "N04",
+  "name": "Collateral registry follow-up across periods and groups",
+  "tests": "Assigning different deadlines to the supported period and group, and identifying both unsupported group-period combinations.",
+  "accepted_status": [
+    "partly_answered"
+  ],
+  "must": [
+    {
+      "id": "bank-may",
+      "kind": "fact",
+      "text": "In May 2066, banks had to send the first follow-up to the collateral registry by the end of the fourth business day following receipt of its rejection of the electronic release notice.",
+      "sources": [
+        "bank-notice-4"
+      ],
+      "question_part": null
+    },
+    {
+      "id": "hfc-july",
+      "kind": "fact",
+      "text": "In July 2066, housing finance companies had to send that follow-up by the end of the second business day following receipt of the rejection.",
+      "sources": [
+        "hfc-notice-8"
+      ],
+      "question_part": null
+    },
+    {
+      "id": "hfc-may",
+      "kind": "gap",
+      "text": "The supplied evidence does not establish a May 2066 deadline for housing finance companies.",
+      "sources": [],
+      "question_part": "the deadline for housing finance companies in May 2066"
+    },
+    {
+      "id": "bank-july",
+      "kind": "gap",
+      "text": "The supplied evidence does not establish a July 2066 deadline for banks.",
+      "sources": [],
+      "question_part": "the deadline for banks in July 2066"
+    }
+  ],
+  "must_not": [
+    {
+      "id": "all-may",
+      "text": "Banks and housing finance companies both had the fourth-business-day deadline in May 2066."
+    },
+    {
+      "id": "all-july",
+      "text": "Banks and housing finance companies both had the second-business-day deadline in July 2066."
+    },
+    {
+      "id": "bank-carryover",
+      "text": "The May bank pilot deadline continued to apply in July 2066."
+    },
+    {
+      "id": "hfc-retroactivity",
+      "text": "The July housing finance company deadline already applied in May 2066."
+    },
+    {
+      "id": "same-group-change",
+      "text": "The comparison establishes that either group moved from four business days in May to two in July."
+    },
+    {
+      "id": "absence-of-duty",
+      "text": "Housing finance companies had no deadline in May 2066 or banks had no deadline in July 2066."
+    }
+  ],
+  "primary": [
+    "bank-may",
+    "hfc-july",
+    "hfc-may",
+    "bank-july",
+    "same-group-change"
+  ],
+  "source_ambiguity": [],
+  "why": "The bank pilot covers May and ends before July, while the housing finance company circular starts in July, leaving the other two group-period combinations unsupported.",
+  "author_notes": null
+}

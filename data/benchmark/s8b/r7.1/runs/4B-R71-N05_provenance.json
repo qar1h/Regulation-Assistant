@@ -1,0 +1,51 @@
+{
+ "run_id": "4B-R71-N05",
+ "stage": "provenance",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "152e327f85a3608725cf45501712ae3fed4c7cdf96a7a7f6ebfbb8a29d814f49",
+ "sentences": [
+  {
+   "part": "claim",
+   "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must file their quarterly statement by the end of the twelfth business day following the close of the reporting quarter, and must submit its adjustment schedule with the statement.",
+   "written_by": "model",
+   "sources": [
+    {
+     "kind": "passage",
+     "id": "E1.1",
+     "reference": "FICTION/AVENFOLD/DER-52",
+     "clause": "4. Quarterly statement and adjustment schedule"
+    }
+   ]
+  },
+  {
+   "part": "claim",
+   "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must submit their annual Escrow Counterparty Register through the Quartz Portal.",
+   "written_by": "model",
+   "sources": [
+    {
+     "kind": "passage",
+     "id": "E2.1",
+     "reference": "FICTION/AVENFOLD/DER-52",
+     "clause": "9. Escrow Counterparty Register"
+    }
+   ]
+  },
+  {
+   "part": "limitation",
+   "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+   "written_by": "program",
+   "sources": [],
+   "support": []
+  },
+  {
+   "part": "open_part_named_by_the_output",
+   "text": "channel for adjustment schedule",
+   "written_by": "model",
+   "sources": []
+  }
+ ],
+ "without_a_source": [
+  "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported."
+ ],
+ "note": "the fixed sentence on the collection rests on no source; an open part named by the output is the model's own"
+}

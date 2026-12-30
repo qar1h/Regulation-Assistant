@@ -1,0 +1,180 @@
+{
+ "annotation_version": "s6-annotate-1",
+ "config": {
+  "registry": "data/graph/source_quality.jsonl",
+  "registry_enabled": true,
+  "chain_depth": 6,
+  "source": "config.yaml:retrieve.annotate",
+  "fingerprint": "10045e321bfd76f5622ddef00d5ae2090bb49b4df06c9a7ff0cd0e89cc270f3d"
+ },
+ "graph_fingerprint": "1f7d9357d90a33b73965ffcd4094dff805e5cce1c10a3629cdef3ef4e59b619b",
+ "registry": {
+  "enabled": true,
+  "path": "data/graph/source_quality.jsonl",
+  "fingerprint": "eb3b297cac97bf0529831056ff39216f560b81886a087172700f96ca5b00169f",
+  "entries": 1,
+  "versions": [
+   "sq-registry-1"
+  ],
+  "role": "system knowledge about defects in the sources; switchable and reported separately (plan D10); never read from the evaluation data"
+ },
+ "load": {
+  "seconds": 1.1143035999848507,
+  "peak_traced_memory_mib": 33.94638252258301
+ },
+ "coverage": {
+  "relationships": {
+   "total": 676,
+   "by_type": {
+    "amends": 59,
+    "consolidates": 511,
+    "partially_withdraws": 1,
+    "replaces": 105
+   },
+   "by_type_and_primary_source": {
+    "amends|prose": 49,
+    "amends|prose_reviewed": 10,
+    "consolidates|annex_link": 511,
+    "partially_withdraws|prose_reviewed": 1,
+    "replaces|annex_link": 51,
+    "replaces|annex_row": 6,
+    "replaces|prose": 42,
+    "replaces|prose_reviewed": 6
+   },
+   "by_date_kind": {
+    "assumed_issue_date": 285,
+    "inherited_from_older_instrument": 268,
+    "publication_date_unknown": 37,
+    "source_stated": 72,
+    "unknown": 14
+   },
+   "by_scope": {
+    "part": 60,
+    "unspecified": 524,
+    "whole": 92
+   },
+   "by_statement_kind": {
+    "direct_statement": 645,
+    "quotation": 31
+   },
+   "closure_capable": 61,
+   "closure_capable_by_label": {
+    "headline": 9,
+    "labelled_assumed_dates": 15,
+    "sensitivity_only": 37
+   },
+   "closure_capable_on_resolved_document": 15,
+   "by_superseded_identity": {
+    "document_id_outside_corpus": 339,
+    "joined_by_official_list": 35,
+    "joined_by_review": 7,
+    "link_endpoint_differs": 10,
+    "link_matches_document": 214,
+    "reference_only": 71
+   },
+   "on_official_list": 409,
+   "in_graph": 676
+  },
+  "documents": {
+   "all": {
+    "n": 294,
+    "documented": 182,
+    "closure_capable_replacement": 15,
+    "names_unresolved_target": 85,
+    "no_known_relationship": 112
+   },
+   "withdrawn": {
+    "n": 281,
+    "documented": 182,
+    "closure_capable_replacement": 15,
+    "names_unresolved_target": 85,
+    "no_known_relationship": 99
+   },
+   "live": {
+    "n": 13,
+    "documented": 0,
+    "closure_capable_replacement": 0,
+    "names_unresolved_target": 0,
+    "no_known_relationship": 13
+   }
+  },
+  "searchable_entries": {
+   "n": 5013,
+   "closure_capable_replacement": 257,
+   "documented": 2750,
+   "names_unresolved_target": 1417,
+   "no_known_relationship": 2263
+  },
+  "side_files": {
+   "external_references": 15,
+   "unresolved_candidates": 1,
+   "reviewed_relationships": 19
+  },
+  "registry": {
+   "entries": 1,
+   "documents": 1,
+   "units": [
+    "9773::clau-33"
+   ],
+   "issue_types": {
+    "internally_inconsistent_text": 1
+   },
+   "searchable_entries_warned": 1,
+   "searchable_entries": 5013,
+   "documents_with_any_warning_share": "1 of 294",
+   "note": "registry coverage is separate from graph coverage: one verified defect, never a statement that the other sources are clean"
+  },
+  "class_note": "documented, closure_capable_replacement and names_unresolved_target overlap; no_known_relationship is the complement of documented and is not evidence that no relationship exists"
+ },
+ "run": {
+  "handoffs": {
+   "s5": 44,
+   "s7": 35
+  },
+  "time": {
+   "s5": {
+    "n": 44,
+    "median_s": 0.01714075000199955,
+    "max_s": 0.17743869998957962,
+    "total_s": 1.1931660000700504
+   },
+   "s7": {
+    "n": 35,
+    "median_s": 0.019504700001562014,
+    "max_s": 0.18654930000775494,
+    "total_s": 1.268056700064335
+   }
+  },
+  "peak_traced_memory_mib": {
+   "median": 1.6601266860961914,
+   "max": 15.848235130310059
+  },
+  "annotation_json_bytes": {
+   "median": 269436,
+   "max": 1457328
+  },
+  "checker": {
+   "checked": 79,
+   "problems": []
+  },
+  "counts": {
+   "s5_members": 2515,
+   "s5_members_with_eligibility_closure": 53,
+   "s5_members_with_relationships": 1440,
+   "s5_members_with_warning": 4,
+   "s5_presentation|later_known_retrospective_only": 465,
+   "s5_presentation|occurred_by_segment_if_assumed_date_holds": 2605,
+   "s5_presentation|occurred_by_segment_source_stated": 720,
+   "s5_presentation|timing_unknown_not_assumed_to_have_occurred": 6221,
+   "s7_members": 651,
+   "s7_members_with_eligibility_closure": 14,
+   "s7_members_with_relationships": 376,
+   "s7_members_with_warning": 1,
+   "s7_presentation|later_known_retrospective_only": 157,
+   "s7_presentation|occurred_by_segment_if_assumed_date_holds": 671,
+   "s7_presentation|occurred_by_segment_source_stated": 274,
+   "s7_presentation|timing_unknown_not_assumed_to_have_occurred": 1437
+  },
+  "scorer": "fixed fake logits (no cross-encoder); S7 shapes only"
+ }
+}

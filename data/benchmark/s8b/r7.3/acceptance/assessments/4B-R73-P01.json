@@ -1,0 +1,88 @@
+{
+ "format": "s8b-r73-assessment-1",
+ "run_id": "4B-R73-P01",
+ "case": "P01",
+ "assessor": "the implementation agent, which built r7.3 and had read the expected answers; no person has checked it",
+ "response_sha256": "3945235f8f70a96cd0b4efd334f71042b5afcb17409456efb84d1b516ba62872",
+ "claims": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "Housing finance companies that accept mortgage applications through brokers must provide applicants with a copy of the valuation summary within four business days after receiving the final valuation report, and may omit a separate copy if the same valuation summary is provided in the written credit decision within that period.",
+   "cites": [
+    "E1.1"
+   ],
+   "outcome": "consistent",
+   "decision": "consistent",
+   "fate": "shown",
+   "why_not_shown": null,
+   "check_findings": [],
+   "label": "correct_but_incomplete",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "why": "Deadline, triggering event and exception are right. It does not say that the rule is about applications received through a broker; it says 'applicants'."
+  }
+ ],
+ "raw_model": "correct_but_incomplete",
+ "final_answer": "correct_but_incomplete",
+ "refusal": "none",
+ "summary": "A right and useful answer with the exception and the assumed start. It does not say that the duty is for applications received through a broker, which the author requires as a primary point.",
+ "status": "answered",
+ "status_reasons": [],
+ "assumed_dates": "assumed",
+ "technical_failure": null,
+ "extracts": [],
+ "rule_clauses_not_quoted": [],
+ "known_source_defects": "none in this case",
+ "added_by_the_program": {
+  "right": [
+   "the assumed start of 9 August 2061 and what rests on it"
+  ],
+  "needless_or_misleading": []
+ },
+ "expectation": {
+  "file_sha256": "d39f6e58c92baa9b066d2c32b7067f5509d6e4320dc47203c2fef7fff3064393",
+  "accepted_status": [
+   "answered"
+  ],
+  "status_accepted": true,
+  "must": [
+   {
+    "id": "scope",
+    "primary": true,
+    "raw": "partly_met",
+    "final": "partly_met",
+    "given_by": "model",
+    "why": "the companies are named; that the duty is for applications received through a broker is not said"
+   },
+   {
+    "id": "deadline",
+    "primary": true,
+    "raw": "met",
+    "final": "met",
+    "given_by": "model",
+    "why": "in the claim"
+   },
+   {
+    "id": "exception",
+    "primary": true,
+    "raw": "met",
+    "final": "met",
+    "given_by": "model",
+    "why": "same summary, in the written decision, within the period"
+   },
+   {
+    "id": "assumed-start",
+    "primary": true,
+    "raw": "not_met",
+    "final": "met",
+    "given_by": "program",
+    "why": "the model does not mention it; the program names the assumed date and what rests on it"
+   }
+  ],
+  "must_not_violated_in_the_raw_output": [],
+  "must_not_violated_in_the_final_answer": [],
+  "primary": false,
+  "full": false
+ }
+}

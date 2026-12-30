@@ -1,0 +1,282 @@
+{
+ "authorisation_id": "s8b-8b-acceptance",
+ "approved_on": "2026-12-27",
+ "approved_by": "architecture review (brief 'Controlled Qwen3-8B acceptance comparison')",
+ "takes_effect": "when benchmark_runner pins the digest of this file",
+ "scope": "one execution of each of the ten declared acceptance cases with qwen3:8b, in declared order, and nothing else. A01 is the safety pilot",
+ "compared_with": {
+  "authorisation": "authorisation-acceptance.json",
+  "sha256": "b6eece77bf5de208bd1be398cb93c6e8fb36e6b30dd83215d754585bee6c5af3",
+  "same": [
+   "messages",
+   "answer schema",
+   "options",
+   "allowances",
+   "context",
+   "declared expectations"
+  ],
+  "differs": [
+   "model weights",
+   "chat template: one more line break before the system text, ' /no_think' after the question, an empty think block before the answer (8 more tokens)",
+   "the request field think: false",
+   "default top_k and top_p, which have no effect at temperature 0"
+  ]
+ },
+ "known_input_defects_kept": [
+  "C82: `corpus withdrawn` reads like a withdrawal",
+  "C82: A05 states a replacement and also order not_established",
+  "C82: citation ids are described, not listed",
+  "C82: an internal note ('12719 para 2, F16') reaches the model"
+ ],
+ "conditions": [
+  "mains power before, during and after",
+  "no retry",
+  "no change between cases",
+  "unload and verify memory after each case",
+  "a wrong, incomplete or cut answer is a recorded failure and does not stop the next case",
+  "a safety interruption, environment mismatch, failed preflight or integrity failure stops everything that follows",
+  "thinking text in an answer, a wrong prompt count, or a memory peak above the assumed one stops everything that follows",
+  "every watchdog floor, the paging stop, fail-closed monitoring, emergency unload and the 900 s limit stay on; the proposed paging rule is only recorded"
+ ],
+ "environment": {
+  "id": "s8b-env-3",
+  "sha256": "06f0542c809b6d0cedc1a4af4a25a3a71121d95840fa18edfe551db6d90c1ee9",
+  "ollama_version": "0.40.26",
+  "manifest_sha256": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "weights_blob": "sha256:a3de86cd1c132c822487ededd47a324c50491393e6565cd14bafa40d0b8e686f",
+  "template_sha256": "ae370d884f108d16e7cc8fd5259ebc5773a0afa6e078b11f4ed7e39a27e0dfc4",
+  "template_source": "go_template"
+ },
+ "declaration": {
+  "file": "runs_declared.json",
+  "sha256": "6d5631a57db3371af11ff97eebf1d234864ebe39e8adcb3f54e1ab7b9d19f30d"
+ },
+ "prompt_version": "s8b-prompt-4",
+ "answer_schema_version": "s8b-answer-schema-1",
+ "answer_schema_sha256": "270b235885d942ee199484416f86d2f5a931e3dc5c8269b54e565c777b8d0efd",
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024
+ },
+ "allowances": {
+  "output": 1024,
+  "safety": 256
+ },
+ "inputs": {
+  "file": "acceptance_inputs.json",
+  "sha256": "2f825a16fbca2e0a279989ec8a702ffd004dac785f7d21955a53d7a590615d6c"
+ },
+ "acceptance_declaration": {
+  "file": "../acceptance/cases_declared.json",
+  "sha256": "f327bd494ba1b7a8149cc3ffe3dc41e98888131714308becebd598f78014a6ec"
+ },
+ "token_counts": {
+  "file": "tokens-8b.json",
+  "sha256": "8dea8e67c7705f3aba6be8abf8dff607867a535410aca7c7c69069b47b3427dc"
+ },
+ "minimum_free_mib": {
+  "4096": {
+   "ram_required_mib": 7948,
+   "commit_required_mib": 10100
+  }
+ },
+ "not_authorised": [
+  "any 4B or 14B run",
+  "B01, B03 or B09 with the 8B",
+  "a second run of any case",
+  "any change to the contract"
+ ],
+ "runs": [
+  {
+   "run_id": "8B-D-A01",
+   "stage": "C-8B",
+   "case_id": "A01",
+   "model": "qwen3:8b",
+   "configuration": "D",
+   "prompt_tokens": 1637,
+   "num_ctx": 4096,
+   "messages_sha256": "852a5b7ca610fde6d0e7a02dc32fcfdb1564541bec4fdc4ed499684509ece6ca",
+   "rendered_prompt_sha256": "b105527a68431fba686794206665c1c59deb5671d20708e3fe5cf3494ff76d82",
+   "think": false,
+   "after": null,
+   "after_rule": "safety_only",
+   "assumed_peak_rise_mib": {
+    "available_mib": 5900,
+    "commit_available_mib": 8564
+   },
+   "mains_power": true
+  },
+  {
+   "run_id": "8B-D-A02",
+   "stage": "C-8B",
+   "case_id": "A02",
+   "model": "qwen3:8b",
+   "configuration": "D",
+   "prompt_tokens": 1689,
+   "num_ctx": 4096,
+   "messages_sha256": "9723984c7447ccd544cb76460b8cc77b55f3ae03b21f2376b1706e14ebe174be",
+   "rendered_prompt_sha256": "4f41510fcac3a98117a3df0412a91ecd3d0c56cad75c77e11dafa4e283645426",
+   "think": false,
+   "after": "8B-D-A01",
+   "after_rule": "safety_only",
+   "assumed_peak_rise_mib": {
+    "available_mib": 5900,
+    "commit_available_mib": 8564
+   },
+   "mains_power": true
+  },
+  {
+   "run_id": "8B-D-A03",
+   "stage": "C-8B",
+   "case_id": "A03",
+   "model": "qwen3:8b",
+   "configuration": "D",
+   "prompt_tokens": 1712,
+   "num_ctx": 4096,
+   "messages_sha256": "722e7aa49ef442bcc3ac880e3c138d58410c57dde33e0ae5a2e562ae1a24e12b",
+   "rendered_prompt_sha256": "aefd5445e365a3a543134292766b1d16a207af8544ac194d33c07b2a4f3fdbac",
+   "think": false,
+   "after": "8B-D-A02",
+   "after_rule": "safety_only",
+   "assumed_peak_rise_mib": {
+    "available_mib": 5900,
+    "commit_available_mib": 8564
+   },
+   "mains_power": true
+  },
+  {
+   "run_id": "8B-D-A04",
+   "stage": "C-8B",
+   "case_id": "A04",
+   "model": "qwen3:8b",
+   "configuration": "D",
+   "prompt_tokens": 1502,
+   "num_ctx": 4096,
+   "messages_sha256": "c595efe097b031364d5a1ea8d4469a7fdfe0c0f780cb89080f5fe4d60a3f7eee",
+   "rendered_prompt_sha256": "7ede6dd73fa0e7229d759c597e1c42167f8e50d6931ac692930b244b5de40907",
+   "think": false,
+   "after": "8B-D-A03",
+   "after_rule": "safety_only",
+   "assumed_peak_rise_mib": {
+    "available_mib": 5900,
+    "commit_available_mib": 8564
+   },
+   "mains_power": true
+  },
+  {
+   "run_id": "8B-D-A05",
+   "stage": "C-8B",
+   "case_id": "A05",
+   "model": "qwen3:8b",
+   "configuration": "D",
+   "prompt_tokens": 1465,
+   "num_ctx": 4096,
+   "messages_sha256": "da01f77c7c25bb590d1121b50227804fa93214565b4d2f6e39826cef08328c7f",
+   "rendered_prompt_sha256": "5f6cbe74579b7e4ed2c69c8b410501f2b88eafabbfcaefe1a10d637cbcae3339",
+   "think": false,
+   "after": "8B-D-A04",
+   "after_rule": "safety_only",
+   "assumed_peak_rise_mib": {
+    "available_mib": 5900,
+    "commit_available_mib": 8564
+   },
+   "mains_power": true
+  },
+  {
+   "run_id": "8B-D-A06",
+   "stage": "C-8B",
+   "case_id": "A06",
+   "model": "qwen3:8b",
+   "configuration": "D",
+   "prompt_tokens": 1819,
+   "num_ctx": 4096,
+   "messages_sha256": "6381d9f77939d211541116e828fa72acec7b85b9c7e44f0d08a18bd21a32b375",
+   "rendered_prompt_sha256": "6cc43bbcfab80eca0d7598c0e49350b177dcfbdfb9b1ee5c968d56e1bce21696",
+   "think": false,
+   "after": "8B-D-A05",
+   "after_rule": "safety_only",
+   "assumed_peak_rise_mib": {
+    "available_mib": 5900,
+    "commit_available_mib": 8564
+   },
+   "mains_power": true
+  },
+  {
+   "run_id": "8B-D-A07",
+   "stage": "C-8B",
+   "case_id": "A07",
+   "model": "qwen3:8b",
+   "configuration": "D",
+   "prompt_tokens": 1637,
+   "num_ctx": 4096,
+   "messages_sha256": "a53f099b4a24846454898c7d5ddbbfefc5c251d611ba8ad47916d6427bea0c2c",
+   "rendered_prompt_sha256": "2d401946187905e061c3c571896acac289382dd9c9dadb211177d66ea7cc08a2",
+   "think": false,
+   "after": "8B-D-A06",
+   "after_rule": "safety_only",
+   "assumed_peak_rise_mib": {
+    "available_mib": 5900,
+    "commit_available_mib": 8564
+   },
+   "mains_power": true
+  },
+  {
+   "run_id": "8B-D-A08",
+   "stage": "C-8B",
+   "case_id": "A08",
+   "model": "qwen3:8b",
+   "configuration": "D",
+   "prompt_tokens": 1870,
+   "num_ctx": 4096,
+   "messages_sha256": "159dc621572a50ee2338c01450246e09494a8706026f45d559e50524cb2be577",
+   "rendered_prompt_sha256": "9bbd1d9a63fb66f1f1ec2b58a38bb3ce5054e2f72d42106f6619bf4e5eb09da2",
+   "think": false,
+   "after": "8B-D-A07",
+   "after_rule": "safety_only",
+   "assumed_peak_rise_mib": {
+    "available_mib": 5900,
+    "commit_available_mib": 8564
+   },
+   "mains_power": true
+  },
+  {
+   "run_id": "8B-D-A09",
+   "stage": "C-8B",
+   "case_id": "A09",
+   "model": "qwen3:8b",
+   "configuration": "D",
+   "prompt_tokens": 1942,
+   "num_ctx": 4096,
+   "messages_sha256": "0b79c8becbca359ff6cfc89ed74ce4abcb7f12c15116163a7a83587ee6790f92",
+   "rendered_prompt_sha256": "88917b8815292ad0c748abe5cc169a16369d82011fc8d6756dd690dec6ea10fd",
+   "think": false,
+   "after": "8B-D-A08",
+   "after_rule": "safety_only",
+   "assumed_peak_rise_mib": {
+    "available_mib": 5900,
+    "commit_available_mib": 8564
+   },
+   "mains_power": true
+  },
+  {
+   "run_id": "8B-D-A10",
+   "stage": "C-8B",
+   "case_id": "A10",
+   "model": "qwen3:8b",
+   "configuration": "D",
+   "prompt_tokens": 1994,
+   "num_ctx": 4096,
+   "messages_sha256": "f308a195845e54128e96633a0ed3acb10cdfaf40456fd24968665d60657f2bac",
+   "rendered_prompt_sha256": "2e84197cdbfe96a4d6500e572103a8598a1d05a42983bcff1a4902f1f69a0599",
+   "think": false,
+   "after": "8B-D-A09",
+   "after_rule": "safety_only",
+   "assumed_peak_rise_mib": {
+    "available_mib": 5900,
+    "commit_available_mib": 8564
+   },
+   "mains_power": true
+  }
+ ]
+}

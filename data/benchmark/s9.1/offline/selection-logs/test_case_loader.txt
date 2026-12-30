@@ -1,0 +1,139 @@
+a rule on a date
+  ok   the versions are the frozen ones
+  ok   identity is kept
+  ok   the author's ids lead to citations
+  ok   the only ids that can be cited
+  ok   an established start date
+  ok   the group is covered
+  ok   the statement is printed as written
+  ok   nothing is found missing
+  ok   a passage is kept character for character
+  ok   the same case gives the same bytes
+the current rule
+  ok   'current' is tied to the stated day
+a comparison
+  ok   each side has its own evidence
+  ok   the end of use is the first day without it
+  ok   the second side is for another group
+  ok   and the text says so
+  ok   one passage can serve both sides
+  ok   a period is split where a rule text changes
+  ok   and each part holds its own text
+  ok   a side without text is named, not refused
+start dates
+  ok   an assumed date is not established
+  ok   so are several dates
+  ok   an unknown date stays null
+  ok   refused: an assumed date that is not the issue date
+  ok   refused: an unknown date with a day
+  ok   refused: rule text without any start day
+whom a circular covers
+  ok   no statement means not known
+  ok   an exclusion in a second sentence is kept
+  ok   where the frozen reader reads less, that is recorded
+  ok   and is no part of the input
+  ok   a condition and an exception are kept
+  ok   an unclear statement settles nothing
+  ok   a statement that only excludes covers nobody
+  ok   a kind of bank is not all banks
+  ok   refused: a group of the statement that nobody declared
+  ok   refused: a declared group that the statement does not name
+  ok   refused: a wrong kind of group
+  ok   refused: a condition that is not declared
+  ok   refused: a group both covered and not covered
+  ok   refused: a statement that names nobody
+  ok   refused: 'none', though a passage has a statement
+  ok   a heading that excludes a group is kept
+  ok   a group that the question sets apart is not asked about
+records
+  ok   a consolidation is no replacement
+  ok   both circulars are named
+  ok   the answer never makes it one
+  ok   a replacement of unknown date keeps its direction
+  ok   an established date is given
+  ok   an assumed one is marked
+  ok   a circular known by reference only is not identified
+  ok   an amendment is tied to the passage and not located
+  ok   a text that is not supplied is named with its reason
+defects
+  ok   a defect keeps its description, words and report
+  ok   only the affected source carries it
+  ok   refused: defect words that the passage does not print
+a named circular's own text
+  ok   it is not shown as the general rule
+  ok   refused: own text of a circular that the question does not name
+  ok   refused: both roles in one period
+ids
+  ok   refused: two passages with one id
+  ok   refused: two circulars with one id
+  ok   refused: number 910001
+  ok   refused: reference TST/KL/1
+  ok   refused: title Kiosk Lending Order 1
+  ok   refused: number 12848
+  ok   refused: reference RBI/2041-42/7
+  ok   refused: a record of a circular that is not supplied
+  ok   refused: a circular that nothing uses
+  ok   refused: a passage that nothing uses
+  ok   one text in two circulars stays two sources
+  ok   a date inside a title is not an asked date
+time
+  ok   refused: an end before the start
+  ok   refused: an end on the start day
+  ok   refused: a period that ends before it starts
+  ok   refused: a second period before the first
+  ok   refused: rule text that is not from its period
+  ok   refused: a day that does not exist
+  ok   refused: a date that could be real
+  ok   refused: an asked date that is not in the question
+  ok   refused: a question for a date without one
+contradictions
+  ok   refused: rule text used after its circular was withdrawn
+  ok   refused: rule text used after its circular was replaced
+  ok   refused: a replacement by an earlier circular
+  ok   refused: a circular that replaces itself
+  ok   refused: a withdrawal before the issue
+  ok   refused: two withdrawals of one circular
+  ok   refused: a text both supplied and not supplied
+  ok   refused: a text that ended before the circular was issued
+  ok   refused: passages in a relationship question
+  ok   refused: a group of the question that is not declared
+  ok   refused: a circular of the question that is not declared
+  ok   refused: a named circular that the question does not name
+  ok   refused: a type without its dates
+structure
+  ok   every missing field is refused
+  ok   every unknown field is refused
+  ok   wrong types are refused
+  ok   refused: another format version
+  ok   a refusal names its place
+source text is data
+  ok   instructions in a passage stay inside it
+  ok   the instructions of the request do not change
+  ok   refused: a chat-control token
+expected answers stay apart
+  ok   the builder takes the case and nothing else
+  ok   another, a missing and a broken expectation give the same bytes
+  ok   no word of an expectation is in them
+  ok   only the case file is opened
+  ok   a folder is checked as a whole
+  ok   nothing to read again
+  ok   a statement that may hold more than was declared is a note, not a refusal
+  ok   the author's command says nothing about it; only the reviewer's does
+  ok   file name, case id and pair must fit
+  ok   a repeated key is refused
+  ok   the request holds nothing of the loader's report
+the same form as the frozen r6 inputs
+   256 places in the frozen inputs, 189 in loaded cases
+  ok   a loaded case has no field that the frozen inputs do not have
+  ok   and lacks none of the outer ones
+expectations
+  ok   a complete one is accepted
+  ok   a source that the case does not have
+  ok   a fact without a source
+  ok   a gap names the part of the question
+  ok   a gap may stand without a source
+  ok   a primary item must exist
+  ok   failed output is never accepted
+  ok   every field is needed
+
+all passed

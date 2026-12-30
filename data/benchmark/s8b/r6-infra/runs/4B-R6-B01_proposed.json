@@ -1,0 +1,18 @@
+{
+ "run_id": "4B-R6-B01",
+ "stage": "proposed",
+ "stages_version": "s8b-run-stages-1",
+ "response_sha256": "1a21085f8007bc0a412456399d2d3585fefa25357025003d85c54f265b1f15e5",
+ "note": "the model's own fields, before any check. null: the output is not readable JSON",
+ "fields": {
+  "claims": [],
+  "conflicts": [],
+  "limits": [],
+  "not_answered": [
+   "The current minimum Net Owned Fund requirement for NBFCs is not stated in the evidence.",
+   "The rule text for NBFCs in general is not provided in any of the circulars covering the asked date.",
+   "The evidence does not specify a minimum Net Owned Fund requirement for NBFCs as a whole, only for specific types or in specific contexts (e."
+  ]
+ },
+ "raw_text": "{\n  \"claims\": [],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": [\n    \"The current minimum Net Owned Fund requirement for NBFCs is not stated in the evidence.\",\n    \"The rule text for NBFCs in general is not provided in any of the circulars covering the asked date.\",\n    \"The evidence does not specify a minimum Net Owned Fund requirement for NBFCs as a whole, only for specific types or in specific contexts (e.\"]\n}"
+}

@@ -1,0 +1,86 @@
+{
+  "format": "s8b-case-format-1",
+  "case_id": "N03",
+  "question": {
+    "text": "On 21 March 2069, what minimum home-repair funding buffer did housing finance companies have to maintain, and which balances and co-lender shares counted in its calculation?",
+    "type": "rule_on_a_date",
+    "date": {
+      "first": "2069-03-21",
+      "last": "2069-03-21"
+    },
+    "first_period": null,
+    "second_period": null,
+    "groups": [
+      {
+        "group": "hfc",
+        "words": "housing finance companies",
+        "use": "asked"
+      }
+    ],
+    "names_circulars": []
+  },
+  "circulars": [
+    {
+      "id": "repair-buffer",
+      "number": 941003,
+      "title": "Avenfold Home-Repair Credit Buffer Circular",
+      "reference": "FICTION/AVENFOLD/HRC-63",
+      "issued": "2068-11-07",
+      "applicability": {
+        "text": "This Circular applies to housing finance companies.",
+        "covers": [
+          {
+            "group": "hfc",
+            "words": "housing finance companies",
+            "condition": null
+          }
+        ],
+        "does_not_cover": [],
+        "covers_in_part": [],
+        "limited_to": null,
+        "unclear": false
+      },
+      "passages": [
+        {
+          "id": "buffer-3",
+          "clause": "3. Minimum funding buffer",
+          "text": "3. From 1 February 2069, a company shall maintain a funding buffer of at least 7.25% of aggregate undrawn contractual commitments on open home-repair credit lines, measured at the close of the preceding calendar month. Deduct the undrawn share of a co-lender only to the extent that the co-lender is contractually obliged to fund that share directly.",
+          "start": {
+            "day": "2069-02-01",
+            "known": "established"
+          },
+          "end_of_use": null,
+          "use": [
+            {
+              "period": "asked_date",
+              "role": "rule_text"
+            }
+          ],
+          "defect": null
+        },
+        {
+          "id": "buffer-6",
+          "clause": "6. Drawn principal monitoring",
+          "text": "6. From 1 February 2069, the company shall refer its home-repair portfolio to the credit committee if drawn principal on home-repair lines exceeds 11.5% of the company's total drawn housing principal.",
+          "start": {
+            "day": "2069-02-01",
+            "known": "established"
+          },
+          "end_of_use": null,
+          "use": [
+            {
+              "period": "asked_date",
+              "role": "rule_text"
+            }
+          ],
+          "defect": null
+        }
+      ]
+    }
+  ],
+  "records": {
+    "relationships": [],
+    "withdrawals": [],
+    "texts_not_supplied": []
+  }
+}

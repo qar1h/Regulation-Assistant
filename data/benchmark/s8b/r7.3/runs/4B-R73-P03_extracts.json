@@ -1,0 +1,181 @@
+{
+ "run_id": "4B-R73-P03",
+ "stage": "extracts",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "202c40ff9a3f298ef327892d16315d88732c7451e3489a90ca6c70b91413f913",
+ "note": "quoted evidence, not an answer; it never raises the status",
+ "extracts": [
+  {
+   "kind": "rule_text_for_asked_group",
+   "text": "4. A company shall lodge a renewal guarantee with the Merevale Financial Authority at least eight business days before the existing guarantee expires.",
+   "text_span": [
+    0,
+    150
+   ],
+   "piece_id": "E2.1:p1",
+   "card_id": "E2",
+   "characters": 150,
+   "sources": [
+    {
+     "id": "E2.1",
+     "document_id": 941673,
+     "reference": "MEREVALE-COLLECTIONS-089",
+     "title": "Cash Collection Guarantee Order",
+     "clause": "4. Lodging a renewal guarantee",
+     "issued": "2063-02-17",
+     "scope_statement": "This Order applies to non-banking financial companies that use agents to collect cash instalments from borrowers."
+    }
+   ],
+   "periods": [
+    "July 2063"
+   ],
+   "dates": {
+    "valid_from": "2063-04-01",
+    "valid_until": "2064-01-01",
+    "start_established": true,
+    "start_dates": [
+     {
+      "unit_id": "941673::early-renewal",
+      "effective_from": "2063-04-01",
+      "start_date_state": "established",
+      "established": true
+     }
+    ],
+    "text_as_of": [
+     "2063-02-17"
+    ],
+    "revised_in_place": false
+   },
+   "applicability": {
+    "state": "stated",
+    "statement": "This Order applies to non-banking financial companies that use agents to collect cash instalments from borrowers.",
+    "asked_groups": [
+     {
+      "group": "NBFCs",
+      "outcome": "match"
+     }
+    ]
+   },
+   "reasons": [],
+   "warnings": [],
+   "supports_an_answer": false,
+   "relevance": {
+    "question_words": [
+     "collection",
+     "guarantee",
+     "lead",
+     "lodging",
+     "renewal",
+     "merevale",
+     "authority",
+     "compare"
+    ],
+    "found": [
+     "guarantee",
+     "lodging",
+     "renewal",
+     "merevale",
+     "authority"
+    ],
+    "means": "shared words only; it does not show that the passage answers the question"
+   },
+   "roles": [
+    "applicable_rule_evidence"
+   ]
+  },
+  {
+   "kind": "rule_text_for_asked_group",
+   "text": "5. A company shall lodge a renewal guarantee with the Merevale Financial Authority within the time prescribed in the Collections Guarantee Filing Schedule (MEREVALE-COLLECTIONS-102).",
+   "text_span": [
+    0,
+    182
+   ],
+   "piece_id": "E5.1:p1",
+   "card_id": "E5",
+   "characters": 182,
+   "sources": [
+    {
+     "id": "E5.1",
+     "document_id": 941674,
+     "reference": "MEREVALE-COLLECTIONS-101",
+     "title": "Revised Cash Collection Guarantee Order",
+     "clause": "5. Lodging a renewal guarantee",
+     "issued": "2063-11-12",
+     "scope_statement": "This Order applies to non-banking financial companies that use agents to collect cash instalments from borrowers."
+    }
+   ],
+   "periods": [
+    "April 2064"
+   ],
+   "dates": {
+    "valid_from": "2064-01-01",
+    "valid_until": null,
+    "start_established": true,
+    "start_dates": [
+     {
+      "unit_id": "941674::late-renewal",
+      "effective_from": "2064-01-01",
+      "start_date_state": "established",
+      "established": true
+     }
+    ],
+    "text_as_of": [
+     "2063-11-12"
+    ],
+    "revised_in_place": false
+   },
+   "applicability": {
+    "state": "stated",
+    "statement": "This Order applies to non-banking financial companies that use agents to collect cash instalments from borrowers.",
+    "asked_groups": [
+     {
+      "group": "NBFCs",
+      "outcome": "match"
+     }
+    ]
+   },
+   "reasons": [],
+   "warnings": [],
+   "supports_an_answer": false,
+   "relevance": {
+    "question_words": [
+     "collection",
+     "guarantee",
+     "lead",
+     "lodging",
+     "renewal",
+     "merevale",
+     "authority",
+     "compare"
+    ],
+    "found": [
+     "collection",
+     "guarantee",
+     "lodging",
+     "renewal",
+     "merevale",
+     "authority"
+    ],
+    "means": "shared words only; it does not show that the passage answers the question"
+   },
+   "roles": [
+    "applicable_rule_evidence"
+   ]
+  }
+ ],
+ "not_quoted": [],
+ "left_out": [
+  {
+   "source": "E1.1",
+   "why": "too few words of the question"
+  },
+  {
+   "source": "E3.1",
+   "why": "background text only"
+  },
+  {
+   "source": "E4.1",
+   "why": "too few words of the question"
+  }
+ ]
+}

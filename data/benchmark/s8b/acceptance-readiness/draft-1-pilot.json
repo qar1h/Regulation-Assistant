@@ -1,0 +1,33 @@
+{
+ "format": "s8b-r6-authorisation-1",
+ "authorisation_id": "s8b-r6-pilot",
+ "status": "draft",
+ "note": "A draft allows nothing. The architecture review approves it by setting status to 'approved', and it takes effect only when its digest is in src/generate/benchmark_pins_r6.py.",
+ "contract_freeze_sha256": "3d2444187b4082151779aaa7e1f340fa5ada5e6de7dee4514a0fe572d30e2d6f",
+ "infrastructure_freeze_sha256": "20846e2a214d2bebcd6eda8377bc09c9d0ec56bd7534c5149f1a7b9a9a20beb8",
+ "environment": "s8b-env-2",
+ "conditions": [
+  "one attempt for each run",
+  "no change between runs",
+  "a wrong or cut answer is a result and stops nothing",
+  "a safety stop ends everything that follows"
+ ],
+ "runs": [
+  {
+   "run_id": "4B-R6-B09",
+   "case_id": "B09",
+   "model": "qwen3:4b-instruct",
+   "configuration": "R6",
+   "prompt_tokens": 2116,
+   "num_ctx": 4096,
+   "generation_input_sha256": "78c0418b8e072a51a920274232494964c9689cb0f25211ff9137d6a3a65c548c",
+   "case_file_sha256": null,
+   "messages_sha256": "7e41312ce6e69fd96368aec2b9de3edfe602e206e45a1c7509034f74d3c76a03",
+   "format_sha256": "6051c24a22540a1628f0c09b1e81759b2e5be2c6a4a60fe8f1b16c79219f2a84",
+   "expectation_sha256": null,
+   "mains_power": true,
+   "after": null,
+   "after_rule": "safety_only"
+  }
+ ]
+}

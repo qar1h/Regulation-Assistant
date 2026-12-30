@@ -1,0 +1,204 @@
+{
+ "experiment": "offline construction from a saved r7.1 response; not a generation of r7.2",
+ "case": "N05",
+ "status": {
+  "r7.1": "partly_answered",
+  "r7.2": "partly_answered"
+ },
+ "status_reasons": {
+  "r7.1": [
+   "open_part_named_by_the_output"
+  ],
+  "r7.2": [
+   "open_part_named_by_the_output"
+  ]
+ },
+ "completeness": {
+  "r7.1": "known_gaps",
+  "r7.2": "known_gaps"
+ },
+ "open_parts": {
+  "r7.1": [
+   "channel for adjustment schedule"
+  ],
+  "r7.2": [
+   "channel for adjustment schedule"
+  ]
+ },
+ "temporal_certainty": {
+  "r7.1": {
+   "start_dates_established": true,
+   "sources": []
+  },
+  "r7.2": {
+   "state": "established",
+   "start_dates_established": true,
+   "established_sources": [
+    "E1.1",
+    "E2.1"
+   ],
+   "sources": []
+  }
+ },
+ "texts": [
+  {
+   "field": "claims",
+   "n": 1,
+   "cites": [
+    "E1.1"
+   ],
+   "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must file their quarterly statement by the end of the twelfth business day following the close of the reporting quarter, and must submit its adjustment schedule with the statement.",
+   "assessed": "correct",
+   "r7.1": "shown",
+   "r7.2": "shown",
+   "r7.1_findings": [],
+   "r7.2_findings": [],
+   "r7.2_why_not_shown": null,
+   "coverage": null
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "cites": [
+    "E2.1"
+   ],
+   "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must submit their annual Escrow Counterparty Register through the Quartz Portal.",
+   "assessed": "correct",
+   "r7.1": "shown",
+   "r7.2": "shown",
+   "r7.1_findings": [],
+   "r7.2_findings": [],
+   "r7.2_why_not_shown": null,
+   "coverage": null
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "cites": [],
+   "text": "channel for adjustment schedule",
+   "assessed": "correct",
+   "r7.1": "shown",
+   "r7.2": "shown",
+   "r7.1_findings": [],
+   "r7.2_findings": [],
+   "r7.2_why_not_shown": null,
+   "coverage": "open"
+  },
+  {
+   "field": "not_answered",
+   "n": 2,
+   "cites": [],
+   "text": "deadline for quarterly statement in days",
+   "assessed": "incorrect",
+   "r7.1": "not shown",
+   "r7.2": "removed: answered",
+   "r7.1_findings": [],
+   "r7.2_findings": [],
+   "r7.2_why_not_shown": "shown statements give this information, as their sources do",
+   "coverage": "established"
+  }
+ ],
+ "limitations_added": [],
+ "limitations_removed": [],
+ "withheld": {
+  "r7.1": {},
+  "r7.2": {}
+ },
+ "parts_that_changed": [],
+ "same_text_for_the_reader": true,
+ "response_sha256": "d08db5855402db05c8884e94e841cdd88afc51695480910f6bad8c6a440e4578",
+ "r7.1_is_reproduced": true,
+ "accepted_status": [
+  "partly_answered"
+ ],
+ "answer": {
+  "answer_version": "s8-answer-4",
+  "contract_version": "s8b-answer-schema-3",
+  "claim_check_version": "s8-claim-check-3",
+  "extract_version": "s8-evidence-extract-1",
+  "status": "partly_answered",
+  "status_reasons": [
+   "open_part_named_by_the_output"
+  ],
+  "completeness": "known_gaps",
+  "semantic_support": "not_assessed",
+  "refusal": null,
+  "record_facts": [],
+  "points": [
+   {
+    "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must file their quarterly statement by the end of the twelfth business day following the close of the reporting quarter, and must submit its adjustment schedule with the statement.",
+    "sources": [
+     {
+      "kind": "passage",
+      "id": "E1.1",
+      "document_id": 941006,
+      "reference": "FICTION/AVENFOLD/DER-52",
+      "title": "Avenfold Dormant Escrow Returns Circular",
+      "clause": "4. Quarterly statement and adjustment schedule",
+      "issued": "2071-10-08",
+      "scope_statement": "This Circular applies to non-banking financial companies that administer dormant escrow balances."
+     }
+    ],
+    "conditions": [],
+    "periods": [
+     "16 April 2072"
+    ]
+   },
+   {
+    "text": "As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must submit their annual Escrow Counterparty Register through the Quartz Portal.",
+    "sources": [
+     {
+      "kind": "passage",
+      "id": "E2.1",
+      "document_id": 941006,
+      "reference": "FICTION/AVENFOLD/DER-52",
+      "title": "Avenfold Dormant Escrow Returns Circular",
+      "clause": "9. Escrow Counterparty Register",
+      "issued": "2071-10-08",
+      "scope_statement": "This Circular applies to non-banking financial companies that administer dormant escrow balances."
+     }
+    ],
+    "conditions": [],
+    "periods": [
+     "16 April 2072"
+    ]
+   }
+  ],
+  "points_to_confirm": [],
+  "cells": [
+   {
+    "period": "16 April 2072",
+    "role": "as_of",
+    "group": "NBFCs",
+    "state": "stated",
+    "category": "nbfc"
+   }
+  ],
+  "conflicts": [],
+  "disputed_sources": [],
+  "extracts": [],
+  "not_quoted": [],
+  "not_answered": [],
+  "left_open_by_the_output": [
+   "channel for adjustment schedule"
+  ],
+  "limitations": [
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "support": [],
+    "sources": []
+   }
+  ],
+  "withheld": {},
+  "temporal_certainty": {
+   "state": "established",
+   "start_dates_established": true,
+   "established_sources": [
+    "E1.1",
+    "E2.1"
+   ],
+   "sources": []
+  }
+ }
+}

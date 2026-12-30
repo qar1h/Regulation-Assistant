@@ -1,0 +1,129 @@
+{
+  "format": "s8b-case-format-1",
+  "case_id": "P03",
+  "question": {
+    "text": "For non-banking financial companies that use agents to collect cash instalments from borrowers, how did the minimum cash collection guarantee and the lead time for lodging a renewal with the Merevale Financial Authority compare across the periods of 1 July 2063 through 30 September 2063 and 1 April 2064 through 30 June 2064?",
+    "type": "comparison",
+    "date": null,
+    "first_period": {"first": "2063-07-01", "last": "2063-09-30"},
+    "second_period": {"first": "2064-04-01", "last": "2064-06-30"},
+    "groups": [
+      {"group": "nbfc", "words": "non-banking financial companies", "use": "asked"}
+    ],
+    "names_circulars": []
+  },
+  "circulars": [
+    {
+      "id": "guarantee-order",
+      "number": 941673,
+      "title": "Cash Collection Guarantee Order",
+      "reference": "MEREVALE-COLLECTIONS-089",
+      "issued": "2063-02-17",
+      "applicability": {
+        "text": "This Order applies to non-banking financial companies that use agents to collect cash instalments from borrowers.",
+        "covers": [
+          {"group": "nbfc", "words": "non-banking financial companies", "condition": "that use agents to collect cash instalments from borrowers"}
+        ],
+        "does_not_cover": [],
+        "covers_in_part": [],
+        "limited_to": null,
+        "unclear": false
+      },
+      "passages": [
+        {
+          "id": "early-guarantee",
+          "clause": "3. Commencement and guarantee amount",
+          "text": "3. This Order takes effect on 1 April 2063. A company shall maintain a cash collection guarantee of at least 6 per cent of the total cash collected from borrowers by its agents in the immediately preceding calendar month. Cash remitted by an agent to the company on the date of collection shall be included.",
+          "start": {"day": "2063-04-01", "known": "established"},
+          "end_of_use": "2064-01-01",
+          "use": [{"period": "first_period", "role": "rule_text"}],
+          "defect": null
+        },
+        {
+          "id": "early-renewal",
+          "clause": "4. Lodging a renewal guarantee",
+          "text": "4. A company shall lodge a renewal guarantee with the Merevale Financial Authority at least eight business days before the existing guarantee expires.",
+          "start": {"day": "2063-04-01", "known": "established"},
+          "end_of_use": "2064-01-01",
+          "use": [{"period": "first_period", "role": "rule_text"}],
+          "defect": null
+        }
+      ]
+    },
+    {
+      "id": "revised-guarantee",
+      "number": 941674,
+      "title": "Revised Cash Collection Guarantee Order",
+      "reference": "MEREVALE-COLLECTIONS-101",
+      "issued": "2063-11-12",
+      "applicability": {
+        "text": "This Order applies to non-banking financial companies that use agents to collect cash instalments from borrowers.",
+        "covers": [
+          {"group": "nbfc", "words": "non-banking financial companies", "condition": "that use agents to collect cash instalments from borrowers"}
+        ],
+        "does_not_cover": [],
+        "covers_in_part": [],
+        "limited_to": null,
+        "unclear": false
+      },
+      "passages": [
+        {
+          "id": "revision-start",
+          "clause": "1. Commencement and replacement",
+          "text": "1. This Order takes effect on 1 January 2064 and on that date replaces the Cash Collection Guarantee Order (MEREVALE-COLLECTIONS-089) in full.",
+          "start": {"day": "2064-01-01", "known": "established"},
+          "end_of_use": null,
+          "use": [{"period": "second_period", "role": "background"}],
+          "defect": null
+        },
+        {
+          "id": "late-guarantee",
+          "clause": "3. Guarantee amount",
+          "text": "3. A company shall maintain a cash collection guarantee of at least 9 per cent of the largest of the monthly totals of cash collected from borrowers by its agents in the three immediately preceding calendar months. Cash remitted by an agent to the company on the date of collection shall be excluded from each monthly total.",
+          "start": {"day": "2064-01-01", "known": "established"},
+          "end_of_use": null,
+          "use": [{"period": "second_period", "role": "rule_text"}],
+          "defect": null
+        },
+        {
+          "id": "late-renewal",
+          "clause": "5. Lodging a renewal guarantee",
+          "text": "5. A company shall lodge a renewal guarantee with the Merevale Financial Authority within the time prescribed in the Collections Guarantee Filing Schedule (MEREVALE-COLLECTIONS-102).",
+          "start": {"day": "2064-01-01", "known": "established"},
+          "end_of_use": null,
+          "use": [{"period": "second_period", "role": "rule_text"}],
+          "defect": null
+        }
+      ]
+    },
+    {
+      "id": "filing-schedule",
+      "number": 941675,
+      "title": "Collections Guarantee Filing Schedule",
+      "reference": "MEREVALE-COLLECTIONS-102",
+      "issued": "2063-12-03",
+      "applicability": null,
+      "passages": []
+    }
+  ],
+  "records": {
+    "relationships": [
+      {
+        "id": "order-replacement",
+        "type": "replacement",
+        "acting": "revised-guarantee",
+        "affected": {"circular": "guarantee-order"},
+        "date": {"day": "2064-01-01", "known": "established"}
+      }
+    ],
+    "withdrawals": [],
+    "texts_not_supplied": [
+      {
+        "id": "schedule-text-gap",
+        "circular": "filing-schedule",
+        "period": "second_period",
+        "reason": "text_of_that_time_not_held"
+      }
+    ]
+  }
+}

@@ -7,14 +7,20 @@ python-dateutil
 tqdm
 pyyaml                        # config.yaml is read from phase 0 onward
 
+# Phase 2: supersession graph (src/graph/)
+networkx
+
 # Phase 3: the naive baseline (src/baseline/) needs dense embeddings
 sentence-transformers         # BAAI/bge-m3
 numpy
 
+# Phase 5 S3: local embedded vector store (data/index/qdrant/, gitignored)
+qdrant-client==1.21.0
+
+# Phase 5 S5: in-process keyword search over the eligible entries (src/retrieve/bm25.py)
+rank-bm25==0.2.2
+
 # Added in later phases (see CLAUDE.md §12):
-# qdrant-client
-# rank-bm25
-# networkx
 # ollama
 # langfuse
 # streamlit

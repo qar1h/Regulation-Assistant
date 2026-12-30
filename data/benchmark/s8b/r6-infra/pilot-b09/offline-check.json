@@ -1,0 +1,93 @@
+{
+ "record_id": "s8b-r6-pilot-offline-check-1",
+ "made": "2026-12-28T01:13:56+05:30",
+ "under": "the offline guard",
+ "checks": {
+  "draft is the declared one": true,
+  "readiness record is the declared one": true,
+  "both freezes and every file they list": true,
+  "B09 is not blocked": true,
+  "all protected manifests": true,
+  "evidence is the frozen r6 record": true,
+  "generation input hash": true,
+  "authoritative input the same as r5 used": {
+   "identical": false,
+   "only_difference": "bundle_digest",
+   "why": "r6 read the scope of the same stored evidence again (s8-scope-3), so the digest of the bundle is new. Every other field is equal. The input is identical to the frozen r6 record, which is what the authorisation binds",
+   "blocks": false
+  },
+  "request against the draft": true,
+  "request body hash": true,
+  "rendered prompt hash": true,
+  "request is the prepared one": true,
+  "output format": true,
+  "tokens 2116 + 1024 + 256 = 3396 in 4096": true,
+  "limits 5348 / 7500": true,
+  "options": true,
+  "model files rehashed on disk": true,
+  "B09 has not run": true
+ },
+ "manifests": {
+  "data/benchmark/manifests\\protected-8b.json": {
+   "files": 565,
+   "changed": []
+  },
+  "data/benchmark/manifests\\protected-acceptance-readiness.json": {
+   "files": 616,
+   "changed": []
+  },
+  "data/benchmark/manifests\\protected-acceptance.json": {
+   "files": 525,
+   "changed": []
+  },
+  "data/benchmark/manifests\\protected-b01-hold.json": {
+   "files": 468,
+   "changed": []
+  },
+  "data/benchmark/manifests\\protected-current.json": {
+   "files": 452,
+   "changed": []
+  },
+  "data/benchmark/manifests\\protected-r5-runs.json": {
+   "files": 489,
+   "changed": []
+  },
+  "data/benchmark/manifests\\protected-r5.json": {
+   "files": 477,
+   "changed": []
+  },
+  "data/benchmark/manifests\\protected-r6-infra.json": {
+   "files": 589,
+   "changed": []
+  },
+  "data/benchmark/manifests\\protected-r6.json": {
+   "files": 576,
+   "changed": []
+  },
+  "data/benchmark/manifests\\protected-stage-a.json": {
+   "files": 463,
+   "changed": []
+  },
+  "data/benchmark/s8b/protected_manifest.json": {
+   "files": 25,
+   "changed": []
+  },
+  "protected-424-original.sha256": {
+   "files": 424,
+   "changed": []
+  }
+ },
+ "model_files_on_disk": {
+  "weights_blob": true,
+  "template_blob": true,
+  "parameters_blob": true,
+  "config_blob": true
+ },
+ "request": {
+  "messages_sha256": "7e41312ce6e69fd96368aec2b9de3edfe602e206e45a1c7509034f74d3c76a03",
+  "rendered_prompt_sha256": "ba83e81a8be8c6716035107ba7d62e101c1cbda1c33920741e58cebc990045a8",
+  "request_body_sha256": "bb063b6f86801859b9d937de3dadfc11f98f628cf5bb7a7fc0fb90f60153ac2d",
+  "generation_input_sha256": "78c0418b8e072a51a920274232494964c9689cb0f25211ff9137d6a3a65c548c",
+  "evidence_sha256": "32c875c2428b32076316d840e923cf6b1112561924a8cedbe8aac7f9da9ab3e7"
+ }
+}

@@ -1,0 +1,80 @@
+the real pipeline, up to the first question that needs a model
+ok   it loads on index revision 4, refuses a range that it cannot read, and has loaded no model
+ok   a day without any text: also no model
+ok   the artifacts are identified by their contents
+a question about one day
+ok   without a statement the passages are quoted, as the source's words
+ok   each stage ran, in order, each model once
+ok   the outcome
+ok   the trace keeps the writers apart
+ok   eligibility: what was shown, what was left out and why
+ok   candidates with both ranks and scores
+ok   the reranker's order and scores
+ok   raw output, request, hash, model and settings
+ok   where the date came from
+ok   no expansion was made on its own, and what could be asked for is listed
+ok   identities: configuration, components, artifacts, models
+ok   the trace is on disk
+ok   the same question gives the same request and answer
+ok   the counted reasons are those of the eligibility engine, on 10 days under 4 settings
+the rule of today, and other days
+ok   today: only live texts are supplied
+ok   a relaxation that had ended is not evidence, and its end is told
+ok   a year is split where the texts change, and never made one day
+ok   the date of the interface is used and named
+a comparison
+ok   both sides have their own evidence
+ok   the open validity of the later side is told with its days
+a circular that is limited in time and whose end is not settled
+ok   it is evidence, and the trace has its state
+ok   a statement from it carries the condition and is no plain answer
+which circular replaced another
+ok   no search, no reranker, but the model is asked: the relationship record is evidence
+ok   the document named in the question was found
+ok   a circular named by its reference is in the evidence
+ok   the time between the two withdrawals and the collection: told as a gap
+drafts and defects
+ok   a draft is told and never supplied as a rule
+ok   a known defect of a source is told
+early ends
+ok   'What was the liquidity rule for NBFCs?': ends at clarification, and no later model is used
+ok   'What holding period applied from 1 July to 30 September 2021?': ends at clarification, and no later model is used
+ok   'What was the rule on 31 February 2021?': ends at clarification, and no later model is used
+ok   '   ': ends at clarification, and no later model is used
+ok   'What is the liquidity rule for NBFCs on 1 January 2027?': ends at retrieval, and no later model is used
+ok   'How has the holding period for NBFCs evolved?': ends at retrieval, and no later model is used
+ok   'What was the liquidity rule for NBFCs on 1 January 1950?': ends at sufficiency_and_skipping, and no later model is used
+a partly answered question and an empty one
+ok   no usable statement: no finding about the circulars, quotations stay
+technical failures
+ok   cut at the length limit: told as that, never as missing evidence, and asked once
+ok   no JSON: told as that, never as missing evidence, and asked once
+ok   the runtime failed: told as that, never as missing evidence, and asked once
+ok   the runtime raised: told as that, never as missing evidence, and asked once
+ok   a safety stop: told as that, never as missing evidence, and asked once
+ok   after a safety stop nothing runs, and the trace says why
+ok   a failed reranker is no reason to go on without it
+ok   a failed search is no search without the dense part
+the configurations
+ok   rows 2 to 4 search at the snapshot, whatever the question says
+ok   only row 4 uses the reranker
+ok   a comparison is searched at the snapshot there too, and is not refused
+ok   row 5 reads the date and stops at the evidence
+ok   the diagnostic row takes the date from the caller and says so
+ok   ... or two dates
+ok   without the register no defect is told, and the result is diagnostic
+ok   assumed_dates: another label, another eligibility, and no headline
+ok   unverified_closures: another label, another eligibility, and no headline
+ok   an argument that a configuration does not use is refused, not ignored
+ok   parts of another eligibility are refused
+ok   a pipeline without the reranker that its configuration names is refused
+ok   loading by a wrong or unavailable name is refused
+evidence that a caller asks for
+ok   it is added under its own name and recorded with its reason
+ok   more than is allowed is refused before the model
+the traces
+ok   every trace agrees with itself
+ok   each question has its own trace, and all are saved
+ok   a trace that cannot be saved is told and does not cost the answer
+ok   the settings in use are the approved ones
+PASS

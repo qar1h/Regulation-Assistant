@@ -17,7 +17,9 @@ from a source.
 Three fields are set by fiat rather than detected:
 
     mutable     = True   Master Directions are edited in place (CLAUDE.md s3)
-    text_as_of  = today  what we hold is today's text, not any earlier version
+    text_as_of  = fetch  the day the page was downloaded (file mtime), NOT the day
+                  date   this script runs: re-parsing old HTML does not make
+                         it current
     status      = "live"
 
 `text_as_of` is the load-bearing one. Under the s3 retrieval rule a mutable
@@ -33,6 +35,7 @@ import pathlib
 
 import pandas as pd
 
+from .build_documents import partial_ids
 from .extract_html import parse_document
 
 RAW = pathlib.Path("data/raw/live")
@@ -41,17 +44,17 @@ TARGETS = pathlib.Path("data/lists/live_targets.csv")
 
 
 def main(as_of=None):
-    as_of = as_of or dt.date.today().isoformat()
     tg = pd.read_csv(TARGETS)
     tg["doc_id"] = tg.doc_id.astype(str)
-    known = set(tg.doc_id)
+    urls = dict(zip(tg.doc_id, tg.url))
 
-    records = []
+    records, partial = [], partial_ids()
     for p in sorted(RAW.glob("*.html"), key=lambda q: int(q.stem)):
-        if p.stem not in known:
+        if p.stem not in urls:
             continue
+        fetched = as_of or dt.date.fromtimestamp(p.stat().st_mtime).isoformat()
         rec = parse_document(p, withdrawal_list_date=None, title_hint=None,
-                             fetch_date=as_of)
+                             fetch_date=fetched, source_url=urls[p.stem])
 
         # Detected values kept alongside the asserted ones, so a disagreement
         # between "we say live" and "the page says withdrawn" stays visible.
@@ -59,18 +62,20 @@ def main(as_of=None):
         rec["detected_mutable"] = rec["mutable"]
 
         rec["mutable"] = True
-        rec["text_as_of"] = as_of
+        rec["text_as_of"] = fetched
         rec["status"] = "live"
         rec["mutable_reason"] = rec.get("mutable_reason") or "master_direction_asserted"
         rec["provenance"] = "live_md_2025_consolidation"
         rec["source_file"] = str(p)
+        rec["content_incomplete"] = rec["id"] in partial
         records.append(rec)
 
     OUT.parent.mkdir(parents=True, exist_ok=True)
     with OUT.open("w", encoding="utf-8") as fh:
         for r in records:
             fh.write(json.dumps(r, ensure_ascii=False) + "\n")
-    print(f"wrote {OUT} ({len(records)} records), text_as_of={as_of}")
+    print(f"wrote {OUT} ({len(records)} records), text_as_of="
+          f"{sorted({r['text_as_of'] for r in records})}")
     return records
 
 

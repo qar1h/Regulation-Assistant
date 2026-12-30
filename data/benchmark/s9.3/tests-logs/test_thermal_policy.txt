@@ -1,0 +1,71 @@
+the numbers of the review, and no others
+ok   processor: at once at 90; 85 for 60 seconds; to start 70 or less for 60 seconds
+ok   graphics card: at once at 85; 80 for 30 seconds; to start 65 or less for 60 seconds
+ok   approved by the review, for exactly these numbers
+ok   what was proposed before is not in force, and nothing else changed
+ok   the file says what these limits are not
+just below, at, and above each limit
+ok   zone: 89.9 is not the stop limit
+ok   zone: 90 stops at the first reading
+ok   zone: above it as well
+ok   zone: just below 85 for ten minutes is no stop
+ok   zone: exactly 85, one second less than 60
+ok   zone: exactly 85 for 60 seconds
+ok   zone: between the two limits for 60 seconds
+ok   zone: cooler for 10 seconds, then the time starts again
+ok   zone: cooler for a moment only, the time goes on
+ok   card: 84.9 is not the stop limit
+ok   card: 85 stops at the first reading
+ok   card: above it as well
+ok   card: just below 80 for ten minutes is no stop
+ok   card: exactly 80, one second less than 30
+ok   card: exactly 80 for 30 seconds
+ok   card: between the two limits for 30 seconds
+ok   card: cooler for 10 seconds, then the time starts again
+ok   card: cooler for a moment only, the time goes on
+before a model starts
+ok   zone: 69.9 degrees for 60 seconds: may start
+ok   zone: 70 degrees for 60 seconds: may start
+ok   zone: 70.1 degrees for 60 seconds: may not
+ok   zone: 59 seconds are not enough
+ok   zone: one warmer second begins the minute again
+ok   card: 64.9 degrees for 60 seconds: may start
+ok   card: 65 degrees for 60 seconds: may start
+ok   card: 65.1 degrees for 60 seconds: may not
+ok   card: 59 seconds are not enough
+ok   card: one warmer second begins the minute again
+readings that are missing or stand still
+ok   zone: silent for 5 seconds is not yet a stop, one more is
+ok   zone: no first reading
+ok   zone: one value for 300 seconds
+ok   zone: one second less
+ok   zone: an impossible value
+ok   card: silent for 5 seconds is not yet a stop, one more is
+ok   card: no first reading
+ok   card: one value for 900 seconds
+ok   card: one second less
+ok   card: an impossible value
+ok   processor: a jump to the 48 of the firmware
+ok   the hardware says that it slows down for heat: at once, however cool it is
+temperatures by stage
+ok   each stage has its own highest value
+ok   ... in order, and the time outside a model stands apart
+ok   ... with seconds, and whether the hardware slowed down
+ok   the course of the temperature is kept with its stage
+ok   nothing that was in the record before is missing
+a graphics card that is off, and one that must answer
+ok   switched off while nothing uses it: no fault
+ok   switched off while the model is said to use it: that is no reading, and it stops
+ok   no reading while the model uses it: stops
+ok   no reading, and Windows does not say that it is off: stops as well when nothing uses it
+ok   after unloading it may switch itself off
+ok   the card is in use from the load to the unload, and not for a model that is wholly in the processor
+ok   a load that failed says nothing about the card
+stopping, cancelling, and staying stopped
+ok   at 90 the model is cancelled once, and the file has reading, limit, stage and policy
+ok   the file has the course of the temperature up to the stop
+ok   cool again: still nothing starts, and the file stays
+ok   no code removes it
+ok   a cancellation that fails: the process is ended, and a person is told what to do
+ok   work in this process ends at its next step
+PASS

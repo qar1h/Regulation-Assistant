@@ -1,0 +1,68 @@
+ordinary readings
+ok   ten minutes between 75 and 84 degrees: no stop
+ok   short peaks, as measured in earlier runs, do not stop it
+a graphics card that the computer has switched off
+ok   switched off for twenty minutes: no missing sensor, and cool enough to start
+ok   not readable and not switched off: missing
+ok   awake again and too hot: stopped at once
+ok   being switched off is no minute of being cool
+ok   one value before and after the sleep is not a value that stands still
+too hot for too long
+ok   90 degrees for 30 seconds
+ok   one cooler reading in between does not start the time again
+ok   ten cooler seconds do
+ok   the lower level has its own, longer time
+ok   the card has its own limits
+at once
+ok   the first reading at the stop limit is enough
+ok   what the firmware gives when its own critical sign is set (128 degrees)
+ok   the hardware says that it slows down for heat
+readings that cannot be used
+ok   none at all, from the start
+ok   they stop coming
+ok   invalid: a text
+ok   invalid: not a number
+ok   invalid: endless
+ok   invalid: below zero
+ok   invalid: impossible
+ok   invalid: true
+ok   the 48 degrees that the firmware gives in place of a sensor that does not answer are no reading
+ok   ... but passing through 48 is no fault
+ok   a real 48, reached degree by degree and kept for ten seconds as measured at rest, is a temperature
+ok   ... but not for ever: then it stands still
+ok   48 as the very first readings says nothing
+ok   48 after a jump, also at rest
+ok   the same value for five minutes: the sensor may be stuck
+ok   almost three minutes of one value were normal in earlier runs
+ok   a reading with an old time does not count as a new one
+ok   one sensor alone is not enough: every required one must answer
+ok   the first stop stays
+ok   an unknown sensor is refused
+the policy itself
+ok   a stop limit below a sustained one is refused
+ok   a start limit above the sustained ones is refused
+ok   an approval must name exactly these numbers
+watching while something runs
+ok   a cool run goes through, the sensor is closed, no stop file
+ok   safe cancellation: the work in this process ends at its next step
+ok   the stop is on disk, with reading, limit, stage and what a person must do
+ok   a library that hides the stop in an error of its own does not hide it here
+ok   an ordinary error stays what it is
+ok   a model in another program: its cancellation is called once, from the watching thread
+ok   failed cancellation: after its time the process is ended, and the file says that a person must look
+ok   a cancellation that raises, and a model that is still there, are told
+before a model is loaded
+ok   too warm: refused after the waiting time, and that is no safety stop
+ok   it waits until it is cool
+ok   nothing can start before the watch begins or after it ends
+no restart on its own
+ok   a new guard refuses while the file is there
+ok   ... also with a cool sensor and after time
+ok   no line of the module removes a file
+ok   the first record is kept as it was
+a policy that nobody approved
+ok   with a real sensor the guard does not start
+ok   a sensor that the policy requires is missing
+the watching thread dies
+ok   the run notices it by itself
+PASS

@@ -10,57 +10,21 @@ hidden.
     python -m src.graph.measure_sources
 """
 import json
-import re
 import pathlib
 
 import pandas as pd
 
-from ..parse.normalize import normalize_ref
+from .refs import OfficialList
 
 DOCS = pathlib.Path("data/parsed/documents.jsonl")
 EDGES = pathlib.Path("data/graph/candidate_edges.jsonl")
-LISTS = ["withdrawn_dor", "withdrawn_dos", "withdrawn_rra2"]
-
-
-def load_withdrawal_index():
-    """doc_ids and normalised reference strings known to be withdrawn."""
-    ids, refs = set(), set()
-    for name in LISTS:
-        p = pathlib.Path(f"data/lists/{name}.csv")
-        if not p.exists():
-            continue
-        w = pd.read_csv(p)
-        if "doc_id" in w.columns:
-            ids |= {int(x) for x in w.doc_id.dropna()}
-        if "circular_number" in w.columns:
-            refs |= {normalize_ref(str(x)) for x in w.circular_number.dropna()}
-    return ids, refs
 
 
 def main():
     docs = {d["id"]: d for d in
             (json.loads(l) for l in DOCS.open(encoding="utf-8"))}
     edges = [json.loads(l) for l in EDGES.open(encoding="utf-8")]
-    wd_ids, wd_refs = load_withdrawal_index()
-
-    def ref_on_list(ref):
-        """Reference-string match against the official lists.
-
-        The lists hold 9,907 reference strings but only 3,130 doc_ids, so an
-        id-only check scores a correct edge as wrong whenever the list row
-        simply has no id. Both sides are normalised (whitespace stripped,
-        uppercased) before comparing.
-        """
-        if not ref or len(ref) < 9:
-            return False
-        if ref in wd_refs:
-            return True
-        # the reference may carry a trailing "dated ..." or a leading RBI/ part
-        core = re.sub(r"DATED.*$", "", ref)
-        core = re.sub(r"^RBI/\d{4}-\d{2,4}/\d+", "", core).strip("/ .")
-        if len(core) < 9:
-            return False
-        return any(core in r or r in core for r in wd_refs if len(r) >= 9)
+    official = OfficialList.load()
 
     rows, seen = [], set()
     for e in edges:
@@ -75,15 +39,14 @@ def main():
         era = src_doc.get("era", "")
         confirmed = None
         if e.get("resolved"):
-            by_id = (e.get("superseded_id") in wd_ids
-                     if e.get("superseded_id") is not None else False)
-            confirmed = bool(by_id or ref_on_list(e.get("target_ref")))
+            confirmed = bool(official.match(
+                e.get("superseded_id"), e.get("target_ref"), e.get("target_date")))
         rows.append({**e, "era": era, "confirmed": confirmed})
     d = pd.DataFrame(rows)
     d.to_csv("data/notes/edge_measurement.csv", index=False)
 
     print(f"candidate edges: {len(d)}")
-    print(f"withdrawal-list index: {len(wd_ids)} doc_ids, {len(wd_refs)} references")
+    print(f"withdrawal-list index: {len(official.ids)} doc_ids, {len(official.by_key)} references")
     print()
 
     print("=== COVERAGE BY SOURCE ===")

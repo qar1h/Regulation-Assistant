@@ -1,0 +1,8 @@
+2026-12-30 12:20:36 | smoke2 | REFUSED evaluation data: questions.jsonl
+2026-12-30 12:21:50 | smoke2 | REFUSED evaluation data: questions.jsonl
+2026-12-30 12:29:00 | test_model_gate | BLOCKED connection ('::1', 11434, 0, 0)
+2026-12-30 12:29:00 | test_model_gate | BLOCKED connection ('127.0.0.1', 11434)
+2026-12-30 12:29:30 | test_model_gate | BLOCKED CrossEncoder 
+2026-12-30 12:38:58 | test_benchmark_runner | REFUSED evaluation data: commencement_questions.jsonl
+2026-12-30 12:39:23 | test_benchmark_8b | REFUSED evaluation data: commencement_questions.jsonl
+2026-12-30 12:40:36 | test_r73_freeze | REFUSED evaluation data: commencement_questions.jsonl

@@ -1,0 +1,18 @@
+  ok   a gap is told for its own group and period
+  ok   the general notes are gone
+  ok   the old text had them
+  ok   the group is covered as asked
+  ok   without the condition in the question it is covered only in part
+  ok   a rule for another group
+  ok   nothing to say, nothing changed
+the checker
+  ok   all invented cases are read back
+  ok   another group is found
+  ok   another period is found
+  ok   a changed figure is found
+  ok   a dropped note is found
+  ok   a group made wider is found
+the frozen inputs
+  ok   all 21 development inputs are rendered and read back
+
+all passed

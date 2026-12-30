@@ -1,0 +1,52 @@
+ok   2790 wordings of a known interval: none is searched with other dates
+ok   ... and every interval that was read before is still read
+ok   ... the parser with the comparison guard alone let some through (1124)
+ok   stopped before retrieval: from 1 July to 30 September 2021
+ok   stopped before retrieval: from 1 to 30 September 2021
+ok   stopped before retrieval: between 1st and 30th September 2021
+ok   stopped before retrieval: September 1 to 30, 2021
+ok   stopped before retrieval: 1-30 September 2021
+ok   stopped before retrieval: from July 1 to September 30, 2021
+ok   stopped before retrieval: from 07/2021 to 09/2021
+ok   stopped before retrieval: from July '21 to September '21
+ok   stopped before retrieval: from 1 July 2021 to date
+ok   stopped before retrieval: 1 July 2021 onwards
+ok   stopped before retrieval: between 1 July 2021 and the next revision
+ok   stopped before retrieval: on 30 September 2021 and the three months before
+ok   stopped before retrieval: in the three months to 30 September 2021
+ok   stopped before retrieval: from the notification to 30 September 2021
+ok   stopped before retrieval: from 15 December to 15 January 2021
+ok   the clarification quotes the words and says how to ask
+ok   a UI date does not fill the gap
+ok   the result survives a round trip
+ok   unchanged: from 1 July 2021 to 30 September 2021
+ok   unchanged: from July to September 2021
+ok   unchanged: between July 2021 and September 2021
+ok   unchanged: from 15 December 2020 to 15 January 2021
+ok   unchanged: from December 2020 to January 2021
+ok   unchanged: from 2019 to 2021
+ok   unchanged: in September 2021
+ok   unchanged: in 2021
+ok   unchanged: in FY 2020-21
+ok   unchanged: on 30 September 2021
+ok   unchanged: as on March 31, 2020
+ok   untouched: What was the limit in March 2021 under the circular dated September 2, 2019?
+ok   untouched: Which circular of 29 November 2018 was extended on 29 May 2019?
+ok   untouched: What was the limit on 1 July 2021 for the quarter ended June 30, 2021?
+ok   untouched: Is a return for July, August and September due by 15 October 2021?
+ok   untouched: What is the due date of the return for July to September?
+ok   untouched: What was the limit in paragraphs 1 to 30 on 30 September 2021?
+ok   untouched: What was the rule for loans overdue by 90 days on 30 September 2021?
+ok   untouched: On 30 September 2021, what limit applied between a bank and an NBFC?
+ok   untouched: What was the moratorium of three to six months on 30 September 2021?
+ok   untouched: Which exposures of 15 to 25 per cent were allowed on 1 April 2019?
+ok   untouched: What applied to 30 September 2021 balances?
+ok   untouched: What did circular No. 7 of 2021 say on 5 May 2021?
+ok   untouched: What is the rule today?
+ok   untouched: Compare the limit in July 2021 with the limit in September 2021.
+ok   untouched: How has the limit changed since 2019?
+ok   guarding twice changes nothing
+ok   stopped by the comparison guard as before: Compare the limit in 1 July to 30 September 2021 with May 2023.
+ok   stopped by the comparison guard as before: How did the limit differ between July to September of 2021 and May 2023?
+ok   all 44 development questions are read as before
+PASS

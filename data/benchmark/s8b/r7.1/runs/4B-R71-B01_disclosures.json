@@ -1,0 +1,8 @@
+{
+ "run_id": "4B-R71-B01",
+ "stage": "disclosures",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "9a1fb0052a23e8dff1ebfd2d3c49c6dd142e95aaf373742b30fd6a72bb417fde",
+ "known_defects": [],
+ "conflicts": []
+}

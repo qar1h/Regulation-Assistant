@@ -1,0 +1,61 @@
+{
+ "record_id": "s8b-r7-source-transition",
+ "created": "2026-12-28",
+ "from": "s8b-freeze-r6",
+ "to": "s8b-freeze-r7",
+ "authorised_by": "brief 'S8-B - Consolidated r7 generation architecture correction'",
+ "frozen_files_changed": [],
+ "tracked_or_older_source_files_changed": [],
+ "replaces": {
+  "src/generate/model_view4.py": "src/generate/model_view5.py",
+  "src/generate/answer_contract.py": "src/generate/answer_contract3.py",
+  "src/generate/claim_check.py": "src/generate/claim_check2.py",
+  "src/generate/answer_build.py": "src/generate/answer_build2.py",
+  "src/generate/benchmark_r6.py": "src/generate/benchmark_r7.py",
+  "(nothing)": "src/generate/evidence_extract.py"
+ },
+ "still_used_from_r6": [
+  "model_view4 and its checker, under model_view5",
+  "claim_check, under claim_check2",
+  "helpers of answer_build and answer_contract"
+ ],
+ "new": {
+  "src/generate/answer_build2.py": "15de6b29fa13ce7c9510c09247dcab2693db01c1f4a88c53da85a3ae371ed0b9",
+  "src/generate/answer_contract3.py": "cb9c0416cc084816bc00fc38a121cda05b8284ee58a47f6be7275441a150f628",
+  "src/generate/benchmark_r7.py": "be46fe4a2d439ea961182d71725074b7aa6bc7f9bd1aff9b8432f7e424a4cfb5",
+  "src/generate/claim_check2.py": "eec4de42d17ad0af0eec12612999a9af94d5f911cfd8b4189a41dc27b1066c3f",
+  "src/generate/evidence_extract.py": "b1ba13ba2fb6e564d1f0e4f2842ad0160df252e9ce184578bd7ad15ef82238da",
+  "src/generate/model_view5.py": "6a5b91b31c62f89d571554c2597303770f6bd47c2d1b0eedf270a7d1197576e2",
+  "tests/claim_cases_r7.py": "e2d04126f6af2d7097b233d5e7d11fd7410a569bafa73cc91aeaaa80a74f9f35",
+  "tests/claim_cases_r7_heldout.py": "dda993ef761f351544ed80722cd5e91554acaf63d9102ba5f305413cec172d12",
+  "tests/claim_cases_r7_heldout2.py": "58cc6c1603ee0bd13c5a7dc6abeecb82dae904929958d19e8f17bc5b73415ca9",
+  "tests/r7_fixtures.py": "9b467b354278e96aad06ea48fd3ecc883cf2d7a493099bdd3fd4864f414a7057",
+  "tests/r7_right_answers.py": "a527440c9a3417b5a9abee4ef53f06a21472e97cb4fcf4f36577c0d30eb8393f",
+  "tests/test_answer_build2.py": "1bd9de4cf711922982916db2796f1297a31a5ffba4c372a6b213fd6913ee7cb9",
+  "tests/test_answer_contract3.py": "5206afa3fa023e0066a8ad8c70f9655dd5c6c8235128ce83b8568e1a719dd1c2",
+  "tests/test_benchmark_r7.py": "054a808bfefafaf4cb0511d1802c9166761b4599204d7ea7a46896e9bf4e80e7",
+  "tests/test_claim_check2.py": "bf1b29d7592b21dbea644eed19c47f39d3a9281dd93ef8d22ae896a6c4330121",
+  "tests/test_evidence_extract.py": "0d1954e394311f88fe7f1b1ba10d92088b05f9b21c9974a6473698ff440ebe93",
+  "tests/test_model_view5.py": "eb95195a0483e7a9716b8c72176bf31d2a3236e25e3c5ee8a4467cc27f438a70",
+  "tests/test_r7_freeze.py": "44a6b7925598ec2a92fc1df9f1169c153dacdedfe4c681296a8d176e3adb62ed"
+ },
+ "documentation_changed": [
+  "CLAUDE.md",
+  "data/notes/corrections.md",
+  "data/notes/findings.md",
+  "data/notes/log.md",
+  "data/notes/phase5_architecture_plan.md",
+  "data/benchmark/manifests/README.json"
+ ],
+ "not_changed": [
+  "scope extraction",
+  "eligibility",
+  "graph relationships",
+  "provision spans",
+  "retrieval and reranking",
+  "embeddings and index",
+  "config.yaml",
+  "src/baseline",
+  "all r1 to r6 records, inputs, outputs and assessments"
+ ]
+}

@@ -108,6 +108,9 @@ def parse_date(s, dayfirst=False):
     if not s:
         return None
     s = s.strip().rstrip(".")
+    # "June 30,2013": dateutil reads "30,2013" as the decimal 30.2013 and then
+    # fills in the CURRENT year, so a 2013 circular came back as 2026.
+    s = re.sub(r"(\d)\s*,\s*(?=\d{4}\b)", r"\1, ", s)
     for wrong, right in MONTH_TYPOS.items():
         s = re.sub(wrong, right, s, flags=re.I)
     try:
@@ -127,6 +130,93 @@ def _container(soup):
 
 def _paragraphs(container):
     return container.find_all("p") if container is not None else []
+
+
+BLOCK_TAGS = {"p", "li", "tr", "div", "dir", "ul", "ol", "dl", "dt", "dd",
+              "blockquote", "center", "pre", "table",
+              "h1", "h2", "h3", "h4", "h5", "h6"}
+
+
+def text_blocks(container):
+    """All text of the container, in order, each string exactly once.
+
+    `container.find_all("p")` is NOT the document: about 7% of the words sit in
+    table cells, list items or bare text outside any <p>, and were silently
+    dropped by everything built on paragraphs alone.
+
+    Returns [{"text", "cls", "p_ix"}]; p_ix indexes container.find_all("p"),
+    None for text outside a <p>. cls is the paragraph's class on its FIRST
+    block only, so a heading interrupted by a nested tag is one heading.
+    """
+    if container is None:
+        return []
+    p_ix = {id(p): i for i, p in enumerate(container.find_all("p"))}
+    blocks, last = [], None
+    for string in container.strings:
+        piece = string.strip()
+        if not piece:
+            continue
+        node = string.parent
+        while node is not container and node.name not in BLOCK_TAGS:
+            node = node.parent
+        if blocks and node is last:
+            blocks[-1]["parts"].append(piece)
+        else:
+            blocks.append({"node": node, "parts": [piece]})
+            last = node
+    out, seen = [], set()
+    for b in blocks:
+        ix = p_ix.get(id(b["node"]))
+        first = ix is not None and ix not in seen
+        seen.add(ix)
+        text = normalize_text(" ".join(b["parts"]))
+        if text:
+            out.append({"text": text, "p_ix": ix,
+                        "cls": b["node"].get("class") if first else None})
+    return out
+
+
+FORM_ACTION = re.compile(r'<form[^>]*\baction="([^"]+)"', re.I)
+
+
+def page_endpoint(raw, doc_id):
+    """(endpoint, id) the cached page was served from, read off the page.
+
+    ASP.NET writes the request path into the page's own <form action>, e.g.
+    "./bs_viewcontent.aspx?Id=455". Evidence carried by our copy itself, so it
+    can confirm or contradict the URL a list gives us. None if absent.
+    """
+    for action in FORM_ACTION.findall(raw):
+        m = re.search(r"([A-Za-z_]+\.aspx)\?(?:.*&(?:amp;)?)?Id=(\d+)", action, re.I)
+        if m and int(m.group(2)) == int(doc_id):
+            return m.group(1), int(m.group(2))
+    return None
+
+
+def url_matches_page(url, raw, doc_id):
+    """True / False when both sides are known, None when either is missing."""
+    ep = page_endpoint(raw, doc_id)
+    if not url or ep is None:
+        return None
+    m = re.search(r"([A-Za-z_]+\.aspx)\?(?:.*&)?Id=(\d+)", url, re.I)
+    return bool(m) and (m.group(1).lower(), int(m.group(2))) == (ep[0].lower(), ep[1])
+
+
+def header_lines(container, limit=25):
+    """The page's opening lines up to the salutation or first long paragraph.
+
+    Line by line, whatever tag they sit in: several 2003-2009 pages print the
+    date as bare text between two <p>s.
+    """
+    out = []
+    for string in (container.strings if container is not None else []):
+        line = normalize_text(string)
+        if not line:
+            continue
+        if len(line) > 160 or re.match(r"(?i)dear\b|madam\b", line) or len(out) >= limit:
+            break
+        out.append(line)
+    return out
 
 
 def extract_refs(paragraphs, body):
@@ -191,9 +281,34 @@ def date_is_foreign(text, date_span, own_refs, n_tokens=GUARD_TOKENS):
     return False, None
 
 
+LETTERHEAD = re.compile(
+    r"Notification\s+No\.?\s*[\w.()\-/\s]{3,50}?[,\s]*[Dd]ated\s+"
+    + DATE_TEXT.pattern, re.I)
+
+
+def _starts_with_reference(txt):
+    """The paragraph OPENS with a reference, i.e. it is a header line.
+
+    A reference found mid-sentence is a circular being cited, and the date
+    beside it is that circular's date. Doc 419 took 2000-10-10 this way.
+    """
+    if RBI_REF.match(txt) or re.match(r"(?i)ref\.", txt):
+        return True
+    # DEPT_REF is case-insensitive and allows 40 letters before the number, so
+    # "issued by the Bank vide Circular No. IECD. 3 / ..." matches from its
+    # first word. A real reference has no ordinary words before its number.
+    m = DEPT_REF.match(txt)
+    return bool(m) and not re.search(r"\b[a-z]{3,}\b", re.split(r"\d", m.group(0))[0])
+
+
 def extract_issue_date(paragraphs, body, own_refs=(), guard=True,
-                       n_tokens=GUARD_TOKENS):
+                       n_tokens=GUARD_TOKENS, header=()):
     """Issue date from the page. <p align="right"> first, then the header text.
+
+    The document's OWN date lines (1, 2, 3) are tried before any rule that
+    reads a date beside a reference (4), because only the latter can pick up
+    somebody else's date. `header` is header_lines(); used last, only when no
+    paragraph carried a date.
 
     Returns (iso_date, how_found).
     """
@@ -216,23 +331,7 @@ def extract_issue_date(paragraphs, body, own_refs=(), guard=True,
             if d:
                 return d, "date-only-paragraph"   # whole paragraph IS the date
 
-    # 3. A date sitting in the same paragraph as the reference number.
-    for txt in texts:
-        if not txt or len(txt) > 200:
-            continue
-        if RBI_REF.search(txt) or DEPT_REF.search(txt) or re.search(r"(?i)^ref\.", txt):
-            m = DATE_TEXT.search(txt)
-            if m:
-                d = parse_date(m.group(1))
-                if d:
-                    if guard:
-                        foreign, which = date_is_foreign(txt, m.span(1), own_refs,
-                                                         n_tokens)
-                        if foreign:
-                            continue
-                    return d, "date-beside-ref"
-
-    # 4. Pre-2004 letterhead, and ONLY that shape:
+    # 3. Pre-2004 letterhead, and ONLY that shape:
     #    "Notification No. DFC.119/DG(SPT)-98 Dated January 31, 1998."
     #    A bare "dated <date>" anywhere else in the opening paragraph is a
     #    cross-reference to a DIFFERENT circular -- doc 8 opens "In exercise of
@@ -247,8 +346,7 @@ def extract_issue_date(paragraphs, body, own_refs=(), guard=True,
     #    the Notification No.DFC.119/DG (SPT)-98 dated January 31, 1998...")
     #    both took the date of the circular being AMENDED as their own.
     for txt in texts:
-        m = re.match(r"Notification\s+No\.?\s*[\w.()\-/\s]{3,50}?[,\s]*[Dd]ated\s+"
-                     + DATE_TEXT.pattern, txt, re.I)
+        m = LETTERHEAD.match(txt)
         if m:
             d = parse_date(m.group(1))
             if d:
@@ -259,6 +357,31 @@ def extract_issue_date(paragraphs, body, own_refs=(), guard=True,
                 # the foreign-reference guard would reject every valid
                 # letterhead (it rejected doc 632).
                 return d, "letterhead-dated"
+
+    # 4. A date on the document's own reference line. The line must START with
+    #    the reference: mid-sentence it is a citation (corrections.md C13).
+    for txt in texts:
+        if not txt or len(txt) > 200:
+            continue
+        if _starts_with_reference(txt):
+            m = DATE_TEXT.search(txt)
+            if m:
+                d = parse_date(m.group(1))
+                if d:
+                    if guard:
+                        foreign, which = date_is_foreign(txt, m.span(1), own_refs,
+                                                         n_tokens)
+                        if foreign:
+                            continue
+                    return d, "date-beside-ref"
+
+    # 5. Same two own-date shapes, but printed outside any <p> (docs 1281, 3543,
+    #    4845, 4860). Header lines only, so body citations are out of reach.
+    for line in header:
+        m = LETTERHEAD.match(line)
+        d = parse_date(m.group(1) if m else line if DATE_ONLY.match(line) else None)
+        if d:
+            return d, "header-line"
 
     return None, "not-found"
 
@@ -299,7 +422,14 @@ def extract_repeal(container, raw_html):
     return watermark, banner_text, banner_target
 
 
-def parse_document(path, withdrawal_list_date=None, title_hint=None, fetch_date=None):
+def parse_document(path, withdrawal_list_date=None, title_hint=None, fetch_date=None,
+                   source_url=None):
+    """One cached page -> one document record.
+
+    `source_url` is the URL the source list gives. It is never rebuilt from the
+    Id: Id spaces are not shared between endpoints (CLAUDE.md s5). Without it
+    `url` stays null.
+    """
     path = pathlib.Path(path)
     doc_id = int(path.stem)
     raw = path.read_text(encoding="utf-8")
@@ -313,7 +443,7 @@ def parse_document(path, withdrawal_list_date=None, title_hint=None, fetch_date=
 
     rbi_ref, dept_ref = extract_refs(ps, body)
     issue_date, issue_date_src = extract_issue_date(
-        ps, body, own_refs=(rbi_ref, dept_ref))
+        ps, body, own_refs=(rbi_ref, dept_ref), header=header_lines(container))
     update_history = extract_update_history(body)
     watermark, banner_text, banner_target = extract_repeal(container, raw)
 
@@ -352,7 +482,8 @@ def parse_document(path, withdrawal_list_date=None, title_hint=None, fetch_date=
 
     return {
         "id": doc_id,
-        "url": f"https://www.rbi.org.in/Scripts/NotificationUser.aspx?Id={doc_id}&Mode=0",
+        "url": source_url,
+        "url_verified": url_matches_page(source_url, raw, doc_id),
         "rbi_ref": rbi_ref,
         "dept_ref": dept_ref,
         "title": title,

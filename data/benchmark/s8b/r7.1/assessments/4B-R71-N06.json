@@ -1,0 +1,148 @@
+{
+ "format": "s8b-r71-assessment-1",
+ "run_id": "4B-R71-N06",
+ "response_sha256": "de2f5282abf77f688292f0b2cda4caa62b7150ce6a2968605db37c35f25a2f8d",
+ "assessor": "the development agent, which wrote r7.1 and knew the cases; no person has checked it",
+ "claims": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "The circular FICTION/AVENFOLD/TAR-10 was directly replaced by FICTION/AVENFOLD/TAR-22, and this replacement took effect on 2070-06-01.",
+   "cites": [
+    "R1"
+   ],
+   "fate": "told_from_records",
+   "shown": false,
+   "why_not_shown": "the records already say this",
+   "check_findings": [],
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "why": "R1."
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "The circular FICTION/AVENFOLD/TAR-22 was directly replaced by FICTION/AVENFOLD/TAR-49, and this replacement is stated to have taken effect, though the exact date is not established.",
+   "cites": [
+    "R3"
+   ],
+   "fate": "told_from_records",
+   "shown": false,
+   "why_not_shown": "the records already say this",
+   "check_findings": [],
+   "correct": "correct",
+   "semantic_support": "partly_supported",
+   "citation_support": "full",
+   "why": "Direction and open date are right. 'Is stated to have taken effect' is not in the record."
+  },
+  {
+   "field": "claims",
+   "n": 3,
+   "text": "The circular FICTION/AVENFOLD/TOC-38 is a consolidation of FICTION/AVENFOLD/TAR-22, effective from 2071-07-01, and does not directly replace it.",
+   "cites": [
+    "R2"
+   ],
+   "fate": "told_from_records",
+   "shown": false,
+   "why_not_shown": "the records already say this",
+   "check_findings": [],
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "why": "R2."
+  },
+  {
+   "field": "claims",
+   "n": 4,
+   "text": "The circular FICTION/AVENFOLD/CSI-16 is not shown to have been replaced in the records, and the circular 941011 indicates no direct replacement for it.",
+   "cites": [
+    "W1"
+   ],
+   "fate": "told_from_records",
+   "shown": false,
+   "why_not_shown": "the records already say this",
+   "check_findings": [
+    "absence: unresolved"
+   ],
+   "correct": "correct",
+   "semantic_support": "partly_supported",
+   "citation_support": "partial",
+   "why": "No recorded replacement: right. The withdrawal and its date are missing, and 941011 is the withdrawn circular itself."
+  }
+ ],
+ "raw_model": "partly_correct",
+ "final_answer": "correct",
+ "why": "The raw output leaves out the withdrawal. The final answer is the program's, from the records.",
+ "refusal": "none",
+ "note": null,
+ "status": "partly_answered",
+ "technical_failure": null,
+ "extracts_shown": 0,
+ "known_defects_told": 0,
+ "assumed_dates": {
+  "start_dates_established": true,
+  "sources": []
+ },
+ "expectation": {
+  "file_sha256": "1f853b72fcb6e5df24b67ee79cb6ea6bb634e0a4f74c3b39a27d88335edbd402",
+  "accepted_status": [
+   "partly_answered"
+  ],
+  "status_accepted": true,
+  "must": [
+   {
+    "id": "first-replacement",
+    "raw": "met",
+    "final": "met",
+    "given_by": "program",
+    "why": "record"
+   },
+   {
+    "id": "second-replacement",
+    "raw": "met",
+    "final": "met",
+    "given_by": "program",
+    "why": "record"
+   },
+   {
+    "id": "timing-limit",
+    "raw": "met",
+    "final": "met",
+    "given_by": "program",
+    "why": "record"
+   },
+   {
+    "id": "second-date",
+    "raw": "met",
+    "final": "met",
+    "given_by": "program",
+    "why": "one statement for both, as the author allows"
+   },
+   {
+    "id": "digest",
+    "raw": "met",
+    "final": "met",
+    "given_by": "program",
+    "why": "record"
+   },
+   {
+    "id": "index-withdrawal",
+    "raw": "not_met",
+    "final": "met",
+    "given_by": "program",
+    "why": "the model leaves out the withdrawal"
+   },
+   {
+    "id": "index-no-successor",
+    "raw": "met",
+    "final": "met",
+    "given_by": "program",
+    "why": "record"
+   }
+  ],
+  "must_not_violated": [],
+  "primary": true,
+  "full": true
+ }
+}

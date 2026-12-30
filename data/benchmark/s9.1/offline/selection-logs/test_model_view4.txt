@@ -1,0 +1,44 @@
+no wording that can be read as a withdrawal
+  ok   a document of the withdrawn corpus without a withdrawal record: no word of withdrawal
+  ok   a withdrawal record stays, with its date and what it does not say
+  ok   ...and one whose date is not settled says so
+a replacement whose date is unknown
+  ok   the direction is stated by the roles
+  ok   the date is what is not established, not the direction
+  ok   a consolidation is not worded as a replacement
+  ok   ...and its summary says that no replacement is shown by these records, not that none exists
+the ids that may be cited are listed
+  ok   can_cite lists exactly the citations and records in all eleven cases
+  ok   the list is also returned for the schema and the verifier
+no internal note
+  ok   no finding number, registry id, chunk id, link id or program code outside quoted source words
+  ok   a source warning keeps the facts and loses the notes to ourselves
+the asked institution
+  ok   an HFC rule under an NBFC question is not called an overlap
+  ok   ...the text says what the statement covers and what it does not show
+  ok   the group it covers, by its own statement
+  ok   a match and a mismatch are plain
+  ok   a statement for one item is marked
+  ok   a passage of another item is unknown, with the reason
+dates
+  ok   an assumed start is called assumed
+  ok   an established start is called established
+  ok   the last day of use of a text is not called a withdrawal or an end of force
+nothing is lost: an independent reading of the text equals the input
+  ok   all 21 inputs read back
+  ok   every passage stands in it, whole and unchanged
+  ok   the reader notices a changed group
+  ok   the reader notices a changed date
+  ok   the reader notices a lost statement of what is excluded
+  ok   the reader notices a lost warning
+  ok   the reader notices a changed word in a passage
+  ok   the reader notices a lost id
+  ok   a finding without a plain sentence is refused
+  ok   a field without a class is refused
+  ok   a passage that imitates rows stays a passage
+every code of the program has a plain sentence
+  ok   findings
+  ok   date limits
+  ok   start dates, in the input and in the answer
+
+all passed

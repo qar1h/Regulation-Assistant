@@ -1,0 +1,35 @@
+known failures and correct statements
+  ok   87 statements: false acceptance 0, false rejection 0, shown without a condition 0, qualified without need 0
+the second table
+  ok   36 statements: only the known misses differ
+  ok   a known miss is at least not shown without a condition
+the third table: the known limits of a check that does not read for meaning
+  ok   KNOWN LIMIT: five wrong statements of 18 pass without a finding
+  ok   KNOWN LIMIT: three more pass with a condition
+  ok   KNOWN LIMIT: one right statement of 14 is rejected
+reading the output
+  ok   a complete answer is read
+  ok   cut at the output limit: failed as a whole, nothing recovered
+  ok   cut inside the JSON: failed as a whole, nothing recovered
+  ok   text before the JSON: failed as a whole, nothing recovered
+  ok   text after it: failed as a whole, nothing recovered
+  ok   a fenced block: failed as a whole, nothing recovered
+  ok   a missing field: failed as a whole, nothing recovered
+  ok   a field of the old contract: failed as a whole, nothing recovered
+  ok   a repeated key: failed as a whole, nothing recovered
+  ok   nine claims: failed as a whole, nothing recovered
+  ok   a claim that is too long: failed as a whole, nothing recovered
+  ok   a number instead of a text: failed as a whole, nothing recovered
+  ok   an empty text: failed as a whole, nothing recovered
+  ok   not JSON: failed as a whole, nothing recovered
+  ok   nothing: failed as a whole, nothing recovered
+  ok   a sentence closed by the bound itself is withheld as cut
+repeats
+  ok   the same fact in other words is kept once
+  ok   two periods are not repeats
+  ok   the period of a claim follows from its source
+what it does not claim
+  ok   a consistent claim is not called verified
+  ok   the original text is kept beside every finding
+
+all passed

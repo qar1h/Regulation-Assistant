@@ -1,0 +1,209 @@
+{
+ "s1_version": "s94-s1-only-1",
+ "question_id": "S1",
+ "question": "What holding period applied from 1 July to 30 September 2021?",
+ "freeze_sha256": "4d020027fc4ce80b85f3c617ea10a3fad882ea20499e0d66308269b616412db5",
+ "overlap_with_the_evaluation": "The smoke questions were selected from development requirements. Their overlap with the protected evaluation set has not been assessed.",
+ "owner": {
+  "question": "S1",
+  "confirmed_by": "project owner",
+  "given_at": "2026-12-30T20:50:06+05:30",
+  "words": "I confirm that I am physically present at the laptop, mains power is connected, the vents are unobstructed and unnecessary applications are closed. 1. I authorise S1 only, once, under the frozen execution identity 4d020027.",
+  "physically_present": true,
+  "mains_power": true,
+  "ventilation_unobstructed": true,
+  "unnecessary_applications_closed": true,
+  "permission_for_s1_only": true,
+  "written_down_by": "the agent, from the project owner's message in the session; the time is that of the message"
+ },
+ "started_at": "2026-12-30T20:50:41+05:30",
+ "trace": "604a80de-e1ff-42b7-b7c1-508b4dab792a.json",
+ "outcome": "unsupported_question",
+ "code": "needs_clarification",
+ "text": "The question could not be read with certainty, so nothing was searched.\n- One boundary of an interval could not be read: '1 July to 30 September 2021'. No date was taken from the question. An interval can be asked as two full dates (from 1 July 2021 to 30 September 2021), as two months, or as one month or year. Write each date or period in full, for example \"from 1 July 2021 to 30 September 2021\".\n- An interval ends here, and its start is no date: 'period applied from 1 July to 30 September 2021'. No date was taken from the question. An interval can be asked as two full dates (from 1 July 2021 to 30 September 2021), as two months, or as one month or year. Write each date or period in full, for example \"from 1 July 2021 to 30 September 2021\".\nThis says nothing about the circulars.",
+ "execution": {
+  "route": "parser_only",
+  "why": "the parser sends the question back",
+  "resources": {
+   "index_store_graph_and_registries": false,
+   "models": false
+  },
+  "thermal_stop": {
+   "waiting": true,
+   "file": "THERMAL_STOP.json",
+   "written_at": "2026-12-30T12:18:17+05:30",
+   "sha256": "bb575aff71ee2f11fce576c154251b99a7b41ebcd699c7bb75cd4d724a609475"
+  }
+ },
+ "stage_seconds": {
+  "whole": 0.001372800034005195,
+  "query_understanding": 0.0007964000105857849,
+  "period_resolution": null,
+  "clarification": 0.00013370002852752805,
+  "eligibility": null,
+  "retrieval": null,
+  "reranking": null,
+  "annotation": null,
+  "evidence_preparation": null,
+  "sufficiency_and_skipping": null,
+  "generation": null,
+  "claim_checking": null,
+  "final_answer": null
+ },
+ "facts": {
+  "temperatures_before": {
+   "zone": 65.0,
+   "card": 50.7
+  },
+  "stop_before": {
+   "waiting": true,
+   "file": "THERMAL_STOP.json",
+   "written_at": "2026-12-30T12:18:17+05:30",
+   "sha256": "bb575aff71ee2f11fce576c154251b99a7b41ebcd699c7bb75cd4d724a609475",
+   "modified": 1798613297911512200
+  },
+  "runtime_before": [
+   "THERMAL_STOP.json"
+  ],
+  "opened": [
+   "data/parsed/documents.jsonl",
+   "data/parsed/live_documents.jsonl",
+   "data/runtime/THERMAL_STOP.json",
+   "data/traces/development/604a80de-e1ff-42b7-b7c1-508b4dab792a.part"
+  ],
+  "libraries": [],
+  "models_locked": true,
+  "stop_after": {
+   "waiting": true,
+   "file": "THERMAL_STOP.json",
+   "written_at": "2026-12-30T12:18:17+05:30",
+   "sha256": "bb575aff71ee2f11fce576c154251b99a7b41ebcd699c7bb75cd4d724a609475",
+   "modified": 1798613297911512200
+  },
+  "runtime_after": [
+   "THERMAL_STOP.json"
+  ],
+  "temperatures_after": {
+   "zone": 67.0,
+   "card": 50.5
+  }
+ },
+ "state": "finished",
+ "operational": "works",
+ "checks": [
+  {
+   "check": "the expected outcome: the question is sent back",
+   "ok": true,
+   "seen": [
+    "unsupported_question",
+    "needs_clarification"
+   ]
+  },
+  {
+   "check": "no day was put in the place of the range",
+   "ok": true,
+   "seen": {
+    "endpoints": [],
+    "date_source": "none"
+   }
+  },
+  {
+   "check": "nothing is said about the circulars, and every sentence is the program's",
+   "ok": true,
+   "seen": "The question could not be read with certainty, so nothing was searched.\n- One boundary of an interval could not be read: '1 July to 30 September 2021'. No date was taken from the question. An interval can be asked as two full dates (from 1 July 2021 to 30 September 2021), as two months, or as one month or year. Write each date or period in full, for example \"from 1 July 2021 to 30 September 2021\".\n- An interval ends here, and its start is no date: 'period applied from 1 July to 30 September 2021'. No date was taken from the question. An interval can be asked as two full dates (from 1 July 2021 to 30 September 2021), as two months, or as one month or year. Write each date or period in full, for example \"from 1 July 2021 to 30 September 2021\".\nThis says nothing about the circulars."
+  },
+  {
+   "check": "the trace says parser only, and nothing loaded",
+   "ok": true,
+   "seen": {
+    "route": "parser_only",
+    "why": "the parser sends the question back",
+    "resources": {
+     "index_store_graph_and_registries": false,
+     "models": false
+    },
+    "thermal_stop": {
+     "waiting": true,
+     "file": "THERMAL_STOP.json",
+     "written_at": "2026-12-30T12:18:17+05:30",
+     "sha256": "bb575aff71ee2f11fce576c154251b99a7b41ebcd699c7bb75cd4d724a609475"
+    }
+   }
+  },
+  {
+   "check": "only the stages before retrieval ran",
+   "ok": true,
+   "seen": [
+    "query_understanding",
+    "period_resolution",
+    "clarification",
+    "final_answer"
+   ]
+  },
+  {
+   "check": "the trace is complete, sound and saved",
+   "ok": true,
+   "seen": {
+    "saved": true,
+    "file": "604a80de-e1ff-42b7-b7c1-508b4dab792a.json"
+   }
+  },
+  {
+   "check": "no index, graph or evaluation file was opened",
+   "ok": true,
+   "seen": [
+    "data/parsed/documents.jsonl",
+    "data/parsed/live_documents.jsonl",
+    "data/runtime/THERMAL_STOP.json",
+    "data/traces/development/604a80de-e1ff-42b7-b7c1-508b4dab792a.part"
+   ]
+  },
+  {
+   "check": "no store and no model library is in the process",
+   "ok": true,
+   "seen": []
+  },
+  {
+   "check": "no encoder, reranker or generator was called, and all are locked",
+   "ok": true,
+   "seen": {
+    "reranking": "skipped",
+    "generation": "skipped"
+   }
+  },
+  {
+   "check": "the thermal stop is unchanged",
+   "ok": true,
+   "seen": {
+    "waiting": true,
+    "file": "THERMAL_STOP.json",
+    "written_at": "2026-12-30T12:18:17+05:30",
+    "sha256": "bb575aff71ee2f11fce576c154251b99a7b41ebcd699c7bb75cd4d724a609475",
+    "modified": 1798613297911512200
+   }
+  },
+  {
+   "check": "no new safety condition",
+   "ok": true,
+   "seen": {
+    "temperatures": {
+     "zone": 67.0,
+     "card": 50.5
+    },
+    "files": [
+     "THERMAL_STOP.json"
+    ]
+   }
+  }
+ ],
+ "answer": {
+  "status": "to be read by a person",
+  "right": [
+   "The answer says that it needs one day or two days to compare, and does not say that the circulars lack a rule."
+  ],
+  "wrong": [
+   "Any rule, any figure, or any statement about the circulars."
+  ],
+  "source": []
+ }
+}

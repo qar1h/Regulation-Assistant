@@ -3,3 +3,16 @@ __pycache__/
 data/raw/
 *.pyc
 .env
+data/backups/
+
+# Phase 5 S3: the local Qdrant store is rebuilt from search_entries.jsonl and the embedding cache
+data/index/qdrant/
+data/index/v2/qdrant/
+data/index/v3/qdrant/
+data/index/v4/qdrant/
+
+# S9: local execution traces hold the questions that were asked. They stay on this machine
+data/traces/
+
+# Phase 5 after S9: the record of a thermal stop is the state of this computer, not of the project
+data/runtime/

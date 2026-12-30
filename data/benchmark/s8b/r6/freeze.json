@@ -1,0 +1,40 @@
+{
+ "freeze_id": "s8b-freeze-r6",
+ "created": "2026-12-27",
+ "what": "the contract, its input, its checks and the specification for the independent author, as they are before any new case exists",
+ "versions": {
+  "scope": "s8-scope-3",
+  "scope_label": "s8-scope-label-2",
+  "relation_label": "s8-relation-label-1",
+  "record_names": "s8-record-names-1",
+  "view": "s8-model-view-4",
+  "prompt": "s8b-prompt-5",
+  "generation_input": "s8-generation-input-2",
+  "answer_schema": "s8b-answer-schema-2",
+  "claim_check": "s8-claim-check-1",
+  "answer_build": "s8-answer-1",
+  "author_specification": "s8b-acceptance-spec-1"
+ },
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024
+ },
+ "development_model": "qwen3:4b-instruct; not approved for production",
+ "implementation": {
+  "src/generate/scope.py": "e525a757389e94d73717cd9cf896a49c14738745197b91a8a353faa24da34b21",
+  "src/generate/scope_label.py": "dbc2e33a642e95fd538e7f6315954f53f05ca085d443861268a8fcb97e880063",
+  "src/generate/relation_label.py": "2ea75386c1ee3635d575a99948bd26955870d94acedfba60bf0ba926302406a9",
+  "src/generate/record_names.py": "b81d47d4e798d90f344223509912d6a274a9f91a090ecc1524bd79826b447ec8",
+  "src/generate/model_view4.py": "0005fe6f200ac523d8cfd26ae87d0180d407d8314e79c140d4d731fc63fdaf47",
+  "src/generate/model_view4_check.py": "04cb0ce050965b252ab600cac1dd31871c0c3c9109b1a5ff3fbf92bf2aa2005d",
+  "src/generate/answer_contract.py": "4b352a26e07a5bdc34d6838b121f7a7b76af120a2a10ea6b0100cb02f8b01074",
+  "src/generate/claim_check.py": "e26409dc6e59156f5d61fc714565075fea7f56b94dff23adcf2da061af8314b0",
+  "src/generate/answer_build.py": "d92416209b99feaf3e0cf621fdff9b24592941740676d14a5799daf9b70857e4"
+ },
+ "specification": {
+  "data/benchmark/s8b/r6/acceptance-author-specification.md": "d3703caaa0ef0e13fc65c1fd902054a6b856ca863a7d2ca0d98f2f52ebc05173"
+ },
+ "rule": "a change to one of these files after the new cases have been seen is a development correction, and the cases it used are no longer unseen. A changed file needs a new freeze record",
+ "execution_authorised": false
+}

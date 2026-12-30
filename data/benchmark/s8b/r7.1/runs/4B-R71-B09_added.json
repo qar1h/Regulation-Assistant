@@ -1,0 +1,278 @@
+{
+ "run_id": "4B-R71-B09",
+ "stage": "added",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "d35185ad36766aaf607eec25c7c955b15476edc0682b55ead3d358f3582d0629",
+ "note": "written by the program from the evidence, not by the model",
+ "record_facts": [
+  {
+   "kind": "consolidation",
+   "text": "RBI/2010-11/29 (circular 5845), RBI/2012-13/33 (circular 7394), RBI/2013-14/46 (circular 8173), RBI/2014-15/52 (circular 9078) and RBI/2015-16/107 (circular 9913) each consolidated RBI/2004-05/69 (circular 1798). The records call none of these a replacement.",
+   "provenance": [
+    {
+     "kind": "relationship_record",
+     "id": "R2",
+     "relationship_id": "rel:6bd020486d4aa99e",
+     "type": "consolidation",
+     "statement_kind": "direct_statement",
+     "acting": 5845,
+     "affected": 1798,
+     "pair_identity": "verified",
+     "date": "2010-07-01",
+     "date_basis": "inherited_from_older_instrument",
+     "date_established": false
+    },
+    {
+     "kind": "relationship_record",
+     "id": "R3",
+     "relationship_id": "rel:918a0bd32c08d4cb",
+     "type": "consolidation",
+     "statement_kind": "direct_statement",
+     "acting": 7394,
+     "affected": 1798,
+     "pair_identity": "verified",
+     "date": "2012-07-02",
+     "date_basis": "inherited_from_older_instrument",
+     "date_established": false
+    },
+    {
+     "kind": "relationship_record",
+     "id": "R4",
+     "relationship_id": "rel:808bec0e4462dd80",
+     "type": "consolidation",
+     "statement_kind": "direct_statement",
+     "acting": 8173,
+     "affected": 1798,
+     "pair_identity": "verified",
+     "date": "2013-07-01",
+     "date_basis": "inherited_from_older_instrument",
+     "date_established": false
+    },
+    {
+     "kind": "relationship_record",
+     "id": "R5",
+     "relationship_id": "rel:4ebe331945349d98",
+     "type": "consolidation",
+     "statement_kind": "direct_statement",
+     "acting": 9078,
+     "affected": 1798,
+     "pair_identity": "verified",
+     "date": "2014-07-01",
+     "date_basis": "assumed_from_issue_date",
+     "date_established": false
+    },
+    {
+     "kind": "relationship_record",
+     "id": "R6",
+     "relationship_id": "rel:09e569dd8c17fff0",
+     "type": "consolidation",
+     "statement_kind": "direct_statement",
+     "acting": 9913,
+     "affected": 1798,
+     "pair_identity": "verified",
+     "date": "2015-07-01",
+     "date_basis": "assumed_from_issue_date",
+     "date_established": false
+    }
+   ],
+   "records": [
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6"
+   ],
+   "sources": [
+    {
+     "kind": "relationship_record",
+     "id": "R2",
+     "relationship_id": "rel:6bd020486d4aa99e",
+     "type": "consolidation",
+     "statement_kind": "direct_statement",
+     "acting": 5845,
+     "affected": 1798,
+     "pair_identity": "verified",
+     "date": "2010-07-01",
+     "date_basis": "inherited_from_older_instrument",
+     "date_established": false,
+     "document_id": 5845,
+     "reference": "Relationship record rel:6bd020486d4aa99e: RBI/2010-11/29 (circular 5845) consolidated RBI/2004-05/69 (circular 1798). Date: 1 July 2010, not established",
+     "title": null,
+     "clause": null,
+     "issued": null,
+     "scope_statement": null
+    },
+    {
+     "kind": "relationship_record",
+     "id": "R3",
+     "relationship_id": "rel:918a0bd32c08d4cb",
+     "type": "consolidation",
+     "statement_kind": "direct_statement",
+     "acting": 7394,
+     "affected": 1798,
+     "pair_identity": "verified",
+     "date": "2012-07-02",
+     "date_basis": "inherited_from_older_instrument",
+     "date_established": false,
+     "document_id": 7394,
+     "reference": "Relationship record rel:918a0bd32c08d4cb: RBI/2012-13/33 (circular 7394) consolidated RBI/2004-05/69 (circular 1798). Date: 2 July 2012, not established",
+     "title": null,
+     "clause": null,
+     "issued": null,
+     "scope_statement": null
+    },
+    {
+     "kind": "relationship_record",
+     "id": "R4",
+     "relationship_id": "rel:808bec0e4462dd80",
+     "type": "consolidation",
+     "statement_kind": "direct_statement",
+     "acting": 8173,
+     "affected": 1798,
+     "pair_identity": "verified",
+     "date": "2013-07-01",
+     "date_basis": "inherited_from_older_instrument",
+     "date_established": false,
+     "document_id": 8173,
+     "reference": "Relationship record rel:808bec0e4462dd80: RBI/2013-14/46 (circular 8173) consolidated RBI/2004-05/69 (circular 1798). Date: 1 July 2013, not established",
+     "title": null,
+     "clause": null,
+     "issued": null,
+     "scope_statement": null
+    },
+    {
+     "kind": "relationship_record",
+     "id": "R5",
+     "relationship_id": "rel:4ebe331945349d98",
+     "type": "consolidation",
+     "statement_kind": "direct_statement",
+     "acting": 9078,
+     "affected": 1798,
+     "pair_identity": "verified",
+     "date": "2014-07-01",
+     "date_basis": "assumed_from_issue_date",
+     "date_established": false,
+     "document_id": 9078,
+     "reference": "Relationship record rel:4ebe331945349d98: RBI/2014-15/52 (circular 9078) consolidated RBI/2004-05/69 (circular 1798). Date: 1 July 2014, not established",
+     "title": null,
+     "clause": null,
+     "issued": null,
+     "scope_statement": null
+    },
+    {
+     "kind": "relationship_record",
+     "id": "R6",
+     "relationship_id": "rel:09e569dd8c17fff0",
+     "type": "consolidation",
+     "statement_kind": "direct_statement",
+     "acting": 9913,
+     "affected": 1798,
+     "pair_identity": "verified",
+     "date": "2015-07-01",
+     "date_basis": "assumed_from_issue_date",
+     "date_established": false,
+     "document_id": 9913,
+     "reference": "Relationship record rel:09e569dd8c17fff0: RBI/2015-16/107 (circular 9913) consolidated RBI/2004-05/69 (circular 1798). Date: 1 July 2015, not established",
+     "title": null,
+     "clause": null,
+     "issued": null,
+     "scope_statement": null
+    }
+   ]
+  },
+  {
+   "kind": "withdrawal",
+   "text": "RBI/2004-05/69 (circular 1798) was withdrawn on 28 November 2025. The withdrawal record names no replacement.",
+   "provenance": [
+    {
+     "kind": "withdrawal_record",
+     "id": "W1",
+     "relationship_id": null,
+     "type": "withdrawal",
+     "acting": null,
+     "affected": 1798,
+     "date": "2025-11-28",
+     "date_established": true
+    }
+   ],
+   "records": [
+    "W1"
+   ],
+   "sources": [
+    {
+     "kind": "withdrawal_record",
+     "id": "W1",
+     "relationship_id": null,
+     "type": "withdrawal",
+     "acting": null,
+     "affected": 1798,
+     "date": "2025-11-28",
+     "date_established": true,
+     "document_id": 1798,
+     "reference": "Withdrawal record: RBI/2004-05/69 (circular 1798), withdrawn on 28 November 2025",
+     "title": null,
+     "clause": null,
+     "issued": null,
+     "scope_statement": null
+    }
+   ]
+  }
+ ],
+ "not_answered": [
+  {
+   "code": "no_replacement_in_records",
+   "text": "Which circular replaced RBI/2004-05/69 (circular 1798): the supplied records do not show one. This does not mean that there is none.",
+   "support": [
+    "R2",
+    "R3",
+    "R4",
+    "R5",
+    "R6",
+    "R1",
+    "W1"
+   ]
+  }
+ ],
+ "limitations": [
+  {
+   "code": "circular_not_identified",
+   "text": "A record links RBI/2009-10/19 (circular 5072) to an older circular that is not identified with certainty. It is not used here.",
+   "support": [
+    "R1"
+   ],
+   "sources": [
+    {
+     "kind": "relationship_record",
+     "id": "R1",
+     "relationship_id": "rel:6cbd964e961d5629",
+     "type": "consolidation",
+     "statement_kind": "direct_statement",
+     "acting": 5072,
+     "affected": 1798,
+     "pair_identity": "not_verified",
+     "date": "2009-07-01",
+     "date_basis": "inherited_from_older_instrument",
+     "date_established": false,
+     "document_id": 5072,
+     "reference": "Relationship record rel:6cbd964e961d5629: RBI/2009-10/19 (circular 5072) consolidated an older circular that is not identified with certainty. Date: 1 July 2009, not established",
+     "title": null,
+     "clause": null,
+     "issued": null,
+     "scope_statement": null
+    }
+   ]
+  },
+  {
+   "code": "collection",
+   "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+   "support": [],
+   "sources": []
+  }
+ ],
+ "conditions": [],
+ "refusal": {
+  "code": "no_replacement_in_records",
+  "text": "The supplied records do not show a replacement. This does not mean that there is none."
+ },
+ "facts_not_shown_without_a_record": []
+}

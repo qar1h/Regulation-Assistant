@@ -1,0 +1,27 @@
+{
+ "algorithm": "sha256",
+ "paths": "relative to the repository root",
+ "manifest_id": "s9.4-protected-1",
+ "created": "2026-12-30",
+ "limits": "records the state on the day it was created. It approves nothing",
+ "extends": {
+  "file": "protected-s9.3-1.json",
+  "sha256": "890fd6ce9ad0dd12ecdd92a2378c394da6105b50c27fe8fe742c2c40d30f5203"
+ },
+ "thermal_stop": {
+  "path_not_in_git": "data/runtime/THERMAL_STOP.json",
+  "hash_when_recorded": "bb575aff71ee2f11fce576c154251b99a7b41ebcd699c7bb75cd4d724a609475"
+ },
+ "files": {
+  "data/benchmark/s9.4/smoke-s1/approval.json": "7906effd3fd18efc16a2e31ade1e705af2690b29a4a9a8c1a002ca6a2213658d",
+  "data/benchmark/s9.4/smoke-s1/freeze.json": "4d020027fc4ce80b85f3c617ea10a3fad882ea20499e0d66308269b616412db5",
+  "data/benchmark/s9.4/smoke-s1/questions.json": "182d4acb1e639df3424ab2d5ad0a20df3f07015dbb675939beded8e2269ebc6a",
+  "src/generate/benchmark_s1.py": "2bbc5cce0a5ee0a6058a454d49e87e454d1e5d20efb63007c01c5bc80d1e9d92",
+  "src/generate/component5.py": "939e0fa2aed003e3905c7368d553164602ab9dfd50513ee797b24103cc9077a5",
+  "src/generate/model_view9.py": "deabf08031ad5bfe53d8a38af3f43ed02b689f1ef0653736543c6678e34997c5",
+  "src/pipeline4.py": "1bab9d343d1fd65f2294fb49ca6d30e21be3cefff66bb8bde59cd9660ba4a7ff",
+  "tests/test_deadlines.py": "260b00c57d21f16380be2183837127e42933bf863e9e0bf84600c9918a97aef8",
+  "tests/test_pipeline4.py": "30f3e56faacc00bfc5b87469e48fea72eb00bf25b1766a20772924cdbc94a504",
+  "tests/test_s1_only.py": "5194980e2e7349217a278bdf5b6325c39c32916fb81db27e07b00214e97fd5ad"
+ }
+}

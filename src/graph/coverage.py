@@ -44,17 +44,24 @@ def topic_of(title):
     return "(other)"
 
 
-def main():
+def load_inputs():
     docs = {r["id"]: r for r in (json.loads(l) for l in DOCS.open(encoding="utf-8"))}
     live = {r["id"]: r for r in (json.loads(l) for l in LIVE.open(encoding="utf-8"))}
-    live_ids = set(live)
     rels = [json.loads(l) for l in RELS.open(encoding="utf-8")]
+    return docs, live, rels
 
-    fwd = defaultdict(set)
+
+def build_table(docs, live, rels):
+    """The coverage table, computed and not written. Also used by
+    tests/test_rebuild_consistency.py to catch a stale coverage.csv (C33)."""
+    live_ids = set(live)
+    fwd, replaced = defaultdict(set), set()
     for r in rels:
         a, b = r.get("superseded_id"), r.get("superseding_id")
         if a is not None and b is not None and a != b:
             fwd[int(a)].add(int(b))
+            if r["closes_superseded"]:
+                replaced.add(int(a))
 
     def walk(start, limit=40):
         """Follow forward edges. Returns (terminals, reached_live, depth)."""
@@ -92,12 +99,19 @@ def main():
             "title": (rec["title"] or "")[:90],
             "topic": topic_of(rec["title"]),
             "has_outgoing_edge": has_edge,
+            "directly_replaced": i in replaced,      # not merely listed or amended
             "reaches_live": bool(reached_live),
             "live_terminus": sorted(reached_live),
             "chain_depth": depth,
             "n_terminals": len(terminals),
         })
-    d = pd.DataFrame(rows)
+    return pd.DataFrame(rows)
+
+
+def main():
+    docs, live, rels = load_inputs()
+    live_ids = set(live)
+    d = build_table(docs, live, rels)
     OUT.parent.mkdir(parents=True, exist_ok=True)
     d.to_csv(OUT, index=False)
 
@@ -109,6 +123,7 @@ def main():
     print(f"  reach a LIVE document          : {reach:>4}  ({reach/n:.1%})")
     print(f"  dead-end in a withdrawn doc    : {deadend:>4}  ({deadend/n:.1%})")
     print(f"  no outgoing edge at all        : {noedge:>4}  ({noedge/n:.1%})")
+    print(f"  directly replaced (whole)      : {int(d.directly_replaced.sum()):>4}")
     print(f"  ---------------------------------------")
     print(f"  NO live terminus (total)       : {n-reach:>4}  ({(n-reach)/n:.1%})")
     print()

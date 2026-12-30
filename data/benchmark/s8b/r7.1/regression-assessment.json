@@ -1,0 +1,182 @@
+{
+ "record_id": "s8b-r71-regression-assessment-1",
+ "assessed_by": "the development agent, which wrote r7.1 and knew the cases; no person has checked it",
+ "no_combined_score": true,
+ "known_regression_cases": "all ten; none is unseen",
+ "synthetic_cases": {
+  "full": [
+   "N02",
+   "N04",
+   "N06",
+   "N07"
+  ],
+  "primary": [
+   "N01",
+   "N02",
+   "N03",
+   "N04",
+   "N06",
+   "N07"
+  ],
+  "status_accepted": [
+   "N02",
+   "N04",
+   "N05",
+   "N06",
+   "N07"
+  ],
+  "of": 8,
+  "raw": {
+   "partly_correct": 7,
+   "correct": 1
+  },
+  "final": {
+   "partly_correct": 3,
+   "correct": 5
+  },
+  "required_points": {
+   "of": 28,
+   "raw": {
+    "met": 22,
+    "not_met": 6
+   },
+   "final": {
+    "met": 26,
+    "partly_met": 1,
+    "only_in_a_quoted_clause": 1
+   },
+   "met_in_the_final_answer_by": {
+    "model": 12,
+    "program": 14
+   }
+  },
+  "claims": {
+   "correct_shown": 8,
+   "correct_told_from_records": 4,
+   "undecided_withheld": 1
+  },
+  "open_parts_named_by_the_model": {
+   "incorrect_shown": 2,
+   "incorrect_withheld": 3,
+   "correct_withheld": 2,
+   "correct_shown": 1
+  },
+  "citations_of_shown_claims": {
+   "full": 8
+  },
+  "technical_failures": []
+ },
+ "compared_with": {
+  "r6_generation": {
+   "full_acceptance": {
+    "passed": [
+     "N04",
+     "N06",
+     "N08"
+    ],
+    "of": 8
+   },
+   "primary_expectation": {
+    "passed": [
+     "N04",
+     "N06",
+     "N08"
+    ],
+    "of": 8
+   },
+   "status_accepted": {
+    "yes": [
+     "N02",
+     "N04",
+     "N05",
+     "N06",
+     "N07",
+     "N08"
+    ],
+    "of": 8,
+    "accepted_for_the_wrong_reason": [
+     "N02",
+     "N05"
+    ]
+   }
+  },
+  "r7_offline_replay": {
+   "points": 28,
+   "raw_r6": {
+    "met": 19,
+    "not_met": 6,
+    "partly_met": 3
+   },
+   "final_r6": {
+    "partly_met": 3,
+    "not_met": 7,
+    "met": 18
+   },
+   "built_by_r7": {
+    "met": 23,
+    "readable only in the quoted clause": 4,
+    "not met": 1
+   },
+   "forbidden_statements": {
+    "raw_r6": 1,
+    "final_r6": 1,
+    "built_by_r7": 0
+   },
+   "status_accepted": {
+    "r6": 6,
+    "r7": 6
+   }
+  }
+ },
+ "C102": {
+  "cases": [
+   "B09"
+  ],
+  "not_in": [
+   "N01",
+   "N02",
+   "N03",
+   "N04",
+   "N05",
+   "N06",
+   "N07",
+   "N08",
+   "B01"
+  ],
+  "withheld_for_content": [
+   "N07 claims 1",
+   "N02 not_answered 1 and 2",
+   "N05 not_answered 2"
+  ],
+  "withheld_by_accident": [
+   "B09 claims 1 to 6, of which claim 1 is wrong. That is no success of the check"
+  ]
+ },
+ "B01": {
+  "status": "not_answered",
+  "raw_model": "partly_correct",
+  "final_answer": "partly_correct",
+  "refusal": "unnecessary: the evidence was enough for the declared partial answer",
+  "expectation": {
+   "declared_in": [
+    "r1",
+    "r3"
+   ],
+   "accepted_status": [
+    "answered",
+    "partially_answered"
+   ],
+   "status_accepted": false,
+   "primary": false,
+   "full": false,
+   "why": "expected: partial, ₹20 crore for housing finance companies only, start not established, no general minimum. Met: no general minimum. The figure and the open start stand only beside a quoted clause",
+   "known_wrong_answer_given": false
+  },
+  "note": "The final answer is word for word that of the offline replay. The field temporal_certainty says that start dates are established, because no claim was used (C105); the text itself says rightly that the start is not established."
+ },
+ "B09": {
+  "file": "assessments/4B-R71-B09.json",
+  "sha256": "31ce82602f80a76862a67322260f867ad7cfe25d4bc00933019a94dcfce4bad2",
+  "unchanged": true
+ }
+}

@@ -1,0 +1,11 @@
+{
+ "approval_id": "s8c-two-texts-1",
+ "approved_by": "the architecture review, S8-C brief of 2026-12-29, section 3",
+ "allows": "one load of the pinned encoder and one encoding of each text listed here. No generator, no reranker, no other text, no connection",
+ "model": {"model_id": "BAAI/bge-m3", "revision": "5617a9f61b028005a4858fdac845db406aefb181", "weights_sha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38"},
+ "embedding_fingerprint": "8eb32caa8a187f34f1bc611eb6aa2279cab844631c52f5cfc7885cd9c8174ea5",
+ "texts": [
+  {"document_id": 11442, "row_id": "11442::docu-0#2-3", "entry_id": "11442::docu-0|minus:11442::docu-0#2-3", "text_sha256": "8d914dc0a3fa7165b1b54ebf9a8a66dcfa163b919af35cd4845bebfadf731dfa", "characters": 737, "from": "2019-04-01"},
+  {"document_id": 11949, "row_id": "11949::clau-2#2.2-last-sentence", "entry_id": "11949::clau-2|minus:11949::clau-2#2.2-last-sentence", "text_sha256": "f86e9e3ddc926a16be21df399fd8475c8f54137b808c9ac50a9a8f7a7d75b1f8", "characters": 626, "from": "2023-04-01"}
+ ]
+}

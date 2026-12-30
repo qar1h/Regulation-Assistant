@@ -1,0 +1,19 @@
+the configurations of the plan
+ok   each differs from the one before it in one thing
+nothing is chosen for the caller
+ok   no name, an empty name and an unknown one are refused
+ok   the refusal names what exists
+ok   the baseline is not run here, and the refusal says where it is
+ok   the row without any date filter is refused until it has its own index
+a wrong file is refused
+ok   a missing key, an unknown key, a wrong type, an unknown value
+ok   an assumption, an unproved closure, a given date and a registry that is off cannot be a headline
+ok   a label without its assumption is refused too
+ok   a mistake in another configuration is not passed over
+ok   another language model than the one of the component is refused
+ok   generation without a rule for heat allows one request
+identity
+ok   a configuration has a fingerprint of its own values
+ok   a changed value changes it
+ok   the model is the one of the component
+PASS

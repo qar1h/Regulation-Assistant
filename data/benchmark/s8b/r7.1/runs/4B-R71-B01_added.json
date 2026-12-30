@@ -1,0 +1,62 @@
+{
+ "run_id": "4B-R71-B01",
+ "stage": "added",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "9a1fb0052a23e8dff1ebfd2d3c49c6dd142e95aaf373742b30fd6a72bb417fde",
+ "note": "written by the program from the evidence, not by the model",
+ "record_facts": [],
+ "not_answered": [
+  {
+   "code": "scope_open",
+   "text": "12 September 2026: whether the supplied rule text covers NBFCs as asked is not settled. Its circulars say whom they cover.",
+   "support": [
+    "E1.1",
+    "E2.1",
+    "E3.1",
+    "E4.1",
+    "E5.1",
+    "E6.1",
+    "E7.1",
+    "E8.1"
+   ]
+  }
+ ],
+ "limitations": [
+  {
+   "code": "text_not_supplied",
+   "text": "8 related circulars are not used: their text ended before the period asked about (circulars 3543, 4243, 7409, 9080, 9082, 9820, 12179, 12256).",
+   "support": [
+    "X1",
+    "X2",
+    "X3",
+    "X4",
+    "X6",
+    "X7",
+    "X8",
+    "X9",
+    "X10"
+   ],
+   "sources": []
+  },
+  {
+   "code": "text_not_supplied",
+   "text": "1 related circular is not used: its start date is not known (circular 225).",
+   "support": [
+    "X5"
+   ],
+   "sources": []
+  },
+  {
+   "code": "collection",
+   "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+   "support": [],
+   "sources": []
+  }
+ ],
+ "conditions": [],
+ "refusal": {
+  "code": "scope_unsettled",
+  "text": "Whether the supplied rule text covers the kind of institution asked about is not settled."
+ },
+ "facts_not_shown_without_a_record": []
+}

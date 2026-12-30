@@ -1,0 +1,31 @@
+{
+ "manifest_version": 2,
+ "scope": "benchmark artifacts that must never change; extend it with new completed records, never edit an existing entry",
+ "files": {
+  "clarifications/s8b-clar-1.json": "968931824fe7cfdf758cedebf36160f09699a738c171f2ec95c58aa80e1798fd",
+  "environment/s8b-env-1.json": "5019f7ef48c7d70a9500b4c793e6c750cdc920df2627e1f9bb32b4040be30b2c",
+  "r1/MANIFEST.json": "b4878699ca237848f13da6d3904702c29b31c0d163f02eb8cf921ad4ee27b15b",
+  "r1/cases_declared.json": "4371d372a0000340193aa4814282b12db8837103c92136d7ed6fcbd4ba766446",
+  "r1/cases_prepared.json": "f6a399a1d9061ccdf24d929e5880def6306ec89f799346ca8c4acc7b95a8432b",
+  "r1/session_events.json": "d3bc0677f0a91c8e33c9e67debca956d1e0ed3dcf5bca45a095d7bd775cf3bfe",
+  "r1/tokens.json": "f6173a152e91449eacb14292b8abfe6eb8e4628fefdd64455e00559e230ce6fb",
+  "r2/MANIFEST.json": "8f3935bf11c2841650fc3349147fc926fa7dfc451ac197133bdedc6be6ff7f4d",
+  "r2/cases_prepared.json": "38d75358b58b3fa654a7b6879f4cfa0460a72bfd6553f6063691f50ccdad454d",
+  "r2/composition.json": "0a8c8c5d4545ac41af8b1f533a944e3bafb54985cae950aeaa2895cf2f585076",
+  "r2/pilot2_B09_evaluation.json": "fd60a59bcc97b9719b472b50c0ed0541a5cd88ae1e5a83e3030d1a317ca4ad35",
+  "r2/pilot2_B09_memory_series.csv": "b3176d14ff4efee89c5213874391b0b5b231dc211d4ad7e85163dcb1307da801",
+  "r2/pilot2_B09_runs.json": "70f8295834a62a3888286f94685533c5550631bbe6d897b32bdae3e6d581de04",
+  "r2/pilot2_summary.json": "0891cd35ee3a9d6ae7ffeedd0ca940e779e841710f3947ca2fe15cd84453b9ff",
+  "r2/pilot3_B01_evaluation.json": "64d20b15531460187f077a4feafffbfe20616f16083cb4325eb674f7fca59798",
+  "r2/pilot3_B01_monitor.json": "b3d792db661c025399e3855c04980e134a1010fe39065d8dbabdab0190963c5b",
+  "r2/pilot3_B01_runs.json": "49e286a6cdaf01cd57b481273943171fa49a4786ad2ade4d2d2fb743e338fbcd",
+  "r2/pilot3_summary.json": "7d575b02d5c545ddbabd801b7d08985e335ace1cb071f2b8656760ff9f815668",
+  "r2/pilot_B09_summary.json": "595bbf6bd483a77b05fdede864ed21069e1948101b21f9d7cc009b07bf7e0014",
+  "r2/pilot_runs.json": "69d5c0a47e1a7e39de3c6695cc4ecf9dc717ecdb40ea58f690d43db018e8c5d9",
+  "r2/session_events.json": "69066e87984a3884bc097f09636bf06ddc749046ff98c09186f7c5f22bc7283b",
+  "r2/tokens.json": "f384bdd0a7d8109235ad811c216959a1cc088f17118ccfb44c21ec785966ae87",
+  "reviews/s8b-evidence-reading-B01.json": "92533c3a5797c9c0f0079df491e696ce5d267a127e525ae79181aed0260647b4",
+  "reviews/s8b-review-B01.json": "c1bc7a1c6418baf3d1876e13f94a34b58e1c65626f747961b33f2828948138c2",
+  "reviews/s8b-review-B09.json": "bf213ebf755f1f040ab4f37dca89e105691a63aa8895305c68ad3b44b28787bf"
+ }
+}

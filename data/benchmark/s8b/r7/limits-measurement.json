@@ -1,0 +1,35 @@
+{
+ "sentences": 21546,
+ "characters": {
+  "median": 164,
+  "p90": 434,
+  "p95": 574,
+  "p99": 1001
+ },
+ "longer_than": {
+  "140": 0.587,
+  "240": 0.312,
+  "400": 0.121,
+  "600": 0.042,
+  "1000": 0.01
+ },
+ "tokens_of_sentences_of_900_to_1000_characters": {
+  "measured": 86,
+  "median": 214,
+  "p95": 276,
+  "largest": 667
+ },
+ "whole_outputs_in_tokens": {
+  "8 claims of the median length": 497,
+  "8 claims of the p90 length": 1065,
+  "3 claims of 1,000 characters": 640,
+  "4 claims of 1,000 characters": 845
+ },
+ "allowance": 1024,
+ "limits": {
+  "claim_text": 1000,
+  "conflict_text": 1000,
+  "note_text": 400
+ },
+ "reading": "the limit for one text is generous; the allowance bounds the whole output. An output that passes the allowance fails as output_truncated, never as missing evidence"
+}

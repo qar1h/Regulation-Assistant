@@ -1,0 +1,64 @@
+the real stop is waiting: a question that the parser sends back is answered, and nothing is loaded
+ok   making the pipeline opens no resource
+ok   a range that cannot be read: outcome of the parser
+ok        the route, and the stop that was waiting
+ok        the stages that ran, and no other
+ok        the trace is sound and says that nothing was loaded
+ok        nothing is said about the circulars, and no day is put in
+ok   the past tense without a date: outcome of the parser
+ok        the route, and the stop that was waiting
+ok        the stages that ran, and no other
+ok        the trace is sound and says that nothing was loaded
+ok        nothing is said about the circulars, and no day is put in
+ok   an empty question: outcome of the parser
+ok        the route, and the stop that was waiting
+ok        the stages that ran, and no other
+ok        the trace is sound and says that nothing was loaded
+ok        nothing is said about the circulars, and no day is put in
+ok   the words are those of the accepted refusal
+ok   no resource was asked for, no index or graph file was opened
+an ordinary question while the stop waits
+ok   it is blocked for safety
+ok   it is no statement about the circulars
+ok   the trace: read, not retrieved, sound
+ok   its reason is the safety stop
+ok   nothing was loaded for it
+ok   also: What must an NBFC do before it outsources a financial service today?
+ok   also: What changed in the holding period between 1 January 2015 and 1 January 2022?
+ok   also: What will the limit be on 1 March 2030?
+ok   configuration date_filter: blocked too
+ok   configuration graph_closure: blocked too
+ok   configuration reranked: blocked too
+ok   configuration question_dates: blocked too
+ok   configuration given_date: blocked too
+ok   configuration without_registry: blocked too
+ok   configuration assumed_dates: blocked too
+ok   configuration unverified_closures: blocked too
+invalid calls
+ok   a wrong reference date, an unknown configuration and a date that does not belong here are refused
+ok   ... before the question is read, and without a resource
+the parser is the accepted one
+ok   the same functions
+ok   44 development phrasings: only the status of the parser decides the route
+ok   still no resource
+ok   no question has a case of its own
+words of a question
+ok   the default keeps the hash, not the words, and still names the route and the stop
+ok   also for a blocked question
+ok   beside the new block the rule for traces is unchanged
+without a stop: the safety conditions come before the index (invented temperatures, stand-in resources)
+ok   first the approval, then the computer, then a cool minute, then the resources, then the question
+ok   a second question loads nothing again
+ok   and one that the parser sends back does not go there at all
+ok   after a safety event the pipeline stays stopped
+ok   the policy is not approved: blocked, and no resource is loaded
+ok   another computer: blocked, and no resource is loaded
+ok   too warm to start: blocked, and no resource is loaded
+ok   heat while the resources are read stops as anywhere else, and leaves its file
+ok   then ordinary questions are blocked, and a returned one is still answered
+ok   resources that cannot be read are a technical failure, not a safety stop and not missing evidence
+the end
+ok   every model is locked, and no store or model library is in this process
+ok   the versions
+ok   the real stop is untouched
+PASS

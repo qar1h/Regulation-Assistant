@@ -1,0 +1,109 @@
+{
+ "approval_version": "s8b-model-environment-1",
+ "approval_id": "s8b-env-3",
+ "approved_on": "2026-12-27",
+ "approved_by": "architecture review (brief 'Controlled Qwen3-8B acceptance comparison')",
+ "scope": "S8-B benchmark runs of qwen3:8b that a separate authorisation names; not a production approval",
+ "ollama_version": "0.40.26",
+ "identity": {
+  "tag": "qwen3:8b",
+  "ollama_id": "500a1f067a9f",
+  "manifest_sha256": "500a1f067a9f782620b40bee6f7b0c89e17ae61f686b92c24933e4ca4b2b8b41",
+  "weights_blob": "sha256:a3de86cd1c132c822487ededd47a324c50491393e6565cd14bafa40d0b8e686f",
+  "weights_bytes": 5225374496,
+  "template_blob": "sha256:ae370d884f108d16e7cc8fd5259ebc5773a0afa6e078b11f4ed7e39a27e0dfc4",
+  "template_in_use_sha256": "ae370d884f108d16e7cc8fd5259ebc5773a0afa6e078b11f4ed7e39a27e0dfc4",
+  "template_source": "go_template",
+  "template_note": "the registry's template is the one in use. Ollama's /api/show names its source; the rule in the 0.40.26 source keeps it because both templates offer the same capabilities. The weights file holds another template (sha256 87a2728cb8dc9fe424d624542f6060ec05a1d285ebbec578bb078900e33396b5), which is not used",
+  "parameters_blob": "sha256:cff3f395ef3756ab63e58b0ad1b32bb6f802905cae1472e6a12034e4246fbbdb",
+  "config_blob": "sha256:05a61d37b08453e59290add468e3bb2f688e23a01e967fecb0e2fa41218cea76",
+  "quantization": "Q4_K_M",
+  "general_name": "Qwen3 8B",
+  "parameter_count": 8190735360,
+  "native_context": 40960,
+  "layers": 36,
+  "default_parameters": {
+   "temperature": 0.6,
+   "top_k": 20,
+   "top_p": 0.95,
+   "repeat_penalty": 1,
+   "stop": [
+    "<|im_start|>",
+    "<|im_end|>"
+   ]
+  },
+  "tokenizer": {
+   "weights_file_tokenizer": {
+    "model": "gpt2",
+    "pre": "qwen2",
+    "tokens": 151936,
+    "merges": 151387,
+    "tokens_sha256": "4a60d1787cf4d52e29ba95bfb65b515412b122d6b38ffb8eb90fc851080f6c46",
+    "merges_sha256": "3521b423bf729eabaca93736c1cb9f763a37bb98e5a700811f047976150b7d68",
+    "adds_start_token": false
+   },
+   "local_tokenizer": "Qwen/Qwen3-0.6B",
+   "same_token_ids": true,
+   "same_merges": true,
+   "tokens_only_in_weights_file": {
+    "count": 267,
+    "all_padding": true,
+    "first": [
+     "[PAD151669]",
+     "[PAD151670]",
+     "[PAD151671]"
+    ]
+   }
+  },
+  "installed_on": "2026-08-29",
+  "verified_on": "2026-12-27",
+  "how_verified": "the existing installation was reused, nothing downloaded: the manifest file hashes to the digest that Ollama reports, all five layers were rehashed and match it, name and architecture were read from the weights file"
+ },
+ "think_field": false,
+ "thinking": {
+  "model": "a thinking model; thinking is on by default",
+  "request": "think: false in every request",
+  "effect": "the template adds ' /no_think' to the question and an empty think block before the answer",
+  "schema": "with thinking off Ollama 0.40.26 enforces the answer schema from the first generated token, so reasoning text cannot come first",
+  "evidence": "source of the released version 0.40.26 (server/routes.go, server/images.go, server/prompt.go) and the template file. Each run also checks it: exact prompt count, no thinking text"
+ },
+ "requirements": {
+  "nature": "estimated requirements, approved provisionally by the brief's rule; not measured",
+  "unit": "MiB",
+  "per_context": {
+   "4096": {
+    "ram_required_mib": 7948,
+    "commit_required_mib": 10100
+   }
+  },
+  "derivation": {
+   "commit_mib": {
+    "weights": 4984,
+    "context_memory": 576,
+    "runtime_overhead": 1988,
+    "unmeasured_model_allowance": 1000,
+    "margin": 1024,
+    "floor": 512
+   },
+   "ram_mib": {
+    "weights": 4984,
+    "context_memory": 576,
+    "buffers": 330,
+    "margin": 2048
+   },
+   "context_memory": "4,096 tokens x 36 layers x 8 key-value heads x 128 x 2 x 2 bytes, unquantised 16-bit",
+   "rounding": "commit 10,084 up to 10,100; RAM footprint 5,890 up to 5,900",
+   "measured_inputs": {
+    "14B, 4,096 (B09)": "peak commit rise 11,328 = weights and context 9,340 + 1,988 (the larger overhead of its two runs)",
+    "4B, 4,096 (ten acceptance runs)": "peak commit rise 4,175 = weights and context 2,958 + 1,217; peak RAM rise 1,689, well below its estimate of 3,300"
+   },
+   "estimated_inputs": "runtime overhead is the 14B's, the larger of the two; RAM assumes that nothing goes to the GPU"
+  },
+  "assumed_peak_rise_mib": {
+   "available_mib": 5900,
+   "commit_available_mib": 8564,
+   "meaning": "the requirement without margin and floor. A run that goes above it ends the series"
+  }
+ },
+ "protections": "the harness's own, unchanged: floors 1,500 RAM and 512 commit, paging stop, 900 s limit, fail-closed readings, unload"
+}

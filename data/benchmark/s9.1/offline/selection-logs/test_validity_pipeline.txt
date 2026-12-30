@@ -1,0 +1,33 @@
+the store
+ok   the filter admits exactly the eligible entries (24 dates, 4 configurations)
+ok   no draft is admitted on any of them
+ok   every other entry has the dates it had
+drafts (C91)
+ok   the draft 3543 is in no card, although the question is its own vector
+ok   the evidence passes every check
+ok   it is listed apart, labelled, with its source
+ok   asked for by number: found, and still no rule
+ok   ... its record may support only what the draft proposed
+ok   ... and every one of its units is explained
+ok   the circular that was issued, 4243, is evidence in 2009
+ok   in the snapshot gap no draft is left over
+ok   a card that cites a draft would be caught
+temporary provisions (C92)
+ok   11422 is evidence from its first to its last day only
+ok   ... and every check passes
+ok   in 2023 it is told as a period that ended, not as withdrawn or replaced
+ok   a year that crosses the end is split at it
+ok   ... and supports the relaxation only before it
+ok   a comparison has it on the earlier side only
+ok   an end that may have moved is not told as an end
+ok   11442: its standing paragraph stays available (its expired paragraphs wait for an embedding)
+ok   its citations carry the note that it is addressed to banks
+comparisons that cannot be read whole (C109)
+ok   the frozen parser would have searched May 2023 alone
+ok   guarded parser: no search, no date, a request for clarification
+ok   a caller that uses the frozen parser: no search, no date, a request for clarification
+ok   ... and no search was run
+the frozen view of r7.3
+ok   a bundle of revision 2 can be written by it and read back (1 January 2023)
+ok   a bundle of revision 2 can be written by it and read back (1 January 2008)
+PASS

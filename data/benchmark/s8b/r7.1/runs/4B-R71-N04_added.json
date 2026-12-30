@@ -1,0 +1,35 @@
+{
+ "run_id": "4B-R71-N04",
+ "stage": "added",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "d02a329b0c063c1c95f48ae2421c475373b2501a7598fb97434ab753a0c2a9b0",
+ "note": "written by the program from the evidence, not by the model",
+ "record_facts": [],
+ "not_answered": [
+  {
+   "code": "not_for_group",
+   "text": "May 2066: the supplied rule text is stated for banks. It is not shown to cover housing finance companies (HFCs).",
+   "support": [
+    "E1.1"
+   ]
+  },
+  {
+   "code": "not_for_group",
+   "text": "July 2066: the supplied rule text is stated for housing finance companies (HFCs). It is not shown to cover banks.",
+   "support": [
+    "E2.1"
+   ]
+  }
+ ],
+ "limitations": [
+  {
+   "code": "collection",
+   "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+   "support": [],
+   "sources": []
+  }
+ ],
+ "conditions": [],
+ "refusal": null,
+ "facts_not_shown_without_a_record": []
+}

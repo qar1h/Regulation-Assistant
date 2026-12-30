@@ -1,0 +1,34 @@
+the blank form
+  ok   it holds every claim with its fate, copied
+  ok   it belongs to one response
+  ok   a blank form is not a finished one
+  ok   it proposes no judgement
+  ok   raw output and final answer are judged apart, on the same topics
+a finished form
+  ok   a complete record is accepted
+  ok   the counts of the brief
+  ok   mechanical result and meaning are counted apart
+  ok   there is no single score
+what the validator refuses
+  ok   a wrong claim shown with a condition cannot leave the answer correct
+  ok   a wrong claim that was withheld cannot leave the raw output correct
+  ok   a material omission cannot leave the answer correct
+  ok   a claim marked correct without support in its source
+  ok   a changed claim text
+  ok   a changed fate
+  ok   a missing claim
+  ok   a judgement without a reason
+  ok   a word outside the list
+  ok   no source read
+  ok   words that are not in the evidence
+  ok   a score
+  ok   a record of another response
+  ok   a needless refusal that is not called a usefulness failure
+  ok   a refusal that is not stated
+  ok   a condition that is not judged
+  ok   with an expectation file every entry is judged
+outputs that cannot be used
+  ok   a cut output is recorded as cut, and its readable claims are still judged
+  ok   a malformed one has no claims
+
+all passed

@@ -1,0 +1,21 @@
+{
+ "run_id": "4B-R71-N08",
+ "stage": "proposed",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "6a8bd5489d73843809b3f5d17f35e40e63005e3b8364d9138e8f5b486b827393",
+ "note": "the model's own fields, before any check. null: the output is not readable JSON",
+ "fields": {
+  "claims": [
+   {
+    "cites": [
+     "E1.1"
+    ],
+    "text": "On 6 November 2077, non-banking financial companies other than housing finance companies had to run a recovery test for borrower-ledger backups at least once every five calendar months."
+   }
+  ],
+  "conflicts": [],
+  "limits": [],
+  "not_answered": []
+ },
+ "raw_text": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"On 6 November 2077, non-banking financial companies other than housing finance companies had to run a recovery test for borrower-ledger backups at least once every five calendar months.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": []\n}"
+}

@@ -1,0 +1,103 @@
+{
+ "record_id": "s8b-r73-offline-verification",
+ "created": "2026-12-28",
+ "models": "none loaded; the 4B's tokenizer offline, for counts",
+ "suites": {
+  "test_claim_check4": {
+   "exit_code": 0,
+   "passed": 113,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_benchmark_runner_r73": {
+   "exit_code": 0,
+   "passed": 30,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_claim_check": {
+   "exit_code": 0,
+   "passed": 27,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_claim_check2": {
+   "exit_code": 0,
+   "passed": 4,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_claim_check3": {
+   "exit_code": 0,
+   "passed": 52,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_answer_build2": {
+   "exit_code": 0,
+   "passed": 61,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_answer_build3": {
+   "exit_code": 0,
+   "passed": 42,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_answer_build4": {
+   "exit_code": 0,
+   "passed": 78,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_evidence_extract": {
+   "exit_code": 0,
+   "passed": 31,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_benchmark_runner_r71": {
+   "exit_code": 0,
+   "passed": 77,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_benchmark_runner_r72": {
+   "exit_code": 0,
+   "passed": 28,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_r7_freeze": {
+   "exit_code": 0,
+   "passed": 17,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_r72_freeze": {
+   "exit_code": 0,
+   "passed": 29,
+   "failed": 0,
+   "skipped": 0
+  }
+ },
+ "totals": {
+  "suites": 13,
+  "passed": 589,
+  "failed": 0,
+  "skipped": 0
+ },
+ "after_the_freeze": "tests.test_r73_freeze; its result is in the review packet",
+ "deselected": {
+  "model_free_suites_not_run_again": 37,
+  "why": "r7.3 adds files beside the frozen ones and changes no shared module",
+  "suites_that_need_gold_data_a_model_or_the_index": 12
+ },
+ "side_effects": "side-effects.json: 262 rows of the claim tables, the r7.2 suites on the r7.3 modules, and the figures read in 9,479 parsed chunks",
+ "number_probe": {
+  "first_run": "27 rows; wrong claims accepted: r7.2 13, r7.3 2; right claims rejected: r7.2 5, r7.3 0",
+  "after_one_correction": "wrong claims accepted: r7.3 1 ('fifty thousand rupees')",
+  "limit": "written and labelled by the author of the code"
+ }
+}

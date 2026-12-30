@@ -1,0 +1,72 @@
+complete, partial, unanswered, uncertain
+  ok   answered
+  ok   completeness is not claimed
+  ok   both missing halves of a comparison are told without the model
+  ok   each gap names its period and its group
+  ok   the same gaps from the model are not repeated
+  ok   a claim for another period does not answer a named gap
+  ok   rule text without a statement is not a missing source
+  ok   its text is quoted
+  ok   the partial status stays
+  ok   no eligible rule text: not answered, no extract
+  ok   the group as the question has it, condition included, is answered
+  ok   the same claim is not an answer for all banks
+a start date that is only assumed (C93)
+  ok   the answer is partial, without a word from the model
+  ok   the assumed day is named as an assumption
+notes of the model are proposals (C96)
+  ok   a line that a shown claim answers is dropped
+  ok   a sentence about what the sources lack is never shown
+  ok   an open part is shown as the output's own, not as a gap of the sources
+  ok   a limit of the model is kept in the trace only
+reasons for leaving out (C94, C97)
+  ok   too long is a technical reason
+  ok   and never a gap in the sources
+  ok   unsupported is told as such
+  ok   the trace keeps the text and the reason
+  ok   a text cut by the r6 format: technical, and the full rule is quoted
+  ok   a right sentence of 300 characters with its exception is shown whole
+  ok   the open part is named with the words of the question, not with the rejected statement
+outputs that cannot be read
+  ok   cut at the token limit
+  ok   cut at the token limit: not blamed on the evidence
+  ok   interrupted
+  ok   interrupted: not blamed on the evidence
+  ok   not JSON
+  ok   not JSON: not blamed on the evidence
+  ok   another schema
+  ok   another schema: not blamed on the evidence
+  ok   empty
+  ok   empty: not blamed on the evidence
+  ok   a failed output without eligible text quotes nothing
+the fallback is evidence, not an answer
+  ok   an empty output with useful evidence
+  ok   it is told that it is no answer
+  ok   text for a kind of the asked group: for reference, with whom it is for
+  ok   and the reason for the refusal is the group
+  ok   a withheld claim does not come back through the extract
+source defects, whatever the model writes
+  ok   no claim
+  ok   no claim: the disputed words are never a statement
+  ok   a claim that repeats the defective words
+  ok   a claim that repeats the defective words: the disputed words are never a statement
+  ok   a claim about another sentence of the clause
+  ok   a claim about another sentence of the clause: the disputed words are never a statement
+  ok   an output that cannot be read
+  ok   an output that cannot be read: the disputed words are never a statement
+  ok   the refusal names the defect
+  ok   half of the disputed words is no rule either
+  ok   two sources that disagree are told apart from a defect
+  ok   and nothing is settled
+facts from the records and their sources (C93, B09)
+  ok   replacements and the consolidation, each with its own date
+  ok   each fact names its record
+  ok   each fact shows a source in the text
+  ok   the source list says what the record is
+  ok   one question without a replacement leaves the answer partial
+  ok   a claim that repeats a record is not told twice
+  ok   a fact whose record is not in the input is not told
+every sentence that the program adds can be traced
+  ok   all invented cases
+
+all passed

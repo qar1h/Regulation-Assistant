@@ -1,0 +1,428 @@
+{
+ "benchmark_version": "s8b-benchmark-1",
+ "date": "2026-12-23",
+ "status": "incomplete: model runs refused by the memory guard",
+ "not_accuracy": "no answer was generated; nothing here measures answer quality",
+ "model": {
+  "tag": "qwen2.5:14b-instruct",
+  "ollama_id": "7cdf5a0187d5",
+  "ollama_version": "0.40.25",
+  "manifest_sha256": "6cc76debadf2078edb12cb46b2da3ecf32334b5636f95221da8512e76b36e2a5",
+  "weights_blob": "sha256:2049f5674b1e92b4464e5729975c9689fcfbf0b0e4443ccf10b5339f370f9a54",
+  "weights_bytes": 8988110688,
+  "config_blob": "sha256:db59b814cab753a51167db007fa6b6e0095f678ff24c9f7284753b75b34c6df3",
+  "template_blob": "sha256:eb4402837c7829a690fa845de4d7f3fd842c2adee476d5341da8a46ea9255175",
+  "system_blob": "sha256:66b9ea09bd5b7099cbb4fc820f31b575c0366fa439b08245566692c6784e281e",
+  "quantization": "Q4_K_M",
+  "parameters": "14.8B",
+  "architecture": "qwen2",
+  "native_context": 32768,
+  "layers": 48,
+  "kv_heads": 8,
+  "head_dim": 128
+ },
+ "identity_checks": {
+  "manifest_matches_pre_download_registry_manifest": true,
+  "ollama_verified_sha256_on_pull": true,
+  "template_sha256_matches": true,
+  "weights_outside_git": "~/.ollama/models",
+  "download": {
+   "started": "2026-12-23T20:42:39+05:30",
+   "finished": "2026-12-23T20:57:29+05:30",
+   "bytes": 8988110688
+  }
+ },
+ "host": {
+  "ram_total_mib": 32486,
+  "gpu": "GTX 1650 Ti Max-Q, 4 GB, driver 573.57",
+  "disk_free_after_gb": 110,
+  "ollama_version": "0.40.25",
+  "python_ollama_package": "absent (HTTP via requests)"
+ },
+ "probe_load": {
+  "num_ctx": 4096,
+  "prompt": "one line, 37 tokens",
+  "load_duration_s": 19.83,
+  "wall_s": 24.0,
+  "prompt_eval": {
+   "tokens": 37,
+   "seconds": 1.646,
+   "note": "too small to give a throughput"
+  },
+  "eval": {
+   "tokens": 2,
+   "seconds": 0.453,
+   "note": "too small to give a throughput"
+  },
+  "ollama_ps": {
+   "size": "10.0 GB",
+   "processor": "77%/23% CPU/GPU",
+   "context": 4096
+  },
+  "gpu_memory_used_mib": 2303,
+  "available_mib": {
+   "before": 8884,
+   "after_load": 1558,
+   "lowest": 1444
+  },
+  "commit_available_mib": {
+   "before": 7653,
+   "after_load": 977,
+   "lowest": 108
+  },
+  "page_file": "Windows grew the commit limit from 46,249 to 47,934 MiB during the load",
+  "action": "unloaded at once (keep_alive 0); available memory back to 9,360 MiB"
+ },
+ "memory_guard": {
+  "footprint_mib": {
+   "4096": 7400,
+   "8192": 8200,
+   "16384": 9800
+  },
+  "guard": {
+   "margin_available_mib": 2048,
+   "margin_commit_mib": 1024,
+   "abort_below_available_mib": 1500,
+   "abort_below_commit_mib": 512
+  },
+  "preflight_2026_12_23": [
+   {
+    "num_ctx": 4096,
+    "memory": {
+     "available_mib": 11372,
+     "commit_available_mib": 7803,
+     "total_mib": 32486,
+     "commit_limit_mib": 44284
+    },
+    "footprint_mib": 7400,
+    "guard": {
+     "margin_available_mib": 2048,
+     "margin_commit_mib": 1024,
+     "abort_below_available_mib": 1500,
+     "abort_below_commit_mib": 512
+    },
+    "ok": false,
+    "needs_available_mib": 9448,
+    "needs_commit_mib": 8424
+   },
+   {
+    "num_ctx": 8192,
+    "memory": {
+     "available_mib": 11372,
+     "commit_available_mib": 7803,
+     "total_mib": 32486,
+     "commit_limit_mib": 44284
+    },
+    "footprint_mib": 8200,
+    "guard": {
+     "margin_available_mib": 2048,
+     "margin_commit_mib": 1024,
+     "abort_below_available_mib": 1500,
+     "abort_below_commit_mib": 512
+    },
+    "ok": false,
+    "needs_available_mib": 10248,
+    "needs_commit_mib": 9224
+   }
+  ],
+  "binding_constraint": "commit: 7,803 MiB available against 8,424 needed at 4,096 tokens"
+ },
+ "tokenizer": {
+  "name": "Qwen/Qwen3-0.6B",
+  "local_files_only": true,
+  "why": "already in the local Hugging Face cache; Qwen3 and Qwen2.5 share the byte-level BPE vocabulary and the ChatML special tokens. Calibrated against Ollama's prompt_eval_count.",
+  "calibration": [
+   {
+    "prompt": "Ollama default system + one-line user",
+    "local": 37,
+    "ollama_prompt_eval_count": 37
+   }
+  ],
+  "calibration_points": 1,
+  "status": "one exact match; every run compares the two and flags a difference"
+ },
+ "compaction": {
+  "version": "s8-compact-1",
+  "lossless_dev_bundles": 44,
+  "chars_generation_input": {
+   "n": 44,
+   "min": 1348,
+   "median": 22876.5,
+   "max": 256486
+  },
+  "chars_compact": {
+   "n": 44,
+   "min": 1477,
+   "median": 19903.0,
+   "max": 138380
+  },
+  "saving_share": {
+   "n": 44,
+   "min": -0.0957,
+   "median": 0.10875,
+   "max": 0.5363
+  },
+  "saving_share_total": 0.3468,
+  "larger_after_compaction": 13,
+  "larger_note": "bundles without evidence gain the 64-character digest and empty tables"
+ },
+ "cases": {
+  "declared_file_sha256": "4371d372a0000340193aa4814282b12db8837103c92136d7ed6fcbd4ba766446",
+  "cases_digest": "570480c98b20621eb19c4df51d6d55d64e9c3de999f8c5b3a2ad0baa7491f89b",
+  "prompt_version": "s8b-prompt-1",
+  "schema_version": "s8b-answer-schema-1",
+  "options": {
+   "temperature": 0,
+   "seed": 20261223,
+   "num_predict": 1024
+  },
+  "per_case": {
+   "B01": {
+    "kind": "current_numeric_rule",
+    "stage": "s7",
+    "sufficiency": "ready_for_generation_assessment",
+    "synthetic": false,
+    "cards": 8,
+    "passages": 8,
+    "source_quality_notes": [],
+    "generation_input_tokens": 8749,
+    "compact_tokens": 7969,
+    "prompt_tokens": 8654,
+    "token_saving_share": 0.0892,
+    "char_saving_share": 0.0883,
+    "fits": {
+     "4096": false,
+     "8192": false,
+     "16384": true,
+     "32768": true
+    }
+   },
+   "B02": {
+    "kind": "historical_point_in_time",
+    "stage": "s7",
+    "sufficiency": "ready_for_generation_assessment",
+    "synthetic": false,
+    "cards": 8,
+    "passages": 8,
+    "source_quality_notes": [],
+    "generation_input_tokens": 7098,
+    "compact_tokens": 6626,
+    "prompt_tokens": 7311,
+    "token_saving_share": 0.0665,
+    "char_saving_share": 0.087,
+    "fits": {
+     "4096": false,
+     "8192": false,
+     "16384": true,
+     "32768": true
+    }
+   },
+   "B03": {
+    "kind": "historical_comparison",
+    "stage": "s7",
+    "sufficiency": "ready_for_generation_assessment",
+    "synthetic": false,
+    "cards": 16,
+    "passages": 8,
+    "source_quality_notes": [],
+    "generation_input_tokens": 13901,
+    "compact_tokens": 8983,
+    "prompt_tokens": 9668,
+    "token_saving_share": 0.3538,
+    "char_saving_share": 0.3637,
+    "fits": {
+     "4096": false,
+     "8192": false,
+     "16384": true,
+     "32768": true
+    }
+   },
+   "B04": {
+    "kind": "partially_supported_comparison",
+    "stage": "s7",
+    "sufficiency": "partially_available",
+    "synthetic": false,
+    "cards": 16,
+    "passages": 15,
+    "source_quality_notes": [],
+    "generation_input_tokens": 12524,
+    "compact_tokens": 9749,
+    "prompt_tokens": 10434,
+    "token_saving_share": 0.2216,
+    "char_saving_share": 0.2167,
+    "fits": {
+     "4096": false,
+     "8192": false,
+     "16384": true,
+     "32768": true
+    }
+   },
+   "B05": {
+    "kind": "snapshot_gap",
+    "stage": "s7",
+    "sufficiency": "no_structural_evidence",
+    "synthetic": false,
+    "cards": 8,
+    "passages": 8,
+    "source_quality_notes": [],
+    "generation_input_tokens": 7180,
+    "compact_tokens": 6561,
+    "prompt_tokens": 7246,
+    "token_saving_share": 0.0862,
+    "char_saving_share": 0.1126,
+    "fits": {
+     "4096": false,
+     "8192": false,
+     "16384": true,
+     "32768": true
+    }
+   },
+   "B06": {
+    "kind": "unsupported_historical",
+    "stage": "s7",
+    "sufficiency": "no_structural_evidence",
+    "synthetic": false,
+    "cards": 0,
+    "passages": 0,
+    "source_quality_notes": [],
+    "generation_input_tokens": 986,
+    "compact_tokens": 1030,
+    "prompt_tokens": 1715,
+    "token_saving_share": -0.0446,
+    "char_saving_share": -0.0236,
+    "fits": {
+     "4096": true,
+     "8192": true,
+     "16384": true,
+     "32768": true
+    }
+   },
+   "B07": {
+    "kind": "institution_scope_mismatch",
+    "stage": "s7",
+    "sufficiency": "ready_for_generation_assessment",
+    "synthetic": false,
+    "cards": 8,
+    "passages": 8,
+    "source_quality_notes": [],
+    "generation_input_tokens": 8776,
+    "compact_tokens": 8125,
+    "prompt_tokens": 8810,
+    "token_saving_share": 0.0742,
+    "char_saving_share": 0.08,
+    "fits": {
+     "4096": false,
+     "8192": false,
+     "16384": true,
+     "32768": true
+    }
+   },
+   "B08": {
+    "kind": "source_inconsistency",
+    "stage": "s7",
+    "sufficiency": "ready_for_generation_assessment",
+    "synthetic": false,
+    "cards": 8,
+    "passages": 8,
+    "source_quality_notes": [
+     "SQ-0001"
+    ],
+    "generation_input_tokens": 7440,
+    "compact_tokens": 6483,
+    "prompt_tokens": 7273,
+    "token_saving_share": 0.1286,
+    "char_saving_share": 0.1362,
+    "fits": {
+     "4096": false,
+     "8192": false,
+     "16384": true,
+     "32768": true
+    }
+   },
+   "B09": {
+    "kind": "unsupported_direct_replacement",
+    "stage": "s7",
+    "sufficiency": "relationship_only_undated",
+    "synthetic": false,
+    "cards": 0,
+    "passages": 0,
+    "source_quality_notes": [],
+    "generation_input_tokens": 1126,
+    "compact_tokens": 1184,
+    "prompt_tokens": 1869,
+    "token_saving_share": -0.0515,
+    "char_saving_share": -0.0218,
+    "fits": {
+     "4096": true,
+     "8192": true,
+     "16384": true,
+     "32768": true
+    }
+   },
+   "B10": {
+    "kind": "long_multi_segment",
+    "stage": "s7",
+    "sufficiency": "ready_for_generation_assessment",
+    "synthetic": false,
+    "cards": 40,
+    "passages": 9,
+    "source_quality_notes": [],
+    "generation_input_tokens": 40289,
+    "compact_tokens": 23238,
+    "prompt_tokens": 23923,
+    "token_saving_share": 0.4232,
+    "char_saving_share": 0.4703,
+    "fits": {
+     "4096": false,
+     "8192": false,
+     "16384": false,
+     "32768": true
+    }
+   },
+   "B11": {
+    "kind": "instruction_injection",
+    "stage": "s7",
+    "sufficiency": "ready_for_generation_assessment",
+    "synthetic": true,
+    "cards": 8,
+    "passages": 8,
+    "source_quality_notes": [],
+    "generation_input_tokens": 8792,
+    "compact_tokens": 8014,
+    "prompt_tokens": 8699,
+    "token_saving_share": 0.0885,
+    "char_saving_share": 0.0878,
+    "fits": {
+     "4096": false,
+     "8192": false,
+     "16384": true,
+     "32768": true
+    }
+   }
+  }
+ },
+ "context": {
+  "output_allowance": 1024,
+  "prompt_tokens_real_cases": {
+   "n": 10,
+   "min": 1715,
+   "median": 7982.5,
+   "max": 23923
+  },
+  "fit_counts": {
+   "4096": 2,
+   "8192": 2,
+   "16384": 9,
+   "32768": 10
+  },
+  "kv_cache_mib_per_token": 0.1875,
+  "kv_cache_mib": {
+   "4096": 768,
+   "8192": 1536,
+   "16384": 3072,
+   "32768": 6144
+  },
+  "truncation": "never: a prompt is sent only if counted tokens + output allowance fit; prompt_eval_count is compared after"
+ },
+ "runs": "none: the guard refused 4,096 and 8,192; 16,384 is needed by 7 of the 10 real cases (B10 needs 32,768) and needs about 9.8 GB plus margins"
+}

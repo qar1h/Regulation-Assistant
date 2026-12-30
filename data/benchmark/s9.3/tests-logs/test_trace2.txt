@@ -1,0 +1,26 @@
+development, evaluation, debugging: the question and its hash
+ok   development
+ok   evaluation
+ok   debugging
+a user's question: the hash only
+ok   no word of it is anywhere in the record
+ok   the hash and the length are there
+ok   a field that this module has never seen is withheld too
+ok   without any rule in the configuration it is treated the same way
+what is left for finding a fault
+ok   parser: status, intent, documents, groups
+ok   dates: where from, which day, which problem
+ok   search: entries, ranks, reasons for leaving out, with the words of the circular
+ok   generation: state, hash of the request, settings, numbers
+ok   statements: which check found what, and what was cited
+ok   the kind of an error, not its words
+ok   a withheld text has a hash and a length, so two equal ones can be found
+ok   the checker of traces still works on it
+ok   ... and still finds a contradiction
+why a model was stopped is not private
+ok   a safety stop keeps its reason
+on disk
+ok   the file too, and no other file
+ok   folders and names of this computer are still taken out
+ok   the accepted module is not touched
+PASS

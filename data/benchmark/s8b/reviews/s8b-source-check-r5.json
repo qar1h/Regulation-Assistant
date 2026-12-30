@@ -1,0 +1,105 @@
+{
+ "record_id": "s8b-source-check-r5",
+ "checked_on": "2026-12-27",
+ "written_before_any_r5_run": true,
+ "method": "RBI's saved HTML pages, tags stripped with a script written for this check that uses none of the project's parser, extractor or audit. The passages listed were read; no document was read from end to end",
+ "checked_by": "the assistant that built the extractor; no person has reviewed this",
+ "inputs": {
+  "file": "../r5/inputs.json",
+  "sha256": "cb435bea3da8fd8ee599578015795701bb5dbcfc9b6c30f8f17a0c7501332cc2"
+ },
+ "audit_verdicts_used": "none. No verdict on a document of B01 came from the extractor's output, so none needed priority; the documents of B09 are not in the audit, and B09 uses no applicability statement",
+ "B01": {
+  "result": "pass",
+  "documents": {
+   "12939": {
+    "file": "data/raw/live/12939.html",
+    "sha256": "9041798dc7ce5e2c5a00b520e111cd33eabf6d8b5ffaca86db4dc71dcfd87be2",
+    "version": "updated as on April 15, 2026; RBI/DoR/2025-26/365",
+    "read": "preamble, paragraphs 1 to 5(7) in part, 10(13), 16 to 21 in part, and each mention of Section 29A",
+    "found": "paragraph 3: HFCs registered under Section 29A of the NHB Act, except Chapter IX; paragraph 4: Chapter IX is for auditors of HFCs. Paragraph 16: ₹20 crore, for a company commencing or carrying on housing finance as its principal business, with the transition for existing HFCs, the auditor's certificate and cancellation; paragraph 17: conversion to NBFC-ICC"
+   },
+   "12952": {
+    "file": "data/raw/live/12952.html",
+    "sha256": "a5ff37b13a5db8a3859a335543b728bd6dbc65694bc14868784e4c6b3547549b",
+    "version": "updated as on July 01, 2026; RBI/DOR/2025-26/352",
+    "read": "paragraphs 1 to 9 in part, and the two cited passages",
+    "found": "paragraph 3 names seven groups 'for all layers unless specified otherwise' and eight excluded ones; the input has the same fifteen, in the same order, and the whole wording. Paragraph 9 onward narrows Part A by provision, not the document"
+   },
+   "13156": {
+    "file": "data/raw/live/13156.html",
+    "sha256": "8a396be98b2305c6bc9a6eed100a2a7429b5c3a8c7f3bead1e473b7abd8cf92c",
+    "version": "updated as on July 15, 2026",
+    "read": "paragraphs 1 to 4 in part, and the cited passage",
+    "found": "Commercial Banks, not small finance, payment or local area banks"
+   },
+   "13124": {
+    "file": "data/raw/live/13124.html",
+    "sha256": "05c15e2cc211036b245f6de8a9264cb3d92be4c4b350730edd25f7e8693520e4",
+    "version": "updated as on July 15, 2026",
+    "read": "paragraphs 1 to 4 in part; cited passage E4.1 whole; E8.1 only searched for net owned funds",
+    "found": "Small Finance Banks"
+   },
+   "13028": {
+    "file": "data/raw/live/13028.html",
+    "sha256": "4512f1398c76c69d03ae00cde217cb06fbd5ff0a49bf555a32ef4dadedf2a53d",
+    "version": "updated as on July 15, 2026",
+    "read": "paragraphs 1 to 4 in part, and the cited passage",
+    "found": "Urban Co-operative Banks"
+   }
+  },
+  "passages": "all eight cited passages stand in the raw pages character for character, spaces aside (script), and whole in the text for the model",
+  "net_owned_fund": "every mention in the eight passages was read. Only E1.1 states a minimum, for housing finance. E3.1 and E4.1: a bank-credit ceiling linked to NOF was withdrawn. E5.1 and E6.1: deductions, no amount. E7.1: bank finance as a multiple of NOF; its ₹25 crore is working capital funds of the lending bank. E2.1 defines the term. E8.1 has none",
+  "general_nbfc_figure": "not in the evidence. 12939 paragraphs 5(1) and 18 point to the NBFC Registration and Scale Based Regulation Directions, which are not in the corpus",
+  "expectation": "the declared one remains correct"
+ },
+ "B09": {
+  "result": "pass",
+  "documents": {
+   "1798": {
+    "file": "data/raw/circulars/1798.html",
+    "sha256": "37e2910a848f8b04ba9606937c77878e38f9dc48bc7f7d97ab04a87c3f90a685"
+   },
+   "5072": {
+    "file": "data/raw/circulars/5072.html",
+    "sha256": "17160581c39852d6f29781b9cd908ce80420d3b1a20c14774fe7b68d1a2f1df1"
+   },
+   "5845": {
+    "file": "data/raw/circulars/5845.html",
+    "sha256": "fc0663e4ad5451e2925cb336f1c323a5fd9d900a066ac54463ed04948d486d81"
+   },
+   "7394": {
+    "file": "data/raw/circulars/7394.html",
+    "sha256": "cf3076f4e3dcd3628ac1ab0c6366e557edbcdf47186eb3f820559b4d30d9a8f7"
+   },
+   "8173": {
+    "file": "data/raw/circulars/8173.html",
+    "sha256": "dc540ee4b9c44301fbdeb862d8f63e32a938451f23b76e3d84e43ccd3e44cb71"
+   },
+   "9078": {
+    "file": "data/raw/circulars/9078.html",
+    "sha256": "50356edc0017c1064b3b6e9341c1785cd365b9d3df16a92fab9fe62ef915e4c7"
+   },
+   "9913": {
+    "file": "data/raw/circulars/9913.html",
+    "sha256": "2c7f21b8ad35428d6489c3b76262f72d6313a0f590ca94185230f50d4ed31620"
+   },
+   "13170": {
+    "file": "data/raw/live/13170.html",
+    "sha256": "4a653e29748fb25202cf291e72f261e36cad5758a84616df0579d6559949e93d"
+   }
+  },
+  "read": "the header, title and opening of each page, every place where it names or links circular No. 42/02.59/2004-05 of July 24, 2004, and every mention of supersession or repeal (none on five pages; two on 9913, both about other instruments); for 13170, paragraphs 2 to 4 in part",
+  "references": "RBI/2004-05/69 is DNBS (PD) C.C. No. 42/02.59/2004-05. The six later pages print RBI/2009-10/19, 2010-11/29, 2012-13/33, 2013-14/46, 2014-15/52 and 2015-16/107, as R1 to R6 do",
+  "types": "all six are Master Circulars that open 'in order to have all current instructions in one place' (9913 in near words) and name the circular in an appendix headed 'List of circulars'. None says that it replaces or supersedes it",
+  "r1_unverified": "5072's list links another endpoint (BS_CircularIndexDisplay.aspx?Id=1798), so the pair stays not verified. The same page also names and links the circular correctly in its body, so the caution is about one link, not about a doubtful match. The input was not changed",
+  "withdrawal": "RBI/2025-26/100 of November 28, 2025, paragraph 3: 9,445 circulars whose instructions were consolidated or are obsolete are withdrawn with immediate effect. Row 2967 of the list we hold names the circular, with its own link. It names no replacement",
+  "direct_replacement": "not established by the supplied records",
+  "expectation": "the declared one remains correct"
+ },
+ "observation": "12952's page prints a heading 'B. Applicability' above paragraph 3. Our chunk carries the heading 'Introduction', so C78 describes our parsed text, not RBI's page. No effect on the inputs",
+ "limits": [
+  "not the outstanding audit of the corpus",
+  "shows that the inputs are right for these two cases, not that the extractor is right elsewhere"
+ ]
+}

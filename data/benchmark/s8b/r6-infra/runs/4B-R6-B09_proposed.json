@@ -1,0 +1,17 @@
+{
+ "run_id": "4B-R6-B09",
+ "stage": "proposed",
+ "stages_version": "s8b-run-stages-1",
+ "response_sha256": "09a896c2c670f7138172b9f978d34ea3374783e583e3d5f58bf00bc7abf8a416",
+ "note": "the model's own fields, before any check. null: the output is not readable JSON",
+ "fields": {
+  "claims": [],
+  "conflicts": [],
+  "limits": [],
+  "not_answered": [
+   "Which circular replaced RBI/2004-05/69?",
+   "The relationship between RBI/2004-05/69 and another circular is not established with certainty due to missing or uncertain records."
+  ]
+ },
+ "raw_text": "{\n  \"claims\": [],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": [\n    \"Which circular replaced RBI/2004-05/69?\",\n    \"The relationship between RBI/2004-05/69 and another circular is not established with certainty due to missing or uncertain records.\"\n  ]\n}"
+}

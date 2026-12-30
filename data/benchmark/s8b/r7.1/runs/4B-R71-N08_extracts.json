@@ -1,0 +1,91 @@
+{
+ "run_id": "4B-R71-N08",
+ "stage": "extracts",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "6a8bd5489d73843809b3f5d17f35e40e63005e3b8364d9138e8f5b486b827393",
+ "note": "quoted evidence, not an answer; it never raises the status",
+ "extracts": [
+  {
+   "kind": "rule_text_for_asked_group",
+   "text": "4. From 1 May 2077, a housing finance company shall complete a recovery test of its borrower-ledger backups at least once every nine calendar months.",
+   "text_span": [
+    0,
+    149
+   ],
+   "piece_id": "E2.1:p1",
+   "card_id": "E2",
+   "characters": 149,
+   "sources": [
+    {
+     "id": "E2.1",
+     "document_id": 941013,
+     "reference": "FICTION/AVENFOLD/BLR-86",
+     "title": "Avenfold Borrower Ledger Recovery Circular",
+     "clause": "4. Test interval for housing finance companies",
+     "issued": "2077-02-09",
+     "scope_statement": "This Circular applies to non-banking financial companies, including housing finance companies."
+    }
+   ],
+   "periods": [
+    "6 November 2077"
+   ],
+   "dates": {
+    "valid_from": "2077-05-01",
+    "valid_until": null,
+    "start_established": true,
+    "start_dates": [
+     {
+      "unit_id": "941013::backup-4",
+      "effective_from": "2077-05-01",
+      "start_date_state": "established",
+      "established": true
+     }
+    ],
+    "text_as_of": [
+     "2077-02-09"
+    ],
+    "revised_in_place": false
+   },
+   "applicability": {
+    "state": "stated",
+    "statement": "This Circular applies to non-banking financial companies, including housing finance companies.",
+    "asked_groups": [
+     {
+      "group": "housing finance companies (HFCs)",
+      "outcome": "match"
+     },
+     {
+      "group": "NBFCs",
+      "outcome": "match"
+     }
+    ]
+   },
+   "reasons": [],
+   "warnings": [],
+   "supports_an_answer": false,
+   "relevance": {
+    "question_words": [
+     "often",
+     "recovery",
+     "tests",
+     "borrower",
+     "ledger",
+     "backups"
+    ],
+    "found": [
+     "recovery",
+     "tests",
+     "borrower",
+     "ledger",
+     "backups"
+    ],
+    "means": "shared words only; it does not show that the passage answers the question"
+   },
+   "roles": [
+    "applicable_rule_evidence"
+   ]
+  }
+ ],
+ "not_quoted": [],
+ "left_out": []
+}

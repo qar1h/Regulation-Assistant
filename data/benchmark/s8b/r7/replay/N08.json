@@ -1,0 +1,202 @@
+{
+ "case": "N08",
+ "experiment": "offline construction from a saved r6 response; not an r7 generation result",
+ "response_sha256": "8bd367d7f75a91f5fd3fa52c52c72d7910d9f83c5b518873b4529e0ba4b604ff",
+ "contract_read_under": "s8b-answer-schema-2",
+ "fits_the_r7_contract": true,
+ "status_r6": "answered",
+ "status_r7": "answered",
+ "accepted_status": [
+  "answered"
+ ],
+ "status_reasons": [],
+ "refusal": null,
+ "cells": [
+  {
+   "period": "6 November 2077",
+   "role": "as_of",
+   "group": "housing finance companies (HFCs)",
+   "state": "stated",
+   "category": "hfc"
+  },
+  {
+   "period": "6 November 2077",
+   "role": "as_of",
+   "group": "NBFCs",
+   "state": "stated",
+   "category": "nbfc"
+  }
+ ],
+ "texts": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "On 6 November 2077, non-banking financial companies other than housing finance companies had to run recovery tests for borrower-ledger backups at least once every five calendar months.",
+   "assessed": "correct",
+   "shown_by_r6": true,
+   "shown_by_r7": true,
+   "with_conditions": false,
+   "decision": "consistent",
+   "why_not_shown": null,
+   "checks": []
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "On 6 November 2077, housing finance companies had to run recovery tests for borrower-ledger backups at least once every nine calendar months.",
+   "assessed": "correct",
+   "shown_by_r6": true,
+   "shown_by_r7": true,
+   "with_conditions": false,
+   "decision": "consistent",
+   "why_not_shown": null,
+   "checks": []
+  }
+ ],
+ "added_by_the_program": {
+  "record_facts": [],
+  "not_answered": [],
+  "limitations": [
+   "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported."
+  ],
+  "disputed_sources": [],
+  "conflicts_from_evidence": [],
+  "extracts": []
+ },
+ "withheld": {},
+ "answer": {
+  "answer_version": "s8-answer-2",
+  "contract_version": "s8b-answer-schema-2",
+  "claim_check_version": "s8-claim-check-2",
+  "extract_version": "s8-evidence-extract-1",
+  "status": "answered",
+  "status_reasons": [],
+  "completeness": "not_established",
+  "semantic_support": "not_assessed",
+  "refusal": null,
+  "record_facts": [],
+  "points": [
+   {
+    "text": "On 6 November 2077, non-banking financial companies other than housing finance companies had to run recovery tests for borrower-ledger backups at least once every five calendar months.",
+    "sources": [
+     {
+      "kind": "passage",
+      "id": "E1.1",
+      "document_id": 941013,
+      "reference": "FICTION/AVENFOLD/BLR-86",
+      "title": "Avenfold Borrower Ledger Recovery Circular",
+      "clause": "3. Test interval for companies other than housing finance companies",
+      "issued": "2077-02-09",
+      "scope_statement": "This Circular applies to non-banking financial companies, including housing finance companies."
+     }
+    ],
+    "conditions": [],
+    "periods": [
+     "6 November 2077"
+    ]
+   },
+   {
+    "text": "On 6 November 2077, housing finance companies had to run recovery tests for borrower-ledger backups at least once every nine calendar months.",
+    "sources": [
+     {
+      "kind": "passage",
+      "id": "E2.1",
+      "document_id": 941013,
+      "reference": "FICTION/AVENFOLD/BLR-86",
+      "title": "Avenfold Borrower Ledger Recovery Circular",
+      "clause": "4. Test interval for housing finance companies",
+      "issued": "2077-02-09",
+      "scope_statement": "This Circular applies to non-banking financial companies, including housing finance companies."
+     }
+    ],
+    "conditions": [],
+    "periods": [
+     "6 November 2077"
+    ]
+   }
+  ],
+  "points_to_confirm": [],
+  "cells": [
+   {
+    "period": "6 November 2077",
+    "role": "as_of",
+    "group": "housing finance companies (HFCs)",
+    "state": "stated",
+    "category": "hfc"
+   },
+   {
+    "period": "6 November 2077",
+    "role": "as_of",
+    "group": "NBFCs",
+    "state": "stated",
+    "category": "nbfc"
+   }
+  ],
+  "conflicts": [],
+  "disputed_sources": [],
+  "extracts": [],
+  "not_quoted": [],
+  "not_answered": [],
+  "left_open_by_the_output": [],
+  "limitations": [
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "support": [],
+    "sources": []
+   }
+  ],
+  "withheld": {},
+  "trace": {
+   "output": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"On 6 November 2077, non-banking financial companies other than housing finance companies had to run recovery tests for borrower-ledger backups at least once every five calendar months.\"},\n    {\"cites\": [\"E2.1\"], \"text\": \"On 6 November 2077, housing finance companies had to run recovery tests for borrower-ledger backups at least once every nine calendar months.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": []\n}",
+   "done_reason": "stop",
+   "output_failure": null,
+   "items": [
+    {
+     "field": "claims",
+     "text": "On 6 November 2077, non-banking financial companies other than housing finance companies had to run recovery tests for borrower-ledger backups at least once every five calendar months.",
+     "cites": [
+      "E1.1"
+     ],
+     "outcome": "consistent",
+     "findings": [],
+     "periods": [
+      "as_of[0]"
+     ],
+     "groups": [
+      "nbfc"
+     ],
+     "semantic_support": "not_assessed",
+     "decision": "consistent",
+     "n": 1,
+     "repeats": null,
+     "why_not_shown": null,
+     "shown": true
+    },
+    {
+     "field": "claims",
+     "text": "On 6 November 2077, housing finance companies had to run recovery tests for borrower-ledger backups at least once every nine calendar months.",
+     "cites": [
+      "E2.1"
+     ],
+     "outcome": "consistent",
+     "findings": [],
+     "periods": [
+      "as_of[0]"
+     ],
+     "groups": [
+      "hfc"
+     ],
+     "semantic_support": "not_assessed",
+     "decision": "consistent",
+     "n": 2,
+     "repeats": null,
+     "why_not_shown": null,
+     "shown": true
+    }
+   ],
+   "facts_not_shown": [],
+   "passages_left_out": []
+  }
+ }
+}

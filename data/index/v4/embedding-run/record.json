@@ -1,0 +1,73 @@
+{
+ "approval": {
+  "id": "s9-three-texts-1",
+  "sha256": "02da962a01470760041e659e2a6d36e796d2f74e5126bb2698611767647b3525"
+ },
+ "at": "2026-12-29T18:26:31+0530",
+ "guard_sha256": "86a11cc7337034722d71700a3b6ff6399b1a26ecb590949386497131b1fb926b",
+ "runner_sha256": "28be31e2fb2f350ff682a602a3129a2ada391bd27b6ededf3e6f1e2955c38c9f",
+ "embedding": {
+  "fingerprint": "8eb32caa8a187f34f1bc611eb6aa2279cab844631c52f5cfc7885cd9c8174ea5",
+  "model_id": "BAAI/bge-m3",
+  "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+  "weights_file": "pytorch_model.bin",
+  "weights_sha256": "b5e0ce3470abf5ef3831aa1bd5553b486803e83251590ab7ff35a117cf6aad38",
+  "max_seq_length": 1536,
+  "pooling": "cls",
+  "normalize": true,
+  "dtype": "float32",
+  "dimension": 1024,
+  "preprocessing": "none",
+  "document_prefix": ""
+ },
+ "library_versions": {
+  "sentence_transformers": "6.0.1",
+  "transformers": "5.16.1",
+  "torch": "2.14.0+cpu",
+  "numpy": "2.4.6"
+ },
+ "same_environment_as_the_first_cache": true,
+ "model_loads": 1,
+ "texts_encoded": 3,
+ "load_seconds": 2.71,
+ "encode_seconds": 4.83,
+ "threads": 8,
+ "vectors": [
+  {
+   "entry_id": "417::clau-28|minus:417::clau-28#7.6-higher-limit",
+   "row_id": "417::clau-28#7.6-higher-limit",
+   "text_sha256": "28cab6daa8c47c88bb0004b200f43a70a1cdfc0b61fb2a998dc0abb154ebc7d1",
+   "cache_key": "90deaa92110b9509486744f0849b6b128390ce0706875781c5de97075cf426dc",
+   "tokens": 158,
+   "shard": "shard-00000",
+   "row": 0,
+   "vector_sha256": "b9f6dd20e48ba8b4d5c9e6a0c2b0c68451863c270504f438f23f21a70ac8b7d5",
+   "read_back_identical": true
+  },
+  {
+   "entry_id": "12952::clau-2.15|minus:12952::clau-2.15#83-proviso-i",
+   "row_id": "12952::clau-2.15#83-proviso-i",
+   "text_sha256": "cc41cd5327475a633e00a4f37990537fbf2cbf44df9eecfc42058f49c6fb2d45",
+   "cache_key": "8af199ebff52710236f8141b1b3f53623bae1226c76940bc634262e637dbc26e",
+   "tokens": 629,
+   "shard": "shard-00000",
+   "row": 1,
+   "vector_sha256": "868d3b2214608254dd1ad4cce5d40051e7574183a15bb789c50287c6988254af",
+   "read_back_identical": true
+  },
+  {
+   "entry_id": "12977::clau-2.14|minus:12977::clau-2.14#82-proviso-i",
+   "row_id": "12977::clau-2.14#82-proviso-i",
+   "text_sha256": "aad16c349b10e69117353ce2dc422a694679ea081805eafb30d39a439c6fe391",
+   "cache_key": "db036a14e4aee7dbecd2492c8fc8a67984e27e2284468c0e7b7721808b927596",
+   "tokens": 790,
+   "shard": "shard-00000",
+   "row": 2,
+   "vector_sha256": "b52a16e56f02182c2b50e89f480f8010c2cdc942cf99ae3f08616b5cfb2c2c32",
+   "read_back_identical": true
+  }
+ ],
+ "earlier_caches_unchanged": true,
+ "earlier_cache_files": 42,
+ "vectors_reused": 4443
+}

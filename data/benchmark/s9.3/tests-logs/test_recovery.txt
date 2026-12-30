@@ -1,0 +1,21 @@
+the protected files
+ok   both are those of the list of 29 December
+ok   the revised pipeline is kept as the freeze of 30 December names it
+ok   the successor differs from it in names only
+both smoke freezes, the questions, the stop
+ok   the freezes are unchanged
+ok   the questions are those of both freezes
+ok   no smoke question was started
+ok   the thermal stop is there, byte for byte, with the time of its writing
+the way to a real model
+ok   only the successor opens the lock
+ok   the restored file opens nothing
+ok   without a running guard every model is locked
+ok   the successor has the corrected evidence roles
+a thermal stop ends every question of the successor as it is now, also one that needs no model
+ok   the outcome is a safety interruption, and nothing was read
+what an unread date range needs (an invented question of the same form as S1)
+ok   it is read without the days of the index, is sent back, and no single day is put in its place
+ok   the refusal is made without entries, store, encoder or lookup
+ok   no store and no model library was loaded in this process
+PASS

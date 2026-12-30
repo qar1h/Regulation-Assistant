@@ -1,0 +1,42 @@
+{
+ "algorithm": "sha256",
+ "paths": "relative to the repository root",
+ "manifest_id": "s9.2-protected-1",
+ "created": "2026-12-30",
+ "limits": "records the state on the day it was created, before any smoke question ran. It approves nothing and does not verify any earlier state",
+ "extends": {
+  "file": "protected-s9.1-1.json",
+  "sha256": "396aa50d046082fc56f932dc1ec4651d271724cd9dd382f3365ae8f5a6db1ce8"
+ },
+ "replaces_in_that_list": [
+  "src/pipeline2.py",
+  "tests/test_pipeline2.py"
+ ],
+ "not_listed": "growing notes, the guard log, test logs, and what a smoke question writes",
+ "files": {
+  "data/benchmark/s9.2/before/operations.yaml": "fee8eb2fafeb9830d29cedd2f5b1aae9132ceadbcc4350a25ba27b7737648f98",
+  "data/benchmark/s9.2/before/pipeline2.py": "9da4cde6a7a9fb2dbd8edfd7626c0cca4f4dc2ed772b31ab95c4620687faed76",
+  "data/benchmark/s9.2/before/test_pipeline2.py": "2379c1b5710aee2f2c19b37698ebf2c82fa498ce220980472be2292e1907cf01",
+  "data/benchmark/s9.2/smoke/approval.json": "81c36a0dcffd020e89ed1795def8d8b419c34b26031ccdaac7e97d85b8579fbd",
+  "data/benchmark/s9.2/smoke/differences.json": "d15d33639609237d2771080396f3c34d19cf5c2faafcff54f69ad2e5c41ad832",
+  "data/benchmark/s9.2/smoke/environment.ps1": "f75bb59e9b11c51d8b3d71584c1d1b1cf95d5dc6a3c363acdf34f3d1114bcf8c",
+  "data/benchmark/s9.2/smoke/freeze.json": "4b70d913983791185504d3791d7f24528c92c1d7852fe8c624d8b0e283fbeaa8",
+  "data/benchmark/s9.2/smoke/questions.json": "182d4acb1e639df3424ab2d5ad0a20df3f07015dbb675939beded8e2269ebc6a",
+  "operations.yaml": "730ca734df997da45711caea2e0dc6d35f627878e3199e70f85809135ae5832c",
+  "src/__init__.py": "944db764ee24ab3b3c8554ff5eac3735223ac5a63723a74fa210bd024a488472",
+  "src/generate/answer_build8.py": "cbde179218355597e20cc3686b9aafea3c54a3ce93a0edfb9d1ccc0d90db6b56",
+  "src/generate/benchmark_smoke2.py": "dd95eceabd8df273f3d477d349c7c2b14bfb14c2a5265d199ccf4d1c1a0276ab",
+  "src/generate/component3.py": "db0279a90b06133528e7e40b9af746a6c0606e732bb7f3cd49888b2363e588b8",
+  "src/generate/evidence_v4.py": "01a1ccf54322e23cc66d8c4ca7dab801b851470993c55fa8a25b6cf9b2ccb522",
+  "src/generate/model_view8.py": "0ee591aee50a7c75f4d69029f5a124ddc97be678018a2c5e74dfa053e380b836",
+  "src/model_gate.py": "800fe83feb6f51c585ec9d353ba6916926801b8ec520b8ea7a8b34c435cecb4f",
+  "src/pipeline2.py": "19da6c71dd4b57d2cdc500d52821fe5cee34a904173088462603683b675b8d43",
+  "src/thermal2.py": "f763e1565d88fd8859556483546c92ef4f15869d3fd47ee2ad668ad7a231f11b",
+  "tests/rig_v5.py": "bcf6a391cb874e10dbfaa235e217d49e6191f290e293c79ed873f86d7221eecc",
+  "tests/test_evidence_roles.py": "dd54bf17bbe5e34eb922fbcfd1580ea2422f9410070a15ec6bf232a482232e3f",
+  "tests/test_model_gate.py": "49fe0ec721e59abd6dae0b84d5dd5575c39594c8e9c295b9e4ba016977745c5b",
+  "tests/test_pipeline2.py": "e0f9b1b1e4dc7a626bcc1cdd43e5ac001181caa37957d4c6d5cf7b84864d2516",
+  "tests/test_smoke2.py": "f85a8f003e29dbac12d59db91775e8b904b7a23e7ec06ab669972e0e3f5fff30",
+  "tests/test_thermal_policy.py": "f523a8f910bbe5c3b696dd4b28dff3f464c64ec03fae5de697e19920618af2b5"
+ }
+}

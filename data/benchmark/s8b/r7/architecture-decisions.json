@@ -1,0 +1,35 @@
+{
+ "record_id": "s8b-r7-architecture-decisions-1",
+ "recorded": "2026-12-28",
+ "source": "brief 'S8-B - Consolidated r7 generation architecture correction' of the architecture review",
+ "decisions": {
+  "r6_benchmark": "complete, accepted as a valid development experiment",
+  "r6_architecture": "not accepted as the final generation architecture",
+  "r7": "one bounded corrective revision approved: length limits, claim checking, source defects, evidence-first fallback, status and gaps, provenance",
+  "generation": "not approved in this task; no model of any kind may be loaded",
+  "fallback": "approved: source extracts may be shown when no reliable interpreted claim can be. This is no permission to treat a retrieved passage as an answer",
+  "kept": "qwen3:4b-instruct, Q4_K_M, temperature 0, the seed, the runtime settings, 1,024 output tokens, 256 tokens of context safety",
+  "C91_C92": "approved for a separate bounded eligibility task (draft documents, provisions with their own end). Not part of r7. DEV-13 and DEV-14 stay blocked",
+  "next_independent_check": "four fresh cases, written separately after the r7 freeze",
+  "relationship_bypass": "answering relationship questions without generation is not approved"
+ },
+ "preserved_findings_of_the_r6_benchmark": {
+  "full_acceptance": "3 of 8 independently authored cases (N04, N06, N08)",
+  "content_correct": {"raw": "2 of 8", "final": "3 of 8"},
+  "required_points_fully_met": {"raw": "19 of 28", "final": "18 of 28"},
+  "correct_texts": {"generated": 17, "shown": 14, "withheld": 3},
+  "incorrect_texts": {"generated": 8, "shown": 6, "withheld": 2, "withheld_for_their_content": 1},
+  "unresolved_texts": {"generated": 3, "withheld": 3},
+  "withheld_texts_hit_by_length_limits": "6 of 8",
+  "not_answered_statements": {"generated": 6, "false": 4, "false_and_shown": 4},
+  "N05": "a duty that no source holds, shown with a genuine citation",
+  "B01": "avoids the broad NBFC error, but omits the supported figure for housing finance companies without need",
+  "B09": "the substantive answer came mainly from the program, not from the model",
+  "human_validation": "none"
+ },
+ "limits_on_use": [
+  "N01 to N08 are regression cases for r7 and may never be called unseen again",
+  "the earlier synthetic cases and the independent cases differ in question, evidence, prompt and format: no controlled improvement may be claimed from comparing them"
+ ],
+ "historical_files_changed": []
+}

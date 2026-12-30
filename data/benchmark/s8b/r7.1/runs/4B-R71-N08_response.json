@@ -1,0 +1,56 @@
+{
+ "text": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"On 6 November 2077, non-banking financial companies other than housing finance companies had to run a recovery test for borrower-ledger backups at least once every five calendar months.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": []\n}",
+ "thinking_text": "",
+ "done_reason": "stop",
+ "interrupted": null,
+ "streamed_pieces": 82,
+ "request_sent_at": 1798413304.1934533,
+ "stopped_at_time_limit": false,
+ "reached_output_limit": false,
+ "wall_total_s": 13.753899100003764,
+ "ttft_s": 6.916621500000474,
+ "load_s": 0.0085678,
+ "prompt_eval_count": 1081,
+ "prompt_eval_s": 6.8899,
+ "prompt_tps": 156.89632650691593,
+ "eval_count": 83,
+ "eval_s": 6.83706,
+ "gen_tps": 12.139720874176913,
+ "total_s": 13.7494936,
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024,
+  "num_ctx": 4096
+ },
+ "request_fields": {
+  "model": "qwen3:4b-instruct",
+  "stream": true,
+  "keep_alive": "30m",
+  "options": {
+   "temperature": 0,
+   "seed": 20261223,
+   "num_predict": 1024,
+   "num_ctx": 4096
+  },
+  "format_sha256": "936db66f37d9f4ba7e74b4a995ae6a1ec10d5781d03d26f85bb7108bf67bccfc",
+  "body_sha256": "1cdc80df38c7c9101d17de6572d7bc88a8e22a825d3cfff477c83cf36e06410a"
+ },
+ "final_chunk": {
+  "model": "qwen3:4b-instruct",
+  "created_at": "2026-12-27T23:15:17.9474161Z",
+  "message": {
+   "role": "assistant",
+   "content": ""
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 13749493600,
+  "load_duration": 8567800,
+  "prompt_eval_count": 1081,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 6889900000,
+  "eval_count": 83,
+  "eval_duration": 6837060000
+ }
+}

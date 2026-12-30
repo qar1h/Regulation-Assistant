@@ -1,0 +1,102 @@
+{
+ "record_id": "s8b-r72-offline-verification",
+ "created": "2026-12-28",
+ "models": "none loaded; the 4B's tokenizer offline, for counts",
+ "suites": {
+  "test_claim_check3": {
+   "exit_code": 0,
+   "passed": 52,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_answer_build4": {
+   "exit_code": 0,
+   "passed": 78,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_benchmark_runner_r72": {
+   "exit_code": 0,
+   "passed": 28,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_claim_check": {
+   "exit_code": 0,
+   "passed": 27,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_claim_check2": {
+   "exit_code": 0,
+   "passed": 4,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_answer_build2": {
+   "exit_code": 0,
+   "passed": 61,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_answer_build3": {
+   "exit_code": 0,
+   "passed": 42,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_evidence_extract": {
+   "exit_code": 0,
+   "passed": 31,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_answer_contract3": {
+   "exit_code": 0,
+   "passed": 20,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_benchmark_r7": {
+   "exit_code": 0,
+   "passed": 47,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_case_loader": {
+   "exit_code": 0,
+   "passed": 120,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_benchmark_runner_r71": {
+   "exit_code": 0,
+   "passed": 77,
+   "failed": 0,
+   "skipped": 0
+  },
+  "test_r7_freeze": {
+   "exit_code": 0,
+   "passed": 17,
+   "failed": 0,
+   "skipped": 0
+  }
+ },
+ "totals": {
+  "suites": 13,
+  "passed": 604,
+  "failed": 0,
+  "skipped": 0
+ },
+ "after_the_freeze": "tests.test_r72_freeze; its result is in the review packet",
+ "deselected": {
+  "model_free_suites_not_run_again": 32,
+  "why": "r7.2 adds files beside the frozen ones and changes no shared module",
+  "suites_that_need_gold_data_a_model_or_the_index": 12
+ },
+ "probe_of_open_parts": {
+  "first": "18 lines, 4 errors, 2 of them a gap called answered; three causes corrected",
+  "second": "16 new lines, 0 errors, nothing changed after it",
+  "limit": "written and labelled by the author of the code"
+ }
+}

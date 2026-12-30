@@ -1,0 +1,47 @@
+Traceback (most recent call last):
+  File "<frozen runpy>", line 198, in _run_module_as_main
+  File "<frozen runpy>", line 88, in _run_code
+  File "<home>\CODES\regulation_assistant\tests\test_r6_infrastructure.py", line 102, in <module>
+    sys.exit(main())
+             ^^^^^^
+  File "<home>\CODES\regulation_assistant\tests\test_r6_infrastructure.py", line 86, in main
+    check("the new list keeps the 576 files and all are unchanged", (len(old["files"]), {p: m["files"].get(p) for p in old["files"]} == old["files"], [p for p, h in m["files"].items() if sha(ROOT / p) != h]), (576, True, []))
+                                                                                                                                                      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\CODES\regulation_assistant\tests\test_r6_infrastructure.py", line 86, in <listcomp>
+    check("the new list keeps the 576 files and all are unchanged", (len(old["files"]), {p: m["files"].get(p) for p in old["files"]} == old["files"], [p for p, h in m["files"].items() if sha(ROOT / p) != h]), (576, True, []))
+                                                                                                                                                                                           ^^^^^^^^^^^^^
+  File "<home>\CODES\regulation_assistant\tests\test_r6_infrastructure.py", line 21, in <lambda>
+    sha = lambda p: hashlib.sha256(Path(p).read_bytes()).hexdigest()
+                                   ^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Local\Programs\Python\Python311\Lib\pathlib.py", line 1050, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "<home>\AppData\Local\Programs\Python\Python311\Lib\pathlib.py", line 1044, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "<home>\CODES\regulation_assistant\tests\offline\guard\sitecustomize.py", line 46, in _hook
+    raise PermissionError(f"guard: {why} may not be opened")
+PermissionError: guard: evaluation data may not be opened
+the author's folder
+  ok   three pages and one example
+  ok   the specification is the frozen one, byte for byte
+  ok   the example passes the check
+  ok   the format page has every field and word of both formats
+  ok   nothing of earlier cases, results, the checker or gold questions
+  ok   the author does not see the command for the reviewer
+   independent cases delivered so far: 8
+the scope review
+  ok   exactly the 13 listed documents
+  ok   each was read from the saved page
+  ok   every quotation stands on its page
+  ok   the blocked cases are those of the review
+  ok   no other input uses a finding's document as evidence
+  ok   it does not claim a person's review
+the infrastructure freeze
+  ok   every frozen file is as frozen
+  ok   it covers all code that the runner, the loader and the form can import, but for the pins
+  ok   the contract freeze is named and unchanged
+  ok   the versions are the current ones
+  ok   it covers the author's folder and the assessment page
+  ok   the freeze itself authorises nothing
+   approvals pinned at present: ['s8b-r6-pilot', 's8b-r6-acceptance']

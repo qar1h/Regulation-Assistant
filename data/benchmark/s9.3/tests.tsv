@@ -1,0 +1,7 @@
+test_recovery	0	16	0	2
+test_dated_actions	0	40	0	1
+test_thermal	0	57	0	5
+test_thermal_policy	0	64	0	5
+test_trace2	0	21	0	1
+test_range_guard	0	52	0	5
+test_pipeline_config	0	15	0	2

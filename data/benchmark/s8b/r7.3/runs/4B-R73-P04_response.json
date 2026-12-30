@@ -1,0 +1,56 @@
+{
+ "text": "{\n  \"claims\": [\n    {\"cites\": [\"R1\"], \"text\": \"The Escrow Reconciliation Circular (MEREVALE-ESCROW-037) was replaced by the Escrow Safeguarding Directions (MEREVALE-ESCROW-064), as stated in the relationship between circular 941677 and the reference to MEREVALE-ESCROW-037A, issued on 2065-04-08 and effective from 2065-05-01.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": []\n}",
+ "thinking_text": "",
+ "done_reason": "stop",
+ "interrupted": null,
+ "streamed_pieces": 142,
+ "request_sent_at": 1798502604.418813,
+ "stopped_at_time_limit": false,
+ "reached_output_limit": false,
+ "wall_total_s": 20.087364600010915,
+ "ttft_s": 6.455241699994076,
+ "load_s": 0.0067723,
+ "prompt_eval_count": 984,
+ "prompt_eval_s": 6.43244,
+ "prompt_tps": 152.97460994583705,
+ "eval_count": 143,
+ "eval_s": 13.631885,
+ "gen_tps": 10.490111969107721,
+ "total_s": 20.0838141,
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024,
+  "num_ctx": 4096
+ },
+ "request_fields": {
+  "model": "qwen3:4b-instruct",
+  "stream": true,
+  "keep_alive": "30m",
+  "options": {
+   "temperature": 0,
+   "seed": 20261223,
+   "num_predict": 1024,
+   "num_ctx": 4096
+  },
+  "format_sha256": "4d7a31944103aa48894bd2ad18198f90e03c33e47e0fda22069bd43336e2b882",
+  "body_sha256": "bfe37b34e6986ca42ea40c2f774c436767fc67cf7dcb61f46814406e81bb6fa9"
+ },
+ "final_chunk": {
+  "model": "qwen3:4b-instruct",
+  "created_at": "2026-12-29T00:03:44.5059845Z",
+  "message": {
+   "role": "assistant",
+   "content": ""
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 20083814100,
+  "load_duration": 6772300,
+  "prompt_eval_count": 984,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 6432440000,
+  "eval_count": 143,
+  "eval_duration": 13631885000
+ }
+}

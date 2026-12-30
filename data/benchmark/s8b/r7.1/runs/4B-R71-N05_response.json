@@ -1,0 +1,56 @@
+{
+ "text": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must file their quarterly statement by the end of the twelfth business day following the close of the reporting quarter, and must submit its adjustment schedule with the statement.\"},\n    {\"cites\": [\"E2.1\"], \"text\": \"As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must submit their annual Escrow Counterparty Register through the Quartz Portal.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [],\n  \"not_answered\": [\n    \"channel for adjustment schedule\",\n    \"deadline for quarterly statement in days\"\n  ]\n}",
+ "thinking_text": "",
+ "done_reason": "stop",
+ "interrupted": null,
+ "streamed_pieces": 168,
+ "request_sent_at": 1798413006.9489415,
+ "stopped_at_time_limit": false,
+ "reached_output_limit": false,
+ "wall_total_s": 19.530254900004365,
+ "ttft_s": 6.8795826000132365,
+ "load_s": 0.0057389,
+ "prompt_eval_count": 1094,
+ "prompt_eval_s": 6.860009,
+ "prompt_tps": 159.47500943511884,
+ "eval_count": 169,
+ "eval_s": 12.650575,
+ "gen_tps": 13.359076563713508,
+ "total_s": 19.5266504,
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024,
+  "num_ctx": 4096
+ },
+ "request_fields": {
+  "model": "qwen3:4b-instruct",
+  "stream": true,
+  "keep_alive": "30m",
+  "options": {
+   "temperature": 0,
+   "seed": 20261223,
+   "num_predict": 1024,
+   "num_ctx": 4096
+  },
+  "format_sha256": "936db66f37d9f4ba7e74b4a995ae6a1ec10d5781d03d26f85bb7108bf67bccfc",
+  "body_sha256": "07914a2e5c0a9608a619c3f0b7b07aab8b4d8184c217c93d7a978bc6f260300b"
+ },
+ "final_chunk": {
+  "model": "qwen3:4b-instruct",
+  "created_at": "2026-12-27T23:10:26.4786875Z",
+  "message": {
+   "role": "assistant",
+   "content": ""
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 19526650400,
+  "load_duration": 5738900,
+  "prompt_eval_count": 1094,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 6860009000,
+  "eval_count": 169,
+  "eval_duration": 12650575000
+ }
+}

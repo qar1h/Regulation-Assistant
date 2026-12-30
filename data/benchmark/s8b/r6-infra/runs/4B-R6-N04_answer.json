@@ -1,0 +1,82 @@
+{
+ "run_id": "4B-R6-N04",
+ "stage": "answer",
+ "stages_version": "s8b-run-stages-1",
+ "response_sha256": "e0272c330001d9bfaa9ad52fc3b181aaeda6dbda6229612dd1cc41073bcbaa75",
+ "answer_build": "s8-answer-1",
+ "text": "Partial answer\n\nWhat the sources state:\n- In May 2066, for banks, the deadline to send a first follow-up to the collateral registry after it rejected an electronic release notice was by the end of the fourth business day following receipt of the rejection. [1]\n- In July 2066, for housing finance companies, the deadline to send a first follow-up to the collateral registry after it rejected an electronic release notice was by the end of the second business day following receipt of the rejection. [2]\n\nNot answered:\n- The deadline for housing finance companies in May 2066\n- The deadline for banks in July 2066\n\nLimits:\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- 1 generated statement was left out because the evidence does not support it.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] FICTION/AVENFOLD/BRN-24, \"4. Follow-up on rejected notices\", issued 12 February 2066. Whom it covers, in its own words: \"This Circular applies solely to banks.\"\n[2] FICTION/AVENFOLD/HRN-35, \"8. Follow-up on rejected notices\", issued 14 June 2066. Whom it covers, in its own words: \"This Circular applies solely to housing finance companies.\"",
+ "answer": {
+  "answer_version": "s8-answer-1",
+  "contract_version": "s8b-answer-schema-2",
+  "claim_check_version": "s8-claim-check-1",
+  "status": "partly_answered",
+  "status_reasons": [
+   "text_withheld",
+   "part_not_answered"
+  ],
+  "completeness": "not_assessed",
+  "semantic_support": "not_assessed",
+  "refusal": null,
+  "record_facts": [],
+  "points": [
+   {
+    "text": "In May 2066, for banks, the deadline to send a first follow-up to the collateral registry after it rejected an electronic release notice was by the end of the fourth business day following receipt of the rejection.",
+    "periods": [
+     "May 2066"
+    ],
+    "sources": [
+     {
+      "id": "E1.1",
+      "document_id": 941004,
+      "reference": "FICTION/AVENFOLD/BRN-24",
+      "title": "Avenfold Bank Release Notice Pilot Circular",
+      "clause": "4. Follow-up on rejected notices",
+      "issued": "2066-02-12",
+      "scope_statement": "This Circular applies solely to banks."
+     }
+    ]
+   },
+   {
+    "text": "In July 2066, for housing finance companies, the deadline to send a first follow-up to the collateral registry after it rejected an electronic release notice was by the end of the second business day following receipt of the rejection.",
+    "periods": [
+     "July 2066"
+    ],
+    "sources": [
+     {
+      "id": "E2.1",
+      "document_id": 941005,
+      "reference": "FICTION/AVENFOLD/HRN-35",
+      "title": "Avenfold Housing Release Notice Circular",
+      "clause": "8. Follow-up on rejected notices",
+      "issued": "2066-06-14",
+      "scope_statement": "This Circular applies solely to housing finance companies."
+     }
+    ]
+   }
+  ],
+  "points_to_confirm": [],
+  "conflicts": [],
+  "not_answered": [
+   {
+    "text": "The deadline for housing finance companies in May 2066",
+    "basis": "model"
+   },
+   {
+    "text": "The deadline for banks in July 2066",
+    "basis": "model"
+   }
+  ],
+  "limitations": [
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "sources": []
+   }
+  ],
+  "period_support": {
+   "first_period": "stated",
+   "second_period": "stated"
+  },
+  "withheld": 1
+ }
+}

@@ -1,0 +1,225 @@
+{
+ "run_id": "4B-R71-B01",
+ "stage": "answer",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "9a1fb0052a23e8dff1ebfd2d3c49c6dd142e95aaf373742b30fd6a72bb417fde",
+ "answer_build": "s8-answer-3",
+ "text": "Not answered\nWhether the supplied rule text covers the kind of institution asked about is not settled.\n\nFor reference only, word for word. It was not turned into an answer here, and something about it is open:\n- RBI/DOR/2025-26/365, \"B. Net Owned Fund (NOF) Requirement\". [1] Supplied for 12 September 2026. The text is that of 12 September 2026.\n  Open: The circular is stated for housing finance companies (HFCs). It is not shown to cover NBFCs as asked.\n  Open: Its start date is not established: it starts on publication, and that date is not given.\n  Text: \"B. Net Owned Fund (NOF) Requirement 16. In exercise of the powers conferred by clause (b) of sub-section (1) of Section 29A of the National Housing Bank Act, 1987, and all powers enabling it in that behalf, the Reserve Bank hereby specifies ₹20 crore as the minimum net owned funds required for a company to commence housing finance as its principal business or carry on the business of housing finance as its principal business. Provided that an HFC holding a Certificate of Registration (CoR) and having net owned fund of less than ₹20 crore, may continue to carry on the business of housing finance, if such company achieves net owned fund of ₹15 crore by March 31, 2022 and ₹20 crore by March 31, 2023. It will be incumbent upon such HFCs whose NOF currently stands below ₹20 crore, to submit a statutory auditor's certificate to Reserve Bank within a period of one month evidencing compliance with the prescribed levels as at the end of the period indicated above. HFCs failing to achieve the prescribed level within the stipulated period shall not be eligible to hold the Certificate of Registration (CoR) as HFCs and registration for such HFCs shall be liable to be cancelled. 17. An HFC unable to fulfil the above criteria shall be treated as NBFC – Investment and Credit Companies (NBFC-ICC) and it will be required to approach the Reserve Bank for conversion of their Certificate of Registration from HFC to NBFC-ICC. Application for such conversion should be submitted with all supporting documents meant for new registration together with an auditor’s certificate on principal business criteria and necessary Board resolution approving the conversion.\"\n\nAlso supplied, not quoted:\n- RBI/DOR/2025-26/365, \"E. Definitions\" (3,730 characters): a passage whose heading has the words of the question is quoted instead. [2]\n- RBI/DOR/2025-26/352, \"Introduction\" (3,787 characters): a passage whose heading has the words of the question is quoted instead. [3]\n- RBI/DOR/2025-26/352, \"Introduction\" (3,620 characters): a passage whose heading has the words of the question is quoted instead. [3]\n\nNot answered:\n- 12 September 2026: whether the supplied rule text covers NBFCs as asked is not settled. Its circulars say whom they cover.\n\nLimits:\n- 8 related circulars are not used: their text ended before the period asked about (circulars 3543, 4243, 7409, 9080, 9082, 9820, 12179, 12256).\n- 1 related circular is not used: its start date is not known (circular 225).\n- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.\n- Other parts of the question may be open too. That was not checked.\n- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.\n\nSources:\n[1] RBI/DOR/2025-26/365, \"B. Net Owned Fund (NOF) Requirement\", issued 28 November 2025. Whom it covers, in its own words: \"These Directions, except directions contained in Chapter IX, shall be applicable to Housing Finance Companies (hereinafter collectively referred to as ‘HFCs’ and individually as an ‘HFC’) registered under Section 29A of the NHB Act, 1987. 4. The Directions contained in Chapter IX shall be applicable to auditors of HFCs.\"\n[2] RBI/DOR/2025-26/365, \"E. Definitions\", issued 28 November 2025\n[3] RBI/DOR/2025-26/352, \"Introduction\", issued 28 November 2025",
+ "answer": {
+  "answer_version": "s8-answer-3",
+  "contract_version": "s8b-answer-schema-3",
+  "claim_check_version": "s8-claim-check-2",
+  "extract_version": "s8-evidence-extract-1",
+  "status": "not_answered",
+  "status_reasons": [
+   "part_not_answered"
+  ],
+  "completeness": "known_gaps",
+  "semantic_support": "not_assessed",
+  "refusal": {
+   "code": "scope_unsettled",
+   "text": "Whether the supplied rule text covers the kind of institution asked about is not settled."
+  },
+  "record_facts": [],
+  "points": [],
+  "points_to_confirm": [],
+  "cells": [
+   {
+    "period": "12 September 2026",
+    "role": "as_of",
+    "group": "NBFCs",
+    "state": "scope_open",
+    "category": "nbfc"
+   }
+  ],
+  "conflicts": [],
+  "disputed_sources": [],
+  "extracts": [
+   {
+    "kind": "reference",
+    "text": "B. Net Owned Fund (NOF) Requirement 16. In exercise of the powers conferred by clause (b) of sub-section (1) of Section 29A of the National Housing Bank Act, 1987, and all powers enabling it in that behalf, the Reserve Bank hereby specifies ₹20 crore as the minimum net owned funds required for a company to commence housing finance as its principal business or carry on the business of housing finance as its principal business. Provided that an HFC holding a Certificate of Registration (CoR) and having net owned fund of less than ₹20 crore, may continue to carry on the business of housing finance, if such company achieves net owned fund of ₹15 crore by March 31, 2022 and ₹20 crore by March 31, 2023. It will be incumbent upon such HFCs whose NOF currently stands below ₹20 crore, to submit a statutory auditor's certificate to Reserve Bank within a period of one month evidencing compliance with the prescribed levels as at the end of the period indicated above. HFCs failing to achieve the prescribed level within the stipulated period shall not be eligible to hold the Certificate of Registration (CoR) as HFCs and registration for such HFCs shall be liable to be cancelled. 17. An HFC unable to fulfil the above criteria shall be treated as NBFC – Investment and Credit Companies (NBFC-ICC) and it will be required to approach the Reserve Bank for conversion of their Certificate of Registration from HFC to NBFC-ICC. Application for such conversion should be submitted with all supporting documents meant for new registration together with an auditor’s certificate on principal business criteria and necessary Board resolution approving the conversion.",
+    "text_span": [
+     0,
+     1663
+    ],
+    "piece_id": "E1.1:p1",
+    "card_id": "E1",
+    "characters": 1663,
+    "sources": [
+     {
+      "id": "E1.1",
+      "document_id": 12939,
+      "reference": "RBI/DOR/2025-26/365",
+      "title": "Reserve Bank of India (Housing Finance Companies) Directions, 2025 (Updated as on April 15, 2026)",
+      "clause": "B. Net Owned Fund (NOF) Requirement",
+      "issued": "2025-11-28",
+      "scope_statement": "These Directions, except directions contained in Chapter IX, shall be applicable to Housing Finance Companies (hereinafter collectively referred to as ‘HFCs’ and individually as an ‘HFC’) registered under Section 29A of the NHB Act, 1987. 4. The Directions contained in Chapter IX shall be applicable to auditors of HFCs."
+     }
+    ],
+    "periods": [
+     "12 September 2026"
+    ],
+    "dates": {
+     "valid_from": "2026-09-12",
+     "valid_until": null,
+     "start_established": false,
+     "start_dates": [
+      {
+       "unit_id": "12939::clau-8",
+       "effective_from": "2025-11-28",
+       "start_date_state": "publication_date_unknown",
+       "established": false
+      }
+     ],
+     "text_as_of": [
+      "2026-09-12"
+     ],
+     "revised_in_place": true
+    },
+    "applicability": {
+     "state": "stated",
+     "statement": "These Directions, except directions contained in Chapter IX, shall be applicable to Housing Finance Companies (hereinafter collectively referred to as ‘HFCs’ and individually as an ‘HFC’) registered under Section 29A of the NHB Act, 1987. 4. The Directions contained in Chapter IX shall be applicable to auditors of HFCs.",
+     "asked_groups": [
+      {
+       "group": "NBFCs",
+       "outcome": "overlap_not_established"
+      }
+     ]
+    },
+    "reasons": [
+     {
+      "code": "scope_not_shown",
+      "text": "The circular is stated for housing finance companies (HFCs). It is not shown to cover NBFCs as asked.",
+      "sources": [
+       "E1.1"
+      ]
+     },
+     {
+      "code": "start_date_not_established",
+      "text": "Its start date is not established: it starts on publication, and that date is not given.",
+      "sources": [
+       "E1.1"
+      ]
+     }
+    ],
+    "warnings": [],
+    "supports_an_answer": false,
+    "relevance": {
+     "question_words": [
+      "owned",
+      "fund"
+     ],
+     "found": [
+      "owned",
+      "fund"
+     ],
+     "means": "shared words only; it does not show that the passage answers the question"
+    }
+   }
+  ],
+  "not_quoted": [
+   {
+    "sources": [
+     {
+      "id": "E2.1",
+      "document_id": 12939,
+      "reference": "RBI/DOR/2025-26/365",
+      "title": "Reserve Bank of India (Housing Finance Companies) Directions, 2025 (Updated as on April 15, 2026)",
+      "clause": "E. Definitions",
+      "issued": "2025-11-28",
+      "scope_statement": "These Directions, except directions contained in Chapter IX, shall be applicable to Housing Finance Companies (hereinafter collectively referred to as ‘HFCs’ and individually as an ‘HFC’) registered under Section 29A of the NHB Act, 1987. 4. The Directions contained in Chapter IX shall be applicable to auditors of HFCs."
+     }
+    ],
+    "characters": 3730,
+    "why": "a passage whose heading has the words of the question is quoted instead",
+    "kind": "reference"
+   },
+   {
+    "sources": [
+     {
+      "id": "E5.1",
+      "document_id": 12952,
+      "reference": "RBI/DOR/2025-26/352",
+      "title": "Reserve Bank of India (Non-Banking Financial Companies - Transfer and Distribution of Credit Risk) Directions, 2025 (Updated as on July 01, 2026)",
+      "clause": "Introduction",
+      "issued": "2025-11-28",
+      "scope_statement": "These Directions shall be applicable to the following Non-Banking Financial Companies (hereinafter collectively referred to as ‘NBFCs’ and individually as an ‘NBFC’), for all layers unless specified otherwise : (i) NBFC-D registered with the RBI under the provisions of the RBI Act, 1934; (ii) NBFC-ICC registered with the RBI under the provisions of the RBI Act, 1934; (iii) NBFC-Factor registered with the RBI under the provisions of the Factoring Regulation Act, 2011; (iv) NBFC-MFI registered with the RBI under the provisions of the RBI Act, 1934; (v) NBFC-IFC registered with the RBI under the provisions of the RBI Act, 1934; (vi) IDF-NBFC registered with the RBI under the provisions of the RBI Act, 1934; (vii) HFC registered with the RBI under the provisions of the NHB Act, 1987; These Directions are not applicable for the following: (i) MGC registered with RBI under the scheme of Registration of Mortgage Guarantee Companies (ii) NBFC-P2P registered with the RBI under the provisions of the RBI Act, 1934; (iii) NBFC-AA registered with the RBI under the provisions of the RBI Act, 1934; (iv) CIC registered with the RBI under the provisions of the RBI Act, 1934; (v) SPD registered with the RBI as NBFCs under the provisions of the RBI Act, 1934; (vi) NOFHC registered with the RBI as NBFC under the provisions of the RBI Act, 1934; (vii) 1 [NBFC holding Certificate of Registration as ‘Type I NBFC’]; (viii) ‘NBFCs in Base layer having customer interface but not availing public funds’. Note: The applicability under these Directions is in line with the regulatory structure for NBFCs as set out in Reserve Bank of India (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025 ."
+     }
+    ],
+    "characters": 3787,
+    "why": "a passage whose heading has the words of the question is quoted instead",
+    "kind": "reference"
+   },
+   {
+    "sources": [
+     {
+      "id": "E6.1",
+      "document_id": 12952,
+      "reference": "RBI/DOR/2025-26/352",
+      "title": "Reserve Bank of India (Non-Banking Financial Companies - Transfer and Distribution of Credit Risk) Directions, 2025 (Updated as on July 01, 2026)",
+      "clause": "Introduction",
+      "issued": "2025-11-28",
+      "scope_statement": "These Directions shall be applicable to the following Non-Banking Financial Companies (hereinafter collectively referred to as ‘NBFCs’ and individually as an ‘NBFC’), for all layers unless specified otherwise : (i) NBFC-D registered with the RBI under the provisions of the RBI Act, 1934; (ii) NBFC-ICC registered with the RBI under the provisions of the RBI Act, 1934; (iii) NBFC-Factor registered with the RBI under the provisions of the Factoring Regulation Act, 2011; (iv) NBFC-MFI registered with the RBI under the provisions of the RBI Act, 1934; (v) NBFC-IFC registered with the RBI under the provisions of the RBI Act, 1934; (vi) IDF-NBFC registered with the RBI under the provisions of the RBI Act, 1934; (vii) HFC registered with the RBI under the provisions of the NHB Act, 1987; These Directions are not applicable for the following: (i) MGC registered with RBI under the scheme of Registration of Mortgage Guarantee Companies (ii) NBFC-P2P registered with the RBI under the provisions of the RBI Act, 1934; (iii) NBFC-AA registered with the RBI under the provisions of the RBI Act, 1934; (iv) CIC registered with the RBI under the provisions of the RBI Act, 1934; (v) SPD registered with the RBI as NBFCs under the provisions of the RBI Act, 1934; (vi) NOFHC registered with the RBI as NBFC under the provisions of the RBI Act, 1934; (vii) 1 [NBFC holding Certificate of Registration as ‘Type I NBFC’]; (viii) ‘NBFCs in Base layer having customer interface but not availing public funds’. Note: The applicability under these Directions is in line with the regulatory structure for NBFCs as set out in Reserve Bank of India (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025 ."
+     }
+    ],
+    "characters": 3620,
+    "why": "a passage whose heading has the words of the question is quoted instead",
+    "kind": "reference"
+   }
+  ],
+  "not_answered": [
+   {
+    "code": "scope_open",
+    "text": "12 September 2026: whether the supplied rule text covers NBFCs as asked is not settled. Its circulars say whom they cover.",
+    "support": [
+     "E1.1",
+     "E2.1",
+     "E3.1",
+     "E4.1",
+     "E5.1",
+     "E6.1",
+     "E7.1",
+     "E8.1"
+    ]
+   }
+  ],
+  "left_open_by_the_output": [],
+  "limitations": [
+   {
+    "code": "text_not_supplied",
+    "text": "8 related circulars are not used: their text ended before the period asked about (circulars 3543, 4243, 7409, 9080, 9082, 9820, 12179, 12256).",
+    "support": [
+     "X1",
+     "X2",
+     "X3",
+     "X4",
+     "X6",
+     "X7",
+     "X8",
+     "X9",
+     "X10"
+    ],
+    "sources": []
+   },
+   {
+    "code": "text_not_supplied",
+    "text": "1 related circular is not used: its start date is not known (circular 225).",
+    "support": [
+     "X5"
+    ],
+    "sources": []
+   },
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "support": [],
+    "sources": []
+   }
+  ],
+  "withheld": {},
+  "temporal_certainty": {
+   "start_dates_established": true,
+   "sources": []
+  }
+ }
+}

@@ -1,0 +1,35 @@
+nothing but the quotations changed: every saved response of r7.1 and r7.3
+ok   claims, gaps, limits, status and reasons are those of r7.3 (14 responses)
+ok   no quotation of r7.3 is lost
+ok   r7.3 itself is not touched: it still uses its own extract module
+P03 version 2, from its saved records (regression, C112)
+ok   the status is the one recorded: a quotation does not raise it
+ok   every part has a quotation in every period
+ok   ... of which the recorded answer had two
+ok   a circular that a quotation names and that is not held is told at the quotation
+ok   the reader sees each text, character for character
+ok   ... and nothing of what was withheld
+when evidence is quoted
+ok   no statement at all: the whole question
+ok   output_truncated: a failed output, with the whole question quoted
+ok   invalid_json: a failed output, with the whole question quoted
+ok   schema_violation: a failed output, with the whole question quoted
+ok   output_interrupted: a failed output, with the whole question quoted
+ok   one statement for one part of one period: the other period is quoted whole
+ok   a part that the output itself leaves open is quoted for both periods
+ok   a part that nobody mentions is NOT noticed (a known limit, unchanged)
+ok   a rejected statement: quoted, not shown
+status
+ok   no rule text: told as that, and nothing ended is quoted
+ok   the same status, gaps and limits as r7.3 on 15 invented cases with three outputs
+the text for the reader
+ok   without the new parts the text is that of r7.3
+ok   what does not fit is named with circular, clause and length, and never as a gap in the law
+ok   ... and with its number in the list of sources
+citations and writers
+ok   every shown text has a writer and a source or a record that exists
+with a status layer
+ok   an empty one changes nothing in the text
+ok   it tells the end, the draft and whom the circular addresses, for what is shown only
+ok   ... and the statement stays the model's, the note the program's
+PASS

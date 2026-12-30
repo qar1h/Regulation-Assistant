@@ -1,0 +1,28 @@
+  right violation  -> consistent | close within thirty-six hours | close within 36 hours
+  wrong consistent -> violation  | close within thirty-six hours | close within six hours
+  wrong consistent -> violation  | close within six hours | close within thirty-six hours
+  wrong consistent -> violation  | close within thirty six hours | close within thirty hours
+  wrong violation  -> violation  | review, by the nineteenth day of the month, | review, by the ninth day of the month,
+  right violation  -> consistent | review, by the twenty-ninth day of the month, | review, by the 29th day of the month,
+  wrong consistent -> violation  | review, by the twenty-ninth day of the month, | review, by the ninth day of the month,
+  right violation  -> consistent | cover sixty-six per cent of | cover 66 per cent of
+  wrong consistent -> violation  | cover sixty-six per cent of | cover six per cent of
+  wrong violation  -> violation  | cover 60 per cent of | cover sixty-six per cent of
+  right consistent -> consistent | cover seventy to eighty-five per cent of | cover at least seventy per cent of
+  right violation  -> consistent | keep for three hundred and sixty-five days | keep for 365 days
+  wrong consistent -> violation  | keep for three hundred and sixty-five days | keep for sixty-five days
+  wrong violation  -> violation  | keep for three hundred and sixty-five days | keep for three hundred days
+  wrong consistent -> violation  | keep for one thousand eight hundred days | keep for eight hundred days
+  wrong consistent -> consistent | insure for twelve lakh fifty thousand rupees | insure for fifty thousand rupees
+  right violation  -> consistent | insure for eighty-eight crore | insure for ₹88 crore
+  wrong consistent -> violation  | insure for eighty-eight crore | insure for ₹8 crore
+  wrong violation  -> unresolved | audit three-fourths of | audit one-fourth of
+  right consistent -> consistent | audit three-fourths of | audit three-fourths of
+  wrong violation  -> violation  | copy within one and a half months | copy within one month
+  wrong consistent -> unresolved | copy within one month | copy within one and a half months
+  wrong consistent -> violation  | copy within 3¾ months | copy within 3 months
+  wrong consistent -> consistent | send within half a dozen days | send within a dozen days
+  right consistent -> consistent | send within half a dozen days | send within half a dozen days
+  right consistent -> consistent | send within forty-second-long calls for 7 days | send within 7 days
+  wrong consistent -> violation  | list, in the hundred and tenth week, | list, in the tenth week,
+27 rows. (wrong claims accepted, right claims rejected): {'r7.2': (13, 5), 'r7.3': (2, 0)}

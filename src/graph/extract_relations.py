@@ -24,7 +24,9 @@ import re
 
 from bs4 import BeautifulSoup
 
+from ..parse.extract_html import parse_date
 from ..parse.normalize import normalize_text, normalize_ref
+from .refs import instrument_key
 
 RAW = pathlib.Path("data/raw/circulars")
 
@@ -46,6 +48,7 @@ EDGE_PHRASES = {
     "stands_amended":          r"(?:shall\s+)?stands?\s+amended",
     "in_partial_modification": r"in\s+partial\s+modification\s+of",
     "modified_accordingly":    r"is\s+being\s+modified\s+accordingly",
+    "previous_guidelines":     r"previous\s+guidelines\s+super[cs]eded",
 }
 STATUS_PHRASES = {
     "stands_repealed":         r"(?:shall\s+)?stands?\s+repealed",
@@ -65,6 +68,14 @@ SIGNAL_TYPE = ({k: "edge" for k in EDGE_PHRASES} |
                {k: "status" for k in STATUS_PHRASES} |
                {k: "amendment" for k in AMEND_PHRASES})
 
+# What each phrase says happened to its target: (relation_type, scope). An
+# amendment is not a replacement (corrections.md C18). STATUS phrases have none.
+RELATION = {
+    **{k: ("replaces", "whole") for k in EDGE_PHRASES},
+    **{k: ("amends", "part") for k in
+       ("stands_amended", "in_partial_modification", "modified_accordingly", *AMEND_PHRASES)},
+}
+
 # A circular/notification reference: DOR.STR.REC.19/21.07.001/2025-26,
 # DNBS(PD).CC.No.112/03.10.001/2019-20, DFC.114/DG(SPT)-98, RBI/2022-23/111
 REF_PATTERNS = [
@@ -81,6 +92,18 @@ ANNEX_HINT = re.compile(r"(?i)annex|repeal|withdraw|supersed|"
 TABLE_HEADER = re.compile(r"(?i)circular\s*(no|number)|notification\s*(no|number)"
                           r"|ref(erence)?\s*(no|number)")
 
+# Only a heading that says so makes an annex a repeal. "List of Circulars" and
+# "Circulars Consolidated in the Master Circular" list sources, not casualties.
+REPEAL_HEADING = re.compile(r"(?i)repeal|withdrawn|supersed")
+PART_ONLY = re.compile(r"(?i)part\s+thereof")
+
+# The letterhead of a notification printed on this page. (A full stop, not a
+# comma, separates it from "The Reserve Bank": "...dated February 22, 2007, the
+# Reserve Bank hereby" is a citation.)
+OWN_NOTIFICATION = re.compile(
+    r"Notification\s+No\.?\s*([^,;]{3,45}?)\s+dated\s+[A-Z][a-z]+\s+\d{1,2}\s*,\s*\d{4}"
+    r"\s*\.?\s*(?:The\s+Reserve\s+Bank|In\s+exercise)")
+
 WINDOW = 320   # chars around a phrase match to look for the target reference
 
 # Which side of the phrase the target sits on. Getting this wrong silently
@@ -96,6 +119,7 @@ DIRECTION = {
     "stands_superceded_sic":   "before",
     "modified_accordingly":    "before",
     "shall_be_substituted":    "after",
+    "previous_guidelines":     "after",
 }
 
 
@@ -105,8 +129,20 @@ def _container(soup):
 
 # --- source 1: annex hyperlinks -------------------------------------------
 
+def _row_date(tr, head_cells):
+    """The date in this row's Date column, or None."""
+    col = next((i for i, h in enumerate(head_cells) if "date" in h and not TABLE_HEADER.search(h)), None)
+    cells = tr.find_all("td")
+    return parse_date(normalize_text(cells[col].get_text(" ", strip=True)), dayfirst=True) \
+        if col is not None and len(cells) > col else None
+
+
 def from_annex_links(doc_id, soup):
-    """Id= links inside a table that sits under a repeal/annex heading."""
+    """Rows of a table of circulars that sits under a repeal/annex heading.
+
+    A row is normally an Id= link. Repeal annexes also have rows without one
+    (all of 10621's and 12704's); those are kept by reference, as `annex_row`.
+    """
     out = []
     c = _container(soup)
     if c is None:
@@ -127,33 +163,60 @@ def from_annex_links(doc_id, soup):
         # Nearest preceding headings only -- checked individually, not as one
         # concatenated blob, which previously let unrelated text 6 paragraphs
         # away satisfy the hint.
-        ctx_ok = False
+        heading = None
         prev = table.find_previous(["p", "h1", "h2", "h3"])
         for _ in range(4):
             if prev is None:
                 break
             t = normalize_text(prev.get_text(" ", strip=True))
             if t and ANNEX_HINT.search(t):
-                ctx_ok = True
+                heading = t
                 break
             prev = prev.find_previous(["p", "h1", "h2", "h3"])
-        if not ctx_ok:
+        if heading is None:
             continue
+        repeals = bool(REPEAL_HEADING.search(heading))
+        common = {
+            "superseding_id": doc_id,
+            "relation_type": "replaces" if repeals else "consolidates",
+            "scope": "whole" if repeals and not PART_ONLY.search(heading) else "unspecified",
+            "heading": heading[:160],
+        }
         for a in table.find_all("a", href=True):
             m = ID_IN_HREF.search(a["href"])
-            if not m:
+            if not m or not a.get_text(strip=True):     # RBI leaves empty <a> tags behind
                 continue
             target = int(m.group(1))
             if target == doc_id:
                 continue
             out.append({
                 "source": "annex_link",
+                **common,
                 "superseded_id": target,
-                "superseding_id": doc_id,
+                "target_url": a["href"],
+                "target_date": _row_date(a.find_parent("tr"), head_cells),
                 "evidence": normalize_text(a.get_text(" ", strip=True))[:160],
                 "target_ref": normalize_ref(a.get_text(" ", strip=True)),
                 "resolved": True,
             })
+        if repeals:
+            col = next(i for i, h in enumerate(head_cells) if TABLE_HEADER.search(h))
+            for tr in table.find_all("tr")[1:]:
+                cells = [normalize_text(x.get_text(" ", strip=True)) for x in tr.find_all("td")]
+                if len(cells) <= col or any(ID_IN_HREF.search(a["href"])
+                                            for a in tr.find_all("a", href=True)):
+                    continue
+                known = instrument_key(cells[col]) is not None
+                out.append({
+                    "source": "annex_row",
+                    **common,
+                    "superseded_id": None,
+                    "target_date": _row_date(tr, head_cells),
+                    "evidence": " | ".join(cells)[:240],
+                    "target_ref": normalize_ref(cells[col]),
+                    "resolved": known,
+                    **({} if known else {"reject_reason": "unresolved_target"}),
+                })
     return out
 
 
@@ -164,6 +227,8 @@ def from_banner(doc_id, rec):
         return []
     return [{
         "source": "banner_link",
+        "relation_type": "replaces",
+        "scope": "whole",
         "superseded_id": doc_id,
         "superseding_id": int(rec["banner_target_id"]),
         "evidence": (rec.get("repeal_banner") or "")[:200],
@@ -202,6 +267,7 @@ def from_prose(doc_id, body, own_refs=()):
     date guard, where a document was assigned its predecessor's date.
     """
     own = {r for r in own_refs if r}
+    own_keys = {instrument_key(m.group(1)) for m in OWN_NOTIFICATION.finditer(body)} - {None}
     out = []
     for name, pat in PHRASE_RE.items():
         for m in pat.finditer(body):
@@ -210,11 +276,18 @@ def from_prose(doc_id, body, own_refs=()):
                 ref = find_target_ref_before(window)
             else:
                 window = body[m.end(): m.end() + WINDOW]
+                if name == "previous_guidelines":
+                    # "No. RBI/2007-08/52 DBOD.BP.BC.No.13/...": the lists use
+                    # the second reference.
+                    window = REF_PATTERNS[0].sub("", window, count=1)
                 ref = find_target_ref(window)
-            if ref and normalize_ref(ref) in own:
+            if ref and (normalize_ref(ref) in own or instrument_key(ref) in own_keys):
                 ref = None
+            rtype, scope = RELATION.get(name, (None, None))
             rec = {
                 "source": "prose",
+                "relation_type": rtype,
+                "scope": scope,
                 "phrase": name,
                 "signal_type": SIGNAL_TYPE[name],
                 "superseded_id": None,

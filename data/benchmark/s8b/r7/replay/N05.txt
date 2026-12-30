@@ -1,0 +1,20 @@
+Partial answer
+
+What the sources state:
+- As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must file their quarterly statement by the end of the twelfth business day following the close of the reporting quarter. [1]
+
+Rule text supplied for this question, word for word. It was not turned into an answer here:
+- FICTION/AVENFOLD/DER-52, "4. Quarterly statement and adjustment schedule". [1] Supplied for 16 April 2072. Start date 1 January 2072, established.
+  Text: "4. From 1 January 2072, the company shall file its quarterly dormant escrow balance statement by the end of the twelfth business day following the close of the reporting quarter. An adjustment schedule shall accompany the quarterly statement."
+
+Not answered:
+- The part of the question about "adjustment schedule": no statement on it passed the checks. This does not show that the circulars are silent.
+
+Limits:
+- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.
+- 1 generated statement was left out because it did not pass the comparison with the cited text.
+- Other parts of the question may be open too. That was not checked.
+- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.
+
+Sources:
+[1] FICTION/AVENFOLD/DER-52, "4. Quarterly statement and adjustment schedule", issued 8 October 2071. Whom it covers, in its own words: "This Circular applies to non-banking financial companies that administer dormant escrow balances."

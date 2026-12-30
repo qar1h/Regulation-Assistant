@@ -1,0 +1,72 @@
+{
+ "run_id": "4B-C-B01",
+ "status": "not_executed",
+ "decided_on": "2026-12-27",
+ "rule": "brief 'Complete Stage A with B01 only', section 2: if further material evidence loss is discovered, stop and report it before generation",
+ "loss": {
+  "document_id": 12952,
+  "cited_as": [
+   "E5.1",
+   "E6.1"
+  ],
+  "model_is_told": "scope not_established | applies_to not_stated",
+  "source_says": {
+   "chunk_id": "12952::clau-2.1",
+   "paragraph": 3,
+   "applies_to": [
+    "NBFC-D",
+    "NBFC-ICC",
+    "NBFC-Factor",
+    "NBFC-MFI",
+    "NBFC-IFC",
+    "IDF-NBFC",
+    "HFC"
+   ],
+   "layers": "all, unless specified otherwise",
+   "does_not_apply_to": [
+    "MGC",
+    "NBFC-P2P",
+    "NBFC-AA",
+    "CIC",
+    "SPD",
+    "NOFHC",
+    "NBFC registered as Type I",
+    "Base Layer NBFCs with customer interface that do not avail public funds"
+   ]
+  },
+  "where_lost": "src/generate/scope.py read_statement (s8-scope-1): it reads a chunk only when the chunk's heading says Applicability. Here paragraph 3 is inside a chunk headed Introduction. Before the compact view, so r4 could not restore it",
+  "why_material": "it is a cited document's whole applicability statement with all its exclusions, and the input says that the source states none. It lists HFC as one of several NBFC types, which is the distinction B01 tests",
+  "what_it_does_not_change": "neither cited passage gives a minimum net owned fund, so the expected answer is the same"
+ },
+ "extent": {
+  "documents_with_a_statement_found": 21,
+  "documents_with_the_same_wording_under_another_heading": 26,
+  "note": "matched by pattern, not all read; 1289's is about one provision",
+  "declared_cases": {
+   "B01": [
+    12952
+   ],
+   "B07": [
+    12952,
+    12977
+   ],
+   "B11": [
+    12952
+   ],
+   "B02": [
+    1289
+   ]
+  }
+ },
+ "everything_else_ready": {
+  "identity": "as approved",
+  "power": "mains",
+  "preflight_16384": "passes: 19,074 MiB RAM and 22,813 MiB commit free, 7,148 and 9,300 needed",
+  "context_room_after_all_allowances": 7093,
+  "authorisation": {
+   "file": "authorisation-b01.json",
+   "sha256": "54fca0a1de076d671d3265aaa7f4fb78e55f80fa615c22830da8b3d9f31002b9",
+   "in_force": false
+  }
+ }
+}

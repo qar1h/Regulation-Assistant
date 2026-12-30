@@ -1,0 +1,99 @@
+{
+ "run_id": "4B-R73-P02",
+ "stage": "added",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "2143e1e3122a54446fdf6db065f9605ab943b2bcdac1c032e632c8912e61997e",
+ "note": "written by the program from the evidence, not by the model",
+ "record_facts": [],
+ "not_answered": [
+  {
+   "code": "scope_open",
+   "text": "18 June 2062: whether the supplied rule text covers banks as asked is not settled. Its circulars say whom they cover.",
+   "support": [
+    "E2.1",
+    "E3.1",
+    "E4.1",
+    "E5.1"
+   ]
+  }
+ ],
+ "limitations": [
+  {
+   "code": "scope_has_conditions",
+   "text": "MEREVALE-PAYMENTS-044 covers some institutions only in part or not at all. Its own words are quoted with the source.",
+   "support": [
+    "E3.1",
+    "E4.1"
+   ],
+   "sources": [
+    {
+     "kind": "passage",
+     "id": "E3.1",
+     "document_id": 941672,
+     "reference": "MEREVALE-PAYMENTS-044",
+     "title": "Online Transfer Service Interruption Reporting Directions",
+     "clause": "5. Service restoration report",
+     "issued": "2062-01-19",
+     "scope_statement": "These Directions apply to banks that provide online funds transfers to customers."
+    },
+    {
+     "kind": "passage",
+     "id": "E4.1",
+     "document_id": 941672,
+     "reference": "MEREVALE-PAYMENTS-044",
+     "title": "Online Transfer Service Interruption Reporting Directions",
+     "clause": "6. Contents of service restoration report",
+     "issued": "2062-01-19",
+     "scope_statement": "These Directions apply to banks that provide online funds transfers to customers."
+    }
+   ]
+  },
+  {
+   "code": "coverage_not_determined",
+   "text": "It could not be determined whether the statements above answer a part that the generated answer calls open: \"what information did it have to contain\".",
+   "support": [
+    "E3.1",
+    "E4.1"
+   ],
+   "sources": [
+    {
+     "kind": "passage",
+     "id": "E3.1",
+     "document_id": 941672,
+     "reference": "MEREVALE-PAYMENTS-044",
+     "title": "Online Transfer Service Interruption Reporting Directions",
+     "clause": "5. Service restoration report",
+     "issued": "2062-01-19",
+     "scope_statement": "These Directions apply to banks that provide online funds transfers to customers."
+    },
+    {
+     "kind": "passage",
+     "id": "E4.1",
+     "document_id": 941672,
+     "reference": "MEREVALE-PAYMENTS-044",
+     "title": "Online Transfer Service Interruption Reporting Directions",
+     "clause": "6. Contents of service restoration report",
+     "issued": "2062-01-19",
+     "scope_statement": "These Directions apply to banks that provide online funds transfers to customers."
+    }
+   ]
+  },
+  {
+   "code": "collection",
+   "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+   "support": [],
+   "sources": []
+  }
+ ],
+ "conditions": [
+  {
+   "text": "The service restoration report had to contain the time when the interruption began, when service was restored, and the number of transfer instructions the bank had accepted before the interruption and that were still pending when it began.",
+   "conditions": [
+    "The circular is stated for banks. It limits this: \"that provide online funds transfers to customers\".",
+    "The cited text does not use these words of the question: contain."
+   ]
+  }
+ ],
+ "refusal": null,
+ "facts_not_shown_without_a_record": []
+}

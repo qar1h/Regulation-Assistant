@@ -1,0 +1,9 @@
+test_thermal	0	57	0	5
+test_thermal_sources:--live	0	13	0	54
+test_operations	0	24	0	2
+test_trace2	0	21	0	1
+test_pipeline2	0	35	0	297
+test_4845	0	26	0	113
+test_smoke	0	69	0	136
+test_component	0	66	0	195
+test_compact:--synthetic	0	118	0	16

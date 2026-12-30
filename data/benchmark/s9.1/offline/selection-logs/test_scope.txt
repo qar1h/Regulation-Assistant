@@ -1,0 +1,76 @@
+where a statement may stand
+  ok   under an unexpected heading
+  ok   without any heading
+  ok   a title and a mention establish nothing
+lists, exclusions, conditions
+  ok   included groups
+  ok   excluded groups, one of them only part of NBFCs
+  ok   general NBFCs overlap; HFC and MFI match; CIC excluded; a bank is another group
+  ok   the qualifier is kept
+  ok   the quotation is the source's own words, whole, and stops before the definitions
+  ok   a list split over chunks is read to its end
+  ok   ...an exclusion of part of the group is a caveat, not a mismatch
+  ok   Section 29A stays in the quotation and does not narrow the group; the exception and the Chapter IX sentence are kept
+  ok   a condition on size narrows the group: general NBFCs are not a match
+  ok   an exception by name
+  ok   only an exclusion: it answers for the excluded group and settles nothing else
+  ok   partly applicable is neither a match nor a mismatch
+  ok   a definition that takes a group out
+  ok   several groups; HFC against an NBFC question stays an overlap
+  ok   auditors of NBFCs are not NBFCs
+  ok   a group outside the vocabulary is named, never guessed into it
+local statements are never promoted
+  ok   chapter
+  ok   part
+  ok   provision
+  ok   provision, 'nothing contained'
+  ok   a kind of loan
+  ok   exposures of a bank
+  ok   a quoted insertion
+  ok   a circular's account of another
+  ok   a second statement inside a Part does not disturb the document's own
+  ok   two statements for the whole document that differ settle nothing
+two instruments on one page; two documents
+  ok   each reprinted Direction keeps its own statement, and the covering letter gets none
+  ok   ...and says why
+  ok   a statement never crosses to another document or version, and names its own
+eligibility
+  ok   a statement not yet valid on the date supplies no scope
+  ok   ...and supplies it once valid
+  ok   a statement inside a masked provision supplies no scope
+  ok   text of a named document outside its period keeps its own statement
+a heading with its groups and no verb
+  ok   'Application To all ...' is the document's own statement
+  ok   not a statement: 'Application for Registration as NB'
+  ok   not a statement: 'An application to all banks was se'
+an exclusion that stands in a later Part
+  ok   'these directions shall not apply to X' is read there, and settles nothing
+  ok   a statement of whom they cover is still not promoted from a later Part
+  ok   nor is an exclusion from that Part alone
+unknown: three different things
+  ok   no word about applicability at all
+  ok   wording that settles nothing
+  ok   statement found: no absence
+revision 3: four defects that audit 2 confirmed (C86)
+  ok   12543's form: 'decided to extend the same to X' is the document's statement
+  ok   ...the limits are kept
+  ok   one provision that is extended is not the document's scope: 'nd the above reduction in'
+  ok   one provision that is extended is not the document's scope: 'e modifications shall als'
+  ok   8168's form: 'the instructions, contained in the master circular'
+  ok   a CIC that is excluded only if not systemically important is one group, with its condition
+  ok   a compilation: 'this circular' inside one item speaks for that item only
+  ok   ...and the other passages say why
+  ok   ...without numbered headings it reaches no further than its own passage
+  ok   in an ordinary circular the same words speak for the page
+the real corpus against both audits (audit 2 replaces audit 1 for the documents it read)
+  ok   no statement of the audits is missed
+  ok   no statement where the audits have none
+  ok   groups, exclusions, quotation, reach and status as in the audits
+  ok   every verdict now comes from an excerpt of the source, none from the extractor's own output
+  ok   every document with a statement has been read
+  ok   revision 2, frozen, still has the confirmed defects
+  ok   the five compilations: item 1 where its headings are numbered, else the statement's own passages
+  ok   12952 (B01): general NBFCs overlap, HFCs match, CICs are excluded
+  ok   12952's Part-level 'only to NBFCs mentioned in paragraph 12(4)' did not disturb it
+
+all passed

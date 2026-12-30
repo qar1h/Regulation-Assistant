@@ -1,0 +1,152 @@
+{
+ "format": "s8b-r73-authorisation-1",
+ "authorisation_id": "s8b-r73-acceptance",
+ "status": "approved",
+ "note": "One execution each of P01, P02, P03 version 2 and P04, in this order. In force when its digest is in src/generate/benchmark_pins_r73.py.",
+ "freeze_sha256": "d4cadebc7902004cbb6f378032a6014f8a7f777192e0d00477676cf0e2317b47",
+ "contract": {
+  "scope": "s8-scope-3",
+  "scope_label": "s8-scope-label-2",
+  "relation_label": "s8-relation-label-1",
+  "record_names": "s8-record-names-1",
+  "generation_input": "s8-generation-input-2",
+  "view": "s8-model-view-5",
+  "prompt": "s8b-prompt-6",
+  "answer_schema": "s8b-answer-schema-3",
+  "claim_check": "s8-claim-check-4",
+  "extract": "s8-evidence-extract-1",
+  "answer_build": "s8-answer-5"
+ },
+ "system_prompt_sha256": "42bb40efa6a07325eb14b93af0fb12b57974d09ffa796432b937dcd524006e3a",
+ "environment": {
+  "id": "s8b-env-2",
+  "sha256": "fca13561bd3c8988cec0f208eddaf18ced1cb1252697741e40ba4e47bbcff642",
+  "tag": "qwen3:4b-instruct",
+  "ollama_version": "0.40.26",
+  "manifest_sha256": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "template_sha256": "40c21f34cf67d8c760ef72f8ad3ae5afad514299d4b06e91dd9a8d705af7b541",
+  "quantization": "Q4_K_M"
+ },
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024
+ },
+ "output_allowance": 1024,
+ "context_safety": 256,
+ "conditions": [
+  "one attempt for each run",
+  "no change between runs",
+  "a wrong, refused or malformed answer is a result and stops nothing",
+  "a safety, integrity, guard or runner failure ends everything that follows"
+ ],
+ "runs": [
+  {
+   "run_id": "4B-R73-P01",
+   "case_id": "P01",
+   "model": "qwen3:4b-instruct",
+   "configuration": "R7.3",
+   "prompt_tokens": 1021,
+   "num_ctx": 4096,
+   "evidence_sha256": "726c8d9534e64f5f3887f59b650d7baa8d5217457ea933e66cdc16a8ad46ba18",
+   "case_file_sha256": "dc3f37bcd43b6d278fda3c0c3273e13f88286c630c0f7b628b2e757f55b7b7bb",
+   "messages_sha256": "e3516fb9494a2a3734a1b069657fb10d69905a2d2bc98bacd04d8d723c3ae5db",
+   "format_sha256": "570807ede4548daa50d0e285b28c2d0291cd9b7fdfffb4c560689b99744e8eb4",
+   "body_sha256": "6c902d2d1c2d48e90c5c2032ece989d6658db554518a42f834345394b7750fbb",
+   "request_bytes_sha256": "223eeb92c85d0be48901af7c7b762385328c7d6eac83215dd2038c8412a647e1",
+   "expectation_sha256": "d39f6e58c92baa9b066d2c32b7067f5509d6e4320dc47203c2fef7fff3064393",
+   "mains_power": true,
+   "after": null,
+   "case_version": "P01, unchanged"
+  },
+  {
+   "run_id": "4B-R73-P02",
+   "case_id": "P02",
+   "model": "qwen3:4b-instruct",
+   "configuration": "R7.3",
+   "prompt_tokens": 1438,
+   "num_ctx": 4096,
+   "evidence_sha256": "aeed37b87d9ffb78c42c88e8348d15270208407eda715dfe7e330f0b4cd7888c",
+   "case_file_sha256": "ac975a8910cb5638f82a1628619ae88bb601bd2be97163d709f4ee610a46375f",
+   "messages_sha256": "8eef9523ba7e97108dbe484f3b0474a399b8111b1f8983c4179ee74623225c16",
+   "format_sha256": "52da60113fde097ad40f5da2c854d91833626eccef6add4ec46632f80d06457d",
+   "body_sha256": "52dd585c389eca525136b811c8838a33a8edbf37ded64509a35ef496a95cfe84",
+   "request_bytes_sha256": "f08546b75f1c646c941fdf2903e5d6d4542fd159e932b9a68fe6f2798a8eb006",
+   "expectation_sha256": "b07ed8cff65981565b4c71f40f368224684841d434bfcf404f034c3fb06abff9",
+   "mains_power": true,
+   "after": "4B-R73-P01",
+   "case_version": "P02, unchanged"
+  },
+  {
+   "run_id": "4B-R73-P03",
+   "case_id": "P03",
+   "model": "qwen3:4b-instruct",
+   "configuration": "R7.3",
+   "prompt_tokens": 1885,
+   "num_ctx": 4096,
+   "evidence_sha256": "9faaf7f3a479b0ac66762b3e52aed3b2ea050ee464300d6680b01bc536f6795a",
+   "case_file_sha256": "29280617e4f3cdb9c0f99a2605743191861b9840c670b041ab9b4faaeaff5fb3",
+   "messages_sha256": "9f391c3892367418635bbd1f666baa56f7dfcc63361beb71caee3d98606f6497",
+   "format_sha256": "eff755847dfa9d0f4fbbc9046de1de11b14d2a4e564b0832cd087840c7ac17fb",
+   "body_sha256": "aec138da8b76052fa1890db1afa67dace7368569754bf9074f6efaa83b91d239",
+   "request_bytes_sha256": "db1210b1b98e0b0efadc5b55f4cfd39f98fe4a30ed2f7d21ec6667b5bd30a1c0",
+   "expectation_sha256": "dda112e34d1f034125e5f85f35c76d63683e490c943aa431ede1a3a96849e26a",
+   "mains_power": true,
+   "after": "4B-R73-P02",
+   "case_version": "P03 version 2"
+  },
+  {
+   "run_id": "4B-R73-P04",
+   "case_id": "P04",
+   "model": "qwen3:4b-instruct",
+   "configuration": "R7.3",
+   "prompt_tokens": 984,
+   "num_ctx": 4096,
+   "evidence_sha256": "c4f0b8e3bf72164eb37eb445dafe7e83fdd7878480d32bbbec80f071dd681f6e",
+   "case_file_sha256": "c24c51cf975996e44aa4c18caa01902927cf676542913a353e85966db66959dd",
+   "messages_sha256": "8bf929ccb964c0ccf20f2cd6235cdb0ebe45dc1661ae6143e344cff0f4415aff",
+   "format_sha256": "4d7a31944103aa48894bd2ad18198f90e03c33e47e0fda22069bd43336e2b882",
+   "body_sha256": "bfe37b34e6986ca42ea40c2f774c436767fc67cf7dcb61f46814406e81bb6fa9",
+   "request_bytes_sha256": "169c7dc8d1b9e34472137551ab754a0544ea1339c4a0330e34d3e7f443e7691e",
+   "expectation_sha256": "3dc37adacd14b4213cd78d4abcc41fdccfe8158edcfbc95459e8941b173c0049",
+   "mains_power": true,
+   "after": "4B-R73-P03",
+   "case_version": "P04, unchanged"
+  }
+ ],
+ "approved_by": "the architecture review, brief 'S8-B - Final r7.3 independent acceptance execution', section 6",
+ "input": {
+  "folder": "data/benchmark/s8b/r7.3/acceptance/execution-input",
+  "files": {
+   "P01.case.json": "dc3f37bcd43b6d278fda3c0c3273e13f88286c630c0f7b628b2e757f55b7b7bb",
+   "P01.expected.json": "d39f6e58c92baa9b066d2c32b7067f5509d6e4320dc47203c2fef7fff3064393",
+   "P02.case.json": "ac975a8910cb5638f82a1628619ae88bb601bd2be97163d709f4ee610a46375f",
+   "P02.expected.json": "b07ed8cff65981565b4c71f40f368224684841d434bfcf404f034c3fb06abff9",
+   "P03.case.json": "29280617e4f3cdb9c0f99a2605743191861b9840c670b041ab9b4faaeaff5fb3",
+   "P03.expected.json": "dda112e34d1f034125e5f85f35c76d63683e490c943aa431ede1a3a96849e26a",
+   "P04.case.json": "c24c51cf975996e44aa4c18caa01902927cf676542913a353e85966db66959dd",
+   "P04.expected.json": "3dc37adacd14b4213cd78d4abcc41fdccfe8158edcfbc95459e8941b173c0049"
+  },
+  "P03": "version 2, from independent-cases-r7.3-revisions/P03-v2; the original P03 could not be loaded and is not authorised",
+  "how": "acceptance/launch.py sets the runner's setting CASES to this folder; no frozen file is changed"
+ },
+ "also_bound": {
+  "run_guard": "s8b-run-guard-4",
+  "run_guard_sha256": "a80bda5ddc49d627c7edf5d76a6ff6c187ade199ed730de3f81573437d31fa77",
+  "offline_guard_sha256": "de3c263f00780b06898da315c02dbf54b2c04e592951b20aeccc4dd258f4e87e",
+  "launch_sha256": "e6759cac1a2ec3cbf5ef20bbaefdc4971cbe7c3152ba222761ea19fd30d20d85",
+  "request_bytes_sha256": {
+   "4B-R73-P01": "223eeb92c85d0be48901af7c7b762385328c7d6eac83215dd2038c8412a647e1",
+   "4B-R73-P02": "f08546b75f1c646c941fdf2903e5d6d4542fd159e932b9a68fe6f2798a8eb006",
+   "4B-R73-P03": "db1210b1b98e0b0efadc5b55f4cfd39f98fe4a30ed2f7d21ec6667b5bd30a1c0",
+   "4B-R73-P04": "169c7dc8d1b9e34472137551ab754a0544ea1339c4a0330e34d3e7f443e7691e"
+  }
+ },
+ "not_authorised": [
+  "the original P03",
+  "a second attempt of any run",
+  "any r6 or r7.1 request again",
+  "every other case or model",
+  "any repair of an output"
+ ]
+}

@@ -1,0 +1,86 @@
+{
+  "format": "s8b-case-format-1",
+  "case_id": "N05",
+  "question": {
+    "text": "As of 16 April 2072, what is the current deadline for non-banking financial companies that administer dormant escrow balances to file their quarterly statement, and through which channel must they submit its adjustment schedule?",
+    "type": "current_rule",
+    "date": {
+      "first": "2072-04-16",
+      "last": "2072-04-16"
+    },
+    "first_period": null,
+    "second_period": null,
+    "groups": [
+      {
+        "group": "nbfc",
+        "words": "non-banking financial companies",
+        "use": "asked"
+      }
+    ],
+    "names_circulars": []
+  },
+  "circulars": [
+    {
+      "id": "escrow",
+      "number": 941006,
+      "title": "Avenfold Dormant Escrow Returns Circular",
+      "reference": "FICTION/AVENFOLD/DER-52",
+      "issued": "2071-10-08",
+      "applicability": {
+        "text": "This Circular applies to non-banking financial companies that administer dormant escrow balances.",
+        "covers": [
+          {
+            "group": "nbfc",
+            "words": "non-banking financial companies",
+            "condition": "that administer dormant escrow balances"
+          }
+        ],
+        "does_not_cover": [],
+        "covers_in_part": [],
+        "limited_to": null,
+        "unclear": false
+      },
+      "passages": [
+        {
+          "id": "escrow-4",
+          "clause": "4. Quarterly statement and adjustment schedule",
+          "text": "4. From 1 January 2072, the company shall file its quarterly dormant escrow balance statement by the end of the twelfth business day following the close of the reporting quarter. An adjustment schedule shall accompany the quarterly statement.",
+          "start": {
+            "day": "2072-01-01",
+            "known": "established"
+          },
+          "end_of_use": null,
+          "use": [
+            {
+              "period": "asked_date",
+              "role": "rule_text"
+            }
+          ],
+          "defect": null
+        },
+        {
+          "id": "escrow-9",
+          "clause": "9. Escrow Counterparty Register",
+          "text": "9. From 1 January 2072, the company shall file the annual Escrow Counterparty Register through the Quartz Portal.",
+          "start": {
+            "day": "2072-01-01",
+            "known": "established"
+          },
+          "end_of_use": null,
+          "use": [
+            {
+              "period": "asked_date",
+              "role": "rule_text"
+            }
+          ],
+          "defect": null
+        }
+      ]
+    }
+  ],
+  "records": {
+    "relationships": [],
+    "withdrawals": [],
+    "texts_not_supplied": []
+  }
+}

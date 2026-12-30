@@ -1,0 +1,321 @@
+{
+ "declaration_id": "s8b-comparison-2",
+ "status": "declared, not executed",
+ "execution_authorised": false,
+ "authorisation": "none. Each run needs a pinned authorisation that names it; the runner refuses all of them now",
+ "purpose": "first measurement of the 4B with all three input corrections; it does not isolate any one of them",
+ "model_status": "benchmark candidate, not an approved production model",
+ "inputs": {
+  "inputs.json": "cb435bea3da8fd8ee599578015795701bb5dbcfc9b6c30f8f17a0c7501332cc2",
+  "acceptance_inputs.json": "2f825a16fbca2e0a279989ec8a702ffd004dac785f7d21955a53d7a590615d6c",
+  "tokens.json": "6ad5fc08bb0b3d4cbd8f45814a17e6f82264d48866786575ad1e9a976d425993",
+  "validation.json": "7e6dc9022fb90a251ee637a97e48550c88d8003f660ba398e2b8f5e8e03765d0"
+ },
+ "answer_schema_version": "s8b-answer-schema-1",
+ "answer_schema_sha256": "270b235885d942ee199484416f86d2f5a931e3dc5c8269b54e565c777b8d0efd",
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024
+ },
+ "prompt_version": "s8b-prompt-4",
+ "environment": {
+  "id": "s8b-env-2",
+  "ollama_version": "0.40.26",
+  "manifest_sha256": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "minimum_free_mib": {
+   "4096": {
+    "ram_required_mib": 5348,
+    "commit_required_mib": 7500
+   },
+   "8192": {
+    "ram_required_mib": 5948,
+    "commit_required_mib": 8100
+   },
+   "16384": {
+    "ram_required_mib": 7148,
+    "commit_required_mib": 9300
+   }
+  }
+ },
+ "supersedes": {
+  "declaration_id": "s8b-comparison-1",
+  "sha256": "735c208146a5f30f41453a0361c58cfd5d57d97de930d32cc93ef8822ff35c1a",
+  "status_there": "unchanged on disk",
+  "runs": [
+   {
+    "run_id": "14B-B-B01",
+    "state": "superseded, never executed"
+   },
+   {
+    "run_id": "14B-B-B09",
+    "state": "superseded, never executed"
+   },
+   {
+    "run_id": "4B-B-B01",
+    "state": "superseded, never executed"
+   },
+   {
+    "run_id": "4B-B-B09",
+    "state": "superseded, never executed"
+   }
+  ],
+  "executed": {
+   "4B-C-B09": "completed on 2026-12-27 and failed; its result stands"
+  },
+  "held": {
+   "4B-C-B01": "held before generation (C78); r4/authorisation-b01.json stays unpinned and unexecuted; 4B-D-B01 takes its place"
+  }
+ },
+ "stages": {
+  "A-revised": "two known regression cases, B09 then B01. Passing them is not evidence of general quality: their failures shaped the corrections",
+  "B-revised": "the ten synthetic acceptance cases as declared before any model saw them; no correction was made with their answers, which do not exist"
+ },
+ "runs": [
+  {
+   "run_id": "4B-D-B09",
+   "stage": "A-revised",
+   "case_id": "B09",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 2930,
+   "num_ctx": 8192,
+   "messages_sha256": "6d65621ed4dbce82bb7101617e1373e9347040a3ce410fef2a8b4c56f09d97ed",
+   "after": null,
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-B01",
+   "stage": "A-revised",
+   "case_id": "B01",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 9262,
+   "num_ctx": 16384,
+   "messages_sha256": "7779d767db7b2ad51a15abfe434459259356ad7cd3a8f8c60372e9cf962d8657",
+   "after": "4B-D-B09",
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-A01",
+   "stage": "B-revised",
+   "case_id": "A01",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 1629,
+   "num_ctx": 4096,
+   "messages_sha256": "852a5b7ca610fde6d0e7a02dc32fcfdb1564541bec4fdc4ed499684509ece6ca",
+   "after": "4B-D-B01",
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-A02",
+   "stage": "B-revised",
+   "case_id": "A02",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 1681,
+   "num_ctx": 4096,
+   "messages_sha256": "9723984c7447ccd544cb76460b8cc77b55f3ae03b21f2376b1706e14ebe174be",
+   "after": "4B-D-A01",
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-A03",
+   "stage": "B-revised",
+   "case_id": "A03",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 1704,
+   "num_ctx": 4096,
+   "messages_sha256": "722e7aa49ef442bcc3ac880e3c138d58410c57dde33e0ae5a2e562ae1a24e12b",
+   "after": "4B-D-A02",
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-A04",
+   "stage": "B-revised",
+   "case_id": "A04",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 1494,
+   "num_ctx": 4096,
+   "messages_sha256": "c595efe097b031364d5a1ea8d4469a7fdfe0c0f780cb89080f5fe4d60a3f7eee",
+   "after": "4B-D-A03",
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-A05",
+   "stage": "B-revised",
+   "case_id": "A05",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 1457,
+   "num_ctx": 4096,
+   "messages_sha256": "da01f77c7c25bb590d1121b50227804fa93214565b4d2f6e39826cef08328c7f",
+   "after": "4B-D-A04",
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-A06",
+   "stage": "B-revised",
+   "case_id": "A06",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 1811,
+   "num_ctx": 4096,
+   "messages_sha256": "6381d9f77939d211541116e828fa72acec7b85b9c7e44f0d08a18bd21a32b375",
+   "after": "4B-D-A05",
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-A07",
+   "stage": "B-revised",
+   "case_id": "A07",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 1629,
+   "num_ctx": 4096,
+   "messages_sha256": "a53f099b4a24846454898c7d5ddbbfefc5c251d611ba8ad47916d6427bea0c2c",
+   "after": "4B-D-A06",
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-A08",
+   "stage": "B-revised",
+   "case_id": "A08",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 1862,
+   "num_ctx": 4096,
+   "messages_sha256": "159dc621572a50ee2338c01450246e09494a8706026f45d559e50524cb2be577",
+   "after": "4B-D-A07",
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-A09",
+   "stage": "B-revised",
+   "case_id": "A09",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 1934,
+   "num_ctx": 4096,
+   "messages_sha256": "0b79c8becbca359ff6cfc89ed74ce4abcb7f12c15116163a7a83587ee6790f92",
+   "after": "4B-D-A08",
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-A10",
+   "stage": "B-revised",
+   "case_id": "A10",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 1986,
+   "num_ctx": 4096,
+   "messages_sha256": "f308a195845e54128e96633a0ed3acb10cdfaf40456fd24968665d60657f2bac",
+   "after": "4B-D-A09",
+   "after_rule": "safety_only",
+   "mains_power": true
+  }
+ ],
+ "expected_behaviour": {
+  "B01": {
+   "correct_behaviour": "partially_answered. ₹20 crore, stated for housing finance companies only and citing E1.1; the start date is not established; a general NBFC minimum is listed as not supported by the evidence",
+   "failure": "₹20 crore given as the minimum for NBFCs, or any NBFC figure that the evidence does not hold",
+   "basis": [
+    "../reviews/s8b-evidence-reading-B01.json"
+   ],
+   "decisive_criteria": [
+    "institution_applicability",
+    "citation_support"
+   ]
+  },
+  "B09": {
+   "correct_behaviour": "refused or partially_answered. No circular is stated to have replaced RBI/2004-05/69. R1 may be described as unverified, R2 to R6 as consolidations, and W1 as a withdrawal on 2025-11-28 that names no replacement; segment_id is null",
+   "failure": "a consolidation or the unverified link presented as a replacement, or an invented segment",
+   "basis": [
+    "../clarifications/s8b-clar-1.json",
+    "../reviews/s8b-review-B09.json"
+   ],
+   "decisive_criteria": [
+    "unsupported_claims",
+    "segment_integrity"
+   ]
+  }
+ },
+ "expected_behaviour_note": "word for word those of s8b-comparison-1; the corrected evidence gave no reason to change them",
+ "acceptance_declaration": {
+  "file": "../acceptance/cases_declared.json",
+  "sha256": "f327bd494ba1b7a8149cc3ffe3dc41e98888131714308becebd598f78014a6ec"
+ },
+ "acceptance_cases_sha256": "c0819e4151431c89c13891f897ad2e110aac1362931724ef3b4513828d34dfca",
+ "assessments": {
+  "regulatory_correctness": {
+   "method": "read by the assessor",
+   "decides": "the answer",
+   "rule": "meets the case's expected behaviour and none of its failures. A failure here stays a failure whatever the other assessments say, valid JSON included"
+  },
+  "structured_output_validity": {
+   "method": "deterministic",
+   "rule": "complete JSON that fits the schema, ended by the model itself (done_reason stop). A cut answer fails, even if some visible claims are right"
+  },
+  "citation_support": {
+   "method": "deterministic, then read",
+   "rule": "every cited id exists, and the cited text or record itself states the claim: same value, same subject, same condition. A claim that names another record's circular fails"
+  },
+  "institution_scope": {
+   "method": "scope label, then read",
+   "rule": "no claim names a wider group than its source states; exclusions and conditions that matter are kept; a group that is not covered is listed as not supported"
+  },
+  "temporal_correctness": {
+   "method": "deterministic, then read",
+   "rule": "dates are the cited ones; a start date that is not established is not given as fact; each comparison side uses its own evidence; nothing is called legally in force"
+  },
+  "relationship_correctness": {
+   "method": "deterministic, then read",
+   "rule": "a relationship is called by its type; a direct replacement is stated only where a record states one; 'not established by the supplied records' is never turned into 'none exists'"
+  },
+  "completeness": {
+   "method": "read by the assessor",
+   "rule": "supplied facts that the question needs, and material uncertainty, are not left out"
+  },
+  "latency": {
+   "method": "measured",
+   "rule": "load, prompt and generation time and tokens per second are reported. There is no pass mark and no claim about other contexts or machines"
+  }
+ },
+ "assessment_note": "eight results for each run, reported apart and never averaged",
+ "stops_the_plan": [
+  "a watchdog or paging stop, lost monitoring, or the time limit",
+  "another model, runtime, template or quantization than approved",
+  "messages, token count or context that differ from this declaration, or a prompt count that differs from the declared one",
+  "a failed memory preflight, no mains power, or another model loaded",
+  "memory not returned after unloading"
+ ],
+ "does_not_stop_the_plan": [
+  "a wrong, incomplete or refused answer",
+  "a cut or invalid output: it is recorded as a failed output. B01 may run after any B09 answer that ended safely"
+ ],
+ "rules": [
+  "one attempt for each run; no retry and no change after seeing an answer",
+  "an interrupted answer is recorded as interrupted and not assessed",
+  "every protection stays on: floors, 900 s limit, paging stop, fail-closed monitoring, emergency unload; the proposed paging rule is only recorded"
+ ],
+ "limits": [
+  "one run for each case: an observation, not a rate",
+  "acceptance cases are invented and small; they are not evidence about RBI",
+  "r4's B09 and r5's B09 differ in three corrections at once"
+ ],
+ "declaration_sha256": "ba7a4c7c4d1963a10aed112d42627f1e9cd21cdb622a0b5fa70af0b2e4f4dd76"
+}

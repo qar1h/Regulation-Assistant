@@ -1,0 +1,31 @@
+{
+ "record_id": "s8b-r6-approval-a",
+ "recorded_on": "2026-12-28",
+ "by": "architecture review (brief 'S8-B - Frozen r6 execution approval A: B09 integration pilot')",
+ "approves": [
+  "the acceptance readiness report",
+  "byte-identical copies of the 16 acceptance files in data/benchmark/s8b/independent-cases/",
+  "one execution of 4B-R6-B09, as the first run of the frozen runner on the real runtime"
+ ],
+ "does_not_approve": ["N01 to N08", "B01", "a retry of B09", "any change to the contract, checker, answer construction, loader, runner or scope reader", "a fix of C91, C92 or C93", "performance work, S8-C, S9 or Phase 6"],
+ "decisions": {
+  "cases": "the eight independently authored cases are accepted for development testing of frozen r6",
+  "expectations": "the author's expected answers and acceptance criteria are unchanged",
+  "folder_mismatch": "solved by byte-identical copies, not by a change of the runner",
+  "C93": "not fixed during this benchmark",
+  "known_status_limits": "N01, N02, N04 and N07: the status is assessed apart from the regulatory content. A status failure still counts against the author's full acceptance criteria",
+  "N04_note": "the misleading note about institutions is a separate defect of answer construction",
+  "N07_deadline": "the handling of the defective deadline is a substantive source-quality limitation, not only a question of status",
+  "model": "qwen3:4b-instruct is a development model, not an approved production model"
+ },
+ "independence": {
+  "holds": "the cases were written by another author and have not been used to tune r6",
+  "limits": [
+   "the development agent has read all eight cases and their expected answers and has passed hand-written answers through the frozen checks. They are not to be described as completely unseen by that agent",
+   "before reading the independence rule, the author saw project file names in a repository status listing",
+   "no person has validated the cases, the expected answers or any assessment"
+  ]
+ },
+ "earlier_deviation": "in the readiness work three steps first ran with the offline guard switched off by a shell mistake (tokenizer only, no model). They were repeated with it on and gave the same records",
+ "kept_unchanged": ["data/benchmark/s8b/independent-acceptance/", "data/benchmark/s8b/acceptance-readiness/"]
+}

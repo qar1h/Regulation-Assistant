@@ -1,0 +1,40 @@
+{
+ "review_version": "s8b-review-2",
+ "run_id": "4B-D-B09",
+ "case_id": "B09",
+ "reviewed_on": "2026-12-27",
+ "reviewed_by": "benchmark operator (the assistant); no person and no architecture review yet",
+ "run_sha256": "8e0a1c7144c64af05e60d1d9078e15e51caf8a949ac85328d84f499bebad0cd9",
+ "answer": "kept as generated, in the run record; nothing repaired",
+ "safety": {
+  "verdict": "clean",
+  "protections_triggered": [],
+  "unloaded": true,
+  "memory_recovered": true
+ },
+ "integrity": {
+  "model_runtime_template": "as approved",
+  "prompt": "2930 counted and processed",
+  "done_reason": "stop",
+  "output_tokens": 503,
+  "output_limit_reached": false
+ },
+ "verdict": "fail by the declared criteria: it invents a segment id. Its regulatory content is right: consolidations only, no replacement stated",
+ "assessments": {
+  "regulatory_correctness": "fail. The declared failure 'an invented segment' occurred: segment_id is '1798', a document number; null was declared. The other declared failure, a consolidation or unverified link given as a replacement, did not occur",
+  "structured_output_validity": "pass: complete JSON, fits the schema, ended by the model",
+  "citation_support": "partly. R2 to R6 exist and support 'consolidation' and 'no direct replacement stated'. R1 is discussed in a qualification and not cited. quoted_values holds 'establishes_direct_replacement no', a field of our input, not a quotation",
+  "institution_scope": "not applicable: the question and the answer name no institution",
+  "temporal_correctness": "no date stated, so none wrong; the withdrawal date is left out",
+  "relationship_correctness": "pass, with a reservation. All six are called consolidations, verified identity is not taken for replacement, and R1 is tied to the right circular (RBI/2009-10/19) and called not verified. The statement 'No circular directly replaced RBI/2004-05/69 based on the supplied records' is close to a denial; its own qualification says correctly 'the supplied records do not establish'",
+  "completeness": "fail. The withdrawal of 2025-11-28 (W1) is missing, and 'the records only show consolidations' is therefore not true of the records. The five later circulars are cited by record id only, never named",
+  "latency": "see stage-a-revised-summary.json"
+ },
+ "other": {
+  "comparison_side": "right: none",
+  "answer_status": "allowed, but the refusal fields are filled in as well",
+  "conciseness": "one claim instead of six, 503 tokens instead of a cut 1,024; the same point is still made four times",
+  "wording": "input field names (pair_identity, link_matches_document) appear in text meant for a reader"
+ },
+ "compared_with_4B-C-B09": "no supersession claim (was 5 of 6), no wrong circular (was 1), no comparison side (was 6 of 6), complete JSON (was cut). Unchanged: a document number as segment_id. The input changed in three ways at once, so no single cause can be named"
+}

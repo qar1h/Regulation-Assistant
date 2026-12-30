@@ -1,0 +1,74 @@
+{
+ "run_id": "4B-R73-P03",
+ "stage": "provenance",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "202c40ff9a3f298ef327892d16315d88732c7451e3489a90ca6c70b91413f913",
+ "sentences": [
+  {
+   "part": "extract",
+   "text": "4. A company shall lodge a renewal guarantee with the Merevale Financial Authority at least eight business days before the existing guarantee expires.",
+   "written_by": "source",
+   "sources": [
+    {
+     "kind": null,
+     "id": "E2.1",
+     "reference": "MEREVALE-COLLECTIONS-089",
+     "clause": "4. Lodging a renewal guarantee"
+    }
+   ]
+  },
+  {
+   "part": "extract",
+   "text": "5. A company shall lodge a renewal guarantee with the Merevale Financial Authority within the time prescribed in the Collections Guarantee Filing Schedule (MEREVALE-COLLECTIONS-102).",
+   "written_by": "source",
+   "sources": [
+    {
+     "kind": null,
+     "id": "E5.1",
+     "reference": "MEREVALE-COLLECTIONS-101",
+     "clause": "5. Lodging a renewal guarantee"
+    }
+   ]
+  },
+  {
+   "part": "limitation",
+   "text": "1 related circular is not used: its text of that time is not held (circular 941675).",
+   "written_by": "program",
+   "sources": [],
+   "support": [
+    "X1"
+   ]
+  },
+  {
+   "part": "limitation",
+   "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+   "written_by": "program",
+   "sources": [],
+   "support": []
+  },
+  {
+   "part": "gap",
+   "text": "July 2063: rule text that covers NBFCs is supplied, but no usable statement was obtained from it.",
+   "written_by": "program",
+   "sources": [],
+   "support": [
+    "E1.1",
+    "E2.1"
+   ]
+  },
+  {
+   "part": "gap",
+   "text": "April 2064: rule text that covers NBFCs is supplied, but no usable statement was obtained from it.",
+   "written_by": "program",
+   "sources": [],
+   "support": [
+    "E4.1",
+    "E5.1"
+   ]
+  }
+ ],
+ "without_a_source": [
+  "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported."
+ ],
+ "note": "the fixed sentence on the collection rests on no source; an open part named by the output is the model's own"
+}

@@ -1,0 +1,40 @@
+what may be shown
+  ok   a rule for the asked group with an established start
+  ok   the text is the passage, character for character
+  ok   it names source, clause, period and dates
+  ok   it says whom the circular covers, in its own words
+  ok   it is never support for an answer
+  ok   a rule for another group is not shown
+  ok   a rule for a kind of the asked group is shown for reference, with whom it is for
+  ok   an ended text is not shown
+  ok   another duty of the same circular is shown only if it shares the words of the question
+  ok   relevance is told as shared words and nothing more
+  ok   a clause that sets the asked group apart is not shown
+  ok   and it does not count as rule text for that group
+only for reference
+  ok   an assumed start date
+  ok   a circular for a part of the group
+  ok   the same circular when the question names that part
+  ok   a circular that does not say whom it covers
+  ok   two texts that disagree are both shown, both with that reason
+  ok   two paragraph numbers are no disagreement (B03: '... gold jewellery 19.' and '... 18.')
+  ok   a defective text is shown as defective
+periods
+  ok   each period has its own text
+  ok   only the periods asked for
+defence against evidence that must not be there
+  ok   not yet valid
+  ok   ended
+  ok   no date
+  ok   revised after the period
+bounds
+  ok   at most four texts and 6,000 characters
+  ok   no text is cut
+  ok   what does not fit is named with its clause and length
+  ok   a text longer than the bound is named, never shortened
+  ok   the same input gives the same choice
+the saved inputs: every extract is an exact stretch of a supplied, eligible passage
+   34 extracts
+  ok   none is altered, none has another role
+
+all passed

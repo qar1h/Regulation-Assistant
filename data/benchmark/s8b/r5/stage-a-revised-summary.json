@@ -1,0 +1,186 @@
+{
+ "summary_id": "s8b-stage-a-revised",
+ "date": "2026-12-27",
+ "authorisation": {
+  "id": "s8b-r5-b09-b01",
+  "file_sha256": "650e0c8393d8edac7fa0b1e6c017e750640b478a322c8b7256888febab192fb6"
+ },
+ "cases": {
+  "4B-D-B09": {
+   "status": "completed",
+   "verdict": "fail by the declared criteria: it invents a segment id. Its regulatory content is right: consolidations only, no replacement stated",
+   "performance": {
+    "load_s": 11.7,
+    "prompt_tokens": 2930,
+    "output_tokens": 503,
+    "num_ctx": 8192,
+    "prompt_tps": 138.8,
+    "generation_tps": 4.56,
+    "ttft_s": 21.2,
+    "inference_s": 131.4,
+    "total_elapsed_s": 171.4,
+    "gpu_layers": "21 of 37",
+    "memory_mib": {
+     "before": {
+      "available_mib": 18398,
+      "total_mib": 32486,
+      "commit_available_mib": 22317,
+      "commit_limit_mib": 40166
+     },
+     "settled_after_load": {
+      "available_mib": 16181,
+      "total_mib": 32486,
+      "commit_available_mib": 17660,
+      "commit_limit_mib": 40166
+     },
+     "lowest": {
+      "available_mib": 15959,
+      "commit_available_mib": 17459
+     },
+     "peak_ram_use": 2439,
+     "peak_commit_rise": 4858,
+     "settled_commit_rise": 4657,
+     "after_unload": {
+      "available_mib": 18408,
+      "total_mib": 32486,
+      "commit_available_mib": 22256,
+      "commit_limit_mib": 40166
+     }
+    },
+    "power": {
+     "before": {
+      "source": "mains",
+      "battery_pct": 100
+     },
+     "during": "mains in every reading",
+     "after": {
+      "source": "mains",
+      "battery_pct": 100
+     }
+    },
+    "paging": {
+     "current_rule_stops": false,
+     "seconds_over_2000_pages": 0,
+     "proposed_rule_would_stop": false
+    },
+    "phases": {
+     "prompt": {
+      "seconds": 21.16,
+      "model_cores": 4.4,
+      "other_programs_cores": 2.7,
+      "cpu_mhz_mean": 3464,
+      "gpu_busy_pct_mean": 98.25,
+      "gpu_c_max": 74.9,
+      "thermal_zone_c_max": 88.9,
+      "gpu_software_thermal_slowdown_seen": true
+     },
+     "generation": {
+      "seconds": 110.21,
+      "model_cores": 7.8,
+      "other_programs_cores": 2.9,
+      "cpu_mhz_mean": 2979,
+      "gpu_busy_pct_mean": 27.86,
+      "gpu_c_max": 74.1,
+      "thermal_zone_c_max": 87.9,
+      "gpu_software_thermal_slowdown_seen": false
+     }
+    }
+   }
+  },
+  "4B-D-B01": {
+   "status": "completed",
+   "verdict": "the main answer is correct and correctly limited to housing finance companies. Not a full pass: the declared note that the start date is not established is missing",
+   "performance": {
+    "load_s": 13.9,
+    "prompt_tokens": 9262,
+    "output_tokens": 691,
+    "num_ctx": 16384,
+    "prompt_tps": 95.1,
+    "generation_tps": 1.47,
+    "ttft_s": 97.5,
+    "inference_s": 566.3,
+    "total_elapsed_s": 608.2,
+    "gpu_layers": "15 of 37",
+    "memory_mib": {
+     "before": {
+      "available_mib": 18435,
+      "total_mib": 32486,
+      "commit_available_mib": 22308,
+      "commit_limit_mib": 40166
+     },
+     "settled_after_load": {
+      "available_mib": 14965,
+      "total_mib": 32486,
+      "commit_available_mib": 16420,
+      "commit_limit_mib": 40166
+     },
+     "lowest": {
+      "available_mib": 13599,
+      "commit_available_mib": 14730
+     },
+     "peak_ram_use": 4836,
+     "peak_commit_rise": 7578,
+     "settled_commit_rise": 5888,
+     "after_unload": {
+      "available_mib": 19078,
+      "total_mib": 32486,
+      "commit_available_mib": 22992,
+      "commit_limit_mib": 40166
+     }
+    },
+    "power": {
+     "before": {
+      "source": "mains",
+      "battery_pct": 100
+     },
+     "during": "mains in every reading",
+     "after": {
+      "source": "mains",
+      "battery_pct": 100
+     }
+    },
+    "paging": {
+     "current_rule_stops": false,
+     "seconds_over_2000_pages": 0,
+     "proposed_rule_would_stop": false
+    },
+    "phases": {
+     "prompt": {
+      "seconds": 97.51,
+      "model_cores": 5.3,
+      "other_programs_cores": 2.2,
+      "cpu_mhz_mean": 2759,
+      "gpu_busy_pct_mean": 95.58,
+      "gpu_c_max": 74.9,
+      "thermal_zone_c_max": 80.9,
+      "gpu_software_thermal_slowdown_seen": true
+     },
+     "generation": {
+      "seconds": 468.78,
+      "model_cores": 7.8,
+      "other_programs_cores": 4.0,
+      "cpu_mhz_mean": 2284,
+      "gpu_busy_pct_mean": 10.99,
+      "gpu_c_max": 74.6,
+      "thermal_zone_c_max": 81.9,
+      "gpu_software_thermal_slowdown_seen": false
+     }
+    }
+   }
+  }
+ },
+ "gpu_layers_source": "llama-server's own log lines; Ollama reported 45%/55% and 58%/42% CPU/GPU",
+ "known_regression_cases": "both shaped the corrections, so passing them would not show general quality",
+ "limits": [
+  "one run for each case",
+  "corrected prompts are larger than the originals (B09 1,871 to 2,930; B01 8,657 to 9,262)",
+  "B09's context is 8,192, not 4,096",
+  "model, layout, scope, terms and instructions changed together, so no difference has one cause"
+ ],
+ "not_run": [
+  "the ten acceptance cases",
+  "the four superseded comparisons",
+  "14B",
+  "8B"
+ ]
+}

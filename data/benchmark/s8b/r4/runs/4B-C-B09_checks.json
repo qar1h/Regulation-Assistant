@@ -1,0 +1,12 @@
+{
+ "run_id": "4B-C-B09",
+ "run_sha256": "7bee908f2cedd5f4ae476cb17ccc063d39166f1b02dadde7cda7a9514d6b0888",
+ "nature": "deterministic checks, not a verifier",
+ "json_valid": false,
+ "schema_errors": [],
+ "flags": [
+  "invalid_json"
+ ],
+ "claims": 0,
+ "status": null
+}

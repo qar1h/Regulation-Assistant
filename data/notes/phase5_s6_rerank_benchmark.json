@@ -1,0 +1,1691 @@
+{
+ "harness": "src/retrieve/benchmark_rerank.py",
+ "not_production": true,
+ "gold_read": false,
+ "reference_date": "2026-12-23",
+ "seed": 20261223,
+ "retrieval_settings_fingerprint": "fbe02432bf08f84c0eefc6b8f4460d9459b6cd90c4d916b43e9d16ae4a67dab0",
+ "library_versions": {
+  "torch": "2.14.0+cpu",
+  "transformers": "5.16.1",
+  "tokenizers": "0.23.2",
+  "safetensors": "0.8.0",
+  "numpy": "2.4.6",
+  "python": "3.11.9"
+ },
+ "memory_mib": {
+  "start": [
+   230.76171875,
+   695.09375
+  ],
+  "after_tokenizer_and_lengths": [
+   951.60546875,
+   1892.05078125
+  ],
+  "after_model_load": [
+   1091.76171875,
+   6416.94921875
+  ],
+  "end": [
+   2909.296875,
+   6416.94921875
+  ]
+ },
+ "model_files_verified_seconds": 5.553570399992168,
+ "input_lengths": {
+  "tokenizer": {
+   "file": "tokenizer.json",
+   "sha256": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15",
+   "fast": true,
+   "special_tokens_per_pair": 4,
+   "same_file_as_bge_m3": false
+  },
+  "questions": {
+   "n": 45,
+   "tokens": {
+    "n": 45,
+    "min": 2,
+    "median": 14.0,
+    "p90": 23.6,
+    "p99": 27.560000000000002,
+    "max": 28,
+    "over_512": 0,
+    "over_1024": 0,
+    "over_1536": 0,
+    "over_2048": 0
+   },
+   "longest": "Is DOR.CRE.REC.66/21.07.001/2022-23 dated September 2, 2022 still applicable?",
+   "median": "What rules applied between 1 January 2022 and 31 March 2022?"
+  },
+  "pool_pairs_bare": {
+   "n": 1167,
+   "min": 15,
+   "median": 236.0,
+   "p90": 770.0,
+   "p99": 990.3599999999997,
+   "max": 1419,
+   "over_512": 251,
+   "over_1024": 9,
+   "over_1536": 0,
+   "over_2048": 0,
+   "what": "every distinct (question, pool text) pair in the collected S5 handoffs, exact SearchEntry text"
+  },
+  "pool_pairs_with_plan_header": {
+   "n": 1167,
+   "min": 35,
+   "median": 276.0,
+   "p90": 820.4000000000001,
+   "p99": 1031.6999999999996,
+   "max": 1445,
+   "over_512": 284,
+   "over_1024": 13,
+   "over_1536": 0,
+   "over_2048": 0,
+   "what": "the same with the plan §4.E '[title | clause]' header (longest member header)",
+   "groups_whose_members_have_different_headers": 37,
+   "of_groups": 1167
+  },
+  "pool_pairs_provision_questions": {
+   "n": 91,
+   "min": 31,
+   "median": 585.0,
+   "p90": 888.0,
+   "p99": 991.6999999999994,
+   "max": 1088,
+   "over_512": 46,
+   "over_1024": 1,
+   "over_1536": 0,
+   "over_2048": 0
+  },
+  "pool_passages_alone": {
+   "n": 792,
+   "min": 5,
+   "median": 216.0,
+   "p90": 776.8,
+   "p99": 957.4500000000002,
+   "max": 1402,
+   "over_512": 180,
+   "over_1024": 5,
+   "over_1536": 0,
+   "over_2048": 0
+  },
+  "corpus_all_texts_with_longest_question": {
+   "n": 4441,
+   "min": 31,
+   "median": 140.0,
+   "p90": 575.0,
+   "p99": 907.2000000000007,
+   "max": 1430,
+   "over_512": 529,
+   "over_1024": 6,
+   "over_1536": 0,
+   "over_2048": 0,
+   "question_tokens": 28
+  },
+  "corpus_all_texts_with_median_question": {
+   "n": 4441,
+   "min": 17,
+   "median": 126.0,
+   "p90": 561.0,
+   "p99": 893.2000000000007,
+   "max": 1416,
+   "over_512": 506,
+   "over_1024": 6,
+   "over_1536": 0,
+   "over_2048": 0,
+   "question_tokens": 14
+  },
+  "corpus_longest_10": [
+   {
+    "tokens": 1430,
+    "text_hash": "d9ba4d4a6b194e7fd7dd6db6affc96aabe10a90d812c902c22ab9d9fafb47da4",
+    "entry_id": "8173::clau-54",
+    "chars": 3898
+   },
+   {
+    "tokens": 1111,
+    "text_hash": "68528b469950980ae7cf0c1c0feeac117c4af12cb5d2ebad3b510fb0d096d719",
+    "entry_id": "7394::clau-44",
+    "chars": 3042
+   },
+   {
+    "tokens": 1093,
+    "text_hash": "8a85a586a953e1271dca6caef83b02d6928637fefe528d813b1e722c1e57101f",
+    "entry_id": "13124::clau-1",
+    "chars": 3911
+   },
+   {
+    "tokens": 1074,
+    "text_hash": "9d4d7c7b08c5f1c61fc362bbfd2e7378a3ed12a16a1ab5cf14167ddf39e6b698",
+    "entry_id": "13124::clau-162",
+    "chars": 3802
+   },
+   {
+    "tokens": 1062,
+    "text_hash": "93704c79f0dfee4af97b9da6f923413f838a4b7ad3bdb54d86fb3fd37991d9b0",
+    "entry_id": "10140::clau-2",
+    "chars": 3216
+   },
+   {
+    "tokens": 1044,
+    "text_hash": "57cb537ad2b2994dc53605801619e00472e60ffdd1cc9df5a6c32009a7d43501",
+    "entry_id": "12476::clau-20",
+    "chars": 3112
+   },
+   {
+    "tokens": 1020,
+    "text_hash": "d2759844440575c7848e54705f0ed0c49da918ae6d5767dd185bd48693c9736f",
+    "entry_id": "12079::clau-11",
+    "chars": 3849
+   },
+   {
+    "tokens": 1017,
+    "text_hash": "defe33c76197ae1b2ddf3dc8ea71c9e5d2d1dbacda0482515860f93295e93a90",
+    "entry_id": "12670::clau-21",
+    "chars": 3070
+   },
+   {
+    "tokens": 1010,
+    "text_hash": "062e7d1ea9512416037a96fd6cba456fa464fa8f6b217ed9e32fbd0315ce45a4",
+    "entry_id": "12218::clau-20",
+    "chars": 3003
+   },
+   {
+    "tokens": 1009,
+    "text_hash": "bc89fa84878f7892fceb7ee2de1a094f8a2c1cc9e95873cbc15764b278272196",
+    "entry_id": "12280::clau-20",
+    "chars": 2994
+   }
+  ],
+  "cut_variants": [
+   {
+    "entry_id": "12567::clau-4|minus:12567::clau-4#2C(a)",
+    "chars": 1568,
+    "with_longest_question": 415,
+    "with_median_question": 401
+   },
+   {
+    "entry_id": "12721::clau-2.2|minus:12721::clau-2.2#I(f)(ii)",
+    "chars": 2862,
+    "with_longest_question": 766,
+    "with_median_question": 752
+   }
+  ],
+  "real_combined_entries": 0,
+  "synthetic_combined_with_longest_question": {
+   "two_lower_quartile_texts": 117,
+   "two_median_texts": 251,
+   "two_longest_texts": 2511
+  }
+ },
+ "model_load_seconds": 3.2341574000020046,
+ "model": {
+  "model_id": "BAAI/bge-reranker-v2-m3",
+  "revision": "953dc6f6f85a1b2dbfca4c34a2796e7dde08d41e",
+  "weights_file": "model.safetensors",
+  "weights_sha256": "d9e3e081faff1eefb84019509b2f5558fd74c1a05a2c7db22f74174fcedb5286",
+  "tokenizer_sha256": "69564b696052886ed0ac63fa393e928384e0f8caada38c1f4864a9bfbf379c15",
+  "architecture": [
+   "XLMRobertaForSequenceClassification"
+  ],
+  "num_labels": 1,
+  "dtype": "torch.float32",
+  "device": "cpu",
+  "threads": 8,
+  "attn_implementation": "sdpa",
+  "max_position_embeddings": 8194,
+  "position_limit": 8192,
+  "max_length_guard": 2048,
+  "tokenizer_model_max_length": 8192,
+  "input_format": "tokenizer_pair(question, searchentry_text); no header, no prefix, no truncation",
+  "truncation": false,
+  "score": "raw logit",
+  "transform_reported": "sigmoid(logit): monotone rescaling, not a probability of answer correctness",
+  "fingerprint": "1bc9da539ae2016ca95b4e17725ef601d0fb32d4d392db2fafa71dde3bc53c02"
+ },
+ "first_call_seconds": 0.2432429000036791,
+ "sanity_checks": [
+  {
+   "id": "SAN-1",
+   "checks": "directly relevant vs related vs unrelated",
+   "question": "What is the minimum Net Owned Fund that a non-banking financial company must maintain?",
+   "expect": "direct > related > unrelated",
+   "scores": [
+    {
+     "label": "direct",
+     "tokens": 49,
+     "logit": 8.138562202453613,
+     "sigmoid": 0.9997080284572056
+    },
+    {
+     "label": "related",
+     "tokens": 60,
+     "logit": -3.0761799812316895,
+     "sigmoid": 0.04410057084319122
+    },
+    {
+     "label": "unrelated",
+     "tokens": 48,
+     "logit": -11.01443862915039,
+     "sigmoid": 1.6462012710565665e-05
+    }
+   ],
+   "observed_order": [
+    "direct",
+    "related",
+    "unrelated"
+   ]
+  },
+  {
+   "id": "SAN-2",
+   "checks": "different numerical requirements, identical wording",
+   "question": "What loan-to-value ratio must an NBFC maintain on loans against gold jewellery?",
+   "expect": "the two numbers score nearly equally (the model cannot know which is in force); other collateral lower",
+   "scores": [
+    {
+     "label": "seventy",
+     "tokens": 60,
+     "logit": 9.19809341430664,
+     "sigmoid": 0.9998987780210518
+    },
+    {
+     "label": "sixty",
+     "tokens": 60,
+     "logit": 9.217018127441406,
+     "sigmoid": 0.9999006754172329
+    },
+    {
+     "label": "other_collateral",
+     "tokens": 59,
+     "logit": 2.977323532104492,
+     "sigmoid": 0.9515391018645856
+    }
+   ],
+   "observed_order": [
+    "sixty",
+    "seventy",
+    "other_collateral"
+   ]
+  },
+  {
+   "id": "SAN-3",
+   "checks": "different institution categories, identical rule",
+   "question": "What minimum capital ratio must a housing finance company maintain?",
+   "expect": "hfc first; the margin is recorded, since the title header (plan §4.E) was meant to supply this signal",
+   "scores": [
+    {
+     "label": "hfc",
+     "tokens": 40,
+     "logit": 7.612651824951172,
+     "sigmoid": 0.9995060843787683
+    },
+    {
+     "label": "nbfc",
+     "tokens": 43,
+     "logit": 0.7847833633422852,
+     "sigmoid": 0.6867101214636705
+    },
+    {
+     "label": "ucb",
+     "tokens": 43,
+     "logit": -2.8430795669555664,
+     "sigmoid": 0.05504014760495935
+    }
+   ],
+   "observed_order": [
+    "hfc",
+    "nbfc",
+    "ucb"
+   ]
+  },
+  {
+   "id": "SAN-4",
+   "checks": "explicit paragraph reference",
+   "question": "What does paragraph 14 of the Directions require on grievance redress?",
+   "expect": "para14_topic first; the other two orderings show whether the label or the topic dominates",
+   "scores": [
+    {
+     "label": "para14_topic",
+     "tokens": 54,
+     "logit": 3.8568785190582275,
+     "sigmoid": 0.9793035307712155
+    },
+    {
+     "label": "other_para_topic",
+     "tokens": 46,
+     "logit": -1.4399079084396362,
+     "sigmoid": 0.19155960987218856
+    },
+    {
+     "label": "para14_other_topic",
+     "tokens": 44,
+     "logit": -5.697999000549316,
+     "sigmoid": 0.0033414646159994482
+    }
+   ],
+   "observed_order": [
+    "para14_topic",
+    "other_para_topic",
+    "para14_other_topic"
+   ]
+  },
+  {
+   "id": "SAN-5",
+   "checks": "long passage, relevant text near the end (no truncation)",
+   "question": "For how long must a security deposit be held under these Directions?",
+   "expect": "relevant_at_end and relevant_at_start both above no_relevant_text",
+   "scores": [
+    {
+     "label": "relevant_at_end",
+     "tokens": 816,
+     "logit": 3.044661521911621,
+     "sigmoid": 0.9545514888084875
+    },
+    {
+     "label": "relevant_at_start",
+     "tokens": 816,
+     "logit": 4.303884983062744,
+     "sigmoid": 0.9866642970099926
+    },
+    {
+     "label": "no_relevant_text",
+     "tokens": 793,
+     "logit": -6.68515157699585,
+     "sigmoid": 0.0012477665041056506
+    }
+   ],
+   "observed_order": [
+    "relevant_at_start",
+    "relevant_at_end",
+    "no_relevant_text"
+   ],
+   "diagnostic_truncated_512": {
+    "label": "relevant_at_end",
+    "logit": -7.317786693572998,
+    "note": "DIAGNOSTIC ONLY: the same pair cut to 512 tokens (the model card's example setting), to show what silent truncation loses. Never used for ranking"
+   }
+  }
+ ],
+ "sample": {
+  "short": {
+   "n": 20,
+   "tokens": {
+    "n": 20,
+    "min": 32,
+    "median": 79.5,
+    "p90": 98.1,
+    "p99": 113.57999999999998,
+    "max": 117,
+    "over_512": 0,
+    "over_1024": 0,
+    "over_1536": 0,
+    "over_2048": 0
+   },
+   "questions": 20,
+   "configs": [
+    "dates_and_graph"
+   ],
+   "intents": [
+    "current",
+    "point_in_time",
+    "what_changed"
+   ],
+   "pairs": [
+    {
+     "qid": "DEV-04",
+     "config": "dates_and_graph",
+     "text_hash": "8b6150c073a7f9f4dd049071cfc179938d49a77e780280eb8e140be8bb0a91cf",
+     "tokens": 117
+    },
+    {
+     "qid": "DEV-03",
+     "config": "dates_and_graph",
+     "text_hash": "ed528f55e7890416153635a05e0860630dfcd529847d54790b88f41822a5f4d9",
+     "tokens": 99
+    },
+    {
+     "qid": "DEV-25",
+     "config": "dates_and_graph",
+     "text_hash": "f259e2c5335e551d349e61a5f7b56e8a510c01dea12549544bc511eef7e63c1b",
+     "tokens": 98
+    },
+    {
+     "qid": "DEV-19",
+     "config": "dates_and_graph",
+     "text_hash": "10e76a404a030c60142cba3f4b1860eeb4340bf8879d7ccc511ea3c674799138",
+     "tokens": 92
+    },
+    {
+     "qid": "DEV-44",
+     "config": "dates_and_graph",
+     "text_hash": "d08638cc4ca57488e43027b4b996c1ecd33a2322f9aafe7842c4413b09948550",
+     "tokens": 91
+    },
+    {
+     "qid": "DEV-24",
+     "config": "dates_and_graph",
+     "text_hash": "45df91f84f7bf3bac251a944de6b3af6f5242f2e0a94f63776e3f31596959336",
+     "tokens": 86
+    },
+    {
+     "qid": "DEV-11",
+     "config": "dates_and_graph",
+     "text_hash": "e27db400312dd3dd381e8b1d928a9cef1dc37462910d7bd3c3f8c5a21e239d73",
+     "tokens": 86
+    },
+    {
+     "qid": "DEV-12",
+     "config": "dates_and_graph",
+     "text_hash": "3f81d9d254d38a5519cd258632d0e6fad9b4623263733c867e11d3347bacb82f",
+     "tokens": 82
+    },
+    {
+     "qid": "DEV-17",
+     "config": "dates_and_graph",
+     "text_hash": "4ffc27762b936682e67e9a65aa6e79a523edb172ede3a03c82c04199a8dbe596",
+     "tokens": 81
+    },
+    {
+     "qid": "DEV-09",
+     "config": "dates_and_graph",
+     "text_hash": "1412cb684caf42a339e653eea3ce7e948ea5352c514a83691fb623401b17e90a",
+     "tokens": 80
+    },
+    {
+     "qid": "DEV-14",
+     "config": "dates_and_graph",
+     "text_hash": "be44d0664c90824ab71901d2313c6cb2c476b1c1e05953c3626b5744084b04da",
+     "tokens": 79
+    },
+    {
+     "qid": "DEV-20",
+     "config": "dates_and_graph",
+     "text_hash": "b5397b0a9d81134a6d4999dc874640bdf75a608f8f46c123e83d6e6b38a3f976",
+     "tokens": 74
+    },
+    {
+     "qid": "S5-year",
+     "config": "dates_and_graph",
+     "text_hash": "666ac560eb3fa75a2e984ab8c9a37c0a86b6caa2146ffe15dbe8793e2053a373",
+     "tokens": 70
+    },
+    {
+     "qid": "DEV-23",
+     "config": "dates_and_graph",
+     "text_hash": "96fc9992873911f82aec244b0919655dd8692383a40265b9f619f8e7753e53dc",
+     "tokens": 63
+    },
+    {
+     "qid": "DEV-06",
+     "config": "dates_and_graph",
+     "text_hash": "4cbf9a70debde6cd6472769d35d979eb53f64437ff3b22d119dab114bbac9ede",
+     "tokens": 57
+    },
+    {
+     "qid": "DEV-26",
+     "config": "dates_and_graph",
+     "text_hash": "55b8e6414a28dede783f106b08c971a39451efd2bb5440fae3244b47a3cca5fc",
+     "tokens": 49
+    },
+    {
+     "qid": "DEV-10",
+     "config": "dates_and_graph",
+     "text_hash": "5d710c8e15f6a66b7a1dd9299d40b7cd75f03289a91030036c7da4bb988c1ea8",
+     "tokens": 48
+    },
+    {
+     "qid": "DEV-29",
+     "config": "dates_and_graph",
+     "text_hash": "2e6b72bdf21e7daa87d9ef630aff6faf3587e4c1d3db0d670de312275fda9654",
+     "tokens": 41
+    },
+    {
+     "qid": "DEV-22",
+     "config": "dates_and_graph",
+     "text_hash": "3eaaebce53349049a97520b382b3019bc4cf82d960499821cdc4ea02acac44e4",
+     "tokens": 41
+    },
+    {
+     "qid": "DEV-43",
+     "config": "dates_and_graph",
+     "text_hash": "a213136f309d611aa37957e1ffc79e34d12dc2547a62fd26261c8cbd39134d38",
+     "tokens": 32
+    }
+   ]
+  },
+  "medium": {
+   "n": 20,
+   "tokens": {
+    "n": 20,
+    "min": 129,
+    "median": 299.5,
+    "p90": 403.30000000000007,
+    "p99": 437.86,
+    "max": 439,
+    "over_512": 0,
+    "over_1024": 0,
+    "over_1536": 0,
+    "over_2048": 0
+   },
+   "questions": 20,
+   "configs": [
+    "dates_and_graph"
+   ],
+   "intents": [
+    "current",
+    "point_in_time",
+    "what_changed"
+   ],
+   "pairs": [
+    {
+     "qid": "DEV-42",
+     "config": "dates_and_graph",
+     "text_hash": "72a9de17b3e346d6a975bcf12cc8e1794a50e74c489636355dc22e58e030b903",
+     "tokens": 439
+    },
+    {
+     "qid": "DEV-02",
+     "config": "dates_and_graph",
+     "text_hash": "ceb821be9e74e43faca5606b27003d3e9780b8c1eaee20bcbcd06c2bccd1e08e",
+     "tokens": 433
+    },
+    {
+     "qid": "DEV-21",
+     "config": "dates_and_graph",
+     "text_hash": "892384d9ac46b0c12367f8daf8393cbcd089850c303a841a4aaa5ed88b8a14b6",
+     "tokens": 400
+    },
+    {
+     "qid": "DEV-35",
+     "config": "dates_and_graph",
+     "text_hash": "06430acef3ffa60169b7ae6cc1adfba23cc829879cf3d37c59459bd34a569097",
+     "tokens": 399
+    },
+    {
+     "qid": "DEV-12",
+     "config": "dates_and_graph",
+     "text_hash": "122b11bd09d263002ff7af8e6ca7f172c894f6a0922bb5a37278b8df8f0d1c65",
+     "tokens": 399
+    },
+    {
+     "qid": "DEV-44",
+     "config": "dates_and_graph",
+     "text_hash": "8bbc5b1f395430ed83dd824ae7b053db6cc21f4a19bd4ddb230e2d2f52bfd3fe",
+     "tokens": 371
+    },
+    {
+     "qid": "DEV-18",
+     "config": "dates_and_graph",
+     "text_hash": "e1daac6d69de0e2922dbcd23d3821d387337876218d9f66787daaa205030cae8",
+     "tokens": 364
+    },
+    {
+     "qid": "DEV-19",
+     "config": "dates_and_graph",
+     "text_hash": "91395c9c269d7a34c1cb6ea91842ccec58e7cefe87e816ca276bee6145b619e5",
+     "tokens": 347
+    },
+    {
+     "qid": "DEV-27",
+     "config": "dates_and_graph",
+     "text_hash": "fedd04a2f083928c607e438d19c11645df083e841cfb87a27d10a0fd69141f93",
+     "tokens": 313
+    },
+    {
+     "qid": "DEV-29",
+     "config": "dates_and_graph",
+     "text_hash": "e48bf019d97500d494f9c3503db012f012923363e9891389943a9714bc545037",
+     "tokens": 304
+    },
+    {
+     "qid": "DEV-07",
+     "config": "dates_and_graph",
+     "text_hash": "9e49d75d4025359d7854032091076f359e9031da84219e93640af756a305b979",
+     "tokens": 295
+    },
+    {
+     "qid": "DEV-32",
+     "config": "dates_and_graph",
+     "text_hash": "b38117add786bc776042c75be8ff3ff63537b1edde7350db1ba231cac208a367",
+     "tokens": 222
+    },
+    {
+     "qid": "DEV-09",
+     "config": "dates_and_graph",
+     "text_hash": "fa86082fa1e5c64bc16e0e55c35d761cbdcfe1ecafd8b4b01a6efa33d7b831b1",
+     "tokens": 206
+    },
+    {
+     "qid": "DEV-17",
+     "config": "dates_and_graph",
+     "text_hash": "5ec3cd6268511552423b026299aa86859b7818680110911260933e9eeaf12c4f",
+     "tokens": 204
+    },
+    {
+     "qid": "DEV-01",
+     "config": "dates_and_graph",
+     "text_hash": "cb921ac12ff6ab0af1ddcc05ea824ea1694185cb6556da0e7052ab1edc854229",
+     "tokens": 198
+    },
+    {
+     "qid": "DEV-25",
+     "config": "dates_and_graph",
+     "text_hash": "33ab6ebe9eee489a512cea2cb88e0e0effa78066dace577090cde194eeb7e3a9",
+     "tokens": 186
+    },
+    {
+     "qid": "DEV-05",
+     "config": "dates_and_graph",
+     "text_hash": "b61e66b1f5a3655d7ed240f18c03ca8eeb20e979878095b2bf580ae25c07a69d",
+     "tokens": 177
+    },
+    {
+     "qid": "DEV-03",
+     "config": "dates_and_graph",
+     "text_hash": "b6ee74105c0651ff9a7d0b91be56eafade6328943d79544972a241b204bf711e",
+     "tokens": 174
+    },
+    {
+     "qid": "S5-year",
+     "config": "dates_and_graph",
+     "text_hash": "28236501db7b499587d8301653160cee824efdbbd555f67c3def234311f01d48",
+     "tokens": 162
+    },
+    {
+     "qid": "DEV-04",
+     "config": "dates_and_graph",
+     "text_hash": "daf914b699ae9b7396ba9b3b410defc410b1dc9fa25c67a195a0b83cec700ab7",
+     "tokens": 129
+    }
+   ]
+  },
+  "long": {
+   "n": 20,
+   "tokens": {
+    "n": 20,
+    "min": 535,
+    "median": 754.0,
+    "p90": 945.8000000000002,
+    "p99": 1354.3999999999996,
+    "max": 1419,
+    "over_512": 20,
+    "over_1024": 2,
+    "over_1536": 0,
+    "over_2048": 0
+   },
+   "questions": 19,
+   "configs": [
+    "dates_and_graph"
+   ],
+   "intents": [
+    "current",
+    "point_in_time",
+    "what_changed"
+   ],
+   "pairs": [
+    {
+     "qid": "DEV-10",
+     "config": "dates_and_graph",
+     "text_hash": "d9ba4d4a6b194e7fd7dd6db6affc96aabe10a90d812c902c22ab9d9fafb47da4",
+     "tokens": 1419
+    },
+    {
+     "qid": "DEV-28",
+     "config": "dates_and_graph",
+     "text_hash": "8a85a586a953e1271dca6caef83b02d6928637fefe528d813b1e722c1e57101f",
+     "tokens": 1079
+    },
+    {
+     "qid": "DEV-13",
+     "config": "dates_and_graph",
+     "text_hash": "414aef1ab10b464b560dda447bdc713cecf684191184d329a63691ca0f499e51",
+     "tokens": 931
+    },
+    {
+     "qid": "DEV-44",
+     "config": "dates_and_graph",
+     "text_hash": "88946a3f48b4129802dd6b6cadd105be508dfbb98318c326cf7f70b0751ef0e7",
+     "tokens": 903
+    },
+    {
+     "qid": "DEV-18",
+     "config": "dates_and_graph",
+     "text_hash": "3f453c634218b1023bdd0be0551951f3889829f3024941e082b04ff9973a6080",
+     "tokens": 899
+    },
+    {
+     "qid": "DEV-24",
+     "config": "dates_and_graph",
+     "text_hash": "15759915e63ed2e77c478f90663983a6dc1cdd7e8e581f327f4ab14a5862edb7",
+     "tokens": 894
+    },
+    {
+     "qid": "DEV-23",
+     "config": "dates_and_graph",
+     "text_hash": "47e0ba7af0f5570b5d3feca9b14169f914717e00cc52a82457dae76c5ac1ecac",
+     "tokens": 888
+    },
+    {
+     "qid": "DEV-25",
+     "config": "dates_and_graph",
+     "text_hash": "e15add5cb7a167c137eda5239920fedd2ef2ba6e33790e56c1d961a4bbfa0f2b",
+     "tokens": 853
+    },
+    {
+     "qid": "DEV-12",
+     "config": "dates_and_graph",
+     "text_hash": "324fb6b757c93951909843c409200cb5559031541715727d8fd9b43786270029",
+     "tokens": 826
+    },
+    {
+     "qid": "DEV-10",
+     "config": "dates_and_graph",
+     "text_hash": "fe598916108142cde9b5277a62443a31af4eac52730e146979334ecbb5fe880c",
+     "tokens": 756
+    },
+    {
+     "qid": "DEV-14",
+     "config": "dates_and_graph",
+     "text_hash": "1bd3a2f27cafe2accefec9df61eb8036d573ba3cc029d3c4f81d31b91ac01f15",
+     "tokens": 752
+    },
+    {
+     "qid": "DEV-09",
+     "config": "dates_and_graph",
+     "text_hash": "755e55522032480f3c1ffd34c1d6a5dc0bf4e7fab3e6b160b7c5cd8ddb6117eb",
+     "tokens": 735
+    },
+    {
+     "qid": "DEV-04",
+     "config": "dates_and_graph",
+     "text_hash": "1346bdf5c7ace1ddf0290c30b686af2a3982c0874cfcfe4ba639d1c10e33cc4e",
+     "tokens": 734
+    },
+    {
+     "qid": "DEV-07",
+     "config": "dates_and_graph",
+     "text_hash": "5a0fc38eb5fba5f13e1e099d35fde9a32f6c43cd9a845fbfb41f3b777251fa6c",
+     "tokens": 732
+    },
+    {
+     "qid": "S5-year",
+     "config": "dates_and_graph",
+     "text_hash": "f4566f65a88597f8a16d2cd3c100b0ae44457a5e28d41ddc5d23772e31a8b475",
+     "tokens": 713
+    },
+    {
+     "qid": "DEV-17",
+     "config": "dates_and_graph",
+     "text_hash": "e76c39b0a7c9ac6704a667b98354d3f9db3f31d6c5e6f13200e21a61684f43d2",
+     "tokens": 670
+    },
+    {
+     "qid": "DEV-32",
+     "config": "dates_and_graph",
+     "text_hash": "e76c39b0a7c9ac6704a667b98354d3f9db3f31d6c5e6f13200e21a61684f43d2",
+     "tokens": 657
+    },
+    {
+     "qid": "DEV-05",
+     "config": "dates_and_graph",
+     "text_hash": "7df3b18979b88e75da00bb22f50afb68012399525c9429f812f01005aef300fa",
+     "tokens": 644
+    },
+    {
+     "qid": "DEV-43",
+     "config": "dates_and_graph",
+     "text_hash": "e3a03290f02a24e4da9dc2fd5666b265e62d9bc43e0cf98fea91853f063133b1",
+     "tokens": 565
+    },
+    {
+     "qid": "DEV-06",
+     "config": "dates_and_graph",
+     "text_hash": "5b5ec219260ada3956c4d0284564dd088f387d355c33db37f3721df9f9b12c13",
+     "tokens": 535
+    }
+   ]
+  }
+ },
+ "batch_runs": {
+  "bs1_a": {
+   "batch_size": 1,
+   "total_seconds": 79.50473859999329,
+   "pairs_per_second": 0.7546719988839139,
+   "real_tokens_per_second": 293.98247716522866,
+   "peak_memory_after_mib": [
+    2371.1875,
+    6416.94921875
+   ],
+   "bins": {
+    "short": {
+     "seconds": 5.187745600007474,
+     "batch_seconds": [
+      0.3684136000229046,
+      0.34890129999257624,
+      0.35831539999344386,
+      0.27573179997853003,
+      0.31206299999030307,
+      0.26059210000676103,
+      0.2639521000091918,
+      0.25355679998756386,
+      0.25299900001846254,
+      0.31550009999773465,
+      0.26232040001195855,
+      0.25631450000219047,
+      0.2540980000048876,
+      0.22724509998806752,
+      0.2610772000043653,
+      0.2014437000034377,
+      0.20349610000266694,
+      0.15690850000828505,
+      0.15946969998185523,
+      0.19534720000228845
+     ],
+     "pairs_per_second": 3.855239162069008,
+     "real_tokens_per_second": 282.5890305796583,
+     "padded_tokens": 1466,
+     "real_tokens": 1466
+    },
+    "medium": {
+     "seconds": 16.766231800051173,
+     "batch_seconds": [
+      1.265650800021831,
+      1.1471529999980703,
+      1.083856499986723,
+      1.1245810999826062,
+      1.1952810999937356,
+      1.1307264000060968,
+      0.9750325000204612,
+      0.9943969000014476,
+      0.9123213000129908,
+      0.8952398000110406,
+      0.9094640000257641,
+      0.6439632000110578,
+      0.5838332000130322,
+      0.6057719999807887,
+      0.5803291999909561,
+      0.5266887999896426,
+      0.5542926999914926,
+      0.5856290000083391,
+      0.576715500006685,
+      0.4753047999984119
+     ],
+     "pairs_per_second": 1.1928738811745974,
+     "real_tokens_per_second": 341.2812174040523,
+     "padded_tokens": 5722,
+     "real_tokens": 5722
+    },
+    "long": {
+     "seconds": 57.55076119993464,
+     "batch_seconds": [
+      5.193723800010048,
+      3.5343673000170384,
+      3.0245524999918416,
+      3.1079165999835823,
+      3.1008049999945797,
+      4.972552299994277,
+      3.5367746999836527,
+      2.792555200023344,
+      3.1194417999940924,
+      2.8712373999878764,
+      2.5401758999796584,
+      2.418473700003233,
+      2.3817230999993626,
+      2.4964200999820605,
+      2.2962538999854587,
+      2.2419565000163857,
+      2.1700465999892913,
+      2.211323399998946,
+      1.8443349000008311,
+      1.6961264999990817
+     ],
+     "pairs_per_second": 0.3475192957138978,
+     "real_tokens_per_second": 281.22999005647176,
+     "padded_tokens": 16185,
+     "real_tokens": 16185
+    }
+   }
+  },
+  "bs1_b": {
+   "batch_size": 1,
+   "total_seconds": 73.79895350008155,
+   "pairs_per_second": 0.8130196588754297,
+   "real_tokens_per_second": 316.71180811492366,
+   "peak_memory_after_mib": [
+    2383.19140625,
+    6416.94921875
+   ],
+   "bins": {
+    "short": {
+     "seconds": 5.642985500075156,
+     "batch_seconds": [
+      0.41300329999648966,
+      0.3801285000226926,
+      0.37545870000030845,
+      0.3181887000100687,
+      0.2961985000001732,
+      0.3190918999898713,
+      0.3579306000028737,
+      0.2980077000102028,
+      0.2884292000089772,
+      0.2802046000142582,
+      0.288783500000136,
+      0.29079580001416616,
+      0.2703865999937989,
+      0.2538854000158608,
+      0.23805270000593737,
+      0.21633629998541437,
+      0.21161310002207756,
+      0.1865265999804251,
+      0.19027120000100695,
+      0.16969260000041686
+     ],
+     "pairs_per_second": 3.5442231775597564,
+     "real_tokens_per_second": 259.79155891513017,
+     "padded_tokens": 1466,
+     "real_tokens": 1466
+    },
+    "medium": {
+     "seconds": 18.0134873999923,
+     "batch_seconds": [
+      1.293656199995894,
+      1.270234800002072,
+      1.194016900000861,
+      1.230307299993001,
+      1.3554744999855757,
+      1.24583359999815,
+      1.2068613999872468,
+      1.0981367000204045,
+      0.9186468999832869,
+      0.9246360999823082,
+      0.9107700000167824,
+      0.6946281999989878,
+      0.6083462999959011,
+      0.6237727999978233,
+      0.6240263000072446,
+      0.6126569000189193,
+      0.5922793000063393,
+      0.5843520000053104,
+      0.564373599976534,
+      0.460477600019658
+     ],
+     "pairs_per_second": 1.1102791789228192,
+     "real_tokens_per_second": 317.65087308981856,
+     "padded_tokens": 5722,
+     "real_tokens": 5722
+    },
+    "long": {
+     "seconds": 50.142480600014096,
+     "batch_seconds": [
+      4.949179799994454,
+      3.1997146000212524,
+      2.9528606999956537,
+      2.965337300003739,
+      2.844794999982696,
+      2.9679872000124305,
+      3.145283299993025,
+      2.6149503000197,
+      2.4625213999825064,
+      2.229812999983551,
+      2.27909520000685,
+      2.161159899987979,
+      2.2050192000169773,
+      2.055756499990821,
+      2.0611750000098255,
+      1.9905827000038698,
+      1.9510554000153206,
+      1.8840946999844164,
+      1.619137400004547,
+      1.6029620000044815
+     ],
+     "pairs_per_second": 0.3988633940857401,
+     "real_tokens_per_second": 322.7802016638852,
+     "padded_tokens": 16185,
+     "real_tokens": 16185
+    }
+   }
+  },
+  "bs2": {
+   "batch_size": 2,
+   "total_seconds": 73.9449622000102,
+   "pairs_per_second": 0.811414303488436,
+   "real_tokens_per_second": 316.08644192392023,
+   "peak_memory_after_mib": [
+    2487.61328125,
+    6416.94921875
+   ],
+   "bins": {
+    "short": {
+     "seconds": 5.2872501999663655,
+     "batch_seconds": [
+      0.7533381000102963,
+      0.6958460999885574,
+      0.6840830000001006,
+      0.607963699992979,
+      0.5359274999937043,
+      0.5333166999917012,
+      0.5011148999910802,
+      0.37733340001432225,
+      0.3114441999932751,
+      0.28688259999034926
+     ],
+     "pairs_per_second": 3.7826846174458,
+     "real_tokens_per_second": 277.27078245877715,
+     "padded_tokens": 1536,
+     "real_tokens": 1466
+    },
+    "medium": {
+     "seconds": 17.28564310001093,
+     "batch_seconds": [
+      2.5795526999863796,
+      2.3236649000027683,
+      2.2922204000060447,
+      2.006422200007364,
+      1.6872798999829683,
+      1.8350109999882989,
+      1.3009368000202812,
+      1.2706845999928191,
+      1.0402634000056423,
+      0.9496072000183631
+     ],
+     "pairs_per_second": 1.1570295582457881,
+     "real_tokens_per_second": 331.02615661411994,
+     "padded_tokens": 5906,
+     "real_tokens": 5722
+    },
+    "long": {
+     "seconds": 51.3720689000329,
+     "batch_seconds": [
+      9.403555500000948,
+      5.666460600012215,
+      5.337480299989693,
+      5.253207100002328,
+      4.792025700007798,
+      4.855964199989103,
+      4.618732100003399,
+      4.358413300011307,
+      3.849103299988201,
+      3.2371268000279088
+     ],
+     "pairs_per_second": 0.38931661558966707,
+     "real_tokens_per_second": 315.0544711659381,
+     "padded_tokens": 16768,
+     "real_tokens": 16185
+    }
+   }
+  },
+  "bs4": {
+   "batch_size": 4,
+   "total_seconds": 82.89544970006682,
+   "pairs_per_second": 0.7238032994222557,
+   "real_tokens_per_second": 281.9575752899397,
+   "peak_memory_after_mib": [
+    2606.07421875,
+    6416.94921875
+   ],
+   "bins": {
+    "short": {
+     "seconds": 4.385443400038639,
+     "batch_seconds": [
+      1.2247001999930944,
+      0.979343200015137,
+      0.8747495000134222,
+      0.7496465000149328,
+      0.5570040000020526
+     ],
+     "pairs_per_second": 4.560542270326367,
+     "real_tokens_per_second": 334.28774841492276,
+     "padded_tokens": 1628,
+     "real_tokens": 1466
+    },
+    "medium": {
+     "seconds": 16.82566380003118,
+     "batch_seconds": [
+      4.7985743999888655,
+      4.444295099994633,
+      3.408147000009194,
+      2.2563555000233464,
+      1.9182918000151403
+     ],
+     "pairs_per_second": 1.1886603843803736,
+     "real_tokens_per_second": 340.0757359712249,
+     "padded_tokens": 6136,
+     "real_tokens": 5722
+    },
+    "long": {
+     "seconds": 61.684342499997,
+     "batch_seconds": [
+      19.11232410001685,
+      11.1818682999874,
+      10.592570200009504,
+      9.953138899989426,
+      10.844440999993822
+     ],
+     "pairs_per_second": 0.3242313882165636,
+     "real_tokens_per_second": 262.3842509142541,
+     "padded_tokens": 18140,
+     "real_tokens": 16185
+    }
+   }
+  },
+  "bs8": {
+   "batch_size": 8,
+   "total_seconds": 142.90544530001353,
+   "pairs_per_second": 0.4198580388174636,
+   "real_tokens_per_second": 163.55569902134295,
+   "peak_memory_after_mib": [
+    2909.296875,
+    6416.94921875
+   ],
+   "bins": {
+    "short": {
+     "seconds": 8.259596000018064,
+     "batch_seconds": [
+      4.312419399997452,
+      3.1038565000053495,
+      0.8433201000152621
+     ],
+     "pairs_per_second": 2.4214259389873622,
+     "real_tokens_per_second": 177.49052132777365,
+     "padded_tokens": 1776,
+     "real_tokens": 1466
+    },
+    "medium": {
+     "seconds": 27.377064600004815,
+     "batch_seconds": [
+      14.337917500000913,
+      10.221118499990553,
+      2.818028600013349
+     ],
+     "pairs_per_second": 0.7305385106917738,
+     "real_tokens_per_second": 209.0070679089165,
+     "padded_tokens": 6724,
+     "real_tokens": 5722
+    },
+    "long": {
+     "seconds": 107.26878469999065,
+     "batch_seconds": [
+      60.27180290000979,
+      34.25465180000174,
+      12.74232999997912
+     ],
+     "pairs_per_second": 0.18644753043428247,
+     "real_tokens_per_second": 150.8826640039431,
+     "padded_tokens": 20588,
+     "real_tokens": 16185
+    }
+   }
+  }
+ },
+ "sample_logits_bs1": {
+  "short": [
+   -3.2377395629882812,
+   -2.291455030441284,
+   -2.160360097885132,
+   -4.304332733154297,
+   -7.324995040893555,
+   -3.9953274726867676,
+   -7.176194190979004,
+   -10.56756591796875,
+   -6.867351531982422,
+   -8.405881881713867,
+   -7.86623477935791,
+   -6.705984592437744,
+   -5.967989921569824,
+   -5.3239006996154785,
+   -7.607610702514648,
+   -5.207990646362305,
+   -7.6296892166137695,
+   -7.835555076599121,
+   -7.706007957458496,
+   -4.002157211303711
+  ],
+  "medium": [
+   -6.111220836639404,
+   -5.151311874389648,
+   1.787377119064331,
+   0.12330017238855362,
+   -5.537951469421387,
+   -3.3635125160217285,
+   -3.646603584289551,
+   -5.528834342956543,
+   -0.13788051903247833,
+   -9.145621299743652,
+   -1.7214462757110596,
+   -8.865177154541016,
+   -3.476043224334717,
+   -4.939583778381348,
+   -3.315858840942383,
+   0.9557294845581055,
+   0.44493502378463745,
+   -2.0011720657348633,
+   -0.07243738323450089,
+   -3.822421073913574
+  ],
+  "long": [
+   -4.70980167388916,
+   -1.3099863529205322,
+   -0.9135867953300476,
+   -3.0491576194763184,
+   -1.4495775699615479,
+   0.7935140132904053,
+   -4.688636779785156,
+   -0.2458968162536621,
+   -5.135185241699219,
+   -6.062178611755371,
+   -3.918234348297119,
+   -6.537023067474365,
+   0.7190356254577637,
+   0.9490180611610413,
+   -0.7316003441810608,
+   -4.463535308837891,
+   -5.32793664932251,
+   -1.124145269393921,
+   -5.367855548858643,
+   -6.4987382888793945
+  ]
+ },
+ "reproducibility": {
+  "bs1_repeat_max_abs_diff": 0.0,
+  "bs2_vs_bs1_max_abs_diff": 3.337860107421875e-06,
+  "bs4_vs_bs1_max_abs_diff": 5.0067901611328125e-06,
+  "bs8_vs_bs1_max_abs_diff": 3.814697265625e-06,
+  "bs2_vs_bs1_rank": {
+   "pair_comparisons": 36,
+   "order_flips": 0
+  },
+  "bs4_vs_bs1_rank": {
+   "pair_comparisons": 36,
+   "order_flips": 0
+  },
+  "bs8_vs_bs1_rank": {
+   "pair_comparisons": 36,
+   "order_flips": 0
+  },
+  "bs1_repeat_rank": {
+   "pair_comparisons": 36,
+   "order_flips": 0
+  }
+ },
+ "time_model_bs1": {
+  "form": "seconds = a + b*tokens + c*tokens^2",
+  "a": 0.05899687731215901,
+  "b": 0.002697140801075191,
+  "c": 6.381712809263619e-07,
+  "max_abs_residual_seconds": 1.9922620846384351,
+  "points": 120
+ },
+ "full_pool_stability": [
+  {
+   "qid": "S5-single_date",
+   "search_key": "240001d7a5c03cba4dd9eeeed0762cc5675241f5a4869bdbd604c78937a02423",
+   "pool_groups": 30,
+   "forced_groups": 0,
+   "tokens": {
+    "n": 30,
+    "min": 35,
+    "median": 167.5,
+    "p90": 355.1000000000001,
+    "p99": 665.8500000000001,
+    "max": 734,
+    "over_512": 1,
+    "over_1024": 0,
+    "over_1536": 0,
+    "over_2048": 0
+   },
+   "total_tokens": 5946,
+   "seconds": {
+    "bs1_a": 26.69866439999896,
+    "bs1_b": 27.400008399999933,
+    "bs8": 35.429182399995625
+   },
+   "predicted_bs1_seconds": 18.925652577146174,
+   "bs1_repeat_max_abs_diff": 0.0,
+   "bs8_vs_bs1_max_abs_diff": 3.814697265625e-06,
+   "bs1_repeat_same_ranking": true,
+   "bs8_same_ranking": true,
+   "bs8_top5_same": true,
+   "min_gap_between_adjacent_bs1_scores": 0.005541980266571045,
+   "reranked_top8_vs_s5": [
+    {
+     "text_hash": "fab5609a3741",
+     "s5_origin": "fused",
+     "s5_fused_rank": 3,
+     "logit": 1.7406524419784546
+    },
+    {
+     "text_hash": "1346bdf5c7ac",
+     "s5_origin": "fused",
+     "s5_fused_rank": 24,
+     "logit": 0.7190356254577637
+    },
+    {
+     "text_hash": "58dab5818651",
+     "s5_origin": "fused",
+     "s5_fused_rank": 1,
+     "logit": 0.22366370260715485
+    },
+    {
+     "text_hash": "eb9ae76d1ed2",
+     "s5_origin": "fused",
+     "s5_fused_rank": 7,
+     "logit": 0.04633963853120804
+    },
+    {
+     "text_hash": "033d8d70d4cd",
+     "s5_origin": "fused",
+     "s5_fused_rank": 6,
+     "logit": -0.27600398659706116
+    },
+    {
+     "text_hash": "98912dababca",
+     "s5_origin": "fused",
+     "s5_fused_rank": 11,
+     "logit": -0.5511661767959595
+    },
+    {
+     "text_hash": "930a1a758eac",
+     "s5_origin": "fused",
+     "s5_fused_rank": 5,
+     "logit": -0.6477838158607483
+    },
+    {
+     "text_hash": "dc82eeff546e",
+     "s5_origin": "fused",
+     "s5_fused_rank": 27,
+     "logit": -0.6533257961273193
+    }
+   ]
+  },
+  {
+   "qid": "DEV-42",
+   "search_key": "eb87a31941967f42b827df1a1e834b3692cdb85e9d377766ff25f36a1510227f",
+   "pool_groups": 31,
+   "forced_groups": 1,
+   "tokens": {
+    "n": 31,
+    "min": 81,
+    "median": 444.0,
+    "p90": 848.0,
+    "p99": 856.5,
+    "max": 858,
+    "over_512": 14,
+    "over_1024": 0,
+    "over_1536": 0,
+    "over_2048": 0
+   },
+   "total_tokens": 16635,
+   "seconds": {
+    "bs1_a": 67.16024270001799,
+    "bs1_b": 63.439320999983465,
+    "bs8": 67.85816329999943
+   },
+   "predicted_bs1_seconds": 53.706424442675775,
+   "bs1_repeat_max_abs_diff": 0.0,
+   "bs8_vs_bs1_max_abs_diff": 4.76837158203125e-06,
+   "bs1_repeat_same_ranking": true,
+   "bs8_same_ranking": true,
+   "bs8_top5_same": true,
+   "min_gap_between_adjacent_bs1_scores": 0.0006852149963378906,
+   "reranked_top8_vs_s5": [
+    {
+     "text_hash": "ffe86a35b589",
+     "s5_origin": "fused",
+     "s5_fused_rank": 8,
+     "logit": -3.5007810592651367
+    },
+    {
+     "text_hash": "8f2182cd7006",
+     "s5_origin": "fused",
+     "s5_fused_rank": 12,
+     "logit": -3.521918296813965
+    },
+    {
+     "text_hash": "c9da97172c06",
+     "s5_origin": "fused",
+     "s5_fused_rank": 7,
+     "logit": -3.579263687133789
+    },
+    {
+     "text_hash": "63c84b7e48c7",
+     "s5_origin": "fused",
+     "s5_fused_rank": 5,
+     "logit": -3.584500789642334
+    },
+    {
+     "text_hash": "b615d28c979f",
+     "s5_origin": "fused",
+     "s5_fused_rank": 4,
+     "logit": -3.585186004638672
+    },
+    {
+     "text_hash": "ca256370b586",
+     "s5_origin": "fused",
+     "s5_fused_rank": 10,
+     "logit": -3.5889439582824707
+    },
+    {
+     "text_hash": "232263717c3d",
+     "s5_origin": "fused",
+     "s5_fused_rank": 3,
+     "logit": -3.718193292617798
+    },
+    {
+     "text_hash": "b6a4c81901a6",
+     "s5_origin": "fused",
+     "s5_fused_rank": 6,
+     "logit": -3.7754902839660645
+    }
+   ]
+  }
+ ],
+ "score_reuse": [
+  {
+   "case": "single_date",
+   "qid": "S5-single_date",
+   "question": "What was the prudential norm for NBFC investments on 15 March 2011?",
+   "intent": "point_in_time",
+   "named_documents": [],
+   "segments": 1,
+   "segments_searched": 1,
+   "distinct_searches": 1,
+   "ordinary_occurrences": 30,
+   "mandatory_occurrences": 0,
+   "total_occurrences": 30,
+   "distinct_pairs": 30,
+   "repeated_pairs": 0,
+   "evaluations_avoided": 0,
+   "named_overflow_groups": 0,
+   "fused_overflow_groups": 58,
+   "distinct_pairs_if_title_header": 30,
+   "estimated_seconds_without_reuse": 18.925652577146174,
+   "estimated_seconds_with_query_scoped_reuse": 18.925652577146174,
+   "estimated_tokens_without_reuse": 5946,
+   "estimated_tokens_with_reuse": 5946
+  },
+  {
+   "case": "month",
+   "qid": "S5-month",
+   "question": "What were the rules on loans against gold jewellery in August 2013?",
+   "intent": "point_in_time",
+   "named_documents": [],
+   "segments": 1,
+   "segments_searched": 1,
+   "distinct_searches": 1,
+   "ordinary_occurrences": 30,
+   "mandatory_occurrences": 0,
+   "total_occurrences": 30,
+   "distinct_pairs": 30,
+   "repeated_pairs": 0,
+   "evaluations_avoided": 0,
+   "named_overflow_groups": 0,
+   "fused_overflow_groups": 46,
+   "distinct_pairs_if_title_header": 31,
+   "estimated_seconds_without_reuse": 13.252655027126568,
+   "estimated_seconds_with_query_scoped_reuse": 13.252655027126568,
+   "estimated_tokens_without_reuse": 4014,
+   "estimated_tokens_with_reuse": 4014
+  },
+  {
+   "case": "year",
+   "qid": "S5-year",
+   "question": "What were the NBFC rules on bank finance in 2022?",
+   "intent": "point_in_time",
+   "named_documents": [],
+   "segments": 8,
+   "segments_searched": 8,
+   "distinct_searches": 8,
+   "ordinary_occurrences": 240,
+   "mandatory_occurrences": 0,
+   "total_occurrences": 240,
+   "distinct_pairs": 46,
+   "repeated_pairs": 194,
+   "evaluations_avoided": 194,
+   "named_overflow_groups": 0,
+   "fused_overflow_groups": 480,
+   "distinct_pairs_if_title_header": 52,
+   "estimated_seconds_without_reuse": 214.67416486910454,
+   "estimated_seconds_with_query_scoped_reuse": 40.899881019342374,
+   "estimated_tokens_without_reuse": 66332,
+   "estimated_tokens_with_reuse": 12696
+  },
+  {
+   "case": "year_fy",
+   "qid": "DEV-07",
+   "question": "What was the risk weight on bank exposures to NBFCs in FY 2019-20?",
+   "intent": "point_in_time",
+   "named_documents": [],
+   "segments": 5,
+   "segments_searched": 5,
+   "distinct_searches": 5,
+   "ordinary_occurrences": 150,
+   "mandatory_occurrences": 0,
+   "total_occurrences": 150,
+   "distinct_pairs": 32,
+   "repeated_pairs": 118,
+   "evaluations_avoided": 118,
+   "named_overflow_groups": 0,
+   "fused_overflow_groups": 280,
+   "distinct_pairs_if_title_header": 34,
+   "estimated_seconds_without_reuse": 151.7335451975952,
+   "estimated_seconds_with_query_scoped_reuse": 31.784594207724282,
+   "estimated_tokens_without_reuse": 48368,
+   "estimated_tokens_with_reuse": 10132
+  },
+  {
+   "case": "comparison",
+   "qid": "S5-comparison",
+   "question": "How did the cooling-off period rules differ between 2023 and 2025?",
+   "intent": "what_changed",
+   "named_documents": [],
+   "segments": 13,
+   "segments_searched": 13,
+   "distinct_searches": 13,
+   "ordinary_occurrences": 390,
+   "mandatory_occurrences": 0,
+   "total_occurrences": 390,
+   "distinct_pairs": 78,
+   "repeated_pairs": 312,
+   "evaluations_avoided": 312,
+   "named_overflow_groups": 0,
+   "fused_overflow_groups": 739,
+   "distinct_pairs_if_title_header": 80,
+   "estimated_seconds_without_reuse": 370.94572110295724,
+   "estimated_seconds_with_query_scoped_reuse": 71.55974150126767,
+   "estimated_tokens_without_reuse": 112955,
+   "estimated_tokens_with_reuse": 21949
+  },
+  {
+   "case": "since_comparison",
+   "qid": "DEV-13",
+   "question": "What has changed in NBFC deposit rules since 2016?",
+   "intent": "what_changed",
+   "named_documents": [],
+   "segments": 8,
+   "segments_searched": 8,
+   "distinct_searches": 8,
+   "ordinary_occurrences": 240,
+   "mandatory_occurrences": 0,
+   "total_occurrences": 240,
+   "distinct_pairs": 75,
+   "repeated_pairs": 165,
+   "evaluations_avoided": 165,
+   "named_overflow_groups": 0,
+   "fused_overflow_groups": 495,
+   "distinct_pairs_if_title_header": 76,
+   "estimated_seconds_without_reuse": 245.34446279099976,
+   "estimated_seconds_with_query_scoped_reuse": 92.22571800439911,
+   "estimated_tokens_without_reuse": 76923,
+   "estimated_tokens_with_reuse": 28678
+  },
+  {
+   "case": "named_document_overflow",
+   "qid": "DEV-42",
+   "question": "Is the ₹2000 crore threshold in Id 12957 the same today?",
+   "intent": "current",
+   "named_documents": [
+    12957
+   ],
+   "segments": 1,
+   "segments_searched": 1,
+   "distinct_searches": 1,
+   "ordinary_occurrences": 30,
+   "mandatory_occurrences": 1,
+   "total_occurrences": 31,
+   "distinct_pairs": 31,
+   "repeated_pairs": 0,
+   "evaluations_avoided": 0,
+   "named_overflow_groups": 45,
+   "fused_overflow_groups": 44,
+   "distinct_pairs_if_title_header": 32,
+   "estimated_seconds_without_reuse": 53.706424442675775,
+   "estimated_seconds_with_query_scoped_reuse": 53.706424442675775,
+   "estimated_tokens_without_reuse": 16635,
+   "estimated_tokens_with_reuse": 16635
+  },
+  {
+   "case": "named_provision_forced",
+   "qid": "DEV-22",
+   "question": "What did Annex III and clause 3.1(d) of document 12179 say on 1 May 2022?",
+   "intent": "point_in_time",
+   "named_documents": [
+    12179
+   ],
+   "segments": 1,
+   "segments_searched": 1,
+   "distinct_searches": 1,
+   "ordinary_occurrences": 30,
+   "mandatory_occurrences": 1,
+   "total_occurrences": 31,
+   "distinct_pairs": 31,
+   "repeated_pairs": 0,
+   "evaluations_avoided": 0,
+   "named_overflow_groups": 0,
+   "fused_overflow_groups": 58,
+   "distinct_pairs_if_title_header": 35,
+   "estimated_seconds_without_reuse": 32.30633387682391,
+   "estimated_seconds_with_query_scoped_reuse": 32.30633387682391,
+   "estimated_tokens_without_reuse": 9912,
+   "estimated_tokens_with_reuse": 9912
+  }
+ ],
+ "score_cache_key_proposal": {
+  "key": "sha256(canonical JSON {model fingerprint, exact question, exact SearchEntry text})",
+  "model_fingerprint_fields": [
+   "model_id",
+   "revision",
+   "weights_sha256",
+   "tokenizer_sha256",
+   "dtype",
+   "device",
+   "input_format",
+   "truncation",
+   "max_length_guard",
+   "attn_implementation"
+  ],
+  "model_fingerprint": "1bc9da539ae2016ca95b4e17725ef601d0fb32d4d392db2fafa71dde3bc53c02",
+  "example_key": "a26c1be748c9a4e0735fc81e9b44eab2c8604f758819e6b14e22c7d69164bdc3",
+  "scope": "one query (in memory); never persisted, never shared across questions",
+  "carries": "the number only; never eligibility, provenance, members, forced reasons or support"
+ }
+}

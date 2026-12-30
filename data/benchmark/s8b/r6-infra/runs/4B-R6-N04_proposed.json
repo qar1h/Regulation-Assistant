@@ -1,0 +1,32 @@
+{
+ "run_id": "4B-R6-N04",
+ "stage": "proposed",
+ "stages_version": "s8b-run-stages-1",
+ "response_sha256": "e0272c330001d9bfaa9ad52fc3b181aaeda6dbda6229612dd1cc41073bcbaa75",
+ "note": "the model's own fields, before any check. null: the output is not readable JSON",
+ "fields": {
+  "claims": [
+   {
+    "cites": [
+     "E1.1"
+    ],
+    "text": "In May 2066, for banks, the deadline to send a first follow-up to the collateral registry after it rejected an electronic release notice was by the end of the fourth business day following receipt of the rejection."
+   },
+   {
+    "cites": [
+     "E2.1"
+    ],
+    "text": "In July 2066, for housing finance companies, the deadline to send a first follow-up to the collateral registry after it rejected an electronic release notice was by the end of the second business day following receipt of the rejection."
+   }
+  ],
+  "conflicts": [],
+  "limits": [
+   "The rules in the evidence apply only to banks in May 2066 and to housing finance companies in July 2066, and do not apply to housing finance"
+  ],
+  "not_answered": [
+   "The deadline for housing finance companies in May 2066",
+   "The deadline for banks in July 2066"
+  ]
+ },
+ "raw_text": "{\n  \"claims\": [\n    {\n      \"cites\": [\n        \"E1.1\"\n      ],\n      \"text\": \"In May 2066, for banks, the deadline to send a first follow-up to the collateral registry after it rejected an electronic release notice was by the end of the fourth business day following receipt of the rejection.\"\n    },\n    {\n      \"cites\": [\n        \"E2.1\"\n      ],\n      \"text\": \"In July 2066, for housing finance companies, the deadline to send a first follow-up to the collateral registry after it rejected an electronic release notice was by the end of the second business day following receipt of the rejection.\"\n    }\n  ],\n  \"conflicts\": [],\n  \"limits\": [\n    \"The rules in the evidence apply only to banks in May 2066 and to housing finance companies in July 2066, and do not apply to housing finance\" ],\n  \"not_answered\": [\n    \"The deadline for housing finance companies in May 2066\",\n    \"The deadline for banks in July 2066\"\n  ]\n}"
+}

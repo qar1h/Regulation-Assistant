@@ -1,0 +1,53 @@
+the inputs
+  ok   ten cases, and the versions of this code
+  ok   the stored inputs and token counts are what the code makes
+  ok   no context is larger than in r6
+  ok   every prompt leaves room for the output and the reserve
+  ok   options unchanged
+  ok   N01: the evidence is that of the case file
+  ok   N07: the evidence is that of the case file
+  ok   B01: the evidence is that of r6
+right answers, written by hand
+  ok   N01: status, and every claim kept
+  ok   N01: the status is an accepted one
+  ok   N02: status, and every claim kept
+  ok   N02: the status is an accepted one
+  ok   N03: status, and every claim kept
+  ok   N03: the status is an accepted one
+  ok   N04: status, and every claim kept
+  ok   N04: the status is an accepted one
+  ok   N05: status, and every claim kept
+  ok   N05: the status is an accepted one
+  ok   N06: status, and every claim kept
+  ok   N06: the status is an accepted one
+  ok   N07: status, and every claim kept
+  ok   N07: the status is an accepted one
+  ok   N08: status, and every claim kept
+  ok   N08: the status is an accepted one
+  ok   B01: status, and every claim kept
+  ok   B09: status, and every claim kept
+  ok   N02: the assumed start is told without the model
+  ok   N04: both gaps by group and period
+  ok   N05: without the model's own line the answer says answered. A known limit: nothing sees the open channel
+  ok   B01: the figure for housing finance companies is shown, and not as the rule for NBFCs
+the saved responses
+  ok   every stored replay is reproduced
+  ok   each response is read word for word
+  ok   N05: the channel of another filing is gone
+  ok   N05: the duty to attach the schedule can be read
+  ok   N01, N03: what the format cut can be read, with its condition
+  ok   N07: the defect is disclosed, and no deadline is given
+  ok   N02: the lost minimum is given back
+  ok   B01: the clause on housing finance companies is there for reference
+  ok   B09: the refusal names the records, every fact has a source
+  ok   no answer blames the evidence for a technical reason
+  ok   no limit of the model is shown
+  ok   no claim that was assessed as wrong is shown
+  ok   a right claim is lost only where the r6 format cut it
+spoilt outputs
+  ok   100 cut, doubled, empty or malformed outputs fail as a whole, with the raw text kept
+  ok   N08: the interval of the other group is refused
+  ok   N05: citing both clauses does not make it a plain statement
+  ok   no internal id and no address in any text
+
+all passed

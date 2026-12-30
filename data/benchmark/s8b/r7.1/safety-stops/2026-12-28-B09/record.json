@@ -1,0 +1,30 @@
+{
+ "record_id": "s8b-r71-safety-stop-1",
+ "run_id": "4B-R71-B09",
+ "moved": "2026-12-28T04:32:26+0530",
+ "authorised_by": "architecture review, brief 'S8-B - r7.1 remaining regression execution approval', section 3; for this file only",
+ "file": {
+  "was": "data/benchmark/s8b/r7.1/run_guard/used/STOP",
+  "is": "data/benchmark/s8b/r7.1/safety-stops/2026-12-28-B09/STOP",
+  "contents": "4B-R71-B09 checks after the run\n",
+  "bytes": 32,
+  "sha256": "bf13004fd742deca2a16349c9341aeb6fe897aaf6a22181feeea7256a51040d9",
+  "written": "2026-12-28T04:04:38+0530"
+ },
+ "reason": "severe paging: 13 of 159 readings above 2,000 pages/s in the answer; 10 end a series",
+ "where_recorded": [
+  "runs/4B-R71-B09_run.json (safety_stop, watchdog, paging_rules)",
+  "runs/4B-R71-B09_verified.json (may_go_on false)",
+  "sequence.log"
+ ],
+ "history_reproducible": {
+  "checks_worked_out_again": "identical to the saved record; 'completed, no safety stop' is still false",
+  "records_unchanged": true
+ },
+ "status_of_the_run": "unchanged: completed answer, safety stop. It is not a successful safety completion",
+ "left_in_place": [
+  "run_guard/used/4B-R71-B09.load",
+  "run_guard/used/4B-R71-B09.chat"
+ ],
+ "rule": "any new STOP halts everything and needs its own approval"
+}

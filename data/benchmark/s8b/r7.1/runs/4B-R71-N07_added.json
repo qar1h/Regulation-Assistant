@@ -1,0 +1,31 @@
+{
+ "run_id": "4B-R71-N07",
+ "stage": "added",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "06688ec402e4d312603fd9c35c5a8d46feb9feabc079b1c355e05631e6d39a88",
+ "note": "written by the program from the evidence, not by the model",
+ "record_facts": [],
+ "not_answered": [
+  {
+   "code": "not_interpreted",
+   "text": "9 February 2075: rule text that covers banks is supplied, but no usable statement was obtained from it.",
+   "support": [
+    "E1.1"
+   ]
+  }
+ ],
+ "limitations": [
+  {
+   "code": "collection",
+   "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+   "support": [],
+   "sources": []
+  }
+ ],
+ "conditions": [],
+ "refusal": {
+  "code": "source_defect",
+  "text": "The printed text on this point has a known defect, so no single rule is given."
+ },
+ "facts_not_shown_without_a_record": []
+}

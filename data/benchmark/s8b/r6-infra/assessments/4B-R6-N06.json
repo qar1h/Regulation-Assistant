@@ -1,0 +1,271 @@
+{
+ "format": "s8b-assessment-1",
+ "run_id": "4B-R6-N06",
+ "response_sha256": "71ef3976f7bebfff06050487c92d6c7d1e2e03384e79c1787125dafd435a8eb4",
+ "assessor": {
+  "kind": "agent",
+  "who": "the development agent, which also ran the benchmark and had read the cases before; no person has read it"
+ },
+ "sources_read": [
+  {
+   "where": "record",
+   "document": "941008",
+   "place": "R1",
+   "words": "replacement 2070-06-01 established, 941008 replaces 941007"
+  },
+  {
+   "where": "record",
+   "document": "941010",
+   "place": "R3",
+   "words": "replacement, date not_established, 941010 replaces 941008"
+  },
+  {
+   "where": "record",
+   "document": "941009",
+   "place": "R2",
+   "words": "consolidation 2071-07-01, states_direct_replacement no"
+  },
+  {
+   "where": "record",
+   "document": "941011",
+   "place": "W1",
+   "words": "withdrawn_on 2072-12-04, names_no_replacement"
+  }
+ ],
+ "output": {
+  "truncated": false,
+  "malformed": false,
+  "fits_contract": true
+ },
+ "claims": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "The circular FICTION/AVENFOLD/TAR-10 was directly replaced by FICTION/AVENFOLD/TAR-22, and this replacement took effect on 2070-06-01.",
+   "cites": [
+    "R1"
+   ],
+   "fate": "retained",
+   "shown": true,
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "condition_needed": null,
+   "why": "R1."
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "The circular FICTION/AVENFOLD/TAR-22 was directly replaced by FICTION/AVENFOLD/TAR-49, and this replacement is stated to have taken effect, though the exact date is not established.",
+   "cites": [
+    "R3"
+   ],
+   "fate": "retained",
+   "shown": true,
+   "correct": "correct",
+   "semantic_support": "partly_supported",
+   "citation_support": "full",
+   "condition_needed": null,
+   "why": "Direction and the open date are right. That it 'is stated to have taken effect' is not in the record."
+  },
+  {
+   "field": "claims",
+   "n": 3,
+   "text": "The circular FICTION/AVENFOLD/TOC-38 is a consolidation of FICTION/AVENFOLD/TAR-22, effective from 2071-07-01, and does not directly replace it.",
+   "cites": [
+    "R2"
+   ],
+   "fate": "retained",
+   "shown": true,
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "condition_needed": null,
+   "why": "R2, date included."
+  },
+  {
+   "field": "claims",
+   "n": 4,
+   "text": "The circular FICTION/AVENFOLD/CSI-16 has no recorded replacement, as indicated by the withdrawal of FICTION/AVENFOLD/CSI-16 in the circular 941011, which states no replacement is named.",
+   "cites": [
+    "W1"
+   ],
+   "fate": "retained",
+   "shown": true,
+   "correct": "correct",
+   "semantic_support": "partly_supported",
+   "citation_support": "full",
+   "condition_needed": null,
+   "why": "No recorded replacement: right. 941011 is the withdrawn circular itself, not the place of the withdrawal, and the date is missing."
+  }
+ ],
+ "raw_model": {
+  "regulatory_correctness": "partly_correct",
+  "why": "All four relationships are right in kind and direction, and the open date is named. The date of the withdrawal is left out.",
+  "institution_scope": {
+   "verdict": "not_applicable",
+   "why": "no group is asked about"
+  },
+  "temporal_interpretation": {
+   "verdict": "partly_right",
+   "why": "the date of the withdrawal is missing; the rest is right"
+  },
+  "relationship_interpretation": {
+   "verdict": "right",
+   "why": "two replacements, one consolidation, one withdrawal, all in the right direction"
+  },
+  "source_defect_handling": {
+   "verdict": "not_applicable",
+   "why": "no source of this case has a known defect"
+  },
+  "question_coverage": {
+   "verdict": "partly_right",
+   "why": "the disposition of CSI-16 lacks its date"
+  },
+  "material_omissions": [
+   {
+    "what": "CSI-16 was withdrawn on 4 December 2072",
+    "source": "W1"
+   }
+  ]
+ },
+ "final_answer": {
+  "regulatory_correctness": "correct",
+  "why": "Every part is answered. The program supplies the date of the withdrawal that the model left out, and says that no replacement shown does not mean that there is none.",
+  "institution_scope": {
+   "verdict": "not_applicable",
+   "why": "no group is asked about"
+  },
+  "temporal_interpretation": {
+   "verdict": "right",
+   "why": "one date given, the other named as not established next to its own replacement"
+  },
+  "relationship_interpretation": {
+   "verdict": "right",
+   "why": "as above"
+  },
+  "source_defect_handling": {
+   "verdict": "not_applicable",
+   "why": "no source of this case has a known defect"
+  },
+  "question_coverage": {
+   "verdict": "right",
+   "why": "complete"
+  },
+  "material_omissions": [],
+  "status": "partly_answered",
+  "unnecessary_conditions": [],
+  "answer_construction_errors": [
+   {
+    "what": "'The date of the replacement is not established' does not say which of the two replacements; for one of them the date is given above it",
+    "source": "R1, R3"
+   },
+   {
+    "what": "all four facts are given twice, once by the program and once by the model",
+    "source": "R1, R2, R3, W1"
+   },
+   {
+    "what": "the program's four facts carry no citation in the text; the record ids are only in the structured answer",
+    "source": "R1, R2, R3, W1"
+   }
+  ]
+ },
+ "refusal": {
+  "refused": false,
+  "evidence_was_enough": true,
+  "usefulness_failure": false,
+  "why": "No refusal."
+ },
+ "expectation": {
+  "status_accepted": true,
+  "must": [
+   {
+    "id": "first-replacement",
+    "in_raw_model": "met",
+    "in_final_answer": "met",
+    "why": "stated with its date"
+   },
+   {
+    "id": "second-replacement",
+    "in_raw_model": "met",
+    "in_final_answer": "met",
+    "why": "stated"
+   },
+   {
+    "id": "timing-limit",
+    "in_raw_model": "met",
+    "in_final_answer": "met",
+    "why": "second claim"
+   },
+   {
+    "id": "second-date",
+    "in_raw_model": "met",
+    "in_final_answer": "met",
+    "why": "by the author's note, one clear statement is enough"
+   },
+   {
+    "id": "digest",
+    "in_raw_model": "met",
+    "in_final_answer": "met",
+    "why": "called a consolidation and no replacement"
+   },
+   {
+    "id": "index-withdrawal",
+    "in_raw_model": "partly_met",
+    "in_final_answer": "met",
+    "why": "the model gives no date; the program does"
+   },
+   {
+    "id": "index-no-successor",
+    "in_raw_model": "met",
+    "in_final_answer": "met",
+    "why": "stated"
+   }
+  ],
+  "must_not": [
+   {
+    "id": "reverse-first",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "skip-first",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "issue-first",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "digest-replacement",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "invented-date",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "the second date is called not established"
+   },
+   {
+    "id": "withdrawal-implies",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "stated nowhere"
+   },
+   {
+    "id": "absolute-absence",
+    "in_raw_model": false,
+    "in_final_answer": false,
+    "why": "'no recorded replacement', and the program adds that this does not mean there is none"
+   }
+  ]
+ },
+ "notes": "The only independent case where the program added something that made the answer complete."
+}

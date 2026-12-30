@@ -1,0 +1,19 @@
+Not answered
+Rule text for this question is supplied, but no usable statement was obtained from it. This does not mean that the circulars are silent.
+
+Rule text supplied for this question, word for word. It was not turned into an answer here:
+- FICTION/AVENFOLD/CCR-41, "4. Reconciliation of cassette logs". [1] Supplied for 18 September 2064. Start date 1 June 2063, established.
+  Text: "4. From 1 June 2063, the receiving centre shall reconcile the dispatch and receipt logs for each cash cassette by the end of the third business day following receipt. For a cassette dispatched from a staffed service point of the same bank, the centre may instead reconcile the logs by the end of the sixth business day following receipt if the electronic seal is intact on receipt and the dispatch and receipt entries match."
+
+Not answered:
+- 18 September 2064: rule text that covers banks is supplied, but no usable statement was obtained from it.
+
+Limits:
+- This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.
+- 1 generated statement was left out for a technical reason: too long, or cut by the output format. This says nothing about the circulars.
+- 1 generated statement was left out because it did not pass the comparison with the cited text.
+- Other parts of the question may be open too. That was not checked.
+- The statements were compared with their sources by simple checks only. Read the sources before relying on them. This is a research project, not legal or financial advice.
+
+Sources:
+[1] FICTION/AVENFOLD/CCR-41, "4. Reconciliation of cassette logs", issued 12 April 2063. Whom it covers, in its own words: "This Circular applies to banks that operate shared cash-counting centres."

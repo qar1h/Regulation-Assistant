@@ -1,0 +1,114 @@
+{
+ "authorisation_id": "s8b-r5-b09-b01",
+ "approved_on": "2026-12-27",
+ "approved_by": "architecture review (brief 'Execute the corrected r5 benchmark')",
+ "takes_effect": "when benchmark_runner pins the digest of this file",
+ "scope": "one execution of 4B-D-B09, then one of 4B-D-B01, and nothing else",
+ "decisions": {
+  "correction_0": "provisionally accepted for B09 and B01 only; not production approval of the scope extractor",
+  "corrections_A_and_B": "approved for benchmarking",
+  "design": "s8b-comparison-2 approved",
+  "acceptance_cases": "pending",
+  "superseded_comparisons": "remain unexecuted and unchanged",
+  "scope_audit": "the outstanding audit must be completed before broader production approval"
+ },
+ "audit_limitations": {
+  "note": "these groups overlap; the counts must not be added",
+  "verdicts_from_source_excerpts": 82,
+  "verdicts_from_extractor_output": 17,
+  "cited_documents_without_a_reading": 30,
+  "detected_documents_outside_the_audit": 18,
+  "overlap": "7 documents are both unread and outside the audit (5063, 5771, 12218, 12280, 12476, 12670, 12823)",
+  "disagreement": "7395: a statement found where the audit has none",
+  "formulations_not_read": [
+   "12543",
+   "5063"
+  ],
+  "independence": "agreement with a verdict typed from the extractor's output is not independent validation"
+ },
+ "source_check": {
+  "file": "../reviews/s8b-source-check-r5.json",
+  "sha256": "af8811d12fefd2398bde934557adbfff8b9c09ef31c349d99864f4b72e6c883d",
+  "result": "pass for B01 and B09"
+ },
+ "conditions": [
+  "mains power before, during and after",
+  "no retry",
+  "B09's wrong, incomplete or cut answer does not stop B01",
+  "a safety, environment, context or integrity failure stops everything that follows",
+  "every watchdog floor, the paging stop, fail-closed monitoring, emergency unload and the 900 s limit stay on; the proposed paging rule is only recorded"
+ ],
+ "environment": {
+  "id": "s8b-env-2",
+  "sha256": "fca13561bd3c8988cec0f208eddaf18ced1cb1252697741e40ba4e47bbcff642",
+  "ollama_version": "0.40.26",
+  "manifest_sha256": "0edcdef34593eac1aa2be9c7d06c432dcf81945adca5eca2f27662c18f168ba0",
+  "weights_blob": "sha256:85e4a5b7b8ef0e48af0e8658f5aaab9c2324c76c1641493f4d1e25fce54b18b9"
+ },
+ "inputs": {
+  "file": "inputs.json",
+  "sha256": "cb435bea3da8fd8ee599578015795701bb5dbcfc9b6c30f8f17a0c7501332cc2"
+ },
+ "declaration": {
+  "file": "runs_declared.json",
+  "sha256": "6d5631a57db3371af11ff97eebf1d234864ebe39e8adcb3f54e1ab7b9d19f30d"
+ },
+ "prompt_version": "s8b-prompt-4",
+ "answer_schema_version": "s8b-answer-schema-1",
+ "answer_schema_sha256": "270b235885d942ee199484416f86d2f5a931e3dc5c8269b54e565c777b8d0efd",
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024
+ },
+ "allowances": {
+  "output": 1024,
+  "safety": 256
+ },
+ "minimum_free_mib": {
+  "8192": {
+   "ram_required_mib": 5948,
+   "commit_required_mib": 8100
+  },
+  "16384": {
+   "ram_required_mib": 7148,
+   "commit_required_mib": 9300
+  }
+ },
+ "interpretation": "D changes scope information, relationship terms and instructions together; no result isolates one of them",
+ "not_authorised": [
+  "the ten acceptance cases",
+  "the four superseded comparisons",
+  "4B-C-B01",
+  "every 14B run",
+  "the 8B fallback"
+ ],
+ "runs": [
+  {
+   "run_id": "4B-D-B09",
+   "stage": "A-revised",
+   "case_id": "B09",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 2930,
+   "num_ctx": 8192,
+   "messages_sha256": "6d65621ed4dbce82bb7101617e1373e9347040a3ce410fef2a8b4c56f09d97ed",
+   "after": null,
+   "after_rule": "safety_only",
+   "mains_power": true
+  },
+  {
+   "run_id": "4B-D-B01",
+   "stage": "A-revised",
+   "case_id": "B01",
+   "model": "qwen3:4b-instruct",
+   "configuration": "D",
+   "prompt_tokens": 9262,
+   "num_ctx": 16384,
+   "messages_sha256": "7779d767db7b2ad51a15abfe434459259356ad7cd3a8f8c60372e9cf962d8657",
+   "after": "4B-D-B09",
+   "after_rule": "safety_only",
+   "mains_power": true
+  }
+ ]
+}

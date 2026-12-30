@@ -1,0 +1,19 @@
+2026-12-29T01:15:53+0530 4B-R73-P01 environment quiet=False over=[one_other_program_cpu_pct, free_ram_mib, free_commit_mib] gpu_busy_pct_mean=0 gpu_memory_mib=0 cpu_busy_pct_mean=32.2 readings_over_2000_pages=0 one_other_program_cpu_pct=15.01 free_ram_mib=14632 free_commit_mib=17492 gpu_c=58.3
+2026-12-29T01:15:53+0530 4B-R73-P01 not started: the environment is not quiet
+2026-12-29T01:17:25+0530 note: the refused reading is kept as environment/4B-R73-P01-refused-1.json. Cause: the browser Vivaldi (15% CPU, 5.2 GB). Nothing was loaded or sent. Waiting for the user
+2026-12-29T05:27:17+0530 4B-R73-P01 environment quiet=True over=[] gpu_busy_pct_mean=0 gpu_memory_mib=0 cpu_busy_pct_mean=7.4 readings_over_2000_pages=0 one_other_program_cpu_pct=0.79 free_ram_mib=18974 free_commit_mib=23442 gpu_c=50.1
+2026-12-29T05:27:17+0530 4B-R73-P01 start
+2026-12-29T05:28:47+0530 4B-R73-P01 runner exit 0: completed comparable stop: None recovered: True
+2026-12-29T05:28:58+0530 4B-R73-P01 checks passed
+2026-12-29T05:29:08+0530 4B-R73-P02 environment quiet=True over=[] gpu_busy_pct_mean=0 gpu_memory_mib=0 cpu_busy_pct_mean=14.8 readings_over_2000_pages=0 one_other_program_cpu_pct=0.55 free_ram_mib=18911 free_commit_mib=23424 gpu_c=61.3
+2026-12-29T05:29:08+0530 4B-R73-P02 start
+2026-12-29T05:30:24+0530 4B-R73-P02 runner exit 0: completed comparable stop: None recovered: True
+2026-12-29T05:30:34+0530 4B-R73-P02 checks passed
+2026-12-29T05:30:45+0530 4B-R73-P03 environment quiet=True over=[] gpu_busy_pct_mean=0 gpu_memory_mib=0 cpu_busy_pct_mean=5.1 readings_over_2000_pages=0 one_other_program_cpu_pct=0.53 free_ram_mib=18862 free_commit_mib=23339 gpu_c=60.4
+2026-12-29T05:30:45+0530 4B-R73-P03 start
+2026-12-29T05:32:27+0530 4B-R73-P03 runner exit 0: completed comparable stop: None recovered: True
+2026-12-29T05:32:38+0530 4B-R73-P03 checks passed
+2026-12-29T05:32:50+0530 4B-R73-P04 environment quiet=True over=[] gpu_busy_pct_mean=0 gpu_memory_mib=0 cpu_busy_pct_mean=7.2 readings_over_2000_pages=0 one_other_program_cpu_pct=0.56 free_ram_mib=18916 free_commit_mib=23404 gpu_c=57.2
+2026-12-29T05:32:50+0530 4B-R73-P04 start
+2026-12-29T05:34:06+0530 4B-R73-P04 runner exit 0: completed comparable stop: None recovered: True
+2026-12-29T05:34:20+0530 4B-R73-P04 checks passed

@@ -1,0 +1,44 @@
+the same answers as the accepted pipeline, where no passage with an open time is among the evidence
+ok   What relaxation of the minimum holding period applied to NBF
+ok   What liquidity support could non-banking financial companies
+ok   What holding period applied from 1 July to 30 September 2021
+a user's question: its words are in no trace
+ok   68 questions with a name in them: not in the record, not in the file
+ok   these records are sound for the checker
+ok   enough is left to look for a fault
+ok   development keeps it, with the hash, and says which rule it was
+ok   a pipeline that is told nothing takes the closed rule and its folder
+circular 4845: findable, and never counted as a settled rule after its settled time
+ok   1 March 2009
+ok   31 March 2009
+ok   1 April 2009
+ok   1 June 2012
+ok   the same in the request, the evidence and the answer of one trace
+ok   also in a configuration that ends at the evidence
+heat while the reranker works
+ok   a safety interruption, not missing evidence
+ok   the reranker ended between two texts, and the language model was not asked
+ok   the trace is sound and has the temperatures and the reason
+ok   the next question is not worked on, also when it is cool again
+ok   nor by a new pipeline, while the file is there
+too warm before the start
+ok   refused as a technical matter, without a stop file, and the next question may be asked
+ok   a sensor that cannot be opened: refused, nothing searched
+the language model under the guard, with an invented Ollama
+ok   cool: one request, loaded and unloaded once
+ok   hot: cancelled, unloaded, a safety interruption
+ok   the model does not go away: tried again, told, and a person must end it
+ok   warm but within the limits: the answer stays
+ok   too warm before the load: refused, nothing loaded
+ok   still one request only
+ok   it names its policy
+the real parts
+ok   while the policy is only proposed nothing is loaded
+ok   another firmware: nothing is loaded, and the difference is named
+     after reading the index: {'cool': True, 'seconds': 4.2, 'highest': {'zone': 93.0, 'card': 57.7}, 'last': {'zone': 60.0, 'card': 56.5}}
+ok   with an approval, on this computer: the question is refused and no model is loaded
+ok   its guard reads both real sensors
+ok   the local model is off unless it is handed over
+ok   each model has the guard around it
+ok   the accepted pipeline is not touched
+PASS

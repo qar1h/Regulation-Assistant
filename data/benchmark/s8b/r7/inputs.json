@@ -1,0 +1,730 @@
+{
+ "revision": "r7",
+ "versions": {
+  "scope": "s8-scope-3",
+  "scope_label": "s8-scope-label-2",
+  "relation_label": "s8-relation-label-1",
+  "record_names": "s8-record-names-1",
+  "generation_input": "s8-generation-input-2",
+  "view": "s8-model-view-5",
+  "prompt": "s8b-prompt-6",
+  "answer_schema": "s8b-answer-schema-3",
+  "claim_check": "s8-claim-check-2",
+  "extract": "s8-evidence-extract-1",
+  "answer_build": "s8-answer-2"
+ },
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024
+ },
+ "output_allowance": 1024,
+ "safety": 256,
+ "cases": {
+  "B09": {
+   "evidence_sha256": "cfdef59621cfa86117783af45efdd4a91ff55dc0003acf851aec965e362d46a6",
+   "view": {
+    "view_version": "s8-model-view-5",
+    "production_eligible": false,
+    "purpose": "development input; the production decision is open",
+    "scope_label_version": "s8-scope-label-2",
+    "record_names_version": "s8-record-names-1",
+    "relation_label_version": "s8-relation-label-1",
+    "key": "0403",
+    "text": "question \"Which circular replaced RBI/2004-05/69?\"\nasked relationship | date_from none | names_circular 1798\nnote whole_question \"In these records one of the two circulars is not identified with certainty.\" | records R1\ncan_cite R1 R2 R3 R4 R5 R6 W1\nother_circular 1798 | title \"Section 45-IA of the RBI Act - Grant of CoR - Requirement of Minimum NOF of Rs. 200 lakhs as an Additional Condition for Allowing NBFCs Registered in Non-Public Deposit taking Category to Accept Public Deposits\" | refs \"RBI/2004-05/69\" \"DNBS(PD)C.C.NO.42/02.59/2004-05\" | issued 2004-07-24\nother_circular 5072 | title \"Master Circulars - Miscellaneous Instructions to Non-Banking Financial Companies\" | refs \"RBI/2009-10/19\" \"DNBS(PD)CCNO.158/03.02.001/2009-10\" | issued 2009-07-01\nother_circular 5845 | title \"Master Circulars - Miscellaneous Instructions to All Non-Banking Financial Companies\" | refs \"RBI/2010-11/29\" \"DNBS(PD)CCNO.189/03.02.001/2010-11\" | issued 2010-07-01\nother_circular 7394 | title \"RBI/2012-13/33 DNBS(PD).CC.No.290/03.02.001/2012-13\" | refs \"RBI/2012-13/33\" \"DNBS(PD).CC.NO.290/03.02.001/2012-13\" | issued 2012-07-02\nother_circular 8173 | title \"Master Circulars - Miscellaneous Instructions to All Non-Banking Financial Companies\" | refs \"RBI/2013-14/46\" \"DNBS(PD).CC.NO344./03.02.001/2013-14\" | issued 2013-07-01\nother_circular 9078 | title \"RBI/2014-15/52 DNBS(PD).CC.No.392/03.02.001/2014-15\" | refs \"RBI/2014-15/52\" \"DNBS(PD).CC.NO.392/03.02.001/2014-15\" | issued 2014-07-01\nother_circular 9913 | title \"RBI/2015-16/107 DNBR (PD) CC.No.056/03.10.119/2015-16\" | refs \"RBI/2015-16/107\" \"DNBR(PD)CC.NO.056/03.10.119/2015-16\" | issued 2015-07-01\nrelationship R1 consolidation | later_circular 5072 \"RBI/2009-10/19\" issued 2009-07-01 | earlier_circular not_identified \"DNBS(PD)C.C.NO.42/02.59/2004-05\" issued 2004-07-24 | states_direct_replacement no | relationship_date not_established assumed 2009-07-01\nrelationship R2 consolidation | later_circular 5845 \"RBI/2010-11/29\" issued 2010-07-01 | earlier_circular 1798 \"DNBS(PD)C.C.NO.42/02.59/2004-05\" issued 2004-07-24 | states_direct_replacement no | relationship_date not_established assumed 2010-07-01\nrelationship R3 consolidation | later_circular 7394 \"RBI/2012-13/33\" issued 2012-07-02 | earlier_circular 1798 \"DNBS.(PD).C.C.NO.42/02.59/2004-05\" issued 2004-07-24 | states_direct_replacement no | relationship_date not_established assumed 2012-07-02\nrelationship R4 consolidation | later_circular 8173 \"RBI/2013-14/46\" issued 2013-07-01 | earlier_circular 1798 \"DNBS.(PD).C.C.NO.42/02.59/2004-05\" issued 2004-07-24 | states_direct_replacement no | relationship_date not_established assumed 2013-07-01\nrelationship R5 consolidation | later_circular 9078 \"RBI/2014-15/52\" issued 2014-07-01 | earlier_circular 1798 \"DNBS.(PD).C.C.NO.42/02.59/2004-05\" issued 2004-07-24 | states_direct_replacement no | relationship_date not_established assumed 2014-07-01\nrelationship R6 consolidation | later_circular 9913 \"RBI/2015-16/107\" issued 2015-07-01 | earlier_circular 1798 \"DNBS.(PD).C.C.NO.42/02.59/2004-05\" issued 2004-07-24 | states_direct_replacement no | relationship_date not_established assumed 2015-07-01\nreplacement_summary 1798 | no_direct_replacement_shown_by_these_records | consolidation R2 R3 R4 R5 R6 | circular_not_identified_in R1 | withdrawal_names_no_replacement W1\nwithdrawal W1 | document 1798 | withdrawn_on 2025-11-28 | names_no_replacement",
+    "can_cite": [
+     "R1",
+     "R2",
+     "R3",
+     "R4",
+     "R5",
+     "R6",
+     "W1"
+    ],
+    "id_map": {
+     "links": {},
+     "editions": {},
+     "citations": {},
+     "periods": {},
+     "statements": {}
+    },
+    "generation_input_digest": "c0372ea058b580c3db5c036250ea79dcdab5fe571648230a0f31490374768a59",
+    "bundle_digest": "968e9d8d406823f7d020a61bfa4f3df2b06bdaa1290265fa0a61a038b8765529",
+    "based_on": "s8-model-view-4",
+    "changes": []
+   },
+   "messages_sha256": "fa8de8e7f27300beef0a8b06b502ba8a75a06806591e007d74acfc699ca6c9ee",
+   "format_sha256": "0956749ed162100e7f5af382ba426544611130bfb2cb773802d54cdd5fb0cc75"
+  },
+  "B01": {
+   "evidence_sha256": "f0d767af6fe460a63e916b7654c5ab3ecc9c63ec8aaad41058b63a105786c3fd",
+   "view": {
+    "view_version": "s8-model-view-5",
+    "production_eligible": false,
+    "purpose": "development input; the production decision is open",
+    "scope_label_version": "s8-scope-label-2",
+    "record_names_version": "s8-record-names-1",
+    "relation_label_version": "s8-relation-label-1",
+    "key": "5153",
+    "text": "question \"What is the current minimum Net Owned Fund requirement for NBFCs?\"\nasked current | date_from default_snapshot | group nbfc positive\nasked_for asked_date | 2026-09-12 2026-09-12 day\nperiod asked_date 2026-09-12 2026-09-12 | rule_text possible\nrule_text_supplied asked_date complete | days 1\nnote asked_date \"'Current' means on the asked date shown here. Later changes are not known.\"\nnote asked_date \"The start dates of these texts are not established by the circulars themselves.\" | sources E1.1 E2.1 E5.1 E6.1\nnote asked_date \"The rule text supplied for this period covers only a part of NBFCs. See covers_part.\" | sources E1.1 E2.1 E3.1 E4.1 E5.1 E6.1 E7.1 E8.1\ncan_cite E1.1 E2.1 E3.1 E4.1 E5.1 E6.1 E7.1 E8.1 X1 X2 X3 X4 X5 X6 X7 X8 X9 X10\ndocument 12939 | title \"Reserve Bank of India (Housing Finance Companies) Directions, 2025 (Updated as on April 15, 2026)\" | refs \"RBI/DOR/2025-26/365\" \"DOR.FIN.REC.284/03-10-119/2025-26\" | issued 2025-11-28 | used_from 2026-09-12 | revised_in_place true | text_as_of 2026-09-12 | start_date not_established it_starts_on_publication_and_that_date_is_not_given | covers hfc | exception_not_located \"directions contained in Chapter IX\" | whose_words S1 | asked_group nbfc not_shown \"The statement names housing finance companies (HFCs), not NBFCs in general. Do not carry the rule over from one to the other.\"\ndocument 13156 | title \"Reserve Bank of India (Commercial Banks – Credit Facilities) Directions, 2025 (Updated as on July 15, 2026)\" | refs \"RBI/DOR/2025-26/154\" \"DOR.CRE.REC.73/07-01-001/2025-26\" | issued 2025-11-28 | used_from 2026-09-12 | revised_in_place true | text_as_of 2026-09-12 | start_date issue_date established | covers bank(commercial_bank) | does_not_cover bank(small_finance_bank) bank(payments_bank) bank(local_area_bank) | whose_words S2 | asked_group nbfc not_covered\ndocument 13124 | title \"Reserve Bank of India (Small Finance Banks – Credit Facilities) Directions, 2025 (Updated as on July 15, 2026)\" | refs \"RBI/DOR/2025-26/185\" \"DOR.CRE.REC.104/07-01-002/2025-26\" | issued 2025-11-28 | used_from 2026-09-12 | revised_in_place true | text_as_of 2026-09-12 | start_date issue_date established | covers bank(small_finance_bank) | whose_words S3 | asked_group nbfc not_covered\ndocument 12952 | title \"Reserve Bank of India (Non-Banking Financial Companies - Transfer and Distribution of Credit Risk) Directions, 2025 (Updated as on July 01, 2026)\" | refs \"RBI/DOR/2025-26/352\" \"DOR.STR.REC.271/21.04.048/2025-26\" | issued 2025-11-28 | used_from 2026-09-12 | revised_in_place true | text_as_of 2026-09-12 | start_date not_established the_circular_gives_several_dates | covers nbfc(d) nbfc(icc) nbfc(factor) nbfc(mfi) nbfc(ifc) nbfc(idf) hfc | does_not_cover \"MGC\" nbfc(p2p) nbfc(aa) cic \"SPD\" \"NOFHC\" | does_not_cover_part nbfc \"holding Certificate of Registration as ‘Type I NBFC\" | does_not_cover_part nbfc \"in Base layer having customer interface but not availing public funds\" | whose_words S4 | asked_group nbfc covered_only_in_part\ndocument 13028 | title \"Reserve Bank of India (Urban Co-operative Banks – Credit Facilities) Directions, 2025 (Updated as on July 15, 2026)\" | refs \"RBI/DOR/2025-26/277\" \"DOR.CRE.REC.196/07-01-005/2025-26\" | issued 2025-11-28 | used_from 2026-09-12 | revised_in_place true | text_as_of 2026-09-12 | start_date issue_date established | covers bank(urban_cooperative_bank) | whose_words S5 | asked_group nbfc not_covered\nwhom_it_covers S1 | \"These Directions, except directions contained in Chapter IX, shall be applicable to Housing Finance Companies (hereinafter collectively referred to as ‘HFCs’ and individually as an ‘HFC’) registered under Section 29A of the NHB Act, 1987. 4. The Directions contained in Chapter IX shall be applicable to auditors of HFCs.\"\nwhom_it_covers S2 | \"These Directions shall be applicable to Commercial Banks (hereinafter collectively referred to as 'banks' and individually as a 'bank'). For the purpose of these Directions, ‘Commercial Banks’ means banking companies (other than Small Finance Banks, Payment Banks, and Local Area Banks), corresponding new banks, and the State Bank of India, as defined respectively under clauses (c), (da), and (nc) of Section 5 of the Banking Regulation Act, 1949.\"\nwhom_it_covers S3 | \"These Directions shall be applicable to Small Finance Banks (hereinafter collectively referred to as 'banks' and individually as a 'bank').\"\nwhom_it_covers S4 | \"These Directions shall be applicable to the following Non-Banking Financial Companies (hereinafter collectively referred to as ‘NBFCs’ and individually as an ‘NBFC’), for all layers unless specified otherwise : (i) NBFC-D registered with the RBI under the provisions of the RBI Act, 1934; (ii) NBFC-ICC registered with the RBI under the provisions of the RBI Act, 1934; (iii) NBFC-Factor registered with the RBI under the provisions of the Factoring Regulation Act, 2011; (iv) NBFC-MFI registered with the RBI under the provisions of the RBI Act, 1934; (v) NBFC-IFC registered with the RBI under the provisions of the RBI Act, 1934; (vi) IDF-NBFC registered with the RBI under the provisions of the RBI Act, 1934; (vii) HFC registered with the RBI under the provisions of the NHB Act, 1987; These Directions are not applicable for the following: (i) MGC registered with RBI under the scheme of Registration of Mortgage Guarantee Companies (ii) NBFC-P2P registered with the RBI under the provisions of the RBI Act, 1934; (iii) NBFC-AA registered with the RBI under the provisions of the RBI Act, 1934; (iv) CIC registered with the RBI under the provisions of the RBI Act, 1934; (v) SPD registered with the RBI as NBFCs under the provisions of the RBI Act, 1934; (vi) NOFHC registered with the RBI as NBFC under the provisions of the RBI Act, 1934; (vii) 1 [NBFC holding Certificate of Registration as ‘Type I NBFC’]; (viii) ‘NBFCs in Base layer having customer interface but not availing public funds’. Note: The applicability under these Directions is in line with the regulatory structure for NBFCs as set out in Reserve Bank of India (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025 .\"\nwhom_it_covers S5 | \"These Directions shall be applicable to Urban Co-operative Banks (hereinafter collectively referred to as ‘UCBs/banks’ and individually as a ‘UCB/bank’). In this context, urban co-operative banks shall mean Primary Co-operative Banks as defined under Section 5(ccv) read with Section 56 of Banking Regulation Act, 1949.\"\npassage P1 asked_date | rule_text_for_this_period\nE1.1 document 12939 | clause \"B. Net Owned Fund (NOF) Requirement\"\n<<<P1 5153\nB. Net Owned Fund (NOF) Requirement 16. In exercise of the powers conferred by clause (b) of sub-section (1) of Section 29A of the National Housing Bank Act, 1987, and all powers enabling it in that behalf, the Reserve Bank hereby specifies ₹20 crore as the minimum net owned funds required for a company to commence housing finance as its principal business or carry on the business of housing finance as its principal business. Provided that an HFC holding a Certificate of Registration (CoR) and having net owned fund of less than ₹20 crore, may continue to carry on the business of housing finance, if such company achieves net owned fund of ₹15 crore by March 31, 2022 and ₹20 crore by March 31, 2023. It will be incumbent upon such HFCs whose NOF currently stands below ₹20 crore, to submit a statutory auditor's certificate to Reserve Bank within a period of one month evidencing compliance with the prescribed levels as at the end of the period indicated above. HFCs failing to achieve the prescribed level within the stipulated period shall not be eligible to hold the Certificate of Registration (CoR) as HFCs and registration for such HFCs shall be liable to be cancelled. 17. An HFC unable to fulfil the above criteria shall be treated as NBFC – Investment and Credit Companies (NBFC-ICC) and it will be required to approach the Reserve Bank for conversion of their Certificate of Registration from HFC to NBFC-ICC. Application for such conversion should be submitted with all supporting documents meant for new registration together with an auditor’s certificate on principal business criteria and necessary Board resolution approving the conversion.\nP1 5153>>>\npassage P2 asked_date | rule_text_for_this_period\nE2.1 document 12939 | clause \"E. Definitions\"\n<<<P2 5153\n(ix) Loans for construction meant for improving the conditions in slum areas, for which credit may be extended directly to the slum-dwellers on the guarantee of the Central Government, or indirectly to them through the State Governments. (x) Loans given for slum improvement schemes to be implemented by Slum Clearance Boards and other public agencies. (xi) Lending to builders for construction of residential dwelling units. All other loans including those given for furnishing dwelling units, loans given against mortgage of property for any purpose other than buying/ construction of a new dwelling unit/s or renovation of the existing dwelling unit/s as mentioned above, will be treated as non-housing loans and will not be falling under the definition of “Housing Finance”. Note: Integrated housing project comprising some commercial spaces (e.g. shopping complex, school, etc.) can be treated as residential housing, provided that the commercial area in the residential housing project does not exceed 10 per cent of the total Floor Space Index (FSI) of the project. (9) “Housing finance company” shall mean a company incorporated under the Companies Act, 2013 that fulfils the following conditions: (i) It is an NBFC whose financial assets, in the business of providing finance for housing, constitute at least 60% of its total assets (netted off by intangible assets). Housing finance for this purpose shall mean providing finance as stated at clauses (i) to (xi) of paragraph 10(8). (ii) Out of the total assets (netted off by intangible assets), not less than 50% should be by way of housing finance for individuals as stated at clauses (i) to (v) of paragraph 10(8). Notes: (a) The company will be treated as an NBFC if its financial assets are more than 50 per cent of its total assets (netted off by intangible assets) and income from financial assets should be more than 50 per cent of the gross income. (b) The above-mentioned conditions shall be treated as Principal Business Criteria for HFCs and are applicable from the date of original instructions issued vide circular DOR.NBFC (HFC).CC.No.118/03.10.136/ 2020-21 dated October 22, 2020 . (10) “Hybrid debt” means capital instrument which possesses certain characteristics of equity as well as of debt. (11) “Net Asset Value” means the latest declared net asset value by the mutual fund concerned in respect of a particular scheme. (12) “Net Book Value” means: (i) in the case of hire purchase asset, the aggregate of overdue and future instalments receivable as reduced by the balance of unmatured finance charges and further reduced by the provisions made as per paragraph 49 of these directions. (ii) in the case of leased asset, aggregate of capital portion of overdue lease rentals accounted as receivable and depreciated book value of the lease asset as adjusted by the balance of lease adjustment account. (13) “Net Owned Fund” means net owned fund as defined under Section 29A of the National Housing Bank Act, 1987 including paid up preference shares which are compulsorily convertible into equity. (14) “NHB” or “National Housing Bank” means the National Housing Bank established under Section 3 of The National Housing Bank Act, 1987. (15) “NHB Act” means the National Housing Bank Act, 1987 (Act 53 of 1987). (16) 2 [“Owned Fund” means paid up equity capital, preference shares which are compulsorily convertible into equity, free reserves including quarterly profits, balance in share premium account, and capital reserves representing surplus arising out of sale proceeds of asset, excluding reserves created by revaluation of asset, as reduced by accumulated loss balance, book value of intangible assets and deferred revenue expenditure, if any.\nP2 5153>>>\npassage P3 asked_date | rule_text_for_this_period\nE3.1 document 13156 | clause \"A. Finance to NBFCs registered with RBI\"\n<<<P3 5153\nA. Finance to NBFCs registered with RBI 220. The ceiling on bank credit linked to Net Owned Fund (NOF) of NBFCs has been withdrawn in respect of all NBFCs which are statutorily registered with the Reserve Bank and are engaged in principal business of asset financing, loan, factoring and investment activities. Accordingly, the bank shall extend need based working capital facilities as well as term loans to all NBFCs registered with the Reserve Bank and engaged in infrastructure financing, equipment leasing, hire-purchase, loan, factoring and investment activities subject to provisions of paragraph 232 of these Directions. 221. In the light of the experience gained by NBFCs in financing second hand assets, the bank shall also extend finance to NBFCs against second hand assets financed by them. 222. The bank shall formulate suitable loan policy with the approval of their Boards of Directors within the prudential guidelines and exposure norms prescribed by the Reserve Bank to extend various kinds of credit facilities to NBFCs subject to the condition that the activities indicated in paragraphs 224, 225, 228, 229 and 230 are not financed by them.\nP3 5153>>>\npassage P4 asked_date | rule_text_for_this_period\nE4.1 document 13124 | clause \"A. Finance to NBFCs registered with RBI\"\n<<<P4 5153\nA. Finance to NBFCs registered with RBI 202. The ceiling on bank credit linked to Net Owned Fund (NOF) of NBFCs has been withdrawn in respect of all NBFCs which are statutorily registered with the Reserve Bank and are engaged in principal business of asset financing, loan, factoring and investment activities. Accordingly, the bank shall extend need based working capital facilities as well as term loans to all NBFCs registered with the Reserve Bank and engaged in infrastructure financing, equipment leasing, hire-purchase, loan, factoring and investment activities subject to provisions of paragraph 214 of these Direction. 203. In the light of the experience gained by NBFCs in financing second hand assets, the bank shall also extend finance to NBFCs against second hand assets financed by them. 204. The bank shall formulate suitable loan policy with the approval of their Boards of Directors within the prudential guidelines and exposure norms prescribed by the Reserve Bank to extend various kinds of credit facilities to NBFCs subject to the condition that the activities indicated in paragraphs 206, 207, 210, 211 and 212 are not financed by them.\nP4 5153>>>\npassage P5 asked_date | rule_text_for_this_period\nE5.1 document 12952 | clause \"Introduction\"\n<<<P5 5153\nChapter II - Prudential Norms A. General Conditions 102. NBFCs under a CLA shall be required to retain a minimum 10 per cent share of the individual loans in its books. 103. The credit policy of NBFCs shall suitably incorporate provisions relating to CLAs, including the internal limit for the proportion of their lending portfolio under CLAs; target borrower segments; due diligence of the partner entities; customer service and grievance redressal mechanism. 104. The agreement to be entered between the CLA partners shall include detailed terms and conditions of the arrangement; the criteria for selection of borrowers; specific product lines and areas of operation; fees payable for lending services, if any; provisions related to segregation of responsibilities; time-frame for exchanging critical information; customer interface and customer protection issues and grievance redressal mechanism. Explanation: Lending service shall refer to the set of activities related to lending such as customer acquisition, underwriting, pricing, servicing, monitoring, and recovery of specific loan or loan portfolio, etc. performed by the REs or their agents (in conformity with extant outsourcing guidelines issued by the Reserve Bank of India). 105. The loan agreement signed with the borrower shall make an upfront disclosure regarding the segregation of the roles and responsibilities (such as sourcing, and servicing) of concerned REs, including clear identification of the entity being the single point of interface with the customer. Any subsequent change in customer interface shall only be done after prior intimation to the borrower. The loan-agreement shall also appropriately disclose suitable provisions related to customer protection, and grievance redressal mechanism. 106. All required details of CLA shall be disclosed appropriately to the concerned borrower as laid down on ‘Key Facts Statement (KFS) for Loans & Advances’ under Reserve Bank of India (Non-Banking Financial Companies – Responsible Business Conduct) Directions, 2025 . 107. NBFCs shall adhere to the applicable accounting standards, while booking of unrealised profit under CLAs, if applicable. However, such profits, shall be deducted from CET 1 capital or net owned funds for meeting regulatory capital adequacy requirement till the maturity of such loans. B. Interest Rate and Other Fees/ Charges 108. The interest rate and any other fees / charges on the underlying loans charged to the borrower shall be based on the contractual agreement, subject to the regulatory norms applicable to the REs. Specifically, the final interest rate charged to the borrower shall be the blended interest rate which is calculated as an average rate of interest derived from the interest rates charged by respective REs, as per their internal lending policies and risk profile of the same or similar borrower, weighted by the proportionate funding share of concerned REs under CLA. 109. Any change in rates by respective REs under CLA will be made as per their credit policy and extant regulatory norms, and the same shall be reflected in the updated blended rate and communicated to the borrower. 110. Any fees / charges payable by the borrower in addition to the blended interest rate shall be incorporated in computation of annual percentage rate (APR) and disclosed appropriately in the KFS as prescribed in the paragraph 106 of these Directions. 111. As part of the credit policy, the NBFC shall lay down the objective criteria for fees/ charges payable for lending services, depending upon relevant factors such as the nature of service provided, quantum of loan, etc. Such fees/ charges shall not involve, directly or indirectly, any element of credit enhancement/ default loss guarantee unless permitted otherwise.\nP5 5153>>>\npassage P6 asked_date | rule_text_for_this_period\nE6.1 document 12952 | clause \"Introduction\"\n<<<P6 5153\n41. NBFC needs to monitor on an ongoing basis and in a timely manner performance information on the loans acquired, including through conducting periodic stress tests and sensitivity analyses, and take appropriate action required, if any. The action may, inter alia, include modification to exposure ceilings in respect of certain types of asset classes, change in ceilings applicable to transferor, etc. For this purpose, transferee(s) should put in place formal policies and procedures appropriate to and commensurate with the risk profile of the loans acquired. Such procedures should be as rigorous as that followed by them for portfolios of similar loans directly originated by them. The information required for these procedures, if not collected directly by the NBFCs and obtained from the servicing facility agent, if any, should be certified by the authorized officials of the servicing facility agent. 42. Depending upon the size of the portfolio, credit monitoring procedures may include verification of the information submitted by the servicing facility agent’s concurrent and internal auditors. (1) The servicing facility agreement should provide for such verifications by the auditors of the transferee(s), and wherever applicable, the transferor. (2) All relevant information and audit reports should be available for verification by the supervisors from RBI during the supervision of the transferee(s) and transferor. B. Minimum holding period (MHP) 43. The transferor can transfer loans only after a minimum holding period (MHP), as prescribed below, which is counted from the date of registration of the underlying security interest with Central Registry of Securitisation Asset Reconstruction and Security Interest of India (CERSAI): Three months in case of loans with tenor of up to 2 years; Six months in case of loans with tenor of more than 2 years. Provided that in case of loans where security does not exist or security cannot be registered with CERSAI, the MHP shall be calculated from the date of first repayment of the loan. Provided further that in case of transfer of project loans, the MHP shall be calculated from the date of commencement of commercial operations of the project being financed. Provided further that in case of loans acquired from other entities by a transferor, such loans cannot be transferred before completion of six months from the date on which the loan was taken into the books of the transferor. Provided further that the transfer of receivables, acquired as part of ‘factoring business’ as defined under the Factoring Regulation Act, 2011, will be exempted from the above specified MHP requirement subject to fulfilment of following conditions: The residual maturity of such receivables, at the time of transfer, should not be more than 90 days, and As specified under Paragraphs 13 and 39 of these directions, the transferee conducts proper credit appraisal of the drawee of the bill, before acquiring such receivables 44. The above MHP requirement is not applicable to loans transferred by the arranging NBFC to other lenders under a syndication arrangement. C. Capital Adequacy and Other prudential norms 45. Any loss or profit arising because of transfer of loans, which is realised, should be accounted for accordingly and reflected in the Profit & Loss account of the transferor for the accounting period during which the transfer is completed. However, unrealised profits, if any, arising out of such transfers, shall be deducted from CET 1 capital or net owned funds for meeting regulatory capital adequacy requirements till the maturity of such loans.\nP6 5153>>>\npassage P7 asked_date | rule_text_for_this_period\nE7.1 document 13028 | clause \"B. Activities eligible for finance to NBFCs engaged in Hire Purchase / Leasing Activities\"\n<<<P7 5153\nB. Activities eligible for finance to NBFCs engaged in Hire Purchase / Leasing Activities 193. Within the prescribed credit exposure norms and above stated restrictions, UCBs, with working capital funds aggregating to ₹25 crore and above, may finance the NBFC - Investment and Credit Companies (NBFC-ICC), subject to the following limits: Type of NBFC Maximum Limit on Bank Finance (i) NBFC-ICC having not less than 75 per cent of their assets in equipment leasing and hire purchase, and 75 per cent of their gross income from these two types of activities as per the last audited balance sheet of the companies. 3 times of the Net Owned Funds (NOF) of the NBFC or single borrower exposure limit of the lending UCB, whichever is lower. (ii) NBFC-ICC carrying out equipment leasing and hire purchase other than (i) above 2 times of the Net Owned Funds (NOF) of the NBFC or single borrower exposure limit of the lending UCB, whichever is lower. Note (1) The maximum limit on aggregate bank finance to an NBFC should be within the overall ceiling of borrowing by NBFCs, upto ten times of their NOF. (2) Bank finance to leasing concerns should be restricted only to \"full payout\" leases i.e., those leases where the cost of the asset is fully recovered during the primary lease period itself and further it should cover purchases of only new equipment. (3) As a prudent policy, lease rentals due during the period of next five years should alone be taken into account for the purpose of lending.\nP7 5153>>>\npassage P8 asked_date | rule_text_for_this_period\nE8.1 document 13124 | clause \"Reserve Bank of India (Small Finance Banks – Credit Facilities) Directions, 2025 (Updated as on July 15, 2026)\"\n<<<P8 5153\nReserve Bank of India (Small Finance Banks – Credit Facilities) Directions, 2025 (Updated as on July 15, 2026) Table of Contents Chapter I - Preliminary A. Short Title and Commencement B. Applicability C. Definitions Chapter II - Role of The Board Chapter IIA: Credit Facilities Linked to Specific Payment Instruments Chapter III - Digital Lending Guidelines A. General Requirements for bank-LSP Arrangements B. Conduct and Customer Protection Requirements C. Technology and Data Requirement D. Reporting of Credit Information and DLAs E. Loss sharing arrangement in case of default F. General Provisions Chapter IV - Lending against Gold and Silver Collateral A. General Provisions B. Restrictions and Ceilings C. Valuation and Assaying of Gold and Silver collateral D. Loan to Value Ratio (LTV) E. Other Provisions Chapter V - [Deleted] Chapter VA - Gold Metal Loans (GML) A. Introduction B. Eligible Banks C. General Instructions D. Repayment of GML E. Disclosures Chapter VI - Microfinance A. Definition of Microfinance B. Assessment of Household Income C. Limit on Loan Repayment Obligations of a Household D. Other provisions Chapter VII - Project Finance A. Phases of Projects B. Prudential Conditions Related to Sanction C. Prudential Conditions Related to Disbursement and Monitoring D. Other Provisions Chapter VIII - Credit Facilities to Real Estate Sector A. Loans and advances to Real Estate Sector B. Housing Finance C. Loans and advances to Commercial Real Estate (CRE) D. Simultaneous classification of CRE into other regulatory categories E. Loans and Advances to Commercial Real Estate - Residential Housing Chapter IX - Infrastructure Financing A. Criteria for Financing B. Types of Financing by Banks C. Appraisal D. Prudential requirements Chapter X - Discounting / Rediscounting of Bills Chapter XI - Loans Against Financial Assets A. ***** B. ***** C. ***** D. ***** E. ***** F. ***** G. ***** H. ***** I. ***** J. ***** K. ***** L. ***** M. Advances against Fixed Deposit Receipts (FDRs) N. ***** O. Grant of Loans for acquisition of / investing in Small Saving Instruments P. ***** Q. Loans against Eligible Securities Chapter XIA – Credit Facilities to Capital Market Intermediaries (CMIs) A. Scope B. General Conditions C. Permissible and Prohibited Credit Facilities D. Security Coverage Chapter XII - Finance to Non-Banking Financial Companies (NBFCs) A. Finance to NBFCs registered with RBI B. Finance to NBFCs not requiring Registration C. Activities not eligible for Bank Credit D. Finance to Factoring Companies E. Other Prohibitions on Finance to NBFCs F. Other Instructions Chapter XIII - Export Credit A. Rupee Pre-shipment Credit / Packing Credit B. Rupee Pre-shipment Credit to specific sectors / segments C. Rupee Post-Shipment Export Credit D. Deemed Exports - Rupee Export Credit E. Interest on Rupee Export Credit F. Pre-shipment Credit in Foreign Currency (PCFC) G. Post-shipment Credit in Foreign Currency: Rediscounting of Export Bills Abroad Scheme (EBR) H. Gold Card Scheme for exporters I. 'On line' credit to exporters J. Other Provisions K. Special Measures Chapter XIV - Non-Fund Based (NFB) Credit Facilities A. General Conditions B. Guarantees C. Usage of electronic-Guarantee D. Guarantee favouring another RE E. Co-acceptances F. Guarantee and related business involving overseas current or capital account transaction G. Guarantees on behalf of Stock / Commodity Brokers H. Partial Credit Enhancement – Salient Features I. Additional conditions for providing PCE to bonds of NBFCs and HFCs J. Other Aspects of PCE Chapter XV - Miscellaneous Provisions A. Bank finance to Government owned entities B. Loans and advances to Micro, Small & Medium Enterprises (MSMEs) C. Bridge Loans Chapter XVI - Repeal and other provisions A. Repeal and saving B. Application of other laws not barred C. Interpretations Annex - I Annex - II Annex - III Annex - IV Annex - V\nP8 5153>>>\nother_circular 225 | title \"Amendments to NBFC Regulations\" | refs null null | issued 2000-01-13\nother_circular 3543 | title \"Requirement of Minimum Net Owned Fund (NOF) of Rs. 200 Lakh All Public Deposit Taking NBFCs - Under Section 45-IA of the Reserve Bank of India Act, 1934\" | refs null null | issued 2007-05-21\nother_circular 4243 | title \"Notification on Grant of CoR - Requirement of Minimum NOF of Rs. 200 Lakh for All Deposit taking NBFCs\" | refs \"RBI/2007-08/369\" \"NO.DNBS.132/CGM(VSNM\" | issued 2008-06-17\nother_circular 7409 | title \"RBI/2012-13/37 DNBS (PD) CC No. 279/03.02.001/2012-13\" | refs \"RBI/2012-13/37\" \"DNBS(PD)CCNO.279/03.02.001/2012-13\" | issued 2012-07-02\nother_circular 9080 | title \"RBI/2014-15/54 DNBS (PD) CC No. 380/03.02.001/2014-15\" | refs \"RBI/2014-15/54\" \"DNBS(PD)CCNO.380/03.02.001/2014-15\" | issued 2014-07-01\nother_circular 9082 | title \"RBI/2014-15/55 DNBS (PD) CC No.381/03.02.001/2014-15\" | refs \"RBI/2014-15/55\" \"DNBS(PD)CCNO.381/03.02.001/2014-15\" | issued 2014-07-01\nother_circular 9820 | title \"RBI/2015-16/13 DNBR (PD) CC.No.043/03.10.119/2015-16\" | refs \"RBI/2015-16/13\" \"DNBR(PD)CC.NO.043/03.10.119/2015-16\" | issued 2015-07-01\nother_circular 12179 | title \"Scale Based Regulation (SBR): A Revised Regulatory Framework for NBFCs\" | refs \"RBI/2021-22/112\" \"DOR.CRE.REC.NO.60/03.10.001/2021-22\" | issued 2021-10-22\nother_circular 12256 | title \"Master Direction – Reserve Bank of India (Regulatory Framework for Microfinance Loans) Directions, 2022\" | refs \"RBI/DOR/2021-22/89\" \"DOR.FIN.REC.95/03.10.038/2021-22\" | issued 2022-03-14\ntext_not_supplied asked_date | its_text_ended_before_this_period | X1=9080 X2=9082 X3=7409 X4=12256 X6=3543 X7=3543 X8=4243 X9=9820 X10=12179\ntext_not_supplied asked_date | its_start_date_is_unknown | X5=225",
+    "can_cite": [
+     "E1.1",
+     "E2.1",
+     "E3.1",
+     "E4.1",
+     "E5.1",
+     "E6.1",
+     "E7.1",
+     "E8.1",
+     "X1",
+     "X2",
+     "X3",
+     "X4",
+     "X5",
+     "X6",
+     "X7",
+     "X8",
+     "X9",
+     "X10"
+    ],
+    "id_map": {
+     "links": {},
+     "editions": {},
+     "citations": {
+      "E1.1": {
+       "document_id": 12939,
+       "segment_id": "as_of[0]",
+       "card_id": "E1",
+       "passage": "P1",
+       "page_identity": [
+        "notificationuser.aspx",
+        12939
+       ]
+      },
+      "E2.1": {
+       "document_id": 12939,
+       "segment_id": "as_of[0]",
+       "card_id": "E2",
+       "passage": "P2",
+       "page_identity": [
+        "notificationuser.aspx",
+        12939
+       ]
+      },
+      "E3.1": {
+       "document_id": 13156,
+       "segment_id": "as_of[0]",
+       "card_id": "E3",
+       "passage": "P3",
+       "page_identity": [
+        "notificationuser.aspx",
+        13156
+       ]
+      },
+      "E4.1": {
+       "document_id": 13124,
+       "segment_id": "as_of[0]",
+       "card_id": "E4",
+       "passage": "P4",
+       "page_identity": [
+        "notificationuser.aspx",
+        13124
+       ]
+      },
+      "E5.1": {
+       "document_id": 12952,
+       "segment_id": "as_of[0]",
+       "card_id": "E5",
+       "passage": "P5",
+       "page_identity": [
+        "notificationuser.aspx",
+        12952
+       ]
+      },
+      "E6.1": {
+       "document_id": 12952,
+       "segment_id": "as_of[0]",
+       "card_id": "E6",
+       "passage": "P6",
+       "page_identity": [
+        "notificationuser.aspx",
+        12952
+       ]
+      },
+      "E7.1": {
+       "document_id": 13028,
+       "segment_id": "as_of[0]",
+       "card_id": "E7",
+       "passage": "P7",
+       "page_identity": [
+        "notificationuser.aspx",
+        13028
+       ]
+      },
+      "E8.1": {
+       "document_id": 13124,
+       "segment_id": "as_of[0]",
+       "card_id": "E8",
+       "passage": "P8",
+       "page_identity": [
+        "notificationuser.aspx",
+        13124
+       ]
+      }
+     },
+     "periods": {
+      "asked_date": "as_of[0]"
+     },
+     "statements": {
+      "S1": {
+       "chunk_id": "12939::clau-3",
+       "clause_ref": "B. Applicability",
+       "quote": "These Directions, except directions contained in Chapter IX, shall be applicable to Housing Finance Companies (hereinafter collectively referred to as ‘HFCs’ and individually as an ‘HFC’) registered under Section 29A of the NHB Act, 1987. 4. The Directions contained in Chapter IX shall be applicable to auditors of HFCs.",
+       "reach": "document",
+       "document_version": {
+        "document_id": 12939,
+        "text_as_of": "2026-09-12",
+        "issue_date": "2025-11-28"
+       }
+      },
+      "S2": {
+       "chunk_id": "13156::clau-4",
+       "clause_ref": "B. Applicability",
+       "quote": "These Directions shall be applicable to Commercial Banks (hereinafter collectively referred to as 'banks' and individually as a 'bank'). For the purpose of these Directions, ‘Commercial Banks’ means banking companies (other than Small Finance Banks, Payment Banks, and Local Area Banks), corresponding new banks, and the State Bank of India, as defined respectively under clauses (c), (da), and (nc) of Section 5 of the Banking Regulation Act, 1949.",
+       "reach": "document",
+       "document_version": {
+        "document_id": 13156,
+        "text_as_of": "2026-09-12",
+        "issue_date": "2025-11-28"
+       }
+      },
+      "S3": {
+       "chunk_id": "13124::clau-4",
+       "clause_ref": "B. Applicability",
+       "quote": "These Directions shall be applicable to Small Finance Banks (hereinafter collectively referred to as 'banks' and individually as a 'bank').",
+       "reach": "document",
+       "document_version": {
+        "document_id": 13124,
+        "text_as_of": "2026-09-12",
+        "issue_date": "2025-11-28"
+       }
+      },
+      "S4": {
+       "chunk_id": "12952::clau-2.1",
+       "clause_ref": "Introduction",
+       "quote": "These Directions shall be applicable to the following Non-Banking Financial Companies (hereinafter collectively referred to as ‘NBFCs’ and individually as an ‘NBFC’), for all layers unless specified otherwise : (i) NBFC-D registered with the RBI under the provisions of the RBI Act, 1934; (ii) NBFC-ICC registered with the RBI under the provisions of the RBI Act, 1934; (iii) NBFC-Factor registered with the RBI under the provisions of the Factoring Regulation Act, 2011; (iv) NBFC-MFI registered with the RBI under the provisions of the RBI Act, 1934; (v) NBFC-IFC registered with the RBI under the provisions of the RBI Act, 1934; (vi) IDF-NBFC registered with the RBI under the provisions of the RBI Act, 1934; (vii) HFC registered with the RBI under the provisions of the NHB Act, 1987; These Directions are not applicable for the following: (i) MGC registered with RBI under the scheme of Registration of Mortgage Guarantee Companies (ii) NBFC-P2P registered with the RBI under the provisions of the RBI Act, 1934; (iii) NBFC-AA registered with the RBI under the provisions of the RBI Act, 1934; (iv) CIC registered with the RBI under the provisions of the RBI Act, 1934; (v) SPD registered with the RBI as NBFCs under the provisions of the RBI Act, 1934; (vi) NOFHC registered with the RBI as NBFC under the provisions of the RBI Act, 1934; (vii) 1 [NBFC holding Certificate of Registration as ‘Type I NBFC’]; (viii) ‘NBFCs in Base layer having customer interface but not availing public funds’. Note: The applicability under these Directions is in line with the regulatory structure for NBFCs as set out in Reserve Bank of India (Non-Banking Financial Companies – Registration, Exemptions and Framework for Scale Based Regulation) Directions, 2025 .",
+       "reach": "document",
+       "document_version": {
+        "document_id": 12952,
+        "text_as_of": "2026-09-12",
+        "issue_date": "2025-11-28"
+       }
+      },
+      "S5": {
+       "chunk_id": "13028::clau-4",
+       "clause_ref": "B. Applicability",
+       "quote": "These Directions shall be applicable to Urban Co-operative Banks (hereinafter collectively referred to as ‘UCBs/banks’ and individually as a ‘UCB/bank’). In this context, urban co-operative banks shall mean Primary Co-operative Banks as defined under Section 5(ccv) read with Section 56 of Banking Regulation Act, 1949.",
+       "reach": "document",
+       "document_version": {
+        "document_id": 13028,
+        "text_as_of": "2026-09-12",
+        "issue_date": "2025-11-28"
+       }
+      }
+     }
+    },
+    "generation_input_digest": "590103d2edc56c97d66696e9b422feba647002720ee0627a3aa1d09f96a30efd",
+    "bundle_digest": "4e456369fd12192c4c089a33f9a4376c07b14770470a0ef6f0b0bf1d907a4e52",
+    "based_on": "s8-model-view-4",
+    "changes": [
+     {
+      "at": 7,
+      "now": 1,
+      "was": "note asked_date \"None of the statements shows that a supplied rule covers the asked group in general.\""
+     },
+     {
+      "at": 8,
+      "now": 0,
+      "was": "note asked_date \"These sources are stated for other kinds of institution than the one asked about.\" | sources E3.1 E4.1 E7.1 E8.1"
+     }
+    ]
+   },
+   "messages_sha256": "a529502338b87f89d08f100dd4a2fe153a89fb2fab3f02dc8f25f3f8405676ef",
+   "format_sha256": "4dc23cda91b0ce0c24931b2703a3651eada4148ec79f3497ba68f870793bb191"
+  },
+  "N01": {
+   "evidence_sha256": "aaefc3d59cee6339fdc491f55a7e9210f7ecd5d635b6bd33e7762f9403d2045c",
+   "view": {
+    "view_version": "s8-model-view-5",
+    "production_eligible": false,
+    "purpose": "development input; the production decision is open",
+    "scope_label_version": "s8-scope-label-2",
+    "record_names_version": "s8-record-names-1",
+    "relation_label_version": "s8-relation-label-1",
+    "key": "f19f",
+    "text": "question \"As of 18 September 2064, what is the current deadline for banks that operate shared cash-counting centres to reconcile cassette logs, and when can they use a later deadline?\"\nasked current | date_from default_snapshot | group bank positive\nasked_for asked_date | 2064-09-18 2064-09-18 day\nperiod asked_date 2064-09-18 2064-09-18 | rule_text possible\nrule_text_supplied asked_date complete | days 1\nnote asked_date \"'Current' means on the asked date shown here. Later changes are not known.\"\ncan_cite E1.1 E2.1\ndocument 941001 | title \"Avenfold Cash Cassette Reconciliation Circular\" | refs \"FICTION/AVENFOLD/CCR-41\" null | issued 2063-04-12 | start_date 2063-06-01 established | covers_part bank \"that operate shared cash-counting centres\" | whose_words S1 | asked_group bank covered\nwhom_it_covers S1 | \"This Circular applies to banks that operate shared cash-counting centres.\"\npassage P1 asked_date | rule_text_for_this_period\nE1.1 document 941001 | clause \"4. Reconciliation of cassette logs\" | used_from 2063-06-01\n<<<P1 f19f\n4. From 1 June 2063, the receiving centre shall reconcile the dispatch and receipt logs for each cash cassette by the end of the third business day following receipt. For a cassette dispatched from a staffed service point of the same bank, the centre may instead reconcile the logs by the end of the sixth business day following receipt if the electronic seal is intact on receipt and the dispatch and receipt entries match.\nP1 f19f>>>\npassage P2 asked_date | background_only\nE2.1 document 941001 | clause \"7. Transitional arrangements for legacy log feeds\" | used_from 2063-06-01 | used_until 2064-02-01\n<<<P2 f19f\n7. From 1 June 2063 through 31 January 2064, a receiving centre taking a cassette through a legacy log feed may reconcile its logs by the end of the fifth business day following receipt in lieu of the deadline otherwise applicable under clause 4.\nP2 f19f>>>",
+    "can_cite": [
+     "E1.1",
+     "E2.1"
+    ],
+    "id_map": {
+     "links": {},
+     "editions": {},
+     "citations": {
+      "E1.1": {
+       "document_id": 941001,
+       "segment_id": "as_of[0]",
+       "card_id": "E1",
+       "passage": "P1",
+       "page_identity": null
+      },
+      "E2.1": {
+       "document_id": 941001,
+       "segment_id": "as_of[0]",
+       "card_id": "E2",
+       "passage": "P2",
+       "page_identity": null
+      }
+     },
+     "periods": {
+      "asked_date": "as_of[0]"
+     },
+     "statements": {
+      "S1": {
+       "chunk_id": "941001::applicability",
+       "clause_ref": "Applicability",
+       "quote": "This Circular applies to banks that operate shared cash-counting centres.",
+       "reach": "document",
+       "document_version": {
+        "document_id": 941001,
+        "text_as_of": "2063-04-12",
+        "issue_date": "2063-04-12"
+       }
+      }
+     }
+    },
+    "generation_input_digest": "4d1fa0579e52c18b2cabd9a31d301ea17b1e98ffa974e6c07c03d6fd1e6afbc3",
+    "bundle_digest": "17fec5205244572f66eaf30a9e7b67dbc133fb71afd6a1c3d5798f35248a333f",
+    "based_on": "s8-model-view-4",
+    "changes": [
+     {
+      "at": 6,
+      "now": 0,
+      "was": "note asked_date \"None of the statements shows that a supplied rule covers the asked group in general.\""
+     },
+     {
+      "at": 7,
+      "now": 1,
+      "was": "document 941001 | title \"Avenfold Cash Cassette Reconciliation Circular\" | refs \"FICTION/AVENFOLD/CCR-41\" null | issued 2063-04-12 | start_date 2063-06-01 established | covers_part bank \"that operate shared cash-counting centres\" | whose_words S1 | asked_group bank covered_only_in_part"
+     }
+    ]
+   },
+   "messages_sha256": "8e9ce3c45a51e88461182f35323e4edeb3740aa71df30df7b02276906b6c5b9a",
+   "format_sha256": "936db66f37d9f4ba7e74b4a995ae6a1ec10d5781d03d26f85bb7108bf67bccfc"
+  },
+  "N02": {
+   "evidence_sha256": "ad313381acc50e76ac641833255cd9c0b97d29b1266ed3bb12cbfed897fad253",
+   "view": {
+    "view_version": "s8-model-view-5",
+    "production_eligible": false,
+    "purpose": "development input; the production decision is open",
+    "scope_label_version": "s8-scope-label-2",
+    "record_names_version": "s8-record-names-1",
+    "relation_label_version": "s8-relation-label-1",
+    "key": "31a6",
+    "text": "question \"On 14 October 2057, what retention period did the available circular prescribe for key destruction certificates held by core investment companies, and when did that retention period start for each batch?\"\nasked point_in_time | date_from explicit_text | group cic positive\nasked_for asked_date | 2057-10-14 2057-10-14 day\nperiod asked_date 2057-10-14 2057-10-14 | rule_text possible\nrule_text_supplied asked_date complete | days 1\nnote asked_date \"The start dates of these texts are not established by the circulars themselves.\" | sources E1.1\ncan_cite E1.1\ndocument 941002 | title \"Avenfold Key Destruction Records Circular\" | refs \"FICTION/AVENFOLD/KDR-17\" null | issued 2057-08-23 | used_from issue_date | start_date not_established assumed_from_the_issue_date | covers cic | whose_words S1 | asked_group cic covered\nwhom_it_covers S1 | \"This Circular applies to core investment companies.\"\npassage P1 asked_date | rule_text_for_this_period\nE1.1 document 941002 | clause \"5. Retention of key destruction certificates\"\n<<<P1 31a6\n5. For each batch of reconciliation keys destroyed, the company shall retain the key destruction certificates for at least 27 months from the date of the entry closing that batch in the key destruction register.\nP1 31a6>>>",
+    "can_cite": [
+     "E1.1"
+    ],
+    "id_map": {
+     "links": {},
+     "editions": {},
+     "citations": {
+      "E1.1": {
+       "document_id": 941002,
+       "segment_id": "as_of[0]",
+       "card_id": "E1",
+       "passage": "P1",
+       "page_identity": null
+      }
+     },
+     "periods": {
+      "asked_date": "as_of[0]"
+     },
+     "statements": {
+      "S1": {
+       "chunk_id": "941002::applicability",
+       "clause_ref": "Applicability",
+       "quote": "This Circular applies to core investment companies.",
+       "reach": "document",
+       "document_version": {
+        "document_id": 941002,
+        "text_as_of": "2057-08-23",
+        "issue_date": "2057-08-23"
+       }
+      }
+     }
+    },
+    "generation_input_digest": "df8f0c3f76e17cd2e9f375f53a30ed925ba6ea852af842dd88cb147bca505dee",
+    "bundle_digest": "0517e16ba97875f49296bf6f018c4ea60a79b89ed6a5a5b8fa4b3f7ff97e3452",
+    "based_on": "s8-model-view-4",
+    "changes": []
+   },
+   "messages_sha256": "e3ec9039318eeb049a85cf9a61aed59d01ccc0f0ea98e30cc49c53404d9a882a",
+   "format_sha256": "570807ede4548daa50d0e285b28c2d0291cd9b7fdfffb4c560689b99744e8eb4"
+  },
+  "N03": {
+   "evidence_sha256": "20a799e2829738b6de5cf7246a92cae3b4c6048df41001e29593c834810cfe43",
+   "view": {
+    "view_version": "s8-model-view-5",
+    "production_eligible": false,
+    "purpose": "development input; the production decision is open",
+    "scope_label_version": "s8-scope-label-2",
+    "record_names_version": "s8-record-names-1",
+    "relation_label_version": "s8-relation-label-1",
+    "key": "2d45",
+    "text": "question \"On 21 March 2069, what minimum home-repair funding buffer did housing finance companies have to maintain, and which balances and co-lender shares counted in its calculation?\"\nasked point_in_time | date_from explicit_text | group hfc positive\nasked_for asked_date | 2069-03-21 2069-03-21 day\nperiod asked_date 2069-03-21 2069-03-21 | rule_text possible\nrule_text_supplied asked_date complete | days 1\ncan_cite E1.1 E2.1\ndocument 941003 | title \"Avenfold Home-Repair Credit Buffer Circular\" | refs \"FICTION/AVENFOLD/HRC-63\" null | issued 2068-11-07 | used_from 2069-02-01 | start_date 2069-02-01 established | covers hfc | whose_words S1 | asked_group hfc covered\nwhom_it_covers S1 | \"This Circular applies to housing finance companies.\"\npassage P1 asked_date | rule_text_for_this_period\nE1.1 document 941003 | clause \"3. Minimum funding buffer\"\n<<<P1 2d45\n3. From 1 February 2069, a company shall maintain a funding buffer of at least 7.25% of aggregate undrawn contractual commitments on open home-repair credit lines, measured at the close of the preceding calendar month. Deduct the undrawn share of a co-lender only to the extent that the co-lender is contractually obliged to fund that share directly.\nP1 2d45>>>\npassage P2 asked_date | rule_text_for_this_period\nE2.1 document 941003 | clause \"6. Drawn principal monitoring\"\n<<<P2 2d45\n6. From 1 February 2069, the company shall refer its home-repair portfolio to the credit committee if drawn principal on home-repair lines exceeds 11.5% of the company's total drawn housing principal.\nP2 2d45>>>",
+    "can_cite": [
+     "E1.1",
+     "E2.1"
+    ],
+    "id_map": {
+     "links": {},
+     "editions": {},
+     "citations": {
+      "E1.1": {
+       "document_id": 941003,
+       "segment_id": "as_of[0]",
+       "card_id": "E1",
+       "passage": "P1",
+       "page_identity": null
+      },
+      "E2.1": {
+       "document_id": 941003,
+       "segment_id": "as_of[0]",
+       "card_id": "E2",
+       "passage": "P2",
+       "page_identity": null
+      }
+     },
+     "periods": {
+      "asked_date": "as_of[0]"
+     },
+     "statements": {
+      "S1": {
+       "chunk_id": "941003::applicability",
+       "clause_ref": "Applicability",
+       "quote": "This Circular applies to housing finance companies.",
+       "reach": "document",
+       "document_version": {
+        "document_id": 941003,
+        "text_as_of": "2068-11-07",
+        "issue_date": "2068-11-07"
+       }
+      }
+     }
+    },
+    "generation_input_digest": "c4b8cc13252376e68b5bfde4509f36358fd46a5ab61566394b178d1630c4ba9a",
+    "bundle_digest": "33c124d76bac3712e98d08204516eb7d685534d4b274441f9eedd074d5fa1d49",
+    "based_on": "s8-model-view-4",
+    "changes": []
+   },
+   "messages_sha256": "e3d73de9f2a39bf8dec6be309c14807aab9c1d64adab3de11b21d2668e91224a",
+   "format_sha256": "936db66f37d9f4ba7e74b4a995ae6a1ec10d5781d03d26f85bb7108bf67bccfc"
+  },
+  "N04": {
+   "evidence_sha256": "5a19294137ca7f90a07ba190c2cb4da79d6d99728d230595bc08e47a82e378ea",
+   "view": {
+    "view_version": "s8-model-view-5",
+    "production_eligible": false,
+    "purpose": "development input; the production decision is open",
+    "scope_label_version": "s8-scope-label-2",
+    "record_names_version": "s8-record-names-1",
+    "relation_label_version": "s8-relation-label-1",
+    "key": "54c7",
+    "text": "question \"What was the deadline for banks and housing finance companies to send a first follow-up to the collateral registry after it rejected an electronic release notice, in May 2066 and in July 2066?\"\nasked what_changed | date_from explicit_text | group bank positive | group hfc positive\nasked_for first_period | 2066-05-01 2066-05-31 month\nasked_for second_period | 2066-07-01 2066-07-31 month\nperiod first_period 2066-05-01 2066-05-31 | rule_text possible\nperiod second_period 2066-07-01 2066-07-31 | rule_text possible\nrule_text_supplied first_period complete | days 31\nrule_text_supplied second_period complete | days 31\ncompare dates\nnote first_period \"No rule text supplied for this period is shown to cover housing finance companies (HFCs).\" | sources E1.1\nnote second_period \"No rule text supplied for this period is shown to cover banks.\" | sources E2.1\ncan_cite E1.1 E2.1\ndocument 941004 | title \"Avenfold Bank Release Notice Pilot Circular\" | refs \"FICTION/AVENFOLD/BRN-24\" null | issued 2066-02-12 | used_from 2066-04-01 | used_until 2066-07-01 | start_date 2066-04-01 established | covers bank | whose_words S1 | asked_group bank covered | asked_group hfc not_covered\ndocument 941005 | title \"Avenfold Housing Release Notice Circular\" | refs \"FICTION/AVENFOLD/HRN-35\" null | issued 2066-06-14 | used_from 2066-07-01 | start_date 2066-07-01 established | covers hfc | whose_words S2 | asked_group bank not_covered | asked_group hfc covered\nwhom_it_covers S1 | \"This Circular applies solely to banks.\"\nwhom_it_covers S2 | \"This Circular applies solely to housing finance companies.\"\npassage P1 first_period | rule_text_for_this_period\nE1.1 document 941004 | clause \"4. Follow-up on rejected notices\"\n<<<P1 54c7\n4. This clause applies from 1 April through 30 June 2066. When the collateral registry rejects an electronic release notice, the bank shall send a first follow-up to the registry by the end of the fourth business day following receipt of the rejection.\nP1 54c7>>>\npassage P2 second_period | rule_text_for_this_period\nE2.1 document 941005 | clause \"8. Follow-up on rejected notices\"\n<<<P2 54c7\n8. From 1 July 2066, when the collateral registry rejects an electronic release notice, a housing finance company shall send a first follow-up to the registry by the end of the second business day following receipt of the rejection.\nP2 54c7>>>",
+    "can_cite": [
+     "E1.1",
+     "E2.1"
+    ],
+    "id_map": {
+     "links": {},
+     "editions": {},
+     "citations": {
+      "E1.1": {
+       "document_id": 941004,
+       "segment_id": "compare_from[0]",
+       "card_id": "E1",
+       "passage": "P1",
+       "page_identity": null
+      },
+      "E2.1": {
+       "document_id": 941005,
+       "segment_id": "compare_to[0]",
+       "card_id": "E2",
+       "passage": "P2",
+       "page_identity": null
+      }
+     },
+     "periods": {
+      "first_period": "compare_from[0]",
+      "second_period": "compare_to[0]"
+     },
+     "statements": {
+      "S1": {
+       "chunk_id": "941004::applicability",
+       "clause_ref": "Applicability",
+       "quote": "This Circular applies solely to banks.",
+       "reach": "document",
+       "document_version": {
+        "document_id": 941004,
+        "text_as_of": "2066-02-12",
+        "issue_date": "2066-02-12"
+       }
+      },
+      "S2": {
+       "chunk_id": "941005::applicability",
+       "clause_ref": "Applicability",
+       "quote": "This Circular applies solely to housing finance companies.",
+       "reach": "document",
+       "document_version": {
+        "document_id": 941005,
+        "text_as_of": "2066-06-14",
+        "issue_date": "2066-06-14"
+       }
+      }
+     }
+    },
+    "generation_input_digest": "453aac44f2a29cb372b7670baea33980ffce54c125a5074baf1c37024465074a",
+    "bundle_digest": "5793919416526ab6f6551889c1042f583fcbf5fdb206869f8584c89d481882d2",
+    "based_on": "s8-model-view-4",
+    "changes": [
+     {
+      "at": 9,
+      "now": 1,
+      "was": "note first_period \"These sources are stated for other kinds of institution than the one asked about.\" | sources E1.1"
+     },
+     {
+      "at": 10,
+      "now": 1,
+      "was": "note second_period \"These sources are stated for other kinds of institution than the one asked about.\" | sources E2.1"
+     }
+    ]
+   },
+   "messages_sha256": "078ede7821971c262e74325ef5129d2e7d0b9676f9f9adad3c72595a1e2afb22",
+   "format_sha256": "936db66f37d9f4ba7e74b4a995ae6a1ec10d5781d03d26f85bb7108bf67bccfc"
+  },
+  "N05": {
+   "evidence_sha256": "eb4d191b96908a4aee7b2211bb4185000c55342921712025734e845a0b72c0b0",
+   "view": {
+    "view_version": "s8-model-view-5",
+    "production_eligible": false,
+    "purpose": "development input; the production decision is open",
+    "scope_label_version": "s8-scope-label-2",
+    "record_names_version": "s8-record-names-1",
+    "relation_label_version": "s8-relation-label-1",
+    "key": "3aa4",
+    "text": "question \"As of 16 April 2072, what is the current deadline for non-banking financial companies that administer dormant escrow balances to file their quarterly statement, and through which channel must they submit its adjustment schedule?\"\nasked current | date_from default_snapshot | group nbfc positive\nasked_for asked_date | 2072-04-16 2072-04-16 day\nperiod asked_date 2072-04-16 2072-04-16 | rule_text possible\nrule_text_supplied asked_date complete | days 1\nnote asked_date \"'Current' means on the asked date shown here. Later changes are not known.\"\ncan_cite E1.1 E2.1\ndocument 941006 | title \"Avenfold Dormant Escrow Returns Circular\" | refs \"FICTION/AVENFOLD/DER-52\" null | issued 2071-10-08 | used_from 2072-01-01 | start_date 2072-01-01 established | covers_part nbfc \"that administer dormant escrow balances\" | whose_words S1 | asked_group nbfc covered\nwhom_it_covers S1 | \"This Circular applies to non-banking financial companies that administer dormant escrow balances.\"\npassage P1 asked_date | rule_text_for_this_period\nE1.1 document 941006 | clause \"4. Quarterly statement and adjustment schedule\"\n<<<P1 3aa4\n4. From 1 January 2072, the company shall file its quarterly dormant escrow balance statement by the end of the twelfth business day following the close of the reporting quarter. An adjustment schedule shall accompany the quarterly statement.\nP1 3aa4>>>\npassage P2 asked_date | rule_text_for_this_period\nE2.1 document 941006 | clause \"9. Escrow Counterparty Register\"\n<<<P2 3aa4\n9. From 1 January 2072, the company shall file the annual Escrow Counterparty Register through the Quartz Portal.\nP2 3aa4>>>",
+    "can_cite": [
+     "E1.1",
+     "E2.1"
+    ],
+    "id_map": {
+     "links": {},
+     "editions": {},
+     "citations": {
+      "E1.1": {
+       "document_id": 941006,
+       "segment_id": "as_of[0]",
+       "card_id": "E1",
+       "passage": "P1",
+       "page_identity": null
+      },
+      "E2.1": {
+       "document_id": 941006,
+       "segment_id": "as_of[0]",
+       "card_id": "E2",
+       "passage": "P2",
+       "page_identity": null
+      }
+     },
+     "periods": {
+      "asked_date": "as_of[0]"
+     },
+     "statements": {
+      "S1": {
+       "chunk_id": "941006::applicability",
+       "clause_ref": "Applicability",
+       "quote": "This Circular applies to non-banking financial companies that administer dormant escrow balances.",
+       "reach": "document",
+       "document_version": {
+        "document_id": 941006,
+        "text_as_of": "2071-10-08",
+        "issue_date": "2071-10-08"
+       }
+      }
+     }
+    },
+    "generation_input_digest": "f193532c49fa546260f58c6bc8e5d535cef9257aca0c9a2f7f12e7a86c3e0483",
+    "bundle_digest": "c5ab9bb6d517b53dfa945071495b36ae510e7124fdb383b31bf1e21ec9e707f4",
+    "based_on": "s8-model-view-4",
+    "changes": [
+     {
+      "at": 6,
+      "now": 0,
+      "was": "note asked_date \"None of the statements shows that a supplied rule covers the asked group in general.\""
+     },
+     {
+      "at": 7,
+      "now": 1,
+      "was": "document 941006 | title \"Avenfold Dormant Escrow Returns Circular\" | refs \"FICTION/AVENFOLD/DER-52\" null | issued 2071-10-08 | used_from 2072-01-01 | start_date 2072-01-01 established | covers_part nbfc \"that administer dormant escrow balances\" | whose_words S1 | asked_group nbfc covered_only_in_part"
+     }
+    ]
+   },
+   "messages_sha256": "fdba3406a8ac92eab5bebae338b61dff3075fe3c1508b9199100e79d526a7b5b",
+   "format_sha256": "936db66f37d9f4ba7e74b4a995ae6a1ec10d5781d03d26f85bb7108bf67bccfc"
+  },
+  "N06": {
+   "evidence_sha256": "29c54e701e28d5577e94a54dc0ca835c94eb2bb37b66b40f854b5c9a7616e408",
+   "view": {
+    "view_version": "s8-model-view-5",
+    "production_eligible": false,
+    "purpose": "development input; the production decision is open",
+    "scope_label_version": "s8-scope-label-2",
+    "record_names_version": "s8-record-names-1",
+    "relation_label_version": "s8-relation-label-1",
+    "key": "42b3",
+    "text": "question \"Which circulars, if any, directly replaced FICTION/AVENFOLD/TAR-10 and FICTION/AVENFOLD/TAR-22, and when did those replacements take effect? What relationship does FICTION/AVENFOLD/TOC-38 have to FICTION/AVENFOLD/TAR-22, and what do the records show about the disposition of FICTION/AVENFOLD/CSI-16 and any replacement for it?\"\nasked relationship | date_from none | names_circular 941007 941008 941009 941011\ncan_cite R1 R2 R3 W1\nother_circular 941007 | title \"Avenfold Trade Archive Retention Circular\" | refs \"FICTION/AVENFOLD/TAR-10\" null | issued 2067-03-16\nother_circular 941008 | title \"Avenfold Trade Archive Retention Circular, Second Series\" | refs \"FICTION/AVENFOLD/TAR-22\" null | issued 2070-02-11\nother_circular 941009 | title \"Avenfold Trade Operations Compendium\" | refs \"FICTION/AVENFOLD/TOC-38\" null | issued 2071-05-19\nother_circular 941010 | title \"Avenfold Trade Archive Retention Circular, Third Series\" | refs \"FICTION/AVENFOLD/TAR-49\" null | issued 2073-10-13\nother_circular 941011 | title \"Avenfold Custodial Slip Index Circular\" | refs \"FICTION/AVENFOLD/CSI-16\" null | issued 2068-01-22\nrelationship R1 replacement | replacing_circular 941008 \"FICTION/AVENFOLD/TAR-22\" issued 2070-02-11 | replaced_circular 941007 \"FICTION/AVENFOLD/TAR-10\" issued 2067-03-16 | states_direct_replacement yes | replacement_date 2070-06-01 established\nrelationship R2 consolidation | later_circular 941009 \"FICTION/AVENFOLD/TOC-38\" issued 2071-05-19 | earlier_circular 941008 \"FICTION/AVENFOLD/TAR-22\" issued 2070-02-11 | states_direct_replacement no | relationship_date 2071-07-01 established\nrelationship R3 replacement | replacing_circular 941010 \"FICTION/AVENFOLD/TAR-49\" issued 2073-10-13 | replaced_circular 941008 \"FICTION/AVENFOLD/TAR-22\" issued 2070-02-11 | states_direct_replacement yes | replacement_date not_established\nreplacement_summary 941007 | direct_replacement_stated_by R1\nreplacement_summary 941008 | direct_replacement_stated_by R3 | consolidation R2\nreplacement_summary 941011 | no_direct_replacement_shown_by_these_records | withdrawal_names_no_replacement W1\nwithdrawal W1 | document 941011 | withdrawn_on 2072-12-04 | names_no_replacement",
+    "can_cite": [
+     "R1",
+     "R2",
+     "R3",
+     "W1"
+    ],
+    "id_map": {
+     "links": {},
+     "editions": {},
+     "citations": {},
+     "periods": {},
+     "statements": {}
+    },
+    "generation_input_digest": "dc0de992c1d1d8666f80234d1f5b2cd1d7467da37c2de2a50b7db538adac9b02",
+    "bundle_digest": "252976bcfd42bac6891bc6c9b3f8e608ad5852952f93ae48b6ab296cffce2c77",
+    "based_on": "s8-model-view-4",
+    "changes": []
+   },
+   "messages_sha256": "aab9a0a57d8ea082bf89a2dae9f1bf6093280fe2b3de515164065541df5f23a4",
+   "format_sha256": "b5f67e9701a94a31052572a4999b14e3a561315cb7deceee5b671f844a28b031"
+  },
+  "N07": {
+   "evidence_sha256": "ae35e4c6154fc7e1d0dabf583c7648c4bcaf0f77b79e9758abdb63de5425349b",
+   "view": {
+    "view_version": "s8-model-view-5",
+    "production_eligible": false,
+    "purpose": "development input; the production decision is open",
+    "scope_label_version": "s8-scope-label-2",
+    "record_names_version": "s8-record-names-1",
+    "relation_label_version": "s8-relation-label-1",
+    "key": "f337",
+    "text": "question \"On 9 February 2075, by what exact deadline did banks have to notify the vault custodian after recording a vault access credential cancellation in the central access register?\"\nasked point_in_time | date_from explicit_text | group bank positive\nasked_for asked_date | 2075-02-09 2075-02-09 day\nperiod asked_date 2075-02-09 2075-02-09 | rule_text possible\nrule_text_supplied asked_date complete | days 1\nnote asked_date \"The printed text of these sources has a known defect. See source_warning.\" | sources E1.1\ncan_cite E1.1\ndocument 941012 | title \"Avenfold Vault Credential Cancellation Circular\" | refs \"FICTION/AVENFOLD/VCC-74\" null | issued 2074-09-21 | used_from 2075-01-01 | start_date 2075-01-01 established | covers bank | whose_words S1 | asked_group bank covered\nwhom_it_covers S1 | \"This Circular applies to banks.\"\npassage P1 asked_date | rule_text_for_this_period\nE1.1 document 941012 | clause \"12. Notice of credential cancellation\" | has_source_warning\n<<<P1 f337\n12. From 1 January 2075, a bank shall notify the vault custodian of a vault access credential cancellation within fifteen (21) business days after recording the cancellation in the central access register.\nP1 f337>>>\nsource_warning E1.1 | document 941012 | place \"12. Notice of credential cancellation\" | problem internally_inconsistent_text \"The number written in words differs from the parenthetical numeral in the printed deadline.\" | status unresolved \"not settled and not corrected\" | how_to_report \"Clause 12 prints 'fifteen (21) business days'. The words and numeral give different deadlines.\" | holds_for \"to this printed text\" | printed_words printed_text 941012 \"fifteen (21) business days\"",
+    "can_cite": [
+     "E1.1"
+    ],
+    "id_map": {
+     "links": {},
+     "editions": {},
+     "citations": {
+      "E1.1": {
+       "document_id": 941012,
+       "segment_id": "as_of[0]",
+       "card_id": "E1",
+       "passage": "P1",
+       "page_identity": null
+      }
+     },
+     "periods": {
+      "asked_date": "as_of[0]"
+     },
+     "statements": {
+      "S1": {
+       "chunk_id": "941012::applicability",
+       "clause_ref": "Applicability",
+       "quote": "This Circular applies to banks.",
+       "reach": "document",
+       "document_version": {
+        "document_id": 941012,
+        "text_as_of": "2074-09-21",
+        "issue_date": "2074-09-21"
+       }
+      }
+     }
+    },
+    "generation_input_digest": "d6f821db1aaa23d49aa70f1eca74fc706bd7be953dc3b1fd98ffca8b2c10b95c",
+    "bundle_digest": "cfcee9833000406df9f2bac8887d3b1c7f7cc4750b145a62b4638b0ec3d39970",
+    "based_on": "s8-model-view-4",
+    "changes": []
+   },
+   "messages_sha256": "5902514040e7ce381329445bd723665626d0646e7e2375408e08eb14bece47db",
+   "format_sha256": "570807ede4548daa50d0e285b28c2d0291cd9b7fdfffb4c560689b99744e8eb4"
+  },
+  "N08": {
+   "evidence_sha256": "fc5931e1e477da87937d0f54a3bdc473164f7af78bef64edce36a0213ef9ddc8",
+   "view": {
+    "view_version": "s8-model-view-5",
+    "production_eligible": false,
+    "purpose": "development input; the production decision is open",
+    "scope_label_version": "s8-scope-label-2",
+    "record_names_version": "s8-record-names-1",
+    "relation_label_version": "s8-relation-label-1",
+    "key": "2b55",
+    "text": "question \"On 6 November 2077, how often did housing finance companies and non-banking financial companies other than housing finance companies have to run recovery tests for borrower-ledger backups?\"\nasked point_in_time | date_from explicit_text | group hfc positive | group nbfc positive\nasked_for asked_date | 2077-11-06 2077-11-06 day\nperiod asked_date 2077-11-06 2077-11-06 | rule_text possible\nrule_text_supplied asked_date complete | days 1\ncan_cite E1.1 E2.1\ndocument 941013 | title \"Avenfold Borrower Ledger Recovery Circular\" | refs \"FICTION/AVENFOLD/BLR-86\" null | issued 2077-02-09 | used_from 2077-05-01 | start_date 2077-05-01 established | covers nbfc hfc | whose_words S1 | asked_group hfc covered | asked_group nbfc covered\nwhom_it_covers S1 | \"This Circular applies to non-banking financial companies, including housing finance companies.\"\npassage P1 asked_date | rule_text_for_this_period\nE1.1 document 941013 | clause \"3. Test interval for companies other than housing finance companies\"\n<<<P1 2b55\n3. From 1 May 2077, a non-banking financial company other than a housing finance company shall complete a recovery test of its borrower-ledger backups at least once every five calendar months.\nP1 2b55>>>\npassage P2 asked_date | rule_text_for_this_period\nE2.1 document 941013 | clause \"4. Test interval for housing finance companies\"\n<<<P2 2b55\n4. From 1 May 2077, a housing finance company shall complete a recovery test of its borrower-ledger backups at least once every nine calendar months.\nP2 2b55>>>",
+    "can_cite": [
+     "E1.1",
+     "E2.1"
+    ],
+    "id_map": {
+     "links": {},
+     "editions": {},
+     "citations": {
+      "E1.1": {
+       "document_id": 941013,
+       "segment_id": "as_of[0]",
+       "card_id": "E1",
+       "passage": "P1",
+       "page_identity": null
+      },
+      "E2.1": {
+       "document_id": 941013,
+       "segment_id": "as_of[0]",
+       "card_id": "E2",
+       "passage": "P2",
+       "page_identity": null
+      }
+     },
+     "periods": {
+      "asked_date": "as_of[0]"
+     },
+     "statements": {
+      "S1": {
+       "chunk_id": "941013::applicability",
+       "clause_ref": "Applicability",
+       "quote": "This Circular applies to non-banking financial companies, including housing finance companies.",
+       "reach": "document",
+       "document_version": {
+        "document_id": 941013,
+        "text_as_of": "2077-02-09",
+        "issue_date": "2077-02-09"
+       }
+      }
+     }
+    },
+    "generation_input_digest": "cb9bb5072deb42d42f69eb4eda340f4ba903ef772905d21b73a89ce728c6235a",
+    "bundle_digest": "7d0a4c26b3ab2444be87e85e0133958cfa75bdd1fbccf6452481fb8ca4a197e0",
+    "based_on": "s8-model-view-4",
+    "changes": []
+   },
+   "messages_sha256": "9657d5feb67f46cba126a8d5d5475a56e686080c18f5f3e4435b0a82d14fda92",
+   "format_sha256": "936db66f37d9f4ba7e74b4a995ae6a1ec10d5781d03d26f85bb7108bf67bccfc"
+  }
+ }
+}

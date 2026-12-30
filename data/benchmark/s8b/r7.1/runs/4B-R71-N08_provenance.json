@@ -1,0 +1,55 @@
+{
+ "run_id": "4B-R71-N08",
+ "stage": "provenance",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "6a8bd5489d73843809b3f5d17f35e40e63005e3b8364d9138e8f5b486b827393",
+ "sentences": [
+  {
+   "part": "claim",
+   "text": "On 6 November 2077, non-banking financial companies other than housing finance companies had to run a recovery test for borrower-ledger backups at least once every five calendar months.",
+   "written_by": "model",
+   "sources": [
+    {
+     "kind": "passage",
+     "id": "E1.1",
+     "reference": "FICTION/AVENFOLD/BLR-86",
+     "clause": "3. Test interval for companies other than housing finance companies"
+    }
+   ]
+  },
+  {
+   "part": "extract",
+   "text": "4. From 1 May 2077, a housing finance company shall complete a recovery test of its borrower-ledger backups at least once every nine calendar months.",
+   "written_by": "source",
+   "sources": [
+    {
+     "kind": null,
+     "id": "E2.1",
+     "reference": "FICTION/AVENFOLD/BLR-86",
+     "clause": "4. Test interval for housing finance companies"
+    }
+   ]
+  },
+  {
+   "part": "limitation",
+   "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+   "written_by": "program",
+   "sources": [],
+   "support": []
+  },
+  {
+   "part": "gap",
+   "text": "6 November 2077: rule text that covers housing finance companies (HFCs) is supplied, but no usable statement was obtained from it.",
+   "written_by": "program",
+   "sources": [],
+   "support": [
+    "E1.1",
+    "E2.1"
+   ]
+  }
+ ],
+ "without_a_source": [
+  "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported."
+ ],
+ "note": "the fixed sentence on the collection rests on no source; an open part named by the output is the model's own"
+}

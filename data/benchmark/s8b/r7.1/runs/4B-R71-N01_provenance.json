@@ -1,0 +1,38 @@
+{
+ "run_id": "4B-R71-N01",
+ "stage": "provenance",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "bdb2e39d4fa94dbacda3e4b0e721dd63c9294493859df5e40fd20698980e437b",
+ "sentences": [
+  {
+   "part": "claim",
+   "text": "As of 18 September 2064, banks that operate shared cash-counting centres must reconcile cassette logs by the end of the third business day following receipt, unless the cassette was dispatched from a staffed service point of the same bank and the electronic seal is intact on receipt with matching dispatch and receipt entries, in which case they may reconcile by the end of the sixth business day following receipt.",
+   "written_by": "model",
+   "sources": [
+    {
+     "kind": "passage",
+     "id": "E1.1",
+     "reference": "FICTION/AVENFOLD/CCR-41",
+     "clause": "4. Reconciliation of cassette logs"
+    }
+   ]
+  },
+  {
+   "part": "limitation",
+   "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+   "written_by": "program",
+   "sources": [],
+   "support": []
+  },
+  {
+   "part": "open_part_named_by_the_output",
+   "text": "later deadline usage",
+   "written_by": "model",
+   "sources": []
+  }
+ ],
+ "without_a_source": [
+  "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported."
+ ],
+ "note": "the fixed sentence on the collection rests on no source; an open part named by the output is the model's own"
+}

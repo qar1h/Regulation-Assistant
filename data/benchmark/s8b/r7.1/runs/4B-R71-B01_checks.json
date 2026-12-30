@@ -1,0 +1,50 @@
+{
+ "run_id": "4B-R71-B01",
+ "stage": "checks",
+ "stages_version": "s8b-run-stages-2",
+ "response_sha256": "9a1fb0052a23e8dff1ebfd2d3c49c6dd142e95aaf373742b30fd6a72bb417fde",
+ "note": "'retained' means that no check found anything against the text, not that it is right",
+ "claim_check": "s8-claim-check-2",
+ "counts": {
+  "not_answered": {
+   "withheld": 2
+  }
+ },
+ "withheld_by_decision": {},
+ "items": [
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "current minimum Net Owned Fund requirement",
+   "cites": [],
+   "outcome": "consistent",
+   "decision": "consistent",
+   "fate": "withheld",
+   "findings": [],
+   "shown": false,
+   "why_not_shown": "it is the whole question",
+   "repeats": null,
+   "periods": [],
+   "groups": [],
+   "semantic_support": "not_assessed"
+  },
+  {
+   "field": "not_answered",
+   "n": 2,
+   "text": "for NBFCs",
+   "cites": [],
+   "outcome": "consistent",
+   "decision": "consistent",
+   "fate": "withheld",
+   "findings": [],
+   "shown": false,
+   "why_not_shown": "the evidence already shows this gap",
+   "repeats": null,
+   "periods": [],
+   "groups": [
+    "nbfc"
+   ],
+   "semantic_support": "not_assessed"
+  }
+ ]
+}

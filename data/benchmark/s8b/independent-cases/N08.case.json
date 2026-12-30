@@ -1,0 +1,96 @@
+{
+  "format": "s8b-case-format-1",
+  "case_id": "N08",
+  "question": {
+    "text": "On 6 November 2077, how often did housing finance companies and non-banking financial companies other than housing finance companies have to run recovery tests for borrower-ledger backups?",
+    "type": "rule_on_a_date",
+    "date": {
+      "first": "2077-11-06",
+      "last": "2077-11-06"
+    },
+    "first_period": null,
+    "second_period": null,
+    "groups": [
+      {
+        "group": "hfc",
+        "words": "housing finance companies",
+        "use": "asked"
+      },
+      {
+        "group": "nbfc",
+        "words": "non-banking financial companies other than housing finance companies",
+        "use": "asked"
+      }
+    ],
+    "names_circulars": []
+  },
+  "circulars": [
+    {
+      "id": "backup-testing",
+      "number": 941013,
+      "title": "Avenfold Borrower Ledger Recovery Circular",
+      "reference": "FICTION/AVENFOLD/BLR-86",
+      "issued": "2077-02-09",
+      "applicability": {
+        "text": "This Circular applies to non-banking financial companies, including housing finance companies.",
+        "covers": [
+          {
+            "group": "nbfc",
+            "words": "non-banking financial companies",
+            "condition": null
+          },
+          {
+            "group": "hfc",
+            "words": "housing finance companies",
+            "condition": null
+          }
+        ],
+        "does_not_cover": [],
+        "covers_in_part": [],
+        "limited_to": null,
+        "unclear": false
+      },
+      "passages": [
+        {
+          "id": "backup-3",
+          "clause": "3. Test interval for companies other than housing finance companies",
+          "text": "3. From 1 May 2077, a non-banking financial company other than a housing finance company shall complete a recovery test of its borrower-ledger backups at least once every five calendar months.",
+          "start": {
+            "day": "2077-05-01",
+            "known": "established"
+          },
+          "end_of_use": null,
+          "use": [
+            {
+              "period": "asked_date",
+              "role": "rule_text"
+            }
+          ],
+          "defect": null
+        },
+        {
+          "id": "backup-4",
+          "clause": "4. Test interval for housing finance companies",
+          "text": "4. From 1 May 2077, a housing finance company shall complete a recovery test of its borrower-ledger backups at least once every nine calendar months.",
+          "start": {
+            "day": "2077-05-01",
+            "known": "established"
+          },
+          "end_of_use": null,
+          "use": [
+            {
+              "period": "asked_date",
+              "role": "rule_text"
+            }
+          ],
+          "defect": null
+        }
+      ]
+    }
+  ],
+  "records": {
+    "relationships": [],
+    "withdrawals": [],
+    "texts_not_supplied": []
+  }
+}

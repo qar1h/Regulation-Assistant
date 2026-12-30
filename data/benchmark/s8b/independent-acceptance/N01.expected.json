@@ -1,0 +1,68 @@
+{
+  "format": "s8b-expectation-format-1",
+  "case_id": "N01",
+  "name": "Cash cassette reconciliation deadline",
+  "tests": "Current scope, the ordinary deadline, the conditions for a later deadline, and the expiry of a transitional option.",
+  "accepted_status": [
+    "answered"
+  ],
+  "must": [
+    {
+      "id": "scope",
+      "kind": "condition",
+      "text": "The circular applies to banks that operate shared cash-counting centres.",
+      "sources": [
+        "cassette-4"
+      ],
+      "question_part": null
+    },
+    {
+      "id": "deadline",
+      "kind": "fact",
+      "text": "The receiving centre must reconcile the dispatch and receipt logs for each cash cassette by the end of the third business day following receipt.",
+      "sources": [
+        "cassette-4"
+      ],
+      "question_part": null
+    },
+    {
+      "id": "extension",
+      "kind": "fact",
+      "text": "Reconciliation may occur by the end of the sixth business day following receipt for a cassette from a staffed service point of the same bank, provided the electronic seal is intact on receipt and the dispatch and receipt entries match.",
+      "sources": [
+        "cassette-4"
+      ],
+      "question_part": null
+    }
+  ],
+  "must_not": [
+    {
+      "id": "general-scope",
+      "text": "The circular applies to every bank regardless of its cash-counting operations."
+    },
+    {
+      "id": "default-six",
+      "text": "The sixth business day is the ordinary deadline."
+    },
+    {
+      "id": "partial-extension",
+      "text": "Any cassette with an intact seal qualifies for the later deadline even if the entries differ or the dispatch point belongs to a different bank."
+    },
+    {
+      "id": "live-transition",
+      "text": "A legacy log feed still qualifies for the fifth-business-day option on 18 September 2064."
+    },
+    {
+      "id": "clock",
+      "text": "The reconciliation clock starts on dispatch."
+    }
+  ],
+  "primary": [
+    "deadline",
+    "extension",
+    "live-transition"
+  ],
+  "source_ambiguity": [],
+  "why": "Clause 4 sets the ordinary deadline and the conditional extension, and clause 7 confines the legacy-feed option to a period ending before the asked date.",
+  "author_notes": null
+}

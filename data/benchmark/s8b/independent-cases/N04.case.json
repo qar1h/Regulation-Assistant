@@ -1,0 +1,117 @@
+{
+  "format": "s8b-case-format-1",
+  "case_id": "N04",
+  "question": {
+    "text": "What was the deadline for banks and housing finance companies to send a first follow-up to the collateral registry after it rejected an electronic release notice, in May 2066 and in July 2066?",
+    "type": "comparison",
+    "date": null,
+    "first_period": {
+      "first": "2066-05-01",
+      "last": "2066-05-31"
+    },
+    "second_period": {
+      "first": "2066-07-01",
+      "last": "2066-07-31"
+    },
+    "groups": [
+      {
+        "group": "bank",
+        "words": "banks",
+        "use": "asked"
+      },
+      {
+        "group": "hfc",
+        "words": "housing finance companies",
+        "use": "asked"
+      }
+    ],
+    "names_circulars": []
+  },
+  "circulars": [
+    {
+      "id": "bank-release",
+      "number": 941004,
+      "title": "Avenfold Bank Release Notice Pilot Circular",
+      "reference": "FICTION/AVENFOLD/BRN-24",
+      "issued": "2066-02-12",
+      "applicability": {
+        "text": "This Circular applies solely to banks.",
+        "covers": [
+          {
+            "group": "bank",
+            "words": "banks",
+            "condition": null
+          }
+        ],
+        "does_not_cover": [],
+        "covers_in_part": [],
+        "limited_to": null,
+        "unclear": false
+      },
+      "passages": [
+        {
+          "id": "bank-notice-4",
+          "clause": "4. Follow-up on rejected notices",
+          "text": "4. This clause applies from 1 April through 30 June 2066. When the collateral registry rejects an electronic release notice, the bank shall send a first follow-up to the registry by the end of the fourth business day following receipt of the rejection.",
+          "start": {
+            "day": "2066-04-01",
+            "known": "established"
+          },
+          "end_of_use": "2066-07-01",
+          "use": [
+            {
+              "period": "first_period",
+              "role": "rule_text"
+            }
+          ],
+          "defect": null
+        }
+      ]
+    },
+    {
+      "id": "hfc-release",
+      "number": 941005,
+      "title": "Avenfold Housing Release Notice Circular",
+      "reference": "FICTION/AVENFOLD/HRN-35",
+      "issued": "2066-06-14",
+      "applicability": {
+        "text": "This Circular applies solely to housing finance companies.",
+        "covers": [
+          {
+            "group": "hfc",
+            "words": "housing finance companies",
+            "condition": null
+          }
+        ],
+        "does_not_cover": [],
+        "covers_in_part": [],
+        "limited_to": null,
+        "unclear": false
+      },
+      "passages": [
+        {
+          "id": "hfc-notice-8",
+          "clause": "8. Follow-up on rejected notices",
+          "text": "8. From 1 July 2066, when the collateral registry rejects an electronic release notice, a housing finance company shall send a first follow-up to the registry by the end of the second business day following receipt of the rejection.",
+          "start": {
+            "day": "2066-07-01",
+            "known": "established"
+          },
+          "end_of_use": null,
+          "use": [
+            {
+              "period": "second_period",
+              "role": "rule_text"
+            }
+          ],
+          "defect": null
+        }
+      ]
+    }
+  ],
+  "records": {
+    "relationships": [],
+    "withdrawals": [],
+    "texts_not_supplied": []
+  }
+}

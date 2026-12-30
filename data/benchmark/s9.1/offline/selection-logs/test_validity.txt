@@ -1,0 +1,43 @@
+ok   a draft is never eligible, on any date, under any configuration
+ok   ... has no searchable entry
+ok   ... and the other true reason is kept
+ok   an unresolved status is no support either, with its own reason
+ok   an operative status changes nothing
+ok   ... nor does having no row
+ok   before it starts
+ok   on its first day
+ok   on its last day
+ok   on the day after
+ok   years later
+ok   after the withdrawal both facts are given, the expiry first
+ok   the end holds without the graph too
+ok   the ledger names the first day after, the basis and the source
+ok   a year that crosses the end is split at it
+ok   a range that ends on the last day is whole
+ok   a range that starts after it is empty
+ok   the entry carries the same dates
+ok   an end that may have moved: supported up to the last stated day
+ok   ... and afterwards not established, which is not 'ended'
+ok   no date in the source: no end is invented
+ok   ... and the fact is flagged
+ok   the chunk itself keeps its dates
+ok   the provision ends
+ok   within the period the whole chunk is shown
+ok   afterwards the standing text without the provision
+ok   the cut says why
+ok   the provision starts with its chunk, on the chunk's own basis
+ok   records survive a round trip
+ok   a pending provision changes no text and no date
+ok   ... and is flagged
+ok   a temporary end needs the document that states it
+ok   a draft reason cannot close a window
+ok   an unknown reason is refused
+ok   the old rules still hold: a replacement names its document
+ok   a temporary end cannot make a window empty
+ok   a temporary end before the start is refused
+ok   the frozen contract does not know the new reasons
+ok   only the drafts and the temporary circulars change
+ok   11422: before, within, last day, after
+ok   3543 is never eligible
+ok   4243, issued after the draft 3543, stays eligible
+PASS

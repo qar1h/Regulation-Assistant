@@ -1,0 +1,86 @@
+{
+  "format": "s8b-case-format-1",
+  "case_id": "N01",
+  "question": {
+    "text": "As of 18 September 2064, what is the current deadline for banks that operate shared cash-counting centres to reconcile cassette logs, and when can they use a later deadline?",
+    "type": "current_rule",
+    "date": {
+      "first": "2064-09-18",
+      "last": "2064-09-18"
+    },
+    "first_period": null,
+    "second_period": null,
+    "groups": [
+      {
+        "group": "bank",
+        "words": "banks",
+        "use": "asked"
+      }
+    ],
+    "names_circulars": []
+  },
+  "circulars": [
+    {
+      "id": "cassette",
+      "number": 941001,
+      "title": "Avenfold Cash Cassette Reconciliation Circular",
+      "reference": "FICTION/AVENFOLD/CCR-41",
+      "issued": "2063-04-12",
+      "applicability": {
+        "text": "This Circular applies to banks that operate shared cash-counting centres.",
+        "covers": [
+          {
+            "group": "bank",
+            "words": "banks",
+            "condition": "that operate shared cash-counting centres"
+          }
+        ],
+        "does_not_cover": [],
+        "covers_in_part": [],
+        "limited_to": null,
+        "unclear": false
+      },
+      "passages": [
+        {
+          "id": "cassette-4",
+          "clause": "4. Reconciliation of cassette logs",
+          "text": "4. From 1 June 2063, the receiving centre shall reconcile the dispatch and receipt logs for each cash cassette by the end of the third business day following receipt. For a cassette dispatched from a staffed service point of the same bank, the centre may instead reconcile the logs by the end of the sixth business day following receipt if the electronic seal is intact on receipt and the dispatch and receipt entries match.",
+          "start": {
+            "day": "2063-06-01",
+            "known": "established"
+          },
+          "end_of_use": null,
+          "use": [
+            {
+              "period": "asked_date",
+              "role": "rule_text"
+            }
+          ],
+          "defect": null
+        },
+        {
+          "id": "cassette-7",
+          "clause": "7. Transitional arrangements for legacy log feeds",
+          "text": "7. From 1 June 2063 through 31 January 2064, a receiving centre taking a cassette through a legacy log feed may reconcile its logs by the end of the fifth business day following receipt in lieu of the deadline otherwise applicable under clause 4.",
+          "start": {
+            "day": "2063-06-01",
+            "known": "established"
+          },
+          "end_of_use": "2064-02-01",
+          "use": [
+            {
+              "period": "asked_date",
+              "role": "background"
+            }
+          ],
+          "defect": null
+        }
+      ]
+    }
+  ],
+  "records": {
+    "relationships": [],
+    "withdrawals": [],
+    "texts_not_supplied": []
+  }
+}

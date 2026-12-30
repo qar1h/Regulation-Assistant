@@ -1,0 +1,56 @@
+{
+ "text": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must file their quarterly statement by the end of the twelfth business day following the close of the reporting quarter.\"},\n    {\"cites\": [\"E2.1\"], \"text\": \"As of 16 April 2072, non-banking financial companies that administer dormant escrow balances must submit their adjustment schedule through the Quartz Portal.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [\"The rule applies only to non-banking financial companies that administer dormant escrow balances, and the evidence does not confirm whether,\",\"The rule text is for the period from 1 January 2072 onward, and the asked date is 16 April 2072, which falls within that period.\"],\n  \"not_answered\": []\n}",
+ "thinking_text": "",
+ "done_reason": "stop",
+ "interrupted": null,
+ "streamed_pieces": 202,
+ "request_sent_at": 1798402315.876956,
+ "stopped_at_time_limit": false,
+ "reached_output_limit": false,
+ "wall_total_s": 22.144492299994454,
+ "ttft_s": 6.614617100000032,
+ "load_s": 0.0065633,
+ "prompt_eval_count": 1046,
+ "prompt_eval_s": 6.592111,
+ "prompt_tps": 158.67451261060378,
+ "eval_count": 203,
+ "eval_s": 15.529003,
+ "gen_tps": 13.072313786017043,
+ "total_s": 22.1410215,
+ "options": {
+  "temperature": 0,
+  "seed": 20261223,
+  "num_predict": 1024,
+  "num_ctx": 4096
+ },
+ "request_fields": {
+  "model": "qwen3:4b-instruct",
+  "stream": true,
+  "keep_alive": "30m",
+  "options": {
+   "temperature": 0,
+   "seed": 20261223,
+   "num_predict": 1024,
+   "num_ctx": 4096
+  },
+  "format_sha256": "d9b71dcd347326ed74807afbf359ab5db04ce75314f48ae71d9a14afd9cedf1a",
+  "body_sha256": "1690700263b57befa3d0ebf7f5f3c0de993c08c58faaf53dede385909913c6cb"
+ },
+ "final_chunk": {
+  "model": "qwen3:4b-instruct",
+  "created_at": "2026-12-27T20:12:18.021124Z",
+  "message": {
+   "role": "assistant",
+   "content": ""
+  },
+  "done": true,
+  "done_reason": "stop",
+  "total_duration": 22141021500,
+  "load_duration": 6563300,
+  "prompt_eval_count": 1046,
+  "prompt_eval_cached_count": 0,
+  "prompt_eval_duration": 6592111000,
+  "eval_count": 203,
+  "eval_duration": 15529003000
+ }
+}

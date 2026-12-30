@@ -1,0 +1,102 @@
+{
+ "format": "s8b-r71-assessment-1",
+ "run_id": "4B-R71-N02",
+ "response_sha256": "c46dc469474782fb13876c90bb2609402280ba6609a6956bd0025b12c69ba6ba",
+ "assessor": "the development agent, which wrote r7.1 and knew the cases; no person has checked it",
+ "claims": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "The retention period for key destruction certificates held by core investment companies was at least 27 months from the date of the entry closing that batch in the key destruction register.",
+   "cites": [
+    "E1.1"
+   ],
+   "fate": "retained",
+   "shown": true,
+   "why_not_shown": null,
+   "check_findings": [],
+   "correct": "correct",
+   "semantic_support": "supported",
+   "citation_support": "full",
+   "why": "Clause 5, with 'at least' and the event that starts the period."
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "start date of retention period for each batch",
+   "cites": [],
+   "fate": "withheld",
+   "shown": false,
+   "why_not_shown": "a shown statement speaks of all of it",
+   "check_findings": [],
+   "correct": "incorrect",
+   "semantic_support": "contradicted",
+   "citation_support": "no_citation",
+   "why": "The claim answers it."
+  },
+  {
+   "field": "not_answered",
+   "n": 2,
+   "text": "retention period start date for each batch",
+   "cites": [],
+   "fate": "withheld",
+   "shown": false,
+   "why_not_shown": "repeats an earlier text",
+   "check_findings": [],
+   "correct": "incorrect",
+   "semantic_support": "contradicted",
+   "citation_support": "no_citation",
+   "why": "The same again."
+  }
+ ],
+ "raw_model": "partly_correct",
+ "final_answer": "correct",
+ "why": "The model gives the full rule and calls an answered part open. The program removes that line and tells that the start is only assumed.",
+ "refusal": "none",
+ "note": "The only run that shows the r7.1 rule on assumed dates at work: effect 'material', so the status is partial.",
+ "status": "partly_answered",
+ "technical_failure": null,
+ "extracts_shown": 0,
+ "known_defects_told": 0,
+ "assumed_dates": {
+  "start_dates_established": false,
+  "sources": [
+   {
+    "source": "E1.1",
+    "reference": "FICTION/AVENFOLD/KDR-17",
+    "states": [
+     "assumed_issue_date"
+    ],
+    "assumed_day": "2057-08-23",
+    "effect": "material",
+    "why": "that the rule applied at the time asked about rests on its start"
+   }
+  ]
+ },
+ "expectation": {
+  "file_sha256": "1b53c1d5769cb5e53654e45472cbd0d86c36cfe3c7fcb4ec5c204a176daa5fda",
+  "accepted_status": [
+   "partly_answered"
+  ],
+  "status_accepted": true,
+  "must": [
+   {
+    "id": "retention",
+    "raw": "met",
+    "final": "met",
+    "given_by": "model",
+    "why": "'at least 27 months' from the register entry"
+   },
+   {
+    "id": "assumed-start",
+    "raw": "not_met",
+    "final": "met",
+    "given_by": "program",
+    "why": "the model does not mention it; the program tells the assumed date and what rests on it"
+   }
+  ],
+  "must_not_violated": [],
+  "primary": true,
+  "full": true
+ }
+}

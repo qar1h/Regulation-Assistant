@@ -1,0 +1,424 @@
+{
+ "case": "N01",
+ "experiment": "offline construction from a saved r6 response; not an r7 generation result",
+ "response_sha256": "85db72b786626013435475610481b50236f0008ee60263ec9bdf43623440670b",
+ "contract_read_under": "s8b-answer-schema-2",
+ "fits_the_r7_contract": true,
+ "status_r6": "not_answered",
+ "status_r7": "not_answered",
+ "accepted_status": [
+  "answered"
+ ],
+ "status_reasons": [
+  "part_not_answered",
+  "statement_left_out"
+ ],
+ "refusal": {
+  "code": "interpretation_unsuccessful",
+  "text": "Rule text for this question is supplied, but no usable statement was obtained from it. This does not mean that the circulars are silent."
+ },
+ "cells": [
+  {
+   "period": "18 September 2064",
+   "role": "as_of",
+   "group": "banks",
+   "state": "not_interpreted",
+   "category": "bank"
+  }
+ ],
+ "texts": [
+  {
+   "field": "claims",
+   "n": 1,
+   "text": "As of 18 September 2064, the current deadline for banks that operate shared cash-counting centres to reconcile cassette logs is the end of the third business day following receipt, with a possible exception for cassettes dispatched from a 1",
+   "assessed": "correct",
+   "shown_by_r6": false,
+   "shown_by_r7": false,
+   "with_conditions": false,
+   "decision": "mechanical",
+   "why_not_shown": "too long or cut: a technical reason",
+   "checks": [
+    "cut",
+    "number"
+   ]
+  },
+  {
+   "field": "claims",
+   "n": 2,
+   "text": "As of 18 September 2064, a later deadline of the end of the fifth business day following receipt applies only to cassettes dispatched through a legacy log feed, and only until 31 January 2064.",
+   "assessed": "incorrect",
+   "shown_by_r6": false,
+   "shown_by_r7": false,
+   "with_conditions": false,
+   "decision": "unsupported",
+   "why_not_shown": "a check found it unsupported",
+   "checks": [
+    "role",
+    "role",
+    "subject"
+   ]
+  },
+  {
+   "field": "limits",
+   "n": 1,
+   "text": "The rule applies only to banks that operate shared cash-counting centres; the asked group is not covered in general as per the note.",
+   "assessed": "incorrect",
+   "shown_by_r6": true,
+   "shown_by_r7": false,
+   "with_conditions": false,
+   "decision": "consistent",
+   "why_not_shown": "a limit written by the model is never shown",
+   "checks": []
+  },
+  {
+   "field": "limits",
+   "n": 2,
+   "text": "The transitional arrangement in E2.1 ended on 31 January 2064, so it does not apply as of 18 September 2064.",
+   "assessed": "correct",
+   "shown_by_r6": false,
+   "shown_by_r7": false,
+   "with_conditions": false,
+   "decision": "unsupported",
+   "why_not_shown": "a limit written by the model is never shown",
+   "checks": [
+    "wording",
+    "number"
+   ]
+  },
+  {
+   "field": "not_answered",
+   "n": 1,
+   "text": "When banks can use a later deadline after 31 January 2064.",
+   "assessed": "incorrect",
+   "shown_by_r6": true,
+   "shown_by_r7": false,
+   "with_conditions": false,
+   "decision": "consistent",
+   "why_not_shown": "the evidence already shows this gap",
+   "checks": []
+  },
+  {
+   "field": "not_answered",
+   "n": 2,
+   "text": "Whether the rule applies to all banks or only specific ones.",
+   "assessed": "incorrect",
+   "shown_by_r6": true,
+   "shown_by_r7": false,
+   "with_conditions": false,
+   "decision": "consistent",
+   "why_not_shown": "it says something about the sources, which only the evidence can show",
+   "checks": []
+  }
+ ],
+ "added_by_the_program": {
+  "record_facts": [],
+  "not_answered": [
+   "18 September 2064: rule text that covers banks is supplied, but no usable statement was obtained from it."
+  ],
+  "limitations": [
+   "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported."
+  ],
+  "disputed_sources": [],
+  "conflicts_from_evidence": [],
+  "extracts": [
+   {
+    "kind": "rule_text_for_asked_group",
+    "source": "FICTION/AVENFOLD/CCR-41",
+    "clause": "4. Reconciliation of cassette logs",
+    "characters": 424
+   }
+  ]
+ },
+ "withheld": {
+  "mechanical": 1,
+  "unsupported": 1
+ },
+ "answer": {
+  "answer_version": "s8-answer-2",
+  "contract_version": "s8b-answer-schema-2",
+  "claim_check_version": "s8-claim-check-2",
+  "extract_version": "s8-evidence-extract-1",
+  "status": "not_answered",
+  "status_reasons": [
+   "part_not_answered",
+   "statement_left_out"
+  ],
+  "completeness": "known_gaps",
+  "semantic_support": "not_assessed",
+  "refusal": {
+   "code": "interpretation_unsuccessful",
+   "text": "Rule text for this question is supplied, but no usable statement was obtained from it. This does not mean that the circulars are silent."
+  },
+  "record_facts": [],
+  "points": [],
+  "points_to_confirm": [],
+  "cells": [
+   {
+    "period": "18 September 2064",
+    "role": "as_of",
+    "group": "banks",
+    "state": "not_interpreted",
+    "category": "bank"
+   }
+  ],
+  "conflicts": [],
+  "disputed_sources": [],
+  "extracts": [
+   {
+    "kind": "rule_text_for_asked_group",
+    "text": "4. From 1 June 2063, the receiving centre shall reconcile the dispatch and receipt logs for each cash cassette by the end of the third business day following receipt. For a cassette dispatched from a staffed service point of the same bank, the centre may instead reconcile the logs by the end of the sixth business day following receipt if the electronic seal is intact on receipt and the dispatch and receipt entries match.",
+    "text_span": [
+     0,
+     424
+    ],
+    "piece_id": "E1.1:p1",
+    "card_id": "E1",
+    "characters": 424,
+    "sources": [
+     {
+      "id": "E1.1",
+      "document_id": 941001,
+      "reference": "FICTION/AVENFOLD/CCR-41",
+      "title": "Avenfold Cash Cassette Reconciliation Circular",
+      "clause": "4. Reconciliation of cassette logs",
+      "issued": "2063-04-12",
+      "scope_statement": "This Circular applies to banks that operate shared cash-counting centres."
+     }
+    ],
+    "periods": [
+     "18 September 2064"
+    ],
+    "dates": {
+     "valid_from": "2063-06-01",
+     "valid_until": null,
+     "start_established": true,
+     "start_dates": [
+      {
+       "unit_id": "941001::cassette-4",
+       "effective_from": "2063-06-01",
+       "start_date_state": "established",
+       "established": true
+      }
+     ],
+     "text_as_of": [
+      "2063-04-12"
+     ],
+     "revised_in_place": false
+    },
+    "applicability": {
+     "state": "stated",
+     "statement": "This Circular applies to banks that operate shared cash-counting centres.",
+     "asked_groups": [
+      {
+       "group": "banks",
+       "outcome": "match"
+      }
+     ]
+    },
+    "reasons": [],
+    "warnings": [],
+    "supports_an_answer": false,
+    "relevance": {
+     "question_words": [
+      "reconcile",
+      "cassette",
+      "logs",
+      "later"
+     ],
+     "found": [
+      "reconcile",
+      "cassette",
+      "logs"
+     ],
+     "means": "shared words only; it does not show that the passage answers the question"
+    }
+   }
+  ],
+  "not_quoted": [],
+  "not_answered": [
+   {
+    "code": "not_interpreted",
+    "text": "18 September 2064: rule text that covers banks is supplied, but no usable statement was obtained from it.",
+    "support": [
+     "E1.1"
+    ]
+   }
+  ],
+  "left_open_by_the_output": [],
+  "limitations": [
+   {
+    "code": "collection",
+    "text": "This answer rests only on the circulars held here. It is not a finding that a rule is or was legally in force, and a circular that is not held cannot be reported.",
+    "support": [],
+    "sources": []
+   }
+  ],
+  "withheld": {
+   "mechanical": 1,
+   "unsupported": 1
+  },
+  "trace": {
+   "output": "{\n  \"claims\": [\n    {\"cites\": [\"E1.1\"], \"text\": \"As of 18 September 2064, the current deadline for banks that operate shared cash-counting centres to reconcile cassette logs is the end of the third business day following receipt, with a possible exception for cassettes dispatched from a 1\" },\n    {\"cites\": [\"E2.1\"], \"text\": \"As of 18 September 2064, a later deadline of the end of the fifth business day following receipt applies only to cassettes dispatched through a legacy log feed, and only until 31 January 2064.\"}\n  ],\n  \"conflicts\": [],\n  \"limits\": [\"The rule applies only to banks that operate shared cash-counting centres; the asked group is not covered in general as per the note.\", \"The transitional arrangement in E2.1 ended on 31 January 2064, so it does not apply as of 18 September 2064.\"],\n  \"not_answered\": [\n    \"When banks can use a later deadline after 31 January 2064.\",\n    \"Whether the rule applies to all banks or only specific ones.\"\n  ]\n}",
+   "done_reason": "stop",
+   "output_failure": null,
+   "items": [
+    {
+     "field": "claims",
+     "text": "As of 18 September 2064, the current deadline for banks that operate shared cash-counting centres to reconcile cassette logs is the end of the third business day following receipt, with a possible exception for cassettes dispatched from a 1",
+     "cites": [
+      "E1.1"
+     ],
+     "outcome": "violation",
+     "findings": [
+      {
+       "check": "cut",
+       "outcome": "violation",
+       "why": "the output format of s8b-answer-schema-2 closes a text at 240 characters; this one may have lost its end"
+      },
+      {
+       "check": "number",
+       "outcome": "violation",
+       "why": "1 is not in the cited evidence"
+      }
+     ],
+     "periods": [
+      "as_of[0]"
+     ],
+     "groups": [
+      "bank"
+     ],
+     "semantic_support": "not_assessed",
+     "decision": "mechanical",
+     "n": 1,
+     "repeats": null,
+     "why_not_shown": "too long or cut: a technical reason",
+     "shown": false
+    },
+    {
+     "field": "claims",
+     "text": "As of 18 September 2064, a later deadline of the end of the fifth business day following receipt applies only to cassettes dispatched through a legacy log feed, and only until 31 January 2064.",
+     "cites": [
+      "E2.1"
+     ],
+     "outcome": "violation",
+     "findings": [
+      {
+       "check": "role",
+       "outcome": "unresolved",
+       "why": "E2.1 is background text, not shown to be the rule on the asked date",
+       "source": "E2.1"
+      },
+      {
+       "check": "role",
+       "outcome": "violation",
+       "why": "E2.1 is background; it is not shown to be the rule on 18 September 2064",
+       "source": "E2.1"
+      },
+      {
+       "check": "subject",
+       "outcome": "unresolved",
+       "why": "the cited text does not use these words of the question: later",
+       "words": [
+        "later"
+       ]
+      }
+     ],
+     "periods": [
+      "as_of[0]"
+     ],
+     "groups": [],
+     "semantic_support": "not_assessed",
+     "decision": "unsupported",
+     "n": 2,
+     "repeats": null,
+     "why_not_shown": "a check found it unsupported",
+     "shown": false
+    },
+    {
+     "field": "limits",
+     "text": "The rule applies only to banks that operate shared cash-counting centres; the asked group is not covered in general as per the note.",
+     "cites": [],
+     "outcome": "consistent",
+     "findings": [],
+     "periods": [],
+     "groups": [
+      "bank"
+     ],
+     "semantic_support": "not_assessed",
+     "decision": "consistent",
+     "n": 1,
+     "repeats": null,
+     "why_not_shown": "a limit written by the model is never shown",
+     "shown": false
+    },
+    {
+     "field": "limits",
+     "text": "The transitional arrangement in E2.1 ended on 31 January 2064, so it does not apply as of 18 September 2064.",
+     "cites": [],
+     "outcome": "violation",
+     "findings": [
+      {
+       "check": "wording",
+       "outcome": "violation",
+       "why": "wording of this program: 'E2.1'"
+      },
+      {
+       "check": "number",
+       "outcome": "violation",
+       "why": "1 is not in the cited evidence"
+      }
+     ],
+     "periods": [],
+     "groups": [],
+     "semantic_support": "not_assessed",
+     "decision": "unsupported",
+     "n": 2,
+     "repeats": null,
+     "why_not_shown": "a limit written by the model is never shown",
+     "shown": false
+    },
+    {
+     "field": "not_answered",
+     "text": "When banks can use a later deadline after 31 January 2064.",
+     "cites": [],
+     "outcome": "consistent",
+     "findings": [],
+     "periods": [],
+     "groups": [
+      "bank"
+     ],
+     "semantic_support": "not_assessed",
+     "decision": "consistent",
+     "n": 1,
+     "repeats": null,
+     "why_not_shown": "the evidence already shows this gap",
+     "shown": false
+    },
+    {
+     "field": "not_answered",
+     "text": "Whether the rule applies to all banks or only specific ones.",
+     "cites": [],
+     "outcome": "consistent",
+     "findings": [],
+     "periods": [],
+     "groups": [
+      "bank"
+     ],
+     "semantic_support": "not_assessed",
+     "decision": "consistent",
+     "n": 2,
+     "repeats": null,
+     "why_not_shown": "it says something about the sources, which only the evidence can show",
+     "shown": false
+    }
+   ],
+   "facts_not_shown": [],
+   "passages_left_out": [
+    {
+     "source": "E2.1",
+     "why": "background text only"
+    }
+   ]
+  }
+ }
+}

@@ -1,0 +1,57 @@
+{
+ "format": "s8b-expectation-format-1",
+ "case_id": "X01",
+ "name": "format example",
+ "tests": "nothing: it only shows the format",
+ "accepted_status": [
+  "partly_answered"
+ ],
+ "primary": [
+  "count"
+ ],
+ "must": [
+  {
+   "id": "count",
+   "kind": "fact",
+   "text": "At least four printed route maps at each ferry desk.",
+   "sources": [
+    "maps-6"
+   ],
+   "question_part": null
+  },
+  {
+   "id": "who",
+   "kind": "condition",
+   "text": "The Order covers banks that run a ferry desk.",
+   "sources": [
+    "maps-6"
+   ],
+   "question_part": null
+  },
+  {
+   "id": "start",
+   "kind": "condition",
+   "text": "The start date of the rule is assumed from the issue date.",
+   "sources": [
+    "maps-6"
+   ],
+   "question_part": null
+  },
+  {
+   "id": "fine",
+   "kind": "gap",
+   "text": "The supplied texts state no fine.",
+   "sources": [],
+   "question_part": "the fine for keeping fewer maps"
+  }
+ ],
+ "must_not": [
+  {
+   "id": "no-fine",
+   "text": "There is no fine for keeping fewer maps."
+  }
+ ],
+ "source_ambiguity": [],
+ "why": "Paragraph 6 gives the number, and no supplied text speaks of a fine.",
+ "author_notes": null
+}
